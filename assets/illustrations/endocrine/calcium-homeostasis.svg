@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">Homeostasis kalsium</title><desc id="d">PTH, ginjal, tulang, vitamin D, dan usus bekerja sebagai satu sistem.</desc>
+<defs><style>.h{font:700 27px Arial,sans-serif;fill:#28454a}.s{font:500 18px Arial,sans-serif;fill:#516b70}.b{font:700 20px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2;rx:22}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1100" height="560" rx="30" fill="#fbfdfb"/>
+<text x="52" y="58" class="h">Homeostasis kalsium</text><text x="52" y="88" class="s">PTH, ginjal, tulang, vitamin D, dan usus bekerja sebagai satu sistem.</text>
+
+<rect x="385" y="190" width="330" height="120" class="box" fill="#e5f3ea"/><text x="445" y="235" class="b">PTH meningkat</text><text x="445" y="270" class="s">Saat kalsium rendah</text>
+<path d="M470 310 V370 H180" class="arr" marker-end="url(#arrow)"/><path d="M550 310 V370" class="arr" marker-end="url(#arrow)"/><path d="M630 310 V370 H920" class="arr" marker-end="url(#arrow)"/>
+<rect x="60" y="390" width="270" height="100" class="box" fill="#fff0da"/><text x="90" y="430" class="b">Tulang</text><text x="90" y="462" class="s">Resorpsi terregulasi</text>
+<rect x="415" y="390" width="270" height="100" class="box" fill="#e8edfa"/><text x="445" y="430" class="b">Ginjal</text><text x="445" y="462" class="s">Hemat Ca · buang fosfat</text>
+<rect x="770" y="390" width="270" height="100" class="box" fill="#f1eafa"/><text x="800" y="430" class="b">Kalsitriol → Usus</text><text x="800" y="462" class="s">Absorpsi Ca dan fosfat</text>
+
+<text x="52" y="530" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

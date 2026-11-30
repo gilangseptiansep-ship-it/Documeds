@@ -1,0 +1,587 @@
+[
+  {
+    "term": "1α-hidroksilase",
+    "definition": "Enzim ginjal yang mengubah 25-hidroksivitamin D menjadi 1,25-dihidroksivitamin D (kalsitriol).",
+    "simple": "Enzim yang mengaktifkan vitamin D di ginjal."
+  },
+  {
+    "term": "ACTH",
+    "definition": "Adrenocorticotropic hormone dari hipofisis anterior yang merangsang korteks adrenal, terutama produksi kortisol.",
+    "simple": "Aba-aba dari hipofisis untuk korteks adrenal."
+  },
+  {
+    "term": "adenilat siklase",
+    "definition": "Enzim membran yang menghasilkan cAMP dari ATP setelah diaktifkan oleh jalur reseptor tertentu.",
+    "simple": "Mesin yang membuat pembawa pesan cAMP di dalam sel."
+  },
+  {
+    "term": "adenohipofisis",
+    "definition": "Lobus anterior hipofisis yang berupa jaringan kelenjar dan memproduksi hormon seperti TSH, ACTH, GH, PRL, FSH, dan LH.",
+    "simple": "Bagian depan hipofisis yang membuat beberapa hormon pengatur."
+  },
+  {
+    "term": "ADH",
+    "definition": "Antidiuretic hormone/vasopresin, hormon dari hipotalamus yang disimpan dan dilepas melalui hipofisis posterior; meningkatkan reabsorpsi air di ginjal.",
+    "simple": "Pesan agar ginjal tidak membuang terlalu banyak air."
+  },
+  {
+    "term": "adiponektin",
+    "definition": "Hormon dari jaringan adiposa yang berhubungan dengan sensitivitas insulin dan metabolisme.",
+    "simple": "Sinyal dari jaringan lemak yang ikut memberi tahu tubuh tentang keadaan metaboliknya."
+  },
+  {
+    "term": "aldosteron",
+    "definition": "Mineralokortikoid dari zona glomerulosa korteks adrenal yang meningkatkan reabsorpsi natrium dan ekskresi kalium di nefron distal.",
+    "simple": "Aldosteron membantu ginjal mempertahankan natrium dan mengatur kalium."
+  },
+  {
+    "term": "angiotensin II",
+    "definition": "Peptida aktif pada sistem RAAS yang menyebabkan vasokonstriksi dan merangsang sekresi aldosteron serta beberapa respons lain.",
+    "simple": "Angiotensin II adalah sinyal yang menyempitkan pembuluh dan membantu mempertahankan tekanan darah."
+  },
+  {
+    "term": "angiotensinogen",
+    "definition": "Protein prekursor yang terutama diproduksi hati dan dipotong oleh renin menjadi angiotensin I.",
+    "simple": "Angiotensinogen adalah bahan awal dalam sistem RAAS."
+  },
+  {
+    "term": "ANP",
+    "definition": "Atrial natriuretic peptide dari atrium jantung yang mendorong natriuresis dan membantu menurunkan volume/tekanan darah.",
+    "simple": "Sinyal jantung saat ruang jantung teregang karena volume berlebih."
+  },
+  {
+    "term": "aromatase",
+    "definition": "Enzim yang mengubah androgen menjadi estrogen.",
+    "simple": "Enzim yang membantu mengubah hormon androgen menjadi estrogen."
+  },
+  {
+    "term": "autokrin",
+    "definition": "Komunikasi ketika suatu sel merespons sinyal yang dilepaskannya sendiri.",
+    "simple": "Pesan yang dikirim dan dibaca oleh sel yang sama."
+  },
+  {
+    "term": "BNP",
+    "definition": "B-type natriuretic peptide, hormon dari miokardium ventrikel yang meningkat pada peregangan dinding dan berperan dalam regulasi volume.",
+    "simple": "Sinyal jantung yang meningkat ketika dinding ventrikel teregang."
+  },
+  {
+    "term": "cAMP",
+    "definition": "Cyclic adenosine monophosphate, second messenger yang meneruskan sinyal di dalam sel.",
+    "simple": "Kurir pesan di dalam sel."
+  },
+  {
+    "term": "CaSR",
+    "definition": "Calcium-sensing receptor, reseptor yang mendeteksi perubahan kalsium ekstraseluler, antara lain pada sel paratiroid.",
+    "simple": "Sensor kalsium di permukaan sel."
+  },
+  {
+    "term": "chief cell",
+    "definition": "Sel utama kelenjar paratiroid yang menghasilkan PTH.",
+    "simple": "Sel paratiroid yang membuat hormon PTH."
+  },
+  {
+    "term": "CRH",
+    "definition": "Corticotropin-releasing hormone, hormon hipotalamus yang merangsang pelepasan ACTH.",
+    "simple": "CRH memulai sinyal hormonal pada sumbu stres HPA."
+  },
+  {
+    "term": "deiodinase",
+    "definition": "Enzim yang melepaskan atom iodium dari hormon tiroid dan membantu mengubah T4 menjadi T3 atau metabolit lain.",
+    "simple": "Enzim yang mengatur “pemrosesan” hormon tiroid."
+  },
+  {
+    "term": "depolarisasi",
+    "definition": "Perubahan potensial membran sehingga bagian dalam sel menjadi kurang negatif dibanding kondisi istirahat.",
+    "simple": "Perubahan kondisi listrik membran sel."
+  },
+  {
+    "term": "DHEA",
+    "definition": "Dehydroepiandrosterone, androgen adrenal yang dapat menjadi prekursor hormon seks lain di jaringan.",
+    "simple": "Bahan awal yang dapat diolah menjadi hormon seks lain."
+  },
+  {
+    "term": "DIT",
+    "definition": "Diiodotirosin, residu tirosin tiroglobulin yang mengandung dua atom iodium.",
+    "simple": "Bahan antara pembentukan hormon tiroid dengan dua iodium."
+  },
+  {
+    "term": "eikosanoid",
+    "definition": "Mediator lipid yang berasal dari asam lemak tak jenuh, banyak bekerja lokal.",
+    "simple": "Pesan kimia berbasis lemak yang sering bekerja dekat tempat dibuat."
+  },
+  {
+    "term": "eksokrin",
+    "definition": "Sekresi ke permukaan atau lumen organ melalui saluran/duktus.",
+    "simple": "Kelenjar yang mengirim hasilnya lewat saluran, bukan langsung ke darah."
+  },
+  {
+    "term": "eksositosis",
+    "definition": "Proses vesikel menyatu dengan membran sel untuk melepaskan isinya ke luar sel.",
+    "simple": "Kantong kecil di dalam sel bergabung dengan dinding sel lalu mengeluarkan isinya."
+  },
+  {
+    "term": "endokrin",
+    "definition": "Komunikasi ketika hormon dilepas ke sirkulasi untuk memengaruhi sel target yang relatif jauh.",
+    "simple": "Pesan hormon yang dikirim lewat darah."
+  },
+  {
+    "term": "epinefrin",
+    "definition": "Katekolamin yang diproduksi medula adrenal dan berperan dalam respons simpatis akut.",
+    "simple": "Epinefrin membantu tubuh merespons keadaan darurat, misalnya meningkatkan denyut jantung."
+  },
+  {
+    "term": "EPO",
+    "definition": "Eritropoietin, hormon terutama dari ginjal yang merangsang produksi eritrosit di sumsum tulang.",
+    "simple": "Hormon ginjal yang memberi sinyal agar sumsum tulang membuat sel darah merah."
+  },
+  {
+    "term": "feedback negatif",
+    "definition": "Mekanisme ketika hasil akhir menekan rangsangan yang memproduksinya.",
+    "simple": "Saat hasil sudah cukup, sistem mengurangi perintah produksi."
+  },
+  {
+    "term": "feedback positif",
+    "definition": "Mekanisme ketika respons memperkuat rangsangan awal hingga proses tertentu selesai.",
+    "simple": "Respons yang membuat sinyal makin kuat untuk sementara."
+  },
+  {
+    "term": "FGF23",
+    "definition": "Fibroblast growth factor 23 dari tulang yang berperan mengatur fosfat dan metabolisme vitamin D.",
+    "simple": "Sinyal dari tulang yang membantu ginjal membuang fosfat."
+  },
+  {
+    "term": "fisiologi",
+    "definition": "Ilmu tentang fungsi normal sel, jaringan, organ, dan sistem tubuh.",
+    "simple": "Mempelajari bagaimana bagian tubuh bekerja."
+  },
+  {
+    "term": "fosfaturia",
+    "definition": "Peningkatan ekskresi fosfat melalui urin.",
+    "simple": "Lebih banyak fosfat keluar lewat urine."
+  },
+  {
+    "term": "fraksi bebas",
+    "definition": "Bagian hormon yang tidak terikat protein pembawa di plasma.",
+    "simple": "Hormon yang sedang tidak “menumpang” pada protein pengangkut."
+  },
+  {
+    "term": "GHRH",
+    "definition": "Growth hormone-releasing hormone, hormon hipotalamus yang merangsang sekresi growth hormone (GH).",
+    "simple": "GHRH memberi sinyal kepada hipofisis untuk melepaskan GH."
+  },
+  {
+    "term": "GIP",
+    "definition": "Glucose-dependent insulinotropic polypeptide, hormon incretin dari usus yang meningkatkan sekresi insulin secara bergantung-glukosa.",
+    "simple": "Sinyal usus lain yang memperkuat respons insulin setelah makan."
+  },
+  {
+    "term": "glikogenesis",
+    "definition": "Proses pembentukan glikogen dari glukosa, terutama di hati dan otot.",
+    "simple": "Glikogenesis adalah proses menyimpan glukosa sebagai cadangan glikogen."
+  },
+  {
+    "term": "glikogenolisis",
+    "definition": "Pemecahan glikogen menjadi unit glukosa terfosforilasi untuk digunakan dalam metabolisme.",
+    "simple": "Membongkar cadangan gula yang disimpan sebagai glikogen."
+  },
+  {
+    "term": "glikolisis",
+    "definition": "Jalur metabolik yang memecah glukosa menjadi piruvat (atau laktat pada kondisi tertentu) dan menghasilkan ATP serta NADH.",
+    "simple": "Glikolisis adalah salah satu cara sel memecah glukosa untuk memperoleh energi."
+  },
+  {
+    "term": "GLP-1",
+    "definition": "Glucagon-like peptide-1, hormon incretin dari usus yang meningkatkan sekresi insulin secara bergantung-glukosa dan memiliki efek lain.",
+    "simple": "Salah satu sinyal usus setelah makan yang membantu respons insulin."
+  },
+  {
+    "term": "glukagon",
+    "definition": "Hormon peptida yang terutama dihasilkan sel alfa pankreas dan membantu menaikkan glukosa darah, terutama dengan bekerja pada hati.",
+    "simple": "Glukagon memberi sinyal kepada hati untuk membantu menyediakan glukosa saat tubuh membutuhkan."
+  },
+  {
+    "term": "glukoneogenesis",
+    "definition": "Pembentukan glukosa dari prekursor nonkarbohidrat seperti laktat, gliserol, dan asam amino glukogenik.",
+    "simple": "Membuat glukosa baru dari bahan selain karbohidrat."
+  },
+  {
+    "term": "GLUT4",
+    "definition": "Transporter glukosa yang berpindah ke membran terutama pada otot rangka dan jaringan adiposa sebagai respons terhadap insulin.",
+    "simple": "“Pintu glukosa” yang lebih banyak muncul di permukaan otot dan jaringan lemak saat ada insulin."
+  },
+  {
+    "term": "GnRH",
+    "definition": "Gonadotropin-releasing hormone, hormon hipotalamus yang dilepas secara pulsatif untuk mengatur pelepasan LH dan FSH.",
+    "simple": "GnRH adalah sinyal berdenyut dari hipotalamus untuk mengatur hormon reproduksi."
+  },
+  {
+    "term": "GPCR",
+    "definition": "G protein-coupled receptor, reseptor membran yang mengaktifkan protein G setelah ligan berikatan.",
+    "simple": "Reseptor permukaan yang meneruskan pesan lewat protein G."
+  },
+  {
+    "term": "hCG",
+    "definition": "Human chorionic gonadotropin, hormon plasenta awal kehamilan yang membantu mempertahankan korpus luteum.",
+    "simple": "Hormon awal kehamilan yang menjaga korpus luteum tetap bekerja."
+  },
+  {
+    "term": "hepcidin",
+    "definition": "Hormon peptida dari hati yang mengatur homeostasis besi dengan mengendalikan ferroportin.",
+    "simple": "Pengatur yang membatasi atau membuka jalur keluarnya besi dari sel ke darah."
+  },
+  {
+    "term": "hipofisis anterior",
+    "definition": "Adenohipofisis, bagian kelenjar dari hipofisis yang menghasilkan GH, PRL, TSH, ACTH, FSH, dan LH.",
+    "simple": "Bagian depan hipofisis yang membuat beberapa hormon."
+  },
+  {
+    "term": "hipofisis posterior",
+    "definition": "Neurohipofisis, bagian saraf yang menyimpan dan melepaskan ADH serta oksitosin yang dibuat neuron hipotalamus.",
+    "simple": "Bagian belakang hipofisis yang menyimpan lalu melepas hormon buatan hipotalamus."
+  },
+  {
+    "term": "homeostasis",
+    "definition": "Pemeliharaan lingkungan internal tubuh dalam rentang yang sesuai.",
+    "simple": "Menjaga kondisi dalam tubuh tetap stabil."
+  },
+  {
+    "term": "hormon tropik",
+    "definition": "Hormon yang menstimulasi kelenjar atau jaringan endokrin lain untuk menghasilkan hormon atau respons.",
+    "simple": "Hormon yang memberi instruksi ke kelenjar lain."
+  },
+  {
+    "term": "HPA axis",
+    "definition": "Sumbu hipotalamus–hipofisis–adrenal: CRH merangsang ACTH, lalu ACTH merangsang korteks adrenal menghasilkan kortisol.",
+    "simple": "Rantai komunikasi otak ke kelenjar adrenal untuk mengatur kortisol."
+  },
+  {
+    "term": "HPG axis",
+    "definition": "Sumbu hipotalamus–hipofisis–gonad: GnRH pulsatif mengatur LH dan FSH, yang bekerja pada ovarium atau testis.",
+    "simple": "Rantai komunikasi otak ke organ reproduksi."
+  },
+  {
+    "term": "hPL",
+    "definition": "Human placental lactogen, hormon plasenta yang berkontribusi pada adaptasi metabolik maternal selama kehamilan.",
+    "simple": "Hormon plasenta yang ikut menyesuaikan metabolisme ibu selama hamil."
+  },
+  {
+    "term": "HPT axis",
+    "definition": "Sumbu hipotalamus–hipofisis–tiroid: TRH merangsang TSH, lalu TSH merangsang produksi T4 dan T3.",
+    "simple": "Rantai komunikasi otak ke kelenjar tiroid."
+  },
+  {
+    "term": "incretin",
+    "definition": "Hormon usus seperti GLP-1 dan GIP yang meningkatkan sekresi insulin secara bergantung-glukosa setelah makan.",
+    "simple": "Sinyal dari usus yang membantu pankreas menyiapkan insulin setelah makan."
+  },
+  {
+    "term": "infundibulum",
+    "definition": "Tangkai yang menghubungkan hipotalamus dengan hipofisis.",
+    "simple": "Jembatan penghubung otak dan hipofisis."
+  },
+  {
+    "term": "inhibin B",
+    "definition": "Hormon glikoprotein dari sel Sertoli pada pria dan sel granulosa pada wanita yang memberi umpan balik negatif terutama pada FSH.",
+    "simple": "Sinyal rem yang terutama mengurangi pelepasan FSH."
+  },
+  {
+    "term": "insulin",
+    "definition": "Hormon peptida dari sel beta pankreas yang membantu mengatur metabolisme glukosa, lipid, dan protein.",
+    "simple": "Insulin membantu tubuh menggunakan dan menyimpan nutrien setelah makan."
+  },
+  {
+    "term": "IRS",
+    "definition": "Insulin receptor substrate, protein adaptor yang meneruskan sinyal dari reseptor insulin ke jalur intraseluler.",
+    "simple": "Penghubung yang meneruskan pesan setelah insulin menempel pada reseptornya."
+  },
+  {
+    "term": "kalsitonin",
+    "definition": "Hormon peptida yang diproduksi sel parafolikular (sel C) tiroid dan dapat menghambat aktivitas osteoklas; peran homeostasis kalsium hariannya relatif kecil pada orang dewasa.",
+    "simple": "Kalsitonin adalah hormon dari sel C tiroid yang dapat mengurangi aktivitas pemecahan tulang."
+  },
+  {
+    "term": "kalsitriol",
+    "definition": "1,25-dihidroksivitamin D, bentuk aktif vitamin D yang meningkatkan absorpsi kalsium dan fosfat di usus.",
+    "simple": "Bentuk vitamin D yang sudah aktif."
+  },
+  {
+    "term": "kantong Rathke",
+    "definition": "Invaginasi ektoderm oral embrio yang membentuk adenohipofisis.",
+    "simple": "Cikal bakal hipofisis bagian depan."
+  },
+  {
+    "term": "katekolamin",
+    "definition": "Kelompok hormon/neurotransmiter seperti epinefrin dan norepinefrin.",
+    "simple": "Hormon respons cepat saat tubuh menghadapi stres akut."
+  },
+  {
+    "term": "KATP",
+    "definition": "Kanal kalium sensitif ATP yang menghubungkan status energi sel beta dengan potensial membran dan sekresi insulin.",
+    "simple": "Kanal yang tertutup ketika ATP naik, membantu memicu pelepasan insulin."
+  },
+  {
+    "term": "ketogenesis",
+    "definition": "Pembentukan badan keton di hati dari asetil-KoA, terutama ketika oksidasi asam lemak meningkat dan insulin rendah.",
+    "simple": "Hati membuat badan keton sebagai bahan bakar alternatif, misalnya saat puasa berkepanjangan."
+  },
+  {
+    "term": "koloid",
+    "definition": "Bahan di dalam lumen folikel tiroid yang kaya tiroglobulin.",
+    "simple": "Bahan seperti gel di tengah folikel tiroid, tempat komponen hormon disimpan."
+  },
+  {
+    "term": "korteks adrenal",
+    "definition": "Bagian luar kelenjar adrenal yang menghasilkan steroid: mineralokortikoid, glukokortikoid, dan androgen.",
+    "simple": "Lapisan luar adrenal yang membuat hormon steroid."
+  },
+  {
+    "term": "kortisol",
+    "definition": "Glukokortikoid utama manusia yang diproduksi zona fasciculata korteks adrenal dan diatur terutama oleh sumbu CRH–ACTH.",
+    "simple": "Kortisol membantu tubuh beradaptasi terhadap stres dan mengatur metabolisme."
+  },
+  {
+    "term": "krista neural",
+    "definition": "Populasi sel embrional yang bermigrasi dan membentuk berbagai jaringan, termasuk sel kromafin medula adrenal.",
+    "simple": "Kelompok sel embrio yang berpindah ke berbagai lokasi dan membentuk beberapa struktur."
+  },
+  {
+    "term": "lipogenesis",
+    "definition": "Proses pembentukan asam lemak dan/atau trigliserida dari prekursor metabolik.",
+    "simple": "Lipogenesis adalah proses menyusun dan menyimpan lemak."
+  },
+  {
+    "term": "lipolisis",
+    "definition": "Proses pemecahan trigliserida di jaringan adiposa menjadi asam lemak bebas dan gliserol.",
+    "simple": "Lipolisis adalah proses membuka cadangan lemak menjadi komponen yang bisa digunakan tubuh."
+  },
+  {
+    "term": "medula adrenal",
+    "definition": "Bagian dalam adrenal yang berisi sel kromafin dan menghasilkan katekolamin.",
+    "simple": "Bagian tengah adrenal yang melepas adrenalin dan noradrenalin."
+  },
+  {
+    "term": "MIT",
+    "definition": "Monoiodotirosin, residu tirosin tiroglobulin yang mengandung satu atom iodium.",
+    "simple": "Bahan antara pembentukan hormon tiroid dengan satu iodium."
+  },
+  {
+    "term": "natriuresis",
+    "definition": "Peningkatan ekskresi natrium melalui urin.",
+    "simple": "Natriuresis berarti ginjal membuang lebih banyak natrium ke urin."
+  },
+  {
+    "term": "neurohipofisis",
+    "definition": "Lobus posterior hipofisis, tempat penyimpanan dan pelepasan ADH serta oksitosin yang dibuat hipotalamus.",
+    "simple": "Bagian belakang hipofisis yang menyimpan dan melepas hormon buatan hipotalamus."
+  },
+  {
+    "term": "NIS",
+    "definition": "Sodium–iodide symporter, protein yang membawa iodida masuk ke sel folikular tiroid bersama natrium.",
+    "simple": "Pintu masuk iodida dari darah ke sel tiroid."
+  },
+  {
+    "term": "norepinefrin",
+    "definition": "Katekolamin yang berperan sebagai neurotransmiter simpatis dan juga dilepas oleh medula adrenal; berperan pada vasokonstriksi dan respons stres.",
+    "simple": "Norepinefrin membantu mengatur tonus pembuluh darah dan respons simpatis."
+  },
+  {
+    "term": "organifikasi",
+    "definition": "Proses pengikatan iodium pada residu tirosin di tiroglobulin dalam pembentukan hormon tiroid.",
+    "simple": "Tahap ketika iodium dipasang pada protein bahan baku hormon tiroid."
+  },
+  {
+    "term": "osmolalitas",
+    "definition": "Ukuran jumlah partikel terlarut per kilogram pelarut; osmolalitas plasma membantu mengatur rasa haus dan sekresi ADH.",
+    "simple": "Osmolalitas menggambarkan seberapa pekat cairan tubuh karena zat-zat terlarut."
+  },
+  {
+    "term": "osteoblas",
+    "definition": "Sel yang membentuk matriks tulang baru.",
+    "simple": "Sel pembangun tulang."
+  },
+  {
+    "term": "osteoklas",
+    "definition": "Sel yang meresorpsi atau merombak jaringan tulang.",
+    "simple": "Sel yang memecah bagian tulang lama."
+  },
+  {
+    "term": "parakrin",
+    "definition": "Komunikasi ketika sinyal memengaruhi sel di sekitar sumbernya.",
+    "simple": "Pesan untuk tetangga sel."
+  },
+  {
+    "term": "PI3K-Akt",
+    "definition": "Jalur pensinyalan intrasel yang terlibat dalam sejumlah efek metabolik insulin.",
+    "simple": "Rangkaian pengantar pesan di dalam sel setelah insulin menempel pada reseptornya."
+  },
+  {
+    "term": "PKA",
+    "definition": "Protein kinase A, enzim yang diaktifkan oleh cAMP dan memfosforilasi protein target.",
+    "simple": "Saklar enzim yang aktif setelah sinyal cAMP meningkat."
+  },
+  {
+    "term": "prohormon",
+    "definition": "Bentuk prekursor yang diproses menjadi hormon aktif.",
+    "simple": "Bahan mentah yang perlu diproses sebelum menjadi hormon aktif."
+  },
+  {
+    "term": "prolaktin",
+    "definition": "Hormon hipofisis anterior yang berperan dalam produksi ASI.",
+    "simple": "Hormon yang membantu membuat ASI."
+  },
+  {
+    "term": "PTH",
+    "definition": "Parathyroid hormone, hormon peptida yang disekresikan sel utama paratiroid sebagai respons terhadap kadar kalsium terionisasi yang rendah.",
+    "simple": "PTH adalah sinyal dari paratiroid untuk membantu menaikkan kalsium darah."
+  },
+  {
+    "term": "RANKL",
+    "definition": "Molekul yang diproduksi sel osteoblast-lineage dan membantu diferensiasi/aktivasi osteoklas melalui RANK.",
+    "simple": "Sinyal yang mendorong pembentukan sel perombak tulang."
+  },
+  {
+    "term": "renin",
+    "definition": "Enzim/protease yang dilepas sel jukstaglomerular ginjal dan memulai kaskade RAAS dengan memotong angiotensinogen menjadi angiotensin I.",
+    "simple": "Renin adalah pemicu awal rangkaian hormon pengatur tekanan dan volume darah."
+  },
+  {
+    "term": "reseptor",
+    "definition": "Protein yang mengenali ligan/sinyal tertentu dan memulai respons sel.",
+    "simple": "Penerima pesan pada sel."
+  },
+  {
+    "term": "Ritme pulsatif",
+    "definition": "Pelepasan hormon dalam denyut atau lonjakan berkala, bukan sekresi konstan.",
+    "simple": "Hormon dilepas dalam ketukan/gelombang."
+  },
+  {
+    "term": "ritme sirkadian",
+    "definition": "Pola biologis berulang sekitar 24 jam yang disinkronkan dengan lingkungan, terutama siklus terang–gelap.",
+    "simple": "Jam biologis tubuh."
+  },
+  {
+    "term": "SCN",
+    "definition": "Suprachiasmatic nucleus, pusat pengatur ritme sirkadian di hipotalamus yang menerima informasi cahaya dari retina.",
+    "simple": "“Jam utama” tubuh yang membantu menyelaraskan siklus tidur-bangun."
+  },
+  {
+    "term": "second messenger",
+    "definition": "Molekul intraseluler yang meneruskan sinyal dari reseptor menuju target di dalam sel.",
+    "simple": "Kurir yang membawa pesan dari permukaan ke bagian dalam sel."
+  },
+  {
+    "term": "sel granulosa",
+    "definition": "Sel folikel ovarium yang antara lain merespons FSH dan mengubah androgen menjadi estrogen melalui aromatase.",
+    "simple": "Sel folikel yang membantu menghasilkan estrogen."
+  },
+  {
+    "term": "sel kromafin",
+    "definition": "Sel neuroendokrin medula adrenal yang menerima stimulasi simpatis preganglionik dan melepaskan katekolamin.",
+    "simple": "Sel medula adrenal yang melepas adrenalin dan noradrenalin ke darah."
+  },
+  {
+    "term": "sel Leydig",
+    "definition": "Sel interstisial testis yang menghasilkan testosteron sebagai respons terhadap LH.",
+    "simple": "Sel di antara tubulus testis yang membuat testosteron."
+  },
+  {
+    "term": "sel Sertoli",
+    "definition": "Sel dalam tubulus seminiferus yang mendukung perkembangan sel germinal dan fungsi spermatogenesis.",
+    "simple": "Sel pendamping yang merawat proses pembentukan sperma."
+  },
+  {
+    "term": "sel target",
+    "definition": "Sel yang memiliki reseptor yang dapat mengenali dan merespons suatu hormon atau sinyal tertentu.",
+    "simple": "Sel yang punya “alamat penerima” untuk pesan hormon tertentu."
+  },
+  {
+    "term": "sel teka",
+    "definition": "Lapisan sel folikel ovarium yang terutama merespons LH dan menghasilkan androgen sebagai bahan baku estrogen.",
+    "simple": "Sel folikel yang membuat bahan baku untuk pembentukan estrogen."
+  },
+  {
+    "term": "sistem portal hipotalamo-hipofisis",
+    "definition": "Jaringan pembuluh darah portal yang membawa hormon pelepas dan penghambat dari hipotalamus ke adenohipofisis.",
+    "simple": "Jalur pembuluh khusus yang mengirim instruksi dari hipotalamus ke hipofisis depan."
+  },
+  {
+    "term": "somatostatin",
+    "definition": "Hormon peptida yang antara lain menghambat sekresi GH dan TSH; di pankreas juga menghambat sekresi beberapa hormon pulau Langerhans.",
+    "simple": "Somatostatin berperan seperti rem yang menahan pelepasan beberapa hormon."
+  },
+  {
+    "term": "steroidogenesis",
+    "definition": "Proses sintesis hormon steroid dari kolesterol melalui reaksi enzimatik.",
+    "simple": "Proses mengubah kolesterol menjadi hormon steroid."
+  },
+  {
+    "term": "TBG",
+    "definition": "Thyroxine-binding globulin, protein plasma utama yang mengikat hormon tiroid.",
+    "simple": "Protein pengangkut hormon tiroid di dalam darah."
+  },
+  {
+    "term": "tiroglobulin",
+    "definition": "Protein besar yang dibuat sel folikular dan menjadi matriks untuk sintesis serta penyimpanan hormon tiroid.",
+    "simple": "Rangka protein tempat bahan hormon tiroid ditempel dan disimpan."
+  },
+  {
+    "term": "tiroglobulin (thyroglobulin)",
+    "definition": "Protein besar yang disekresikan sel folikular ke lumen folikel tiroid dan menjadi kerangka tempat residu tirosin diiodinasi serta dirangkai menjadi T3 dan T4.",
+    "simple": "Protein “kerangka kerja” di koloid tempat bahan hormon tiroid dirakit."
+  },
+  {
+    "term": "tiroksin (T4)",
+    "definition": "Hormon tiroid yang mengandung empat atom iodium; banyak berperan sebagai prekursor untuk pembentukan T3 di jaringan perifer.",
+    "simple": "T4 adalah hormon tiroid yang banyak beredar dan dapat diubah menjadi T3 yang lebih aktif."
+  },
+  {
+    "term": "TPO",
+    "definition": "Thyroid peroxidase, enzim yang mengoksidasi iodida dan mengatalisis organifikasi serta coupling pada sintesis hormon tiroid.",
+    "simple": "Enzim penting yang membantu menempelkan iodium dan menyatukan bahan pembentuk T3/T4."
+  },
+  {
+    "term": "transduksi sinyal",
+    "definition": "Proses mengubah ikatan sinyal di reseptor menjadi serangkaian respons di dalam sel.",
+    "simple": "Proses menerjemahkan pesan luar menjadi perintah di dalam sel."
+  },
+  {
+    "term": "TRH",
+    "definition": "Thyrotropin-releasing hormone, hormon hipotalamus yang merangsang pelepasan TSH (dan dapat memengaruhi prolaktin).",
+    "simple": "TRH adalah pesan dari hipotalamus kepada hipofisis untuk melepaskan TSH."
+  },
+  {
+    "term": "triiodotironin (T3)",
+    "definition": "Hormon tiroid yang mengandung tiga atom iodium dan memiliki aktivitas reseptor yang lebih kuat dibanding T4.",
+    "simple": "T3 adalah bentuk hormon tiroid yang lebih aktif pada reseptornya."
+  },
+  {
+    "term": "TSH",
+    "definition": "Thyroid-stimulating hormone, hormon hipofisis anterior yang merangsang pertumbuhan dan aktivitas sintesis serta sekresi hormon tiroid.",
+    "simple": "TSH adalah “aba-aba” dari hipofisis agar kelenjar tiroid bekerja."
+  },
+  {
+    "term": "tubulus distal",
+    "definition": "Bagian nefron setelah ansa Henle yang berperan dalam pengaturan elektrolit dan, bersama segmen distal berikutnya, respons terhadap hormon seperti aldosteron.",
+    "simple": "Tubulus distal adalah bagian saluran ginjal yang membantu mengatur natrium, kalium, dan keseimbangan cairan."
+  },
+  {
+    "term": "waktu paruh",
+    "definition": "Waktu yang diperlukan agar konsentrasi suatu zat dalam plasma berkurang menjadi setengah, pada kondisi eliminasi tertentu.",
+    "simple": "Waktu yang dibutuhkan kadar zat untuk turun setengahnya."
+  },
+  {
+    "term": "zona fasciculata",
+    "definition": "Lapisan tengah korteks adrenal yang menghasilkan glukokortikoid, terutama kortisol.",
+    "simple": "Zona tengah adrenal: ingat kortisol."
+  },
+  {
+    "term": "zona glomerulosa",
+    "definition": "Lapisan terluar korteks adrenal yang menghasilkan mineralokortikoid, terutama aldosteron.",
+    "simple": "Zona luar adrenal: ingat aldosteron."
+  },
+  {
+    "term": "zona reticularis",
+    "definition": "Lapisan terdalam korteks adrenal yang menghasilkan androgen adrenal.",
+    "simple": "Zona dalam adrenal: ingat androgen."
+  }
+]

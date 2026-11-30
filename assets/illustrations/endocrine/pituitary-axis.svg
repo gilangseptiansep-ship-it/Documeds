@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">Hipotalamus dan hipofisis</title><desc id="d">Adenohipofisis membuat hormon; neurohipofisis menyimpan dan melepas hormon buatan hipotalamus.</desc>
+<defs><style>.h{font:700 27px Arial,sans-serif;fill:#28454a}.s{font:500 18px Arial,sans-serif;fill:#516b70}.b{font:700 20px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2;rx:22}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1100" height="560" rx="30" fill="#fbfdfb"/>
+<text x="52" y="58" class="h">Hipotalamus dan hipofisis</text><text x="52" y="88" class="s">Adenohipofisis membuat hormon; neurohipofisis menyimpan dan melepas hormon buatan hipotalamus.</text>
+
+<rect x="85" y="150" width="280" height="120" class="box" fill="#e8edfa"/><text x="115" y="195" class="b">Hipotalamus</text><text x="115" y="230" class="s">Releasing / inhibiting hormones</text>
+<path d="M225 270 V330 H300" class="arr" marker-end="url(#arrow)"/><rect x="85" y="350" width="420" height="125" class="box" fill="#e5f3ea"/><text x="115" y="395" class="b">Adenohipofisis</text><text x="115" y="430" class="s">GH · PRL · TSH · ACTH · FSH · LH</text>
+<path d="M365 210 H720" class="arr" marker-end="url(#arrow)"/><rect x="740" y="150" width="280" height="120" class="box" fill="#fff0da"/><text x="770" y="195" class="b">Neurohipofisis</text><text x="770" y="230" class="s">Simpan &amp; lepas ADH/Oksitosin</text>
+<path d="M880 270 V350" class="arr" marker-end="url(#arrow)"/><text x="745" y="420" class="s">ADH → ginjal</text><text x="745" y="450" class="s">Oksitosin → uterus / payudara</text>
+<text x="52" y="530" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

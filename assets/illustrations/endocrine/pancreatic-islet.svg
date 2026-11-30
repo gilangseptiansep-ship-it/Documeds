@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">Pulau Langerhans</title><desc id="d">Skema sel endokrin utama pada pulau pankreas.</desc>
+<defs><style>.h{font:700 27px Arial,sans-serif;fill:#28454a}.s{font:500 18px Arial,sans-serif;fill:#516b70}.b{font:700 20px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2;rx:22}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1100" height="560" rx="30" fill="#fbfdfb"/>
+<text x="52" y="58" class="h">Pulau Langerhans</text><text x="52" y="88" class="s">Skema sel endokrin utama pada pulau pankreas.</text>
+
+<ellipse cx="540" cy="300" rx="330" ry="190" fill="#f5f1fb" stroke="#b9a7e8" stroke-width="4"/><ellipse cx="540" cy="300" rx="250" ry="145" fill="#fff" stroke="#d8cdef" stroke-width="3"/>
+<g><circle cx="440" cy="260" r="52" fill="#d7eee2" stroke="#4c9b84" stroke-width="3"/><text x="423" y="268" class="b">β</text><circle cx="555" cy="240" r="50" fill="#e7edfa" stroke="#6f8bc0" stroke-width="3"/><text x="540" y="248" class="b">α</text><circle cx="620" cy="350" r="48" fill="#fff0da" stroke="#d4ab5f" stroke-width="3"/><text x="606" y="358" class="b">δ</text><circle cx="450" cy="370" r="42" fill="#f4e6f7" stroke="#b18fc1" stroke-width="3"/><text x="435" y="378" class="b">PP</text></g>
+<text x="80" y="170" class="b">β: Insulin</text><path d="M240 180 L395 245" class="arr"/><text x="790" y="180" class="b">α: Glukagon</text><path d="M790 195 L605 235" class="arr"/><text x="790" y="420" class="b">δ: Somatostatin</text><path d="M790 400 L665 365" class="arr"/><text x="80" y="440" class="b">PP: Polipeptida pankreas</text><path d="M310 420 L412 382" class="arr"/>
+
+<text x="52" y="530" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

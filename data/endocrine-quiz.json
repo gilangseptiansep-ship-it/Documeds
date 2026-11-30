@@ -1,0 +1,2380 @@
+[
+  {
+    "id": "u01q1",
+    "unit": "u01",
+    "difficulty": "basic",
+    "stem": "Komunikasi yang membawa hormon melalui darah menuju sel target yang relatif jauh disebut…",
+    "options": [
+      {
+        "text": "Endokrin",
+        "correct": true,
+        "explanation": "Komunikasi endokrin menggunakan sirkulasi untuk mencapai target yang relatif jauh."
+      },
+      {
+        "text": "Parakrin",
+        "correct": false,
+        "explanation": "Parakrin bekerja pada sel di sekitar sumber sinyal."
+      },
+      {
+        "text": "Autokrin",
+        "correct": false,
+        "explanation": "Autokrin memengaruhi sel yang melepaskan sinyal itu sendiri."
+      },
+      {
+        "text": "Sinaptik",
+        "correct": false,
+        "explanation": "Sinaptik menggunakan pelepasan neurotransmiter di celah sinaps."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u01q2",
+    "unit": "u01",
+    "difficulty": "basic",
+    "stem": "Hormon yang umumnya berasal dari kolesterol adalah…",
+    "options": [
+      {
+        "text": "Hormon steroid",
+        "correct": true,
+        "explanation": "Hormon steroid disintesis dari kolesterol."
+      },
+      {
+        "text": "Hormon peptida",
+        "correct": false,
+        "explanation": "Hormon peptida tersusun atas rantai asam amino."
+      },
+      {
+        "text": "Katekolamin",
+        "correct": false,
+        "explanation": "Katekolamin adalah hormon amina turunan tirosin."
+      },
+      {
+        "text": "Hormon glikoprotein",
+        "correct": false,
+        "explanation": "Glikoprotein adalah protein dengan komponen karbohidrat, bukan turunan kolesterol."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u01q3",
+    "unit": "u01",
+    "difficulty": "understanding",
+    "stem": "Hormon tiroid berasal dari tirosin, tetapi terutama bekerja melalui reseptor nuklir. Apa pelajaran utamanya?",
+    "options": [
+      {
+        "text": "Kelas kimia tidak selalu memprediksi lokasi reseptor tanpa pengecualian",
+        "correct": true,
+        "explanation": "T3/T4 adalah amina yang bersifat lipofilik dan terutama bekerja melalui reseptor nuklir."
+      },
+      {
+        "text": "Semua hormon amina bekerja melalui reseptor membran",
+        "correct": false,
+        "explanation": "Katekolamin umumnya bekerja melalui reseptor membran, tetapi hormon tiroid merupakan pengecualian penting."
+      },
+      {
+        "text": "Hormon tiroid adalah hormon steroid",
+        "correct": false,
+        "explanation": "Hormon tiroid berasal dari tirosin, bukan kolesterol."
+      },
+      {
+        "text": "Semua hormon harus masuk ke inti sel",
+        "correct": false,
+        "explanation": "Banyak hormon bekerja melalui reseptor membran; tidak semuanya masuk ke inti."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u01q4",
+    "unit": "u01",
+    "difficulty": "understanding",
+    "stem": "Ketika kadar T3/T4 meningkat dan menekan pelepasan TRH serta TSH, mekanisme ini disebut…",
+    "options": [
+      {
+        "text": "Umpan balik negatif",
+        "correct": true,
+        "explanation": "Produk akhir sumbu menekan rangsangan di tingkat hipotalamus dan hipofisis."
+      },
+      {
+        "text": "Umpan balik positif",
+        "correct": false,
+        "explanation": "Umpan balik positif memperkuat rangsangan awal."
+      },
+      {
+        "text": "Sekresi parakrin",
+        "correct": false,
+        "explanation": "Parakrin adalah jenis komunikasi lokal antarsel."
+      },
+      {
+        "text": "Transduksi sinyal sinaptik",
+        "correct": false,
+        "explanation": "Ini bukan komunikasi sinaptik."
+      }
+    ],
+    "sectionIndex": 3
+  },
+  {
+    "id": "u01q5",
+    "unit": "u01",
+    "difficulty": "application",
+    "stem": "Sel hanya memberikan respons terhadap hormon tertentu bila memiliki reseptor yang sesuai. Konsep yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Spesifisitas sel target",
+        "correct": true,
+        "explanation": "Respons ditentukan oleh keberadaan reseptor dan jalur sinyal pada sel target."
+      },
+      {
+        "text": "Semua sel merespons semua hormon",
+        "correct": false,
+        "explanation": "Setiap sel tidak memiliki semua reseptor hormon."
+      },
+      {
+        "text": "Hormon hanya bekerja di tempat produksinya",
+        "correct": false,
+        "explanation": "Banyak hormon bekerja pada target yang jauh dari tempat produksinya."
+      },
+      {
+        "text": "Hormon selalu harus masuk ke nukleus",
+        "correct": false,
+        "explanation": "Hormon peptida dan banyak hormon lain bekerja melalui reseptor membran."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u02q1",
+    "unit": "u02",
+    "difficulty": "basic",
+    "stem": "Hormon ADH dan oksitosin dibuat di…",
+    "options": [
+      {
+        "text": "Hipotalamus",
+        "correct": true,
+        "explanation": "ADH dan oksitosin disintesis di neuron hipotalamus."
+      },
+      {
+        "text": "Hipofisis posterior",
+        "correct": false,
+        "explanation": "Hipofisis posterior menyimpan dan melepaskan keduanya, bukan mensintesis."
+      },
+      {
+        "text": "Hipofisis anterior",
+        "correct": false,
+        "explanation": "Hipofisis anterior menghasilkan GH, PRL, TSH, ACTH, FSH, dan LH."
+      },
+      {
+        "text": "Kelenjar pineal",
+        "correct": false,
+        "explanation": "Pineal menghasilkan melatonin."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u02q2",
+    "unit": "u02",
+    "difficulty": "basic",
+    "stem": "Hormon hipofisis anterior yang merangsang korteks adrenal menghasilkan kortisol adalah…",
+    "options": [
+      {
+        "text": "ACTH",
+        "correct": true,
+        "explanation": "ACTH merangsang korteks adrenal, terutama zona fasciculata untuk produksi kortisol."
+      },
+      {
+        "text": "TSH",
+        "correct": false,
+        "explanation": "TSH merangsang kelenjar tiroid."
+      },
+      {
+        "text": "FSH",
+        "correct": false,
+        "explanation": "FSH bekerja pada gonad."
+      },
+      {
+        "text": "Prolaktin",
+        "correct": false,
+        "explanation": "Prolaktin berperan dalam produksi ASI."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u02q3",
+    "unit": "u02",
+    "difficulty": "understanding",
+    "stem": "Mengapa hormon hipotalamus mencapai hipofisis anterior melalui sistem portal?",
+    "options": [
+      {
+        "text": "Agar hormon pengatur mencapai adenohipofisis dalam konsentrasi tinggi sebelum diencerkan sirkulasi sistemik",
+        "correct": true,
+        "explanation": "Sistem portal membawa releasing/inhibiting hormones langsung dari hipotalamus ke adenohipofisis."
+      },
+      {
+        "text": "Agar ADH disimpan di hipofisis anterior",
+        "correct": false,
+        "explanation": "ADH dibuat di hipotalamus dan dilepas melalui neurohipofisis."
+      },
+      {
+        "text": "Agar hormon tiroid dibuat di hipofisis",
+        "correct": false,
+        "explanation": "Hormon tiroid dibuat oleh kelenjar tiroid."
+      },
+      {
+        "text": "Agar impuls saraf langsung menjadi hormon steroid",
+        "correct": false,
+        "explanation": "Impuls saraf tidak secara langsung diubah menjadi steroid."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u02q4",
+    "unit": "u02",
+    "difficulty": "understanding",
+    "stem": "Sumbu yang benar untuk pengaturan hormon tiroid adalah…",
+    "options": [
+      {
+        "text": "TRH → TSH → T3/T4",
+        "correct": true,
+        "explanation": "TRH dari hipotalamus merangsang TSH, yang menstimulasi tiroid menghasilkan T3/T4."
+      },
+      {
+        "text": "CRH → ACTH → aldosteron",
+        "correct": false,
+        "explanation": "CRH → ACTH terutama mengatur kortisol, bukan aldosteron secara utama."
+      },
+      {
+        "text": "GnRH → prolaktin → testosteron",
+        "correct": false,
+        "explanation": "GnRH merangsang LH/FSH, bukan prolaktin."
+      },
+      {
+        "text": "GHRH → TSH → IGF-1",
+        "correct": false,
+        "explanation": "GHRH merangsang GH, yang mendukung produksi IGF-1."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u02q5",
+    "unit": "u02",
+    "difficulty": "application",
+    "stem": "Seorang pasien memiliki T4 bebas rendah dan TSH tinggi. Bila tidak ada faktor pengganggu, pola ini paling sesuai dengan…",
+    "options": [
+      {
+        "text": "Hipotiroidisme primer",
+        "correct": true,
+        "explanation": "Kelenjar tiroid gagal menghasilkan hormon memadai sehingga TSH meningkat sebagai kompensasi."
+      },
+      {
+        "text": "Hipotiroidisme sentral",
+        "correct": false,
+        "explanation": "Gangguan sentral biasanya TSH rendah atau tidak sesuai terhadap T4 yang rendah."
+      },
+      {
+        "text": "Hipertiroidisme primer",
+        "correct": false,
+        "explanation": "Hipertiroidisme primer umumnya T4/T3 meningkat dengan TSH tertekan."
+      },
+      {
+        "text": "Sekresi TSH otonom",
+        "correct": false,
+        "explanation": "Sekresi TSH otonom cenderung meningkatkan hormon tiroid, bukan menghasilkan T4 rendah."
+      }
+    ],
+    "sectionIndex": 3
+  },
+  {
+    "id": "u03q1",
+    "unit": "u03",
+    "difficulty": "basic",
+    "stem": "Unit struktural utama kelenjar tiroid adalah…",
+    "options": [
+      {
+        "text": "Folikel tiroid",
+        "correct": true,
+        "explanation": "Folikel tiroid dilapisi sel folikular dan berisi koloid."
+      },
+      {
+        "text": "Asinus serosa",
+        "correct": false,
+        "explanation": "Asinus serosa adalah struktur sekretori eksokrin."
+      },
+      {
+        "text": "Glomerulus",
+        "correct": false,
+        "explanation": "Glomerulus merupakan bagian nefron ginjal."
+      },
+      {
+        "text": "Korpuskel Hassall",
+        "correct": false,
+        "explanation": "Korpuskel Hassall terdapat pada medula timus."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u03q2",
+    "unit": "u03",
+    "difficulty": "basic",
+    "stem": "Sel parafolikular atau sel C tiroid menghasilkan…",
+    "options": [
+      {
+        "text": "Kalsitonin",
+        "correct": true,
+        "explanation": "Sel C menghasilkan kalsitonin."
+      },
+      {
+        "text": "T3",
+        "correct": false,
+        "explanation": "T3 dibuat sel folikular dari tiroglobulin teriodinasi."
+      },
+      {
+        "text": "T4",
+        "correct": false,
+        "explanation": "T4 dibuat sel folikular."
+      },
+      {
+        "text": "TSH",
+        "correct": false,
+        "explanation": "TSH dibuat hipofisis anterior."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u03q3",
+    "unit": "u03",
+    "difficulty": "understanding",
+    "stem": "Enzim yang mengatalisis oksidasi iodida, organifikasi, dan coupling dalam sintesis hormon tiroid adalah…",
+    "options": [
+      {
+        "text": "Thyroid peroxidase (TPO)",
+        "correct": true,
+        "explanation": "TPO berperan pada beberapa tahap utama sintesis T3/T4."
+      },
+      {
+        "text": "Aromatase",
+        "correct": false,
+        "explanation": "Aromatase mengubah androgen menjadi estrogen."
+      },
+      {
+        "text": "5α-reduktase",
+        "correct": false,
+        "explanation": "5α-reduktase mengubah testosteron menjadi dihidrotestosteron."
+      },
+      {
+        "text": "Glukokinase",
+        "correct": false,
+        "explanation": "Glukokinase berperan pada metabolisme glukosa, termasuk sel beta pankreas."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03q4",
+    "unit": "u03",
+    "difficulty": "understanding",
+    "stem": "Kombinasi residu iodotirosin yang membentuk T3 adalah…",
+    "options": [
+      {
+        "text": "MIT + DIT",
+        "correct": true,
+        "explanation": "MIT + DIT membentuk T3."
+      },
+      {
+        "text": "DIT + DIT",
+        "correct": false,
+        "explanation": "DIT + DIT membentuk T4."
+      },
+      {
+        "text": "MIT + MIT",
+        "correct": false,
+        "explanation": "MIT + MIT tidak membentuk T3/T4."
+      },
+      {
+        "text": "Tiroglobulin + TSH",
+        "correct": false,
+        "explanation": "TSH merangsang kelenjar, bukan menjadi komponen hormon T3."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03q5",
+    "unit": "u03",
+    "difficulty": "application",
+    "stem": "Pasien mengalami defisiensi iodium berat. Proses mana yang paling langsung terganggu?",
+    "options": [
+      {
+        "text": "Pembentukan T3 dan T4 karena iodium merupakan bahan bakunya",
+        "correct": true,
+        "explanation": "Iodium diperlukan untuk iodinisasi tiroglobulin dan pembentukan T3/T4."
+      },
+      {
+        "text": "Pembentukan PTH oleh paratiroid",
+        "correct": false,
+        "explanation": "PTH tidak memerlukan iodium sebagai bahan baku."
+      },
+      {
+        "text": "Sekresi kortisol oleh adrenal",
+        "correct": false,
+        "explanation": "Kortisol disintesis dari kolesterol."
+      },
+      {
+        "text": "Pembentukan ADH di hipotalamus",
+        "correct": false,
+        "explanation": "ADH adalah hormon peptida yang disintesis di hipotalamus."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u04q1",
+    "unit": "u04",
+    "difficulty": "basic",
+    "stem": "Sel utama penghasil PTH pada kelenjar paratiroid adalah…",
+    "options": [
+      {
+        "text": "Chief cell",
+        "correct": true,
+        "explanation": "Chief cells menghasilkan PTH."
+      },
+      {
+        "text": "Sel folikular",
+        "correct": false,
+        "explanation": "Sel folikular membuat T3/T4."
+      },
+      {
+        "text": "Sel C",
+        "correct": false,
+        "explanation": "Sel C tiroid membuat kalsitonin."
+      },
+      {
+        "text": "Sel kromafin",
+        "correct": false,
+        "explanation": "Sel kromafin menghasilkan katekolamin di medula adrenal."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u04q2",
+    "unit": "u04",
+    "difficulty": "basic",
+    "stem": "Bentuk aktif vitamin D yang meningkatkan absorpsi kalsium dan fosfat di usus adalah…",
+    "options": [
+      {
+        "text": "1,25-dihidroksivitamin D (kalsitriol)",
+        "correct": true,
+        "explanation": "Kalsitriol adalah bentuk aktif vitamin D."
+      },
+      {
+        "text": "Kolekalsiferol",
+        "correct": false,
+        "explanation": "Kolekalsiferol adalah vitamin D3 sebelum aktivasi hati dan ginjal."
+      },
+      {
+        "text": "25-hidroksivitamin D saja",
+        "correct": false,
+        "explanation": "25(OH)D adalah bentuk sirkulasi utama untuk penilaian status vitamin D, tetapi bukan bentuk aktif akhir."
+      },
+      {
+        "text": "Kalsitonin",
+        "correct": false,
+        "explanation": "Kalsitonin adalah hormon sel C tiroid."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u04q3",
+    "unit": "u04",
+    "difficulty": "understanding",
+    "stem": "Efek PTH pada ginjal yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Meningkatkan reabsorpsi kalsium distal dan menurunkan reabsorpsi fosfat proksimal",
+        "correct": true,
+        "explanation": "PTH meningkatkan reabsorpsi kalsium distal, meningkatkan fosfaturia, dan merangsang 1α-hidroksilase."
+      },
+      {
+        "text": "Menurunkan reabsorpsi kalsium distal dan meningkatkan reabsorpsi fosfat proksimal",
+        "correct": false,
+        "explanation": "Arah efek PTH justru berlawanan."
+      },
+      {
+        "text": "Meningkatkan ekskresi kalsium dan fosfat sekaligus",
+        "correct": false,
+        "explanation": "PTH menghemat kalsium dan meningkatkan ekskresi fosfat; bukan keduanya meningkat."
+      },
+      {
+        "text": "Menghambat pembentukan kalsitriol",
+        "correct": false,
+        "explanation": "PTH merangsang pembentukan kalsitriol."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u04q4",
+    "unit": "u04",
+    "difficulty": "understanding",
+    "stem": "PTH meningkatkan resorpsi tulang terutama melalui…",
+    "options": [
+      {
+        "text": "Peningkatan sinyal RANKL dari sel osteoblast-lineage yang mendukung osteoklas",
+        "correct": true,
+        "explanation": "PTH bekerja pada osteoblas/osteosit yang mengatur diferensiasi dan aktivitas osteoklas melalui RANKL dan sinyal terkait."
+      },
+      {
+        "text": "Stimulasi langsung reseptor PTH pada osteoklas sebagai satu-satunya mekanisme",
+        "correct": false,
+        "explanation": "Mekanisme fisiologis utamanya tidak dijelaskan sebagai stimulasi langsung osteoklas semata."
+      },
+      {
+        "text": "Penghambatan seluruh aktivitas osteoblas secara permanen",
+        "correct": false,
+        "explanation": "Efek PTH pada tulang kompleks dan bergantung pola paparan; bukan penghambatan permanen seluruh osteoblas."
+      },
+      {
+        "text": "Peningkatan produksi kalsitonin",
+        "correct": false,
+        "explanation": "Kalsitonin berasal dari sel C dan cenderung menghambat osteoklas."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u04q5",
+    "unit": "u04",
+    "difficulty": "application",
+    "stem": "Jika kalsium plasma menurun, respons fisiologis awal dari sel chief paratiroid adalah…",
+    "options": [
+      {
+        "text": "Meningkatkan sekresi PTH",
+        "correct": true,
+        "explanation": "Kalsium rendah mengurangi aktivasi CaSR dan mendorong sekresi PTH."
+      },
+      {
+        "text": "Menurunkan sekresi PTH",
+        "correct": false,
+        "explanation": "PTH justru meningkat saat kalsium turun."
+      },
+      {
+        "text": "Meningkatkan sekresi TSH",
+        "correct": false,
+        "explanation": "TSH merupakan hormon hipofisis untuk tiroid."
+      },
+      {
+        "text": "Meningkatkan sekresi insulin",
+        "correct": false,
+        "explanation": "Insulin terutama diatur oleh glukosa dan sinyal terkait."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u05q1",
+    "unit": "u05",
+    "difficulty": "basic",
+    "stem": "Urutan zona korteks adrenal dari luar ke dalam adalah…",
+    "options": [
+      {
+        "text": "Glomerulosa – fasciculata – reticularis",
+        "correct": true,
+        "explanation": "Zona glomerulosa terluar, fasciculata tengah, reticularis terdalam."
+      },
+      {
+        "text": "Fasciculata – glomerulosa – reticularis",
+        "correct": false,
+        "explanation": "Urutan lapisan tertukar."
+      },
+      {
+        "text": "Reticularis – fasciculata – glomerulosa",
+        "correct": false,
+        "explanation": "Urutan dibalik."
+      },
+      {
+        "text": "Glomerulosa – reticularis – fasciculata",
+        "correct": false,
+        "explanation": "Zona fasciculata terletak di tengah, bukan terdalam."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u05q2",
+    "unit": "u05",
+    "difficulty": "basic",
+    "stem": "Hormon utama zona fasciculata adalah…",
+    "options": [
+      {
+        "text": "Kortisol",
+        "correct": true,
+        "explanation": "Zona fasciculata menghasilkan glukokortikoid terutama kortisol."
+      },
+      {
+        "text": "Aldosteron",
+        "correct": false,
+        "explanation": "Aldosteron terutama di zona glomerulosa."
+      },
+      {
+        "text": "DHEA",
+        "correct": false,
+        "explanation": "DHEA terutama di zona reticularis."
+      },
+      {
+        "text": "Epinefrin",
+        "correct": false,
+        "explanation": "Epinefrin dihasilkan medula adrenal."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u05q3",
+    "unit": "u05",
+    "difficulty": "understanding",
+    "stem": "Regulator fisiologis utama sekresi aldosteron adalah…",
+    "options": [
+      {
+        "text": "Angiotensin II dan konsentrasi kalium plasma",
+        "correct": true,
+        "explanation": "Sistem renin–angiotensin dan kalium plasma merupakan pengatur utama aldosteron; ACTH dapat memberi efek minor/transien."
+      },
+      {
+        "text": "ACTH saja",
+        "correct": false,
+        "explanation": "ACTH bukan satu-satunya atau pengatur utama aldosteron."
+      },
+      {
+        "text": "TSH dan TRH",
+        "correct": false,
+        "explanation": "TRH/TSH mengatur sumbu tiroid."
+      },
+      {
+        "text": "FSH dan LH",
+        "correct": false,
+        "explanation": "FSH/LH mengatur gonad."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u05q4",
+    "unit": "u05",
+    "difficulty": "understanding",
+    "stem": "Sel kromafin medula adrenal paling tepat digambarkan sebagai…",
+    "options": [
+      {
+        "text": "Sel neuroendokrin yang melepaskan katekolamin setelah stimulasi simpatis preganglionik",
+        "correct": true,
+        "explanation": "Sel kromafin menerima input simpatis preganglionik dan melepas epinefrin/norepinefrin ke darah."
+      },
+      {
+        "text": "Sel steroidogenik yang menghasilkan aldosteron",
+        "correct": false,
+        "explanation": "Aldosteron dibuat korteks adrenal zona glomerulosa."
+      },
+      {
+        "text": "Sel yang menghasilkan PTH",
+        "correct": false,
+        "explanation": "PTH dibuat paratiroid."
+      },
+      {
+        "text": "Neuron parasimpatis postganglionik yang melepas asetilkolin ke tiroid",
+        "correct": false,
+        "explanation": "Pernyataan ini tidak menggambarkan medula adrenal."
+      }
+    ],
+    "sectionIndex": 3
+  },
+  {
+    "id": "u05q5",
+    "unit": "u05",
+    "difficulty": "application",
+    "stem": "Pasien mengalami peningkatan kalium plasma. Hormon adrenal yang paling mungkin meningkat sebagai respons langsung adalah…",
+    "options": [
+      {
+        "text": "Aldosteron",
+        "correct": true,
+        "explanation": "Kalium tinggi merangsang sekresi aldosteron dari zona glomerulosa."
+      },
+      {
+        "text": "Kortisol",
+        "correct": false,
+        "explanation": "Kortisol terutama diatur ACTH dan ritme sirkadian/stres."
+      },
+      {
+        "text": "DHEA",
+        "correct": false,
+        "explanation": "DHEA berasal terutama dari zona reticularis."
+      },
+      {
+        "text": "Melatonin",
+        "correct": false,
+        "explanation": "Melatonin dibuat pineal."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u06q1",
+    "unit": "u06",
+    "difficulty": "basic",
+    "stem": "Sel pulau Langerhans yang menghasilkan glukagon adalah…",
+    "options": [
+      {
+        "text": "Sel alfa",
+        "correct": true,
+        "explanation": "Sel alfa menghasilkan glukagon."
+      },
+      {
+        "text": "Sel beta",
+        "correct": false,
+        "explanation": "Sel beta menghasilkan insulin dan C-peptide."
+      },
+      {
+        "text": "Sel delta",
+        "correct": false,
+        "explanation": "Sel delta menghasilkan somatostatin."
+      },
+      {
+        "text": "Sel PP",
+        "correct": false,
+        "explanation": "Sel PP menghasilkan polipeptida pankreas."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u06q2",
+    "unit": "u06",
+    "difficulty": "basic",
+    "stem": "Apa yang terjadi pada kanal KATP saat ATP di sel beta meningkat?",
+    "options": [
+      {
+        "text": "Kanal KATP menutup",
+        "correct": true,
+        "explanation": "ATP mengikat kanal KATP dan mendorong penutupan kanal."
+      },
+      {
+        "text": "Kanal KATP membuka lebih lebar",
+        "correct": false,
+        "explanation": "Penutupan, bukan pembukaan, merupakan langkah kunci."
+      },
+      {
+        "text": "Kanal Ca²⁺ langsung menutup",
+        "correct": false,
+        "explanation": "Penutupan KATP menyebabkan depolarisasi yang kemudian membuka kanal Ca²⁺."
+      },
+      {
+        "text": "Membran langsung hiperpolarisasi",
+        "correct": false,
+        "explanation": "Penutupan KATP mengurangi keluarnya K⁺ dan mendorong depolarisasi."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u06q3",
+    "unit": "u06",
+    "difficulty": "understanding",
+    "stem": "Translokasi GLUT4 yang dipicu insulin terutama penting pada…",
+    "options": [
+      {
+        "text": "Otot rangka dan jaringan adiposa",
+        "correct": true,
+        "explanation": "Insulin meningkatkan translokasi GLUT4 ke membran pada otot rangka dan jaringan adiposa."
+      },
+      {
+        "text": "Hepatosit dan eritrosit",
+        "correct": false,
+        "explanation": "Pengambilan glukosa hepatosit tidak bergantung pada translokasi GLUT4."
+      },
+      {
+        "text": "Neuron dan eritrosit",
+        "correct": false,
+        "explanation": "Neuron dan eritrosit menggunakan transporter yang tidak memerlukan insulin untuk pengambilan glukosa dasarnya."
+      },
+      {
+        "text": "Sel folikular tiroid dan sel paratiroid",
+        "correct": false,
+        "explanation": "GLUT4 bukan transporter utama yang diatur insulin pada kedua jenis sel itu."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u06q4",
+    "unit": "u06",
+    "difficulty": "understanding",
+    "stem": "Efek utama glukagon pada hati saat puasa adalah…",
+    "options": [
+      {
+        "text": "Meningkatkan glikogenolisis dan glukoneogenesis",
+        "correct": true,
+        "explanation": "Glukagon mendorong produksi glukosa hati melalui glikogenolisis dan glukoneogenesis."
+      },
+      {
+        "text": "Meningkatkan glikogenesis dan sintesis trigliserida",
+        "correct": false,
+        "explanation": "Ini lebih sesuai dengan kondisi insulin dominan setelah makan."
+      },
+      {
+        "text": "Menurunkan produksi glukosa hati",
+        "correct": false,
+        "explanation": "Glukagon meningkatkan, bukan menekan, produksi glukosa hati."
+      },
+      {
+        "text": "Meningkatkan translokasi GLUT4 di otot",
+        "correct": false,
+        "explanation": "GLUT4 di otot terutama diatur insulin dan kontraksi otot."
+      }
+    ],
+    "sectionIndex": 3
+  },
+  {
+    "id": "u06q5",
+    "unit": "u06",
+    "difficulty": "application",
+    "stem": "Urutan yang paling tepat untuk sekresi insulin akibat peningkatan glukosa adalah…",
+    "options": [
+      {
+        "text": "ATP naik → KATP menutup → depolarisasi → Ca²⁺ masuk → eksositosis",
+        "correct": true,
+        "explanation": "Ini urutan utama sekresi insulin yang dipicu glukosa pada sel beta."
+      },
+      {
+        "text": "ATP turun → KATP menutup → hiperpolarisasi → insulin keluar",
+        "correct": false,
+        "explanation": "Arah perubahan ATP dan potensial membran tidak sesuai."
+      },
+      {
+        "text": "Ca²⁺ keluar → kanal KATP membuka → insulin disimpan",
+        "correct": false,
+        "explanation": "Ca²⁺ masuk, bukan keluar, untuk memicu eksositosis."
+      },
+      {
+        "text": "Glukagon berikatan dengan reseptor nuklir → insulin dilepas",
+        "correct": false,
+        "explanation": "Glukagon tidak bekerja melalui reseptor nuklir untuk memicu sekresi insulin."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u07q1",
+    "unit": "u07",
+    "difficulty": "basic",
+    "stem": "Hormon hipotalamus yang mengatur pelepasan LH dan FSH adalah…",
+    "options": [
+      {
+        "text": "GnRH",
+        "correct": true,
+        "explanation": "GnRH merangsang hipofisis anterior melepaskan LH dan FSH."
+      },
+      {
+        "text": "TRH",
+        "correct": false,
+        "explanation": "TRH terutama merangsang TSH dan dapat memengaruhi prolaktin."
+      },
+      {
+        "text": "CRH",
+        "correct": false,
+        "explanation": "CRH merangsang ACTH."
+      },
+      {
+        "text": "GHRH",
+        "correct": false,
+        "explanation": "GHRH merangsang GH."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u07q2",
+    "unit": "u07",
+    "difficulty": "basic",
+    "stem": "Pada testis, LH terutama merangsang…",
+    "options": [
+      {
+        "text": "Sel Leydig menghasilkan testosteron",
+        "correct": true,
+        "explanation": "LH merangsang sel Leydig memproduksi testosteron."
+      },
+      {
+        "text": "Sel Sertoli menghasilkan inhibin B saja",
+        "correct": false,
+        "explanation": "Sel Sertoli terutama mendapat stimulasi FSH; juga menghasilkan inhibin B."
+      },
+      {
+        "text": "Sel granulosa menghasilkan estrogen",
+        "correct": false,
+        "explanation": "Sel granulosa berada di ovarium."
+      },
+      {
+        "text": "Sel teka menghasilkan androgen ovarium",
+        "correct": false,
+        "explanation": "Sel teka berada di ovarium."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u07q3",
+    "unit": "u07",
+    "difficulty": "understanding",
+    "stem": "Model dua sel–dua gonadotropin pada ovarium menyatakan…",
+    "options": [
+      {
+        "text": "LH pada sel teka menghasilkan androgen; FSH pada sel granulosa meningkatkan aromatase",
+        "correct": true,
+        "explanation": "Androgen dari sel teka menjadi substrat aromatase pada sel granulosa untuk sintesis estrogen."
+      },
+      {
+        "text": "FSH pada sel teka menghasilkan progesteron; LH pada sel granulosa membuat prolaktin",
+        "correct": false,
+        "explanation": "Ini bukan pembagian fungsi utama FSH/LH pada ovarium."
+      },
+      {
+        "text": "LH hanya bekerja pada endometrium",
+        "correct": false,
+        "explanation": "LH bekerja terutama pada sel teka, sel granulosa luteinisasi, dan proses ovulasi."
+      },
+      {
+        "text": "FSH menghambat seluruh sintesis estrogen",
+        "correct": false,
+        "explanation": "FSH meningkatkan aktivitas aromatase di sel granulosa."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u07q4",
+    "unit": "u07",
+    "difficulty": "understanding",
+    "stem": "Lonjakan LH menjelang ovulasi dipicu terutama oleh…",
+    "options": [
+      {
+        "text": "Estradiol tinggi yang menetap dan memberi umpan balik positif",
+        "correct": true,
+        "explanation": "Estradiol tinggi yang menetap menjelang ovulasi dapat beralih dari umpan balik negatif menjadi positif dan memicu LH surge."
+      },
+      {
+        "text": "Progesteron sangat rendah sejak awal fase folikular",
+        "correct": false,
+        "explanation": "Penurunan progesteron bukan pemicu utama LH surge."
+      },
+      {
+        "text": "Penurunan GnRH total",
+        "correct": false,
+        "explanation": "GnRH tetap diperlukan untuk pelepasan LH."
+      },
+      {
+        "text": "Kenaikan prolaktin akut",
+        "correct": false,
+        "explanation": "Prolaktin bukan pemicu fisiologis utama LH surge."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u07q5",
+    "unit": "u07",
+    "difficulty": "application",
+    "stem": "Hormon yang terutama bertanggung jawab pada ejeksi ASI (let-down reflex) adalah…",
+    "options": [
+      {
+        "text": "Oksitosin",
+        "correct": true,
+        "explanation": "Oksitosin memicu kontraksi sel mioepitel dan ejeksi ASI."
+      },
+      {
+        "text": "Prolaktin",
+        "correct": false,
+        "explanation": "Prolaktin terutama mendukung produksi ASI."
+      },
+      {
+        "text": "FSH",
+        "correct": false,
+        "explanation": "FSH mengatur fungsi gonad."
+      },
+      {
+        "text": "hCG",
+        "correct": false,
+        "explanation": "hCG mempertahankan korpus luteum pada awal kehamilan."
+      }
+    ],
+    "sectionIndex": 3
+  },
+  {
+    "id": "u08q1",
+    "unit": "u08",
+    "difficulty": "basic",
+    "stem": "Hormon utama yang dihasilkan pineal dan berhubungan dengan sinyal gelap adalah…",
+    "options": [
+      {
+        "text": "Melatonin",
+        "correct": true,
+        "explanation": "Pineal menghasilkan melatonin yang membantu menyelaraskan ritme sirkadian."
+      },
+      {
+        "text": "Aldosteron",
+        "correct": false,
+        "explanation": "Aldosteron dibuat korteks adrenal."
+      },
+      {
+        "text": "PTH",
+        "correct": false,
+        "explanation": "PTH dibuat paratiroid."
+      },
+      {
+        "text": "Insulin",
+        "correct": false,
+        "explanation": "Insulin dibuat sel beta pankreas."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u08q2",
+    "unit": "u08",
+    "difficulty": "basic",
+    "stem": "Ginjal menghasilkan hormon yang merangsang pembentukan eritrosit, yaitu…",
+    "options": [
+      {
+        "text": "Eritropoietin",
+        "correct": true,
+        "explanation": "EPO merangsang eritropoiesis di sumsum tulang."
+      },
+      {
+        "text": "Gastrin",
+        "correct": false,
+        "explanation": "Gastrin dihasilkan lambung."
+      },
+      {
+        "text": "ANP",
+        "correct": false,
+        "explanation": "ANP dihasilkan atrium jantung."
+      },
+      {
+        "text": "Leptin",
+        "correct": false,
+        "explanation": "Leptin terutama dihasilkan jaringan adiposa."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u08q3",
+    "unit": "u08",
+    "difficulty": "understanding",
+    "stem": "Peningkatan peregangan dinding atrium akibat volume yang meningkat dapat memicu pelepasan…",
+    "options": [
+      {
+        "text": "ANP",
+        "correct": true,
+        "explanation": "ANP dilepas oleh sel atrium dan membantu natriuresis serta penurunan volume/tekanan."
+      },
+      {
+        "text": "ACTH",
+        "correct": false,
+        "explanation": "ACTH berasal dari hipofisis anterior."
+      },
+      {
+        "text": "PTH",
+        "correct": false,
+        "explanation": "PTH berasal dari paratiroid."
+      },
+      {
+        "text": "TSH",
+        "correct": false,
+        "explanation": "TSH berasal dari hipofisis anterior."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u08q4",
+    "unit": "u08",
+    "difficulty": "understanding",
+    "stem": "Hormon usus yang termasuk incretin adalah…",
+    "options": [
+      {
+        "text": "GLP-1 dan GIP",
+        "correct": true,
+        "explanation": "GLP-1 dan GIP meningkatkan sekresi insulin secara glucose-dependent setelah makan."
+      },
+      {
+        "text": "Gastrin dan sekretin saja",
+        "correct": false,
+        "explanation": "Gastrin dan sekretin adalah hormon GI tetapi bukan pasangan incretin utama."
+      },
+      {
+        "text": "EPO dan renin",
+        "correct": false,
+        "explanation": "EPO dan renin berasal dari ginjal."
+      },
+      {
+        "text": "Leptin dan adiponektin",
+        "correct": false,
+        "explanation": "Leptin dan adiponektin berasal dari jaringan adiposa."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u08q5",
+    "unit": "u08",
+    "difficulty": "application",
+    "stem": "Pasien dengan penyakit ginjal kronis dapat mengalami gangguan mineral tulang karena ginjal juga berperan dalam…",
+    "options": [
+      {
+        "text": "Aktivasi vitamin D menjadi kalsitriol",
+        "correct": true,
+        "explanation": "Ginjal mengubah 25(OH)D menjadi kalsitriol melalui 1α-hidroksilase."
+      },
+      {
+        "text": "Produksi melatonin",
+        "correct": false,
+        "explanation": "Melatonin terutama dibuat pineal."
+      },
+      {
+        "text": "Sintesis T3 dan T4",
+        "correct": false,
+        "explanation": "T3/T4 dibuat kelenjar tiroid."
+      },
+      {
+        "text": "Produksi aldosteron",
+        "correct": false,
+        "explanation": "Aldosteron dibuat korteks adrenal."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u09q1",
+    "unit": "u09",
+    "difficulty": "basic",
+    "stem": "Hipofisis anterior berkembang dari…",
+    "options": [
+      {
+        "text": "Ektoderm oral melalui kantong Rathke",
+        "correct": true,
+        "explanation": "Adenohipofisis berasal dari kantong Rathke, suatu invaginasi ektoderm oral."
+      },
+      {
+        "text": "Neuroektoderm diensefalon",
+        "correct": false,
+        "explanation": "Neurohipofisis berasal dari neuroektoderm."
+      },
+      {
+        "text": "Mesoderm intermediat",
+        "correct": false,
+        "explanation": "Mesoderm intermediat terkait sistem urogenital."
+      },
+      {
+        "text": "Krista neural",
+        "correct": false,
+        "explanation": "Krista neural membentuk banyak struktur saraf dan medula adrenal, bukan hipofisis anterior."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u09q2",
+    "unit": "u09",
+    "difficulty": "basic",
+    "stem": "Medula adrenal berasal terutama dari…",
+    "options": [
+      {
+        "text": "Sel krista neural",
+        "correct": true,
+        "explanation": "Sel kromafin medula adrenal berasal dari garis keturunan krista neural."
+      },
+      {
+        "text": "Mesoderm lateral",
+        "correct": false,
+        "explanation": "Korteks adrenal berasal dari mesoderm."
+      },
+      {
+        "text": "Endoderm usus depan",
+        "correct": false,
+        "explanation": "Pankreas dan beberapa struktur endokrin berasal dari endoderm, tetapi bukan medula adrenal."
+      },
+      {
+        "text": "Ektoderm oral kantong Rathke",
+        "correct": false,
+        "explanation": "Ektoderm oral membentuk adenohipofisis."
+      }
+    ],
+    "sectionIndex": 0
+  },
+  {
+    "id": "u09q3",
+    "unit": "u09",
+    "difficulty": "understanding",
+    "stem": "Mengapa satu hasil hormon sebaiknya dibaca bersama hormon pengendalinya?",
+    "options": [
+      {
+        "text": "Untuk menilai apakah respons kelenjar target sesuai dengan umpan balik fisiologis",
+        "correct": true,
+        "explanation": "Hubungan hormon perifer dan hormon pengendalinya membantu membedakan gangguan primer dan sentral."
+      },
+      {
+        "text": "Karena hormon pengendali selalu tidak relevan",
+        "correct": false,
+        "explanation": "Hormon pengendali sering sangat penting untuk interpretasi."
+      },
+      {
+        "text": "Karena semua hormon mempunyai waktu paruh sama",
+        "correct": false,
+        "explanation": "Waktu paruh hormon berbeda-beda."
+      },
+      {
+        "text": "Karena satu hasil hormon selalu cukup untuk diagnosis",
+        "correct": false,
+        "explanation": "Interpretasi laboratorium memerlukan konteks klinis dan kadang pemeriksaan konfirmasi."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u09q4",
+    "unit": "u09",
+    "difficulty": "understanding",
+    "stem": "Pola hormon yang dilepas dalam denyut berkala disebut…",
+    "options": [
+      {
+        "text": "Pulsatif",
+        "correct": true,
+        "explanation": "Sekresi pulsatif terjadi dalam denyut atau lonjakan berkala."
+      },
+      {
+        "text": "Parakrin",
+        "correct": false,
+        "explanation": "Parakrin menjelaskan jarak komunikasi sel."
+      },
+      {
+        "text": "Autokrin",
+        "correct": false,
+        "explanation": "Autokrin menjelaskan target sinyal."
+      },
+      {
+        "text": "Eksokrin",
+        "correct": false,
+        "explanation": "Eksokrin mengalirkan produk melalui duktus ke permukaan/lumen."
+      }
+    ],
+    "sectionIndex": 1
+  },
+  {
+    "id": "u09q5",
+    "unit": "u09",
+    "difficulty": "application",
+    "stem": "FT4 rendah dengan TSH yang juga rendah atau tidak meningkat semestinya lebih mengarahkan perhatian pada…",
+    "options": [
+      {
+        "text": "Gangguan sentral hipotalamus/hipofisis",
+        "correct": true,
+        "explanation": "Bila T4 rendah, TSH semestinya meningkat pada respons normal; TSH rendah/tidak sesuai mengarah pada kemungkinan gangguan sentral, setelah faktor lain dinilai."
+      },
+      {
+        "text": "Hipotiroidisme primer klasik",
+        "correct": false,
+        "explanation": "Hipotiroidisme primer biasanya TSH meningkat."
+      },
+      {
+        "text": "Hipertiroidisme primer",
+        "correct": false,
+        "explanation": "Hipertiroidisme primer biasanya FT4/T3 tinggi dengan TSH tertekan."
+      },
+      {
+        "text": "Kelebihan TSH otonom",
+        "correct": false,
+        "explanation": "Sekresi TSH otonom biasanya meningkatkan TSH dan dapat meningkatkan hormon tiroid."
+      }
+    ],
+    "sectionIndex": 2
+  },
+  {
+    "id": "u01-s0-qnew",
+    "unit": "u01",
+    "sectionIndex": 0,
+    "difficulty": "basic",
+    "stem": "Sebuah hormon dilepas ke darah dan memengaruhi sel yang jauh karena sel tersebut memiliki reseptor yang sesuai. Jenis komunikasi ini adalah…",
+    "options": [
+      {
+        "text": "Endokrin",
+        "correct": true,
+        "explanation": "Hormon mencapai target jauh melalui sirkulasi."
+      },
+      {
+        "text": "Parakrin",
+        "correct": false,
+        "explanation": "Parakrin bekerja terutama pada sel di sekitar sumber sinyal."
+      },
+      {
+        "text": "Autokrin",
+        "correct": false,
+        "explanation": "Autokrin kembali memengaruhi sel penghasil sinyal."
+      },
+      {
+        "text": "Sinaptik",
+        "correct": false,
+        "explanation": "Sinaptik berlangsung melalui neurotransmiter di celah sinaps."
+      }
+    ]
+  },
+  {
+    "id": "u01-s1-qnew",
+    "unit": "u01",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Kortisol dan aldosteron termasuk hormon steroid. Bahan dasar utama untuk sintesis keduanya adalah…",
+    "options": [
+      {
+        "text": "Kolesterol",
+        "correct": true,
+        "explanation": "Hormon steroid disintesis dari kolesterol melalui jalur steroidogenesis."
+      },
+      {
+        "text": "Tirosin",
+        "correct": false,
+        "explanation": "Tirosin menjadi prekursor hormon tiroid dan katekolamin, bukan steroid."
+      },
+      {
+        "text": "Triptofan",
+        "correct": false,
+        "explanation": "Triptofan merupakan prekursor beberapa amina, seperti serotonin dan melatonin."
+      },
+      {
+        "text": "Asam arakidonat",
+        "correct": false,
+        "explanation": "Asam arakidonat menjadi prekursor eikosanoid."
+      }
+    ]
+  },
+  {
+    "id": "u01-s2-qnew",
+    "unit": "u01",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "Dua jaringan memiliki kadar hormon yang sama, tetapi hanya satu jaringan memberi respons. Penjelasan paling mendasar adalah…",
+    "options": [
+      {
+        "text": "Hanya jaringan tersebut memiliki reseptor yang sesuai dan jalur respons yang berfungsi",
+        "correct": true,
+        "explanation": "Respons hormon memerlukan reseptor yang sesuai dan mesin pensinyalan yang dapat bekerja."
+      },
+      {
+        "text": "Hormon hanya dapat bekerja pada sel yang berada dekat kelenjar",
+        "correct": false,
+        "explanation": "Hormon endokrin dapat mencapai jaringan jauh melalui sirkulasi."
+      },
+      {
+        "text": "Semua sel harus memiliki reseptor yang sama",
+        "correct": false,
+        "explanation": "Ekspresi reseptor berbeda antarjenis sel."
+      },
+      {
+        "text": "Hormon selalu masuk ke inti sel secara langsung",
+        "correct": false,
+        "explanation": "Banyak hormon bekerja melalui reseptor membran dan second messenger."
+      }
+    ]
+  },
+  {
+    "id": "u01-s3-qnew",
+    "unit": "u01",
+    "sectionIndex": 3,
+    "difficulty": "understanding",
+    "stem": "Kadar kalium plasma meningkat dan langsung merangsang sel zona glomerulosa untuk meningkatkan sekresi aldosteron. Stimulus ini termasuk…",
+    "options": [
+      {
+        "text": "Humoral",
+        "correct": true,
+        "explanation": "Perubahan komposisi zat dalam darah merupakan stimulus humoral."
+      },
+      {
+        "text": "Neural",
+        "correct": false,
+        "explanation": "Neural berarti rangsangan melalui impuls saraf."
+      },
+      {
+        "text": "Hormonal",
+        "correct": false,
+        "explanation": "Hormonal berarti hormon lain menjadi pemicu sekresi."
+      },
+      {
+        "text": "Sinaptik",
+        "correct": false,
+        "explanation": "Sinaptik adalah komunikasi antarsel saraf melalui sinaps."
+      }
+    ]
+  },
+  {
+    "id": "u01-s4-qnew",
+    "unit": "u01",
+    "sectionIndex": 4,
+    "difficulty": "basic",
+    "stem": "Hormon steroid banyak beredar terikat pada protein pembawa. Fraksi yang secara langsung dapat berdifusi dan berinteraksi dengan reseptor adalah…",
+    "options": [
+      {
+        "text": "Fraksi bebas",
+        "correct": true,
+        "explanation": "Fraksi bebas tidak terikat protein pembawa dan tersedia untuk masuk ke jaringan."
+      },
+      {
+        "text": "Fraksi terikat albumin saja",
+        "correct": false,
+        "explanation": "Bagian yang terikat protein tidak sama dengan fraksi bebas."
+      },
+      {
+        "text": "Fraksi yang sudah dimetabolisme",
+        "correct": false,
+        "explanation": "Metabolit tidak otomatis memiliki aktivitas yang sama dengan hormon asal."
+      },
+      {
+        "text": "Fraksi di dalam eritrosit",
+        "correct": false,
+        "explanation": "Eritrosit bukan definisi fraksi hormon bebas."
+      }
+    ]
+  },
+  {
+    "id": "u02-s0-qnew",
+    "unit": "u02",
+    "sectionIndex": 0,
+    "difficulty": "understanding",
+    "stem": "Hormon pelepas dari hipotalamus mencapai adenohipofisis melalui…",
+    "options": [
+      {
+        "text": "Sistem portal hipotalamo-hipofisis",
+        "correct": true,
+        "explanation": "Pembuluh portal membawa hormon pengatur secara langsung ke adenohipofisis."
+      },
+      {
+        "text": "Duktus eksokrin hipofisis",
+        "correct": false,
+        "explanation": "Hipofisis bukan kelenjar eksokrin dengan duktus seperti itu."
+      },
+      {
+        "text": "Cairan serebrospinal sebagai satu-satunya jalur",
+        "correct": false,
+        "explanation": "Jalur utama regulasi adenohipofisis adalah sistem portal."
+      },
+      {
+        "text": "Vena porta hepatika",
+        "correct": false,
+        "explanation": "Vena porta hepatika menghubungkan saluran cerna dan hati."
+      }
+    ]
+  },
+  {
+    "id": "u02-s1-qnew",
+    "unit": "u02",
+    "sectionIndex": 1,
+    "difficulty": "basic",
+    "stem": "Hormon mana yang diproduksi oleh hipofisis anterior dan berperan merangsang pertumbuhan jaringan?",
+    "options": [
+      {
+        "text": "Growth hormone (GH)",
+        "correct": true,
+        "explanation": "GH diproduksi somatotrof adenohipofisis."
+      },
+      {
+        "text": "ADH",
+        "correct": false,
+        "explanation": "ADH dibuat di hipotalamus dan dilepas melalui hipofisis posterior."
+      },
+      {
+        "text": "Oksitosin",
+        "correct": false,
+        "explanation": "Oksitosin dibuat di hipotalamus dan dilepas melalui hipofisis posterior."
+      },
+      {
+        "text": "Melatonin",
+        "correct": false,
+        "explanation": "Melatonin terutama dihasilkan kelenjar pineal."
+      }
+    ]
+  },
+  {
+    "id": "u02-s2-qnew",
+    "unit": "u02",
+    "sectionIndex": 2,
+    "difficulty": "understanding",
+    "stem": "Urutan yang benar untuk sumbu HPA adalah…",
+    "options": [
+      {
+        "text": "CRH → ACTH → kortisol",
+        "correct": true,
+        "explanation": "Hipotalamus melepas CRH, hipofisis anterior melepas ACTH, lalu korteks adrenal menghasilkan kortisol."
+      },
+      {
+        "text": "TRH → TSH → kortisol",
+        "correct": false,
+        "explanation": "TRH–TSH mengatur kelenjar tiroid, bukan kortisol."
+      },
+      {
+        "text": "GnRH → LH → aldosteron",
+        "correct": false,
+        "explanation": "GnRH mengatur gonadotropin dan fungsi reproduksi."
+      },
+      {
+        "text": "GHRH → GH → melatonin",
+        "correct": false,
+        "explanation": "GHRH merangsang GH, bukan melatonin."
+      }
+    ]
+  },
+  {
+    "id": "u02-s3-qnew",
+    "unit": "u02",
+    "sectionIndex": 3,
+    "difficulty": "application",
+    "stem": "Seorang pasien diperiksa kortisolnya pada waktu yang berbeda. Mengapa waktu pengambilan sampel perlu dicatat?",
+    "options": [
+      {
+        "text": "Karena kortisol memiliki pola ritme harian dan dipengaruhi kondisi seperti tidur serta stres",
+        "correct": true,
+        "explanation": "Sekresi kortisol mengikuti ritme sirkadian dan dipengaruhi keadaan fisiologis maupun penyakit."
+      },
+      {
+        "text": "Karena kortisol hanya diproduksi setelah makan",
+        "correct": false,
+        "explanation": "Kortisol tidak hanya disekresikan setelah makan."
+      },
+      {
+        "text": "Karena kortisol tidak pernah berubah sepanjang hari",
+        "correct": false,
+        "explanation": "Kadar kortisol berubah mengikuti ritme harian."
+      },
+      {
+        "text": "Karena ACTH tidak memengaruhi kortisol",
+        "correct": false,
+        "explanation": "ACTH merupakan regulator utama kortisol."
+      }
+    ]
+  },
+  {
+    "id": "u03-s0-qnew",
+    "unit": "u03",
+    "sectionIndex": 0,
+    "difficulty": "basic",
+    "stem": "Pada preparat histologi tiroid, struktur berbentuk bulat yang dilapisi sel folikular dan berisi koloid disebut…",
+    "options": [
+      {
+        "text": "Folikel tiroid",
+        "correct": true,
+        "explanation": "Folikel merupakan unit struktur khas tiroid, dengan lumen berisi koloid."
+      },
+      {
+        "text": "Asinus pankreas",
+        "correct": false,
+        "explanation": "Asinus adalah bagian eksokrin pankreas."
+      },
+      {
+        "text": "Korpuskel Hassall",
+        "correct": false,
+        "explanation": "Korpuskel Hassall ditemukan pada medula timus."
+      },
+      {
+        "text": "Glomerulus",
+        "correct": false,
+        "explanation": "Glomerulus merupakan bagian nefron ginjal."
+      }
+    ]
+  },
+  {
+    "id": "u03-s1-qnew",
+    "unit": "u03",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Enzim TPO diperlukan dalam sintesis hormon tiroid. Salah satu peran utamanya adalah…",
+    "options": [
+      {
+        "text": "Mengatalisis oksidasi iodida, organifikasi, dan coupling",
+        "correct": true,
+        "explanation": "TPO berperan pada tahapan penting pembentukan hormon tiroid di permukaan apikal/koloid."
+      },
+      {
+        "text": "Mengubah T4 menjadi T3 di seluruh jaringan",
+        "correct": false,
+        "explanation": "Konversi T4 menjadi T3 terutama dilakukan deiodinase di jaringan."
+      },
+      {
+        "text": "Mengangkut TSH dari hipofisis ke tiroid",
+        "correct": false,
+        "explanation": "TSH adalah hormon yang beredar dalam darah, bukan diangkut oleh TPO."
+      },
+      {
+        "text": "Menyimpan hormon di koloid tanpa tiroglobulin",
+        "correct": false,
+        "explanation": "Tiroglobulin menjadi matriks penyimpanan hormon di koloid."
+      }
+    ]
+  },
+  {
+    "id": "u03-s2-qnew",
+    "unit": "u03",
+    "sectionIndex": 2,
+    "difficulty": "understanding",
+    "stem": "Sebagian besar T4 dalam plasma terikat protein. Pemeriksaan FT4 terutama menggambarkan…",
+    "options": [
+      {
+        "text": "Konsentrasi T4 yang tidak terikat protein",
+        "correct": true,
+        "explanation": "FT4 adalah fraksi bebas T4 dalam sirkulasi."
+      },
+      {
+        "text": "Total seluruh T4 terikat dan bebas",
+        "correct": false,
+        "explanation": "Itu menggambarkan total T4, bukan FT4."
+      },
+      {
+        "text": "Jumlah TSH yang dibuat hipofisis",
+        "correct": false,
+        "explanation": "TSH merupakan hormon yang berbeda."
+      },
+      {
+        "text": "Jumlah iodium yang tersimpan di tulang",
+        "correct": false,
+        "explanation": "FT4 tidak mengukur simpanan iodium tulang."
+      }
+    ]
+  },
+  {
+    "id": "u03-s3-qnew",
+    "unit": "u03",
+    "sectionIndex": 3,
+    "difficulty": "application",
+    "stem": "Pada sumbu HPT, peningkatan T3 dan T4 yang menekan TRH dan TSH merupakan contoh…",
+    "options": [
+      {
+        "text": "Umpan balik negatif",
+        "correct": true,
+        "explanation": "Hormon akhir menekan sinyal pengendali di tingkat hipotalamus dan hipofisis."
+      },
+      {
+        "text": "Umpan balik positif",
+        "correct": false,
+        "explanation": "Umpan balik positif memperkuat respons awal."
+      },
+      {
+        "text": "Sekresi parakrin",
+        "correct": false,
+        "explanation": "Parakrin adalah sinyal lokal antarsel."
+      },
+      {
+        "text": "Transport aktif iodida",
+        "correct": false,
+        "explanation": "Transport iodida merupakan tahap sintesis, bukan pola umpan balik."
+      }
+    ]
+  },
+  {
+    "id": "u04-s0-qnew",
+    "unit": "u04",
+    "sectionIndex": 0,
+    "difficulty": "understanding",
+    "stem": "Saat kalsium ekstraseluler meningkat, reseptor CaSR pada chief cell paratiroid akan…",
+    "options": [
+      {
+        "text": "Menghambat sekresi PTH",
+        "correct": true,
+        "explanation": "Aktivasi CaSR oleh kalsium tinggi menekan pelepasan PTH."
+      },
+      {
+        "text": "Meningkatkan sekresi PTH tanpa batas",
+        "correct": false,
+        "explanation": "Kalsium tinggi memberi sinyal untuk menekan PTH."
+      },
+      {
+        "text": "Mengubah PTH menjadi kalsitriol",
+        "correct": false,
+        "explanation": "PTH dan kalsitriol adalah hormon berbeda."
+      },
+      {
+        "text": "Mengaktifkan osteoklas secara langsung melalui reseptor PTH osteoklas",
+        "correct": false,
+        "explanation": "PTH bekerja pada osteoblas/osteosit untuk memodulasi RANKL; bukan melalui reseptor PTH langsung pada osteoklas."
+      }
+    ]
+  },
+  {
+    "id": "u04-s1-qnew",
+    "unit": "u04",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Efek PTH pada ginjal yang membantu menaikkan kalsium plasma adalah…",
+    "options": [
+      {
+        "text": "Meningkatkan reabsorpsi kalsium dan menurunkan reabsorpsi fosfat",
+        "correct": true,
+        "explanation": "PTH menghemat kalsium terutama di tubulus distal dan meningkatkan fosfaturia melalui penurunan reabsorpsi fosfat."
+      },
+      {
+        "text": "Menurunkan reabsorpsi kalsium dan meningkatkan reabsorpsi fosfat",
+        "correct": false,
+        "explanation": "Arah efeknya berlawanan dengan efek fisiologis PTH."
+      },
+      {
+        "text": "Menghambat 1α-hidroksilase",
+        "correct": false,
+        "explanation": "PTH merangsang 1α-hidroksilase ginjal."
+      },
+      {
+        "text": "Meningkatkan ekskresi kalsium dan menahan seluruh fosfat",
+        "correct": false,
+        "explanation": "PTH cenderung mempertahankan kalsium dan membuang fosfat."
+      }
+    ]
+  },
+  {
+    "id": "u04-s2-qnew",
+    "unit": "u04",
+    "sectionIndex": 2,
+    "difficulty": "basic",
+    "stem": "Bentuk vitamin D aktif yang diproduksi melalui hidroksilasi di ginjal adalah…",
+    "options": [
+      {
+        "text": "1,25-dihidroksivitamin D (kalsitriol)",
+        "correct": true,
+        "explanation": "Kalsitriol adalah bentuk aktif vitamin D."
+      },
+      {
+        "text": "Kolekalsiferol saja",
+        "correct": false,
+        "explanation": "Kolekalsiferol adalah vitamin D3 sebelum dua tahap hidroksilasi."
+      },
+      {
+        "text": "25-hidroksivitamin D",
+        "correct": false,
+        "explanation": "25(OH)D adalah bentuk sirkulasi utama untuk menilai status vitamin D, belum bentuk aktif akhir."
+      },
+      {
+        "text": "Ergosterol",
+        "correct": false,
+        "explanation": "Ergosterol merupakan prekursor vitamin D2 pada jamur/tumbuhan, bukan bentuk aktif manusia."
+      }
+    ]
+  },
+  {
+    "id": "u04-s3-qnew",
+    "unit": "u04",
+    "sectionIndex": 3,
+    "difficulty": "understanding",
+    "stem": "Hormon FGF23 terutama berperan dalam…",
+    "options": [
+      {
+        "text": "Meningkatkan ekskresi fosfat ginjal dan menekan pembentukan kalsitriol",
+        "correct": true,
+        "explanation": "FGF23 membantu mengurangi fosfat dan menurunkan aktivitas 1α-hidroksilase."
+      },
+      {
+        "text": "Meningkatkan reabsorpsi fosfat tanpa batas",
+        "correct": false,
+        "explanation": "FGF23 justru meningkatkan ekskresi fosfat."
+      },
+      {
+        "text": "Meningkatkan produksi insulin dari sel beta",
+        "correct": false,
+        "explanation": "FGF23 tidak berfungsi sebagai hormon pankreas."
+      },
+      {
+        "text": "Mengatur pelepasan ADH dari hipofisis posterior",
+        "correct": false,
+        "explanation": "ADH diatur oleh osmolalitas/volume dan dibuat oleh hipotalamus."
+      }
+    ]
+  },
+  {
+    "id": "u05-s0-qnew",
+    "unit": "u05",
+    "sectionIndex": 0,
+    "difficulty": "basic",
+    "stem": "Zona korteks adrenal yang paling luar dan terutama menghasilkan aldosteron adalah…",
+    "options": [
+      {
+        "text": "Zona glomerulosa",
+        "correct": true,
+        "explanation": "Zona glomerulosa merupakan lapisan terluar dan menghasilkan mineralokortikoid."
+      },
+      {
+        "text": "Zona fasciculata",
+        "correct": false,
+        "explanation": "Zona fasciculata terutama menghasilkan glukokortikoid."
+      },
+      {
+        "text": "Zona reticularis",
+        "correct": false,
+        "explanation": "Zona reticularis terutama menghasilkan androgen adrenal."
+      },
+      {
+        "text": "Medula adrenal",
+        "correct": false,
+        "explanation": "Medula adrenal menghasilkan katekolamin."
+      }
+    ]
+  },
+  {
+    "id": "u05-s1-qnew",
+    "unit": "u05",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Mengapa zona korteks adrenal menghasilkan hormon yang berbeda-beda?",
+    "options": [
+      {
+        "text": "Setiap zona memiliki ekspresi enzim steroidogenesis yang berbeda",
+        "correct": true,
+        "explanation": "Komposisi enzim pada tiap zona menentukan jalur dan produk steroid."
+      },
+      {
+        "text": "Setiap zona menerima darah dari organ yang berbeda sama sekali",
+        "correct": false,
+        "explanation": "Perbedaan produk bukan terutama akibat sumber darah terpisah."
+      },
+      {
+        "text": "Semua zona menghasilkan hormon yang sama tetapi warnanya berbeda",
+        "correct": false,
+        "explanation": "Produk hormonal berbeda karena ekspresi enzim yang berbeda."
+      },
+      {
+        "text": "Hormon hanya dipengaruhi ukuran zona",
+        "correct": false,
+        "explanation": "Ukuran zona bukan penentu utama jenis hormon."
+      }
+    ]
+  },
+  {
+    "id": "u05-s2-qnew",
+    "unit": "u05",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "Penurunan perfusi ginjal dapat meningkatkan renin dan mengaktifkan RAAS. Enzim ACE kemudian…",
+    "options": [
+      {
+        "text": "Mengubah angiotensin I menjadi angiotensin II",
+        "correct": true,
+        "explanation": "ACE mengubah angiotensin I menjadi angiotensin II."
+      },
+      {
+        "text": "Mengubah angiotensinogen langsung menjadi aldosteron",
+        "correct": false,
+        "explanation": "Renin mengubah angiotensinogen menjadi angiotensin I; aldosteron dibuat korteks adrenal."
+      },
+      {
+        "text": "Mengubah kortisol menjadi kortison",
+        "correct": false,
+        "explanation": "Konversi kortisol-kortison melibatkan 11β-HSD."
+      },
+      {
+        "text": "Mengubah ADH menjadi oksitosin",
+        "correct": false,
+        "explanation": "Keduanya merupakan peptida berbeda dan tidak saling dikonversi oleh ACE."
+      }
+    ]
+  },
+  {
+    "id": "u05-s3-qnew",
+    "unit": "u05",
+    "sectionIndex": 3,
+    "difficulty": "understanding",
+    "stem": "Sel kromafin medula adrenal paling tepat dianggap sebagai…",
+    "options": [
+      {
+        "text": "Sel neuroendokrin yang menerima stimulasi simpatis preganglionik",
+        "correct": true,
+        "explanation": "Sel kromafin menerima asetilkolin dari serabut simpatis preganglionik dan melepas katekolamin."
+      },
+      {
+        "text": "Neuron parasimpatis postganglionik yang melepas insulin",
+        "correct": false,
+        "explanation": "Sel kromafin tidak melepas insulin dan terkait sistem simpatis."
+      },
+      {
+        "text": "Sel korteks yang menghasilkan aldosteron",
+        "correct": false,
+        "explanation": "Aldosteron dibuat zona glomerulosa korteks."
+      },
+      {
+        "text": "Sel folikular yang menyimpan tiroglobulin",
+        "correct": false,
+        "explanation": "Sel folikular berada di tiroid."
+      }
+    ]
+  },
+  {
+    "id": "u06-s0-qnew",
+    "unit": "u06",
+    "sectionIndex": 0,
+    "difficulty": "basic",
+    "stem": "Sel delta pada pulau Langerhans terutama menghasilkan…",
+    "options": [
+      {
+        "text": "Somatostatin",
+        "correct": true,
+        "explanation": "Sel delta menghasilkan somatostatin yang memodulasi sekresi sel pulau lain."
+      },
+      {
+        "text": "Insulin",
+        "correct": false,
+        "explanation": "Insulin terutama dihasilkan sel beta."
+      },
+      {
+        "text": "Glukagon",
+        "correct": false,
+        "explanation": "Glukagon terutama dihasilkan sel alfa."
+      },
+      {
+        "text": "Eritropoietin",
+        "correct": false,
+        "explanation": "EPO terutama dihasilkan ginjal."
+      }
+    ]
+  },
+  {
+    "id": "u06-s1-qnew",
+    "unit": "u06",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Pada sel beta, peningkatan ATP menyebabkan kanal KATP menutup. Apa akibat langsungnya?",
+    "options": [
+      {
+        "text": "Keluarnya K⁺ berkurang dan membran mengalami depolarisasi",
+        "correct": true,
+        "explanation": "Penutupan kanal KATP mengurangi efluks K⁺ sehingga membran terdepolarisasi."
+      },
+      {
+        "text": "Keluarnya K⁺ meningkat dan membran hiperpolarisasi",
+        "correct": false,
+        "explanation": "Ini kebalikan dari efek penutupan kanal KATP."
+      },
+      {
+        "text": "Kanal kalsium menutup permanen",
+        "correct": false,
+        "explanation": "Depolarisasi justru membuka kanal Ca²⁺ bergantung tegangan."
+      },
+      {
+        "text": "Insulin dipecah sebelum keluar sel",
+        "correct": false,
+        "explanation": "Penutupan KATP memicu sekresi insulin, bukan degradasi granula."
+      }
+    ]
+  },
+  {
+    "id": "u06-s2-qnew",
+    "unit": "u06",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "Efek insulin yang meningkatkan translokasi GLUT4 terutama terjadi pada…",
+    "options": [
+      {
+        "text": "Otot rangka dan jaringan adiposa",
+        "correct": true,
+        "explanation": "GLUT4 responsif terhadap insulin terutama pada otot rangka dan jaringan adiposa."
+      },
+      {
+        "text": "Hepatosit dan eritrosit",
+        "correct": false,
+        "explanation": "Pengambilan glukosa hepatosit tidak bergantung pada translokasi GLUT4; eritrosit menggunakan transporter lain."
+      },
+      {
+        "text": "Neuron dan eritrosit saja",
+        "correct": false,
+        "explanation": "Neuron dan eritrosit tidak menggunakan GLUT4 sebagai transporter utama pengambilan glukosa basal."
+      },
+      {
+        "text": "Semua jaringan tanpa pengecualian",
+        "correct": false,
+        "explanation": "Tidak semua jaringan bergantung pada insulin/GLUT4 untuk pengambilan glukosa."
+      }
+    ]
+  },
+  {
+    "id": "u06-s3-qnew",
+    "unit": "u06",
+    "sectionIndex": 3,
+    "difficulty": "understanding",
+    "stem": "Pada keadaan puasa, glukagon membantu mempertahankan kadar glukosa darah terutama dengan meningkatkan…",
+    "options": [
+      {
+        "text": "Glikogenolisis dan glukoneogenesis di hati",
+        "correct": true,
+        "explanation": "Glukagon mendorong produksi glukosa hati melalui dua jalur tersebut."
+      },
+      {
+        "text": "Translokasi GLUT4 di otot",
+        "correct": false,
+        "explanation": "Translokasi GLUT4 terutama dipicu insulin."
+      },
+      {
+        "text": "Sintesis glikogen hati",
+        "correct": false,
+        "explanation": "Sintesis glikogen meningkat pada keadaan insulin dominan setelah makan."
+      },
+      {
+        "text": "Sekresi insulin dari sel beta secara langsung",
+        "correct": false,
+        "explanation": "Glukagon terutama bekerja meningkatkan produksi glukosa hati; efek pada sel beta bukan jawaban utama di sini."
+      }
+    ]
+  },
+  {
+    "id": "u06-s4-qnew",
+    "unit": "u06",
+    "sectionIndex": 4,
+    "difficulty": "basic",
+    "stem": "GIP dan GLP-1 disebut hormon incretin karena…",
+    "options": [
+      {
+        "text": "Memperkuat sekresi insulin setelah nutrien masuk usus dengan cara bergantung-glukosa",
+        "correct": true,
+        "explanation": "Incretin meningkatkan respons insulin terhadap glukosa yang masuk melalui saluran cerna."
+      },
+      {
+        "text": "Menghambat semua sekresi hormon pankreas tanpa konteks",
+        "correct": false,
+        "explanation": "Efek incretin tidak berarti menekan semua hormon pankreas."
+      },
+      {
+        "text": "Hanya diproduksi oleh sel beta pankreas",
+        "correct": false,
+        "explanation": "GIP dan GLP-1 dihasilkan oleh sel enteroendokrin usus."
+      },
+      {
+        "text": "Mengubah insulin menjadi glukagon",
+        "correct": false,
+        "explanation": "Keduanya hormon berbeda, bukan enzim konversi."
+      }
+    ]
+  },
+  {
+    "id": "u07-s0-qnew",
+    "unit": "u07",
+    "sectionIndex": 0,
+    "difficulty": "understanding",
+    "stem": "Mengapa sekresi GnRH secara pulsatif penting bagi fungsi reproduksi?",
+    "options": [
+      {
+        "text": "Pola pulsa membantu mempertahankan regulasi LH dan FSH yang sesuai",
+        "correct": true,
+        "explanation": "Frekuensi dan amplitudo pulsa GnRH memengaruhi respons gonadotropin."
+      },
+      {
+        "text": "GnRH harus selalu tinggi dan konstan agar hipofisis tetap sensitif",
+        "correct": false,
+        "explanation": "Paparan kontinu dapat menurunkan respons setelah fase stimulasi awal."
+      },
+      {
+        "text": "GnRH hanya bekerja pada ovarium, bukan hipofisis",
+        "correct": false,
+        "explanation": "GnRH bekerja pada gonadotrof hipofisis anterior."
+      },
+      {
+        "text": "GnRH menghambat semua hormon gonad",
+        "correct": false,
+        "explanation": "GnRH menstimulasi pelepasan LH dan FSH."
+      }
+    ]
+  },
+  {
+    "id": "u07-s1-qnew",
+    "unit": "u07",
+    "sectionIndex": 1,
+    "difficulty": "basic",
+    "stem": "Pada testis, sel Sertoli terutama berperan dalam…",
+    "options": [
+      {
+        "text": "Mendukung perkembangan sel germinal dan spermatogenesis",
+        "correct": true,
+        "explanation": "Sel Sertoli memberi dukungan struktural dan nutrisi bagi sel germinal serta membentuk blood-testis barrier."
+      },
+      {
+        "text": "Menghasilkan sebagian besar testosteron sebagai respons LH",
+        "correct": false,
+        "explanation": "Testosteron terutama diproduksi sel Leydig."
+      },
+      {
+        "text": "Menghasilkan hCG selama kehamilan",
+        "correct": false,
+        "explanation": "hCG diproduksi jaringan trofoblastik/plasenta."
+      },
+      {
+        "text": "Menghasilkan melatonin",
+        "correct": false,
+        "explanation": "Melatonin terutama dihasilkan kelenjar pineal."
+      }
+    ]
+  },
+  {
+    "id": "u07-s2-qnew",
+    "unit": "u07",
+    "sectionIndex": 2,
+    "difficulty": "understanding",
+    "stem": "Pada model dua sel–dua gonadotropin, sel teka terutama menghasilkan androgen setelah distimulasi LH, sedangkan sel granulosa…",
+    "options": [
+      {
+        "text": "Menggunakan aromatase untuk mengubah androgen menjadi estrogen setelah stimulasi FSH",
+        "correct": true,
+        "explanation": "Model dua sel–dua gonadotropin: LH pada teka, FSH pada granulosa, aromatase mengubah androgen menjadi estrogen."
+      },
+      {
+        "text": "Mengubah estrogen menjadi androgen dengan TPO",
+        "correct": false,
+        "explanation": "TPO adalah enzim sintesis hormon tiroid, bukan enzim ovarium."
+      },
+      {
+        "text": "Menghasilkan testosteron sebagai satu-satunya hormon ovarium",
+        "correct": false,
+        "explanation": "Granulosa terutama berperan dalam aromatisasi androgen menjadi estrogen."
+      },
+      {
+        "text": "Tidak memiliki reseptor gonadotropin",
+        "correct": false,
+        "explanation": "Sel granulosa memiliki reseptor FSH."
+      }
+    ]
+  },
+  {
+    "id": "u07-s3-qnew",
+    "unit": "u07",
+    "sectionIndex": 3,
+    "difficulty": "application",
+    "stem": "Pada awal kehamilan, hCG berperan penting terutama untuk…",
+    "options": [
+      {
+        "text": "Mempertahankan korpus luteum agar produksi progesteron berlanjut",
+        "correct": true,
+        "explanation": "hCG mempertahankan korpus luteum pada fase awal sampai produksi hormon plasenta memadai."
+      },
+      {
+        "text": "Memicu ejeksi ASI setelah persalinan",
+        "correct": false,
+        "explanation": "Ejeksi ASI terutama dipicu oksitosin."
+      },
+      {
+        "text": "Menghambat seluruh produksi progesteron",
+        "correct": false,
+        "explanation": "hCG mendukung pemeliharaan progesteron awal kehamilan."
+      },
+      {
+        "text": "Mengubah prolaktin menjadi oksitosin",
+        "correct": false,
+        "explanation": "Keduanya hormon berbeda dengan fungsi berbeda."
+      }
+    ]
+  },
+  {
+    "id": "u08-s0-qnew",
+    "unit": "u08",
+    "sectionIndex": 0,
+    "difficulty": "basic",
+    "stem": "Sekresi melatonin dari kelenjar pineal umumnya meningkat ketika…",
+    "options": [
+      {
+        "text": "Lingkungan gelap atau malam hari",
+        "correct": true,
+        "explanation": "Sinyal gelap melalui jalur retina-SCN memengaruhi peningkatan melatonin."
+      },
+      {
+        "text": "Paparan cahaya terang meningkat",
+        "correct": false,
+        "explanation": "Cahaya umumnya menekan sekresi melatonin."
+      },
+      {
+        "text": "Kadar kalsium darah meningkat",
+        "correct": false,
+        "explanation": "Kalsium bukan pemicu utama melatonin."
+      },
+      {
+        "text": "Setelah setiap kontraksi otot",
+        "correct": false,
+        "explanation": "Aktivitas otot bukan pengatur utama sekresi pineal."
+      }
+    ]
+  },
+  {
+    "id": "u08-s1-qnew",
+    "unit": "u08",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Peregangan dinding atrium akibat peningkatan volume dapat meningkatkan pelepasan ANP. Efek umum ANP adalah…",
+    "options": [
+      {
+        "text": "Mendorong natriuresis dan membantu mengurangi retensi volume",
+        "correct": true,
+        "explanation": "ANP mendorong ekskresi natrium dan air serta menentang sistem retensi volume."
+      },
+      {
+        "text": "Meningkatkan sekresi aldosteron secara langsung sebagai efek utama",
+        "correct": false,
+        "explanation": "ANP cenderung menekan sistem retensi natrium."
+      },
+      {
+        "text": "Meningkatkan eritropoiesis di sumsum tulang",
+        "correct": false,
+        "explanation": "EPO dari ginjal merangsang eritropoiesis."
+      },
+      {
+        "text": "Meningkatkan sekresi insulin setelah makan",
+        "correct": false,
+        "explanation": "Itu merupakan fungsi incretin, bukan ANP."
+      }
+    ]
+  },
+  {
+    "id": "u08-s2-qnew",
+    "unit": "u08",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "Hormon saluran cerna yang merangsang sekresi bikarbonat pankreas sebagai respons terhadap asam di duodenum adalah…",
+    "options": [
+      {
+        "text": "Sekretin",
+        "correct": true,
+        "explanation": "Sekretin merangsang sekresi bikarbonat untuk menetralkan isi asam duodenum."
+      },
+      {
+        "text": "Gastrin",
+        "correct": false,
+        "explanation": "Gastrin terutama meningkatkan sekresi asam lambung."
+      },
+      {
+        "text": "Leptin",
+        "correct": false,
+        "explanation": "Leptin berasal terutama dari jaringan adiposa dan memberi sinyal cadangan energi."
+      },
+      {
+        "text": "Melatonin",
+        "correct": false,
+        "explanation": "Melatonin adalah hormon pineal."
+      }
+    ]
+  },
+  {
+    "id": "u09-s0-qnew",
+    "unit": "u09",
+    "sectionIndex": 0,
+    "difficulty": "basic",
+    "stem": "Hipofisis anterior berkembang terutama dari…",
+    "options": [
+      {
+        "text": "Ektoderm oral melalui kantong Rathke",
+        "correct": true,
+        "explanation": "Adenohipofisis berasal dari ektoderm oral yang membentuk kantong Rathke."
+      },
+      {
+        "text": "Neuroektoderm diensefalon",
+        "correct": false,
+        "explanation": "Neuroektoderm diensefalon membentuk hipofisis posterior."
+      },
+      {
+        "text": "Mesoderm intermediat",
+        "correct": false,
+        "explanation": "Mesoderm intermediat berkontribusi pada sistem urogenital."
+      },
+      {
+        "text": "Endoderm usus belakang",
+        "correct": false,
+        "explanation": "Endoderm usus belakang bukan asal adenohipofisis."
+      }
+    ]
+  },
+  {
+    "id": "u09-s1-qnew",
+    "unit": "u09",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Setelah makan, perubahan hormonal yang paling sesuai untuk membantu penyimpanan nutrien adalah…",
+    "options": [
+      {
+        "text": "Insulin meningkat dan glukagon relatif menurun",
+        "correct": true,
+        "explanation": "Keadaan fed umumnya meningkatkan insulin dan menurunkan glukagon relatif."
+      },
+      {
+        "text": "Insulin menurun dan glukagon meningkat tajam",
+        "correct": false,
+        "explanation": "Pola ini lebih sesuai dengan puasa."
+      },
+      {
+        "text": "Kortisol dan melatonin menjadi satu-satunya pengatur",
+        "correct": false,
+        "explanation": "Homeostasis setelah makan melibatkan banyak hormon, dengan insulin penting."
+      },
+      {
+        "text": "PTH menurunkan semua proses metabolisme",
+        "correct": false,
+        "explanation": "PTH terutama mengatur homeostasis mineral."
+      }
+    ]
+  },
+  {
+    "id": "u09-s2-qnew",
+    "unit": "u09",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "FT4 rendah disertai TSH rendah atau tidak meningkat sebagaimana mestinya dapat mengarahkan evaluasi ke…",
+    "options": [
+      {
+        "text": "Gangguan sentral pada hipotalamus atau hipofisis",
+        "correct": true,
+        "explanation": "Pada hipotiroidisme sentral, TSH dapat rendah atau tidak sesuai terhadap FT4 yang rendah."
+      },
+      {
+        "text": "Hipertiroidisme primer",
+        "correct": false,
+        "explanation": "Hipertiroidisme primer umumnya meningkatkan FT4/T3 dan menekan TSH."
+      },
+      {
+        "text": "Hiperparatiroidisme primer",
+        "correct": false,
+        "explanation": "Hiperparatiroidisme berkaitan dengan PTH dan kalsium, bukan pola TSH/FT4."
+      },
+      {
+        "text": "Peningkatan sekresi melatonin",
+        "correct": false,
+        "explanation": "Melatonin tidak menjelaskan pola hormon tiroid ini."
+      }
+    ]
+  },
+  {
+    "id": "u09-s3-qnew",
+    "unit": "u09",
+    "sectionIndex": 3,
+    "difficulty": "understanding",
+    "stem": "Medula adrenal berasal terutama dari…",
+    "options": [
+      {
+        "text": "Sel krista neural",
+        "correct": true,
+        "explanation": "Sel kromafin medula adrenal berasal dari garis keturunan krista neural."
+      },
+      {
+        "text": "Mesoderm yang sama dengan korteks adrenal",
+        "correct": false,
+        "explanation": "Korteks adrenal berasal dari mesoderm, medula berasal dari krista neural."
+      },
+      {
+        "text": "Endoderm kantong faring",
+        "correct": false,
+        "explanation": "Endoderm kantong faring berperan pada paratiroid dan struktur lain."
+      },
+      {
+        "text": "Ektoderm oral kantong Rathke",
+        "correct": false,
+        "explanation": "Kantong Rathke membentuk adenohipofisis."
+      }
+    ]
+  }
+]

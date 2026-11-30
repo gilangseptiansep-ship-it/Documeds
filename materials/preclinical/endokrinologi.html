@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Preclinical Endocrine Library Documeds: anatomi, histologi, fisiologi, biokimia, hormon, Quiz Arena, Recall Cards, dan glossary.">
+  <meta name="author" content="dr. Gilang Septian, MMRS">
+  <meta name="theme-color" content="#e6f5ed">
+  <title>Endocrine System · Preclinical Library | Documeds</title>
+  <link rel="stylesheet" href="../../assets/css/endocrine-learning.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../../index.html"><span class="brand-mark">D+</span><span class="brand-name">documeds.</span></a>
+    <div class="top-actions">
+      <span class="note-small" id="liveDate"></span>
+      <span class="pill" id="liveTime">--:--</span>
+      <a class="btn" href="../../index.html#page-library">← Learning Library</a>
+    </div>
+  </div>
+</header>
+<section class="hero wrap">
+  <div class="crumb"><a href="../../index.html">Home</a> / Preclinical Library / Blok Endokrin dan Metabolisme</div>
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">PRECLINICAL LIBRARY · QUICK LEARN + DEEP LEARN</div>
+      <h1>Endocrine System 🧠</h1>
+      <p>Yuk, kenali seluruh sistem endokrin—bukan hanya insulin. Kita mulai dari cara hormon bekerja, lalu pelajari hipofisis, tiroid, paratiroid, adrenal, pankreas, reproduksi, sampai organ lain yang ikut menghasilkan hormon.</p>
+      <div class="meta-row" style="margin-top:12px"><span class="pill">9 unit pembelajaran</span><span class="pill lav">82 soal evaluasi</span><span class="pill peach">82 recall cards</span></div>
+    </div>
+    <div class="doki-card"><img src="../../assets/doki/doki-main.png" alt="DOKI, teman belajar Documeds" onerror="this.src='../../assets/doki/doki-happy.png'"></div>
+  </div>
+</section>
+<main class="wrap layout">
+  <aside class="side">
+    <section class="side-card">
+      <p class="side-title">Unit pembelajaran</p>
+      <nav class="unit-nav" id="unitNav" aria-label="Daftar unit Endokrin"></nav>
+      <div class="progress-mini">
+        <div class="progress-caption"><span>Progress blok</span><strong id="unitProgressText">0/9 unit</strong></div>
+        <div class="progress-line"><span id="unitProgressBar"></span></div>
+      </div>
+    </section>
+    <section class="side-card">
+      <p class="side-title">DOKI says 💚</p>
+      <p style="font-size:.8rem;margin:0;color:#526d70">“Nggak harus langsung hafal semuanya. Pahami satu konsep dulu, lalu hubungkan dengan konsep berikutnya.”</p>
+      <p class="note-small" style="margin:9px 0 0">🔥 Study streak di browser ini: <strong id="streakValue">0 hari</strong></p>
+    </section>
+    <section class="side-card">
+      <p class="side-title">Knowledge Bridge</p>
+      <p class="note-small">Setelah memahami dasar pankreas endokrin, lanjutkan ke penerapan klinis DM tipe 2.</p>
+      <a class="btn soft" style="width:100%;margin-top:7px" href="../clinical/diabetes-melitus-tipe-2.html">Clinical DM Tipe 2 ↗</a>
+    </section>
+  </aside>
+
+  <div class="main">
+    <nav class="tabs" aria-label="Fitur unit">
+      <button class="tab active" data-main-tab="library" aria-selected="true">📚 Materi</button>
+      <button class="tab" data-main-tab="quiz" aria-selected="false">🧠 Quiz Arena</button>
+      <button class="tab" data-main-tab="recall" aria-selected="false">🔁 Recall Center</button>
+      <button class="tab" data-main-tab="glossary" aria-selected="false">📖 Medical Glossary</button>
+    </nav>
+
+    <section class="main-panel" id="main-library">
+      <div id="unitContent"><div class="loading">DOKI sedang menyiapkan materi…</div></div>
+    </section>
+
+    <section class="main-panel" id="main-quiz" hidden>
+      <article class="panel">
+        <div class="meta-row"><span class="pill">ACTIVE RECALL</span><span class="pill lav">82 soal latihan percontohan</span></div>
+        <h2>🧠 Quiz Arena — Endokrinologi</h2>
+        <p>Pilih unit, bagian, tingkat kesulitan, dan jumlah soal. Setiap pilihan jawaban dilengkapi alasan agar kamu memahami konsep, bukan hanya menghafal kunci.</p>
+        <div class="quiz-tools">
+          <label><span class="note-small">Pilih unit</span><select class="field" id="quizUnit"></select></label>
+          <label><span class="note-small">Pilih bagian</span><select class="field" id="quizSection"><option value="all">Semua bagian</option></select></label>
+          <label><span class="note-small">Tingkat kesulitan</span><select class="field" id="quizDifficulty"><option value="all">Semua tingkat</option><option value="basic">Basic</option><option value="understanding">Understanding</option><option value="application">Application</option></select></label>
+        </div>
+        <div class="quiz-tools">
+          <label><span class="note-small">Jumlah soal</span><select class="field" id="quizCount"><option value="5">5 soal</option><option value="10">10 soal</option><option value="20">20 soal</option><option value="50">50 soal</option><option value="all">Semua tersedia</option></select></label>
+          <div style="grid-column:span 2;display:flex;align-items:end;gap:10px;justify-content:space-between;flex-wrap:wrap"><span class="note-small" id="quizBankCount">Memuat bank soal…</span><button class="btn primary" id="startQuiz">Mulai latihan ✨</button></div>
+        </div>
+        <div class="callout info"><strong>Tips DOKI:</strong> pilih “Semua unit” untuk latihan campuran. Kalau sedang memperdalam satu bab, pilih unit dan bagian tertentu. Jumlah soal akan menyesuaikan jumlah soal yang tersedia pada filter.</div>
+      </article>
+      <div class="quiz-area" id="quizArea"><div class="empty">Pilih unit dan tekan “Mulai latihan”, ya.</div></div>
+      <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+      <article class="panel"><h2>Riwayat latihan</h2><p class="note-small" id="quizStats">Hasil latihan disimpan di browser ini.</p><p class="note-small">Data ini tidak tersinkron ke perangkat lain sebelum Documeds memiliki sistem akun.</p></article>
+    </section>
+
+    <section class="main-panel" id="main-recall" hidden>
+      <article class="panel">
+        <div class="meta-row"><span class="pill">SPACED REPETITION</span><span class="pill lav">82 kartu percontohan</span></div>
+        <h2>🔁 Recall Center — panggil kembali ingatanmu</h2>
+        <p>Jangan langsung membuka catatan. Coba jawab dulu dari ingatan, lalu nilai seberapa mudah kamu mengingatnya.</p>
+        <div class="recall-tools">
+          <label><span class="note-small">Pilih unit</span><select class="field" id="recallUnit"></select></label>
+          <label><span class="note-small">Pilih bagian</span><select class="field" id="recallSection"><option value="all">Semua bagian</option></select></label>
+          <label><span class="note-small">Filter kartu</span><select class="field" id="recallFilter"><option value="all">Semua kartu</option><option value="new">Belum pernah diulang</option><option value="due">Jadwal ulang sekarang</option></select></label>
+        </div>
+        <div class="note-small" id="recallAvailable">Memuat kartu…</div>
+        <div id="recallCard" style="margin-top:12px"><div class="loading">Menyiapkan kartu…</div></div>
+        <p class="note-small" id="recallCounter" style="text-align:center;margin-top:8px"></p>
+        <div id="recallControls" hidden>
+          <div style="display:flex;justify-content:center;margin:10px"><button class="btn primary" id="revealRecall">Tampilkan jawaban</button></div>
+          <div class="rating-row">
+            <button class="rating" data-rating="again">Again · ulang segera</button>
+            <button class="rating" data-rating="hard">Hard · sulit</button>
+            <button class="rating" data-rating="good">Good · cukup ingat</button>
+            <button class="rating" data-rating="easy">Easy · lancar</button>
+          </div>
+          <div style="text-align:center;margin-top:12px"><button class="btn" id="nextRecall">Lewati kartu →</button></div>
+        </div>
+        <div class="callout info" style="margin-top:15px"><strong>Jadwal pengulangan awal:</strong> Again = hari ini, Hard = 1 hari, Good = 3 hari, Easy = 7 hari. Ini heuristik awal Documeds, bukan interval yang telah divalidasi untuk semua orang; jadwal bisa disesuaikan setelah penggunaan dan evaluasi.</div>
+      </article>
+    </section>
+
+    <section class="main-panel" id="main-glossary" hidden>
+      <article class="panel">
+        <div class="meta-row"><span class="pill">MEDICAL TERMINOLOGY HELPER</span></div>
+        <h2>📖 Medical Glossary</h2>
+        <p>Ketemu istilah yang bikin dahi berkerut? Cari di sini. Definisi formal tetap dipertahankan, lalu DOKI bantu menerjemahkannya ke bahasa yang lebih mudah.</p>
+        <div class="glossary-tools"><input class="field" id="glossarySearch" type="search" placeholder="Cari istilah, misalnya depolarisasi…" style="grid-column:span 2"><button class="btn" id="showAllGlossary">Tampilkan semua</button></div>
+        <div class="note-small" id="glossaryCount"></div>
+        <div class="glossary-list" id="glossaryList" style="margin-top:12px"></div>
+      </article>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-note"><strong>documeds.</strong><div class="muted">Learn a little, grow a lot ♡ · Preclinical learning module.</div><div class="muted">Materi edukasi mahasiswa; bukan pengganti penilaian klinis. Periksa sumber dan pedoman terkini saat menerapkan ilmu dalam pelayanan.</div></div>
+    <div><strong>Developed by dr. Gilang Septian, MMRS</strong><div class="socials"><a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer">TikTok @gilang__septian</a></div><div class="muted">© 2026 DOCUMEDS</div></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../../assets/js/endocrine-learning.js" defer></script>
+</body>
+</html>

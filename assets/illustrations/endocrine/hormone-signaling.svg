@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">Dari hormon ke respons sel</title><desc id="d">Reseptor dan jalur sinyal menentukan respons sel target.</desc>
+<defs><style>.h{font:700 27px Arial,sans-serif;fill:#28454a}.s{font:500 18px Arial,sans-serif;fill:#516b70}.b{font:700 20px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2;rx:22}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1100" height="560" rx="30" fill="#fbfdfb"/>
+<text x="52" y="58" class="h">Dari hormon ke respons sel</text><text x="52" y="88" class="s">Reseptor dan jalur sinyal menentukan respons sel target.</text>
+
+<rect x="55" y="190" width="210" height="150" class="box" fill="#fff0da"/><text x="82" y="232" class="b">Hormon</text><text x="82" y="267" class="s">Sinyal kimia</text><text x="82" y="300" class="small">Dari sel/kelenjar</text>
+<path d="M265 265 H365" class="arr" marker-end="url(#arrow)"/>
+<rect x="385" y="190" width="250" height="150" class="box" fill="#e5f3ea"/><text x="412" y="232" class="b">Reseptor</text><text x="412" y="267" class="s">Mengenali ligan</text><text x="412" y="300" class="small">Membran atau intrasel</text>
+<path d="M635 265 H735" class="arr" marker-end="url(#arrow)"/>
+<rect x="755" y="190" width="290" height="150" class="box" fill="#e8edfa"/><text x="782" y="232" class="b">Jalur sinyal</text><text x="782" y="267" class="s">cAMP · IP3/DAG · kinase</text><text x="782" y="300" class="small">Mengubah fungsi sel</text>
+<path d="M900 342 V408 H550" class="arr" marker-end="url(#arrow)"/><rect x="335" y="408" width="430" height="65" class="box" fill="#f1eafa"/><text x="370" y="450" class="b">Respons biologis sel target</text>
+<text x="52" y="530" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

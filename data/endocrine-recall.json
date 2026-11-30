@@ -1,0 +1,658 @@
+[
+  {
+    "id": "u01-r1",
+    "unit": "u01",
+    "front": "Apa bedanya endokrin, parakrin, dan autokrin?",
+    "back": "Endokrin: sinyal ke target jauh via darah. Parakrin: ke sel sekitar. Autokrin: kembali memengaruhi sel penghasil.",
+    "hint": "Bayangkan jauh–tetangga–diri sendiri.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u01-r2",
+    "unit": "u01",
+    "front": "Apa tiga kelas kimia hormon utama dan contohnya?",
+    "back": "Peptida/protein: insulin, ADH. Steroid: kortisol, aldosteron. Amina: katekolamin, T3/T4, melatonin.",
+    "hint": "T3/T4 adalah amina yang lipofilik dan bekerja terutama melalui reseptor nuklir.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u01-r3",
+    "unit": "u01",
+    "front": "Apa itu second messenger?",
+    "back": "Molekul intraseluler yang meneruskan sinyal dari reseptor, misalnya cAMP, IP3, DAG, dan Ca²⁺.",
+    "hint": "Kurir pesan dari permukaan ke bagian dalam sel.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u01-r4",
+    "unit": "u01",
+    "front": "Apa yang terjadi pada umpan balik negatif?",
+    "back": "Produk akhir atau respons menekan rangsangan yang memproduksinya.",
+    "hint": "Hasil cukup → rem produksi.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u01-r5",
+    "unit": "u01",
+    "front": "Sebutkan tiga jenis stimulus sekresi hormon.",
+    "back": "Humoral (perubahan zat dalam darah), hormonal (hormon lain), dan neural (impuls saraf).",
+    "hint": "Darah, hormon, saraf.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u02-r1",
+    "unit": "u02",
+    "front": "Apa perbedaan adenohipofisis dan neurohipofisis?",
+    "back": "Adenohipofisis adalah jaringan kelenjar yang memproduksi hormon anterior. Neurohipofisis adalah jaringan saraf yang menyimpan dan melepas ADH serta oksitosin buatan hipotalamus.",
+    "hint": "Anterior membuat; posterior menyimpan/melepas.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u02-r2",
+    "unit": "u02",
+    "front": "Sebutkan enam hormon utama hipofisis anterior.",
+    "back": "GH, prolaktin, TSH, ACTH, FSH, dan LH.",
+    "hint": "Singkatan mudah: FLAT-PG? Buat kelompok fungsi, bukan sekadar urutan.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u02-r3",
+    "unit": "u02",
+    "front": "Urutkan sumbu HPT.",
+    "back": "TRH dari hipotalamus → TSH dari hipofisis anterior → T3/T4 dari tiroid.",
+    "hint": "HPT = hypothalamus–pituitary–thyroid.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u02-r4",
+    "unit": "u02",
+    "front": "Siapa yang membuat ADH dan oksitosin?",
+    "back": "Neuron hipotalamus; hormon diangkut ke neurohipofisis untuk disimpan dan dilepas.",
+    "hint": "Hipotalamus membuat, posterior melepas.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u02-r5",
+    "unit": "u02",
+    "front": "Mengapa dopamin penting untuk prolaktin?",
+    "back": "Dopamin memberi inhibisi tonik pada sekresi prolaktin dari hipofisis anterior.",
+    "hint": "Dopamin menjadi “rem” prolaktin.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03-r1",
+    "unit": "u03",
+    "front": "Di mana hormon tiroid disimpan sebelum dilepas?",
+    "back": "Dalam koloid folikel, terikat pada tiroglobulin.",
+    "hint": "Folikel = gudang; koloid = tempat simpan.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03-r2",
+    "unit": "u03",
+    "front": "Apa fungsi NIS?",
+    "back": "Membawa iodida dari darah masuk ke sel folikular tiroid bersama natrium.",
+    "hint": "NIS = pintu masuk iodida.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03-r3",
+    "unit": "u03",
+    "front": "Apa urutan coupling pembentukan T3 dan T4?",
+    "back": "MIT + DIT membentuk T3; DIT + DIT membentuk T4.",
+    "hint": "Tiga iodium versus empat iodium.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03-r4",
+    "unit": "u03",
+    "front": "Apa fungsi utama TPO?",
+    "back": "Mengatalisis oksidasi iodida, organifikasi iodium ke tiroglobulin, dan coupling residu iodotirosin.",
+    "hint": "TPO mengolah bahan pembentuk T3/T4.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u03-r5",
+    "unit": "u03",
+    "front": "Apa pola laboratorium klasik hipotiroid primer?",
+    "back": "FT4 rendah dengan TSH meningkat, bila sumbu dan pemeriksaan tidak dipengaruhi faktor lain.",
+    "hint": "Kelenjar gagal → hipofisis meningkatkan TSH.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u04-r1",
+    "unit": "u04",
+    "front": "Apa hormon utama dari chief cell paratiroid?",
+    "back": "PTH.",
+    "hint": "Chief = PTH.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u04-r2",
+    "unit": "u04",
+    "front": "Sebutkan tiga aksi ginjal PTH.",
+    "back": "Meningkatkan reabsorpsi kalsium distal, menurunkan reabsorpsi fosfat proksimal, dan meningkatkan pembentukan kalsitriol.",
+    "hint": "Hemat Ca, buang fosfat, aktifkan vitamin D.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u04-r3",
+    "unit": "u04",
+    "front": "Apa urutan aktivasi vitamin D?",
+    "back": "Kulit: D3 → hati: 25(OH)D → ginjal: 1,25(OH)₂D/kalsitriol.",
+    "hint": "Kulit–hati–ginjal.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u04-r4",
+    "unit": "u04",
+    "front": "Bagaimana PTH meningkatkan resorpsi tulang?",
+    "back": "PTH bekerja pada sel osteoblast-lineage untuk meningkatkan sinyal seperti RANKL yang mendukung diferensiasi/aktivitas osteoklas.",
+    "hint": "Osteoblas memberi aba-aba kepada osteoklas.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u04-r5",
+    "unit": "u04",
+    "front": "Apa peran FGF23?",
+    "back": "Meningkatkan ekskresi fosfat ginjal dan menekan pembentukan kalsitriol.",
+    "hint": "FGF23 membantu mengurangi fosfat.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u05-r1",
+    "unit": "u05",
+    "front": "Apa urutan zona adrenal dari luar ke dalam?",
+    "back": "Zona glomerulosa → zona fasciculata → zona reticularis → medula.",
+    "hint": "G–F–R; medula paling tengah.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u05-r2",
+    "unit": "u05",
+    "front": "Hormon utama tiap zona korteks?",
+    "back": "Glomerulosa: aldosteron. Fasciculata: kortisol. Reticularis: androgen adrenal/DHEA.",
+    "hint": "Garam–gula–seks.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u05-r3",
+    "unit": "u05",
+    "front": "Apa pengatur utama aldosteron?",
+    "back": "Angiotensin II dan kadar kalium plasma; ACTH berpengaruh lebih kecil/transien.",
+    "hint": "RAAS dan K⁺.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u05-r4",
+    "unit": "u05",
+    "front": "Apa beda respons medula adrenal dan sumbu HPA?",
+    "back": "Medula: respons simpatis cepat melalui katekolamin. HPA: CRH→ACTH→kortisol, respons lebih lambat dan berkelanjutan.",
+    "hint": "Cepat: katekolamin; lebih lama: kortisol.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u05-r5",
+    "unit": "u05",
+    "front": "Apa bahan awal sintesis hormon steroid?",
+    "back": "Kolesterol.",
+    "hint": "Steroid berasal dari kolesterol.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u06-r1",
+    "unit": "u06",
+    "front": "Apa hormon utama sel alfa, beta, delta, dan PP?",
+    "back": "Alfa: glukagon; beta: insulin/C-peptide; delta: somatostatin; PP: pancreatic polypeptide.",
+    "hint": "Alfa angkat glukosa; beta bantu simpan/gunakan glukosa.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u06-r2",
+    "unit": "u06",
+    "front": "Urutkan sekresi insulin akibat glukosa.",
+    "back": "ATP/ADP meningkat → KATP menutup → depolarisasi → kanal Ca²⁺ membuka → Ca²⁺ masuk → eksositosis insulin.",
+    "hint": "ATP naik, KATP tutup, Ca masuk, insulin keluar.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u06-r3",
+    "unit": "u06",
+    "front": "Di jaringan apa GLUT4 responsif insulin penting?",
+    "back": "Otot rangka dan jaringan adiposa.",
+    "hint": "GLUT4: muscle + fat.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u06-r4",
+    "unit": "u06",
+    "front": "Apa dua proses utama yang didorong glukagon di hati?",
+    "back": "Glikogenolisis dan glukoneogenesis.",
+    "hint": "Membongkar cadangan dan membuat glukosa baru.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u06-r5",
+    "unit": "u06",
+    "front": "Apa fungsi incretin GIP dan GLP-1?",
+    "back": "Meningkatkan sekresi insulin secara bergantung-glukosa setelah makan. GLP-1 juga menekan glukagon secara kontekstual dan memperlambat pengosongan lambung.",
+    "hint": "Sinyal usus setelah makan.",
+    "sectionIndex": 4
+  },
+  {
+    "id": "u07-r1",
+    "unit": "u07",
+    "front": "Apa hormon hipotalamus yang mengendalikan FSH dan LH?",
+    "back": "GnRH yang dilepas secara pulsatif.",
+    "hint": "Pulsasi GnRH penting.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u07-r2",
+    "unit": "u07",
+    "front": "Apa peran LH dan FSH pada testis?",
+    "back": "LH merangsang sel Leydig menghasilkan testosteron; FSH bekerja pada sel Sertoli untuk mendukung spermatogenesis.",
+    "hint": "Leydig–LH; Sertoli–FSH.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u07-r3",
+    "unit": "u07",
+    "front": "Apa model dua sel–dua gonadotropin di ovarium?",
+    "back": "LH merangsang sel teka menghasilkan androgen; FSH meningkatkan aromatase di sel granulosa untuk membentuk estrogen.",
+    "hint": "Teka membuat androgen, granulosa mengubahnya jadi estrogen.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u07-r4",
+    "unit": "u07",
+    "front": "Apa yang memicu lonjakan LH praovulasi?",
+    "back": "Estradiol tinggi yang menetap pada fase folikular akhir memberi umpan balik positif.",
+    "hint": "Estrogen yang tinggi dan menetap → LH surge.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u07-r5",
+    "unit": "u07",
+    "front": "Apa beda prolaktin dan oksitosin pada laktasi?",
+    "back": "Prolaktin mendukung produksi ASI; oksitosin memicu ejeksi ASI melalui kontraksi sel mioepitel.",
+    "hint": "Produksi versus pengeluaran ASI.",
+    "sectionIndex": 3
+  },
+  {
+    "id": "u08-r1",
+    "unit": "u08",
+    "front": "Apa hormon pineal dan kapan cenderung meningkat?",
+    "back": "Melatonin; meningkat pada kondisi gelap dan membantu pengaturan ritme sirkadian.",
+    "hint": "Gelap → melatonin meningkat.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u08-r2",
+    "unit": "u08",
+    "front": "Sebutkan tiga produk endokrin ginjal.",
+    "back": "Renin, eritropoietin, dan kalsitriol.",
+    "hint": "R-E-K: renin, EPO, kalsitriol.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u08-r3",
+    "unit": "u08",
+    "front": "Apa fungsi ANP/BNP secara umum?",
+    "back": "Membantu natriuresis/diuresis serta menekan sistem retensi cairan, sehingga mendukung penurunan volume dan tekanan darah.",
+    "hint": "Jantung mengirim sinyal ketika teregang.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u08-r4",
+    "unit": "u08",
+    "front": "Sebutkan tiga hormon saluran cerna dan fungsi ringkasnya.",
+    "back": "Gastrin: asam lambung; sekretin: bikarbonat pankreas; CCK: enzim pankreas dan kontraksi kandung empedu.",
+    "hint": "G–S–CCK: lambung, netralisasi asam, pencernaan lemak/protein.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u08-r5",
+    "unit": "u08",
+    "front": "Apa fungsi leptin dan adiponektin?",
+    "back": "Leptin memberi sinyal cadangan energi/kenyang ke otak; adiponektin berkaitan dengan sensitivitas insulin dan fungsi metabolik.",
+    "hint": "Leptin: sinyal cadangan; adiponektin: dukungan sensitivitas insulin.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u09-r1",
+    "unit": "u09",
+    "front": "Dari mana asal embriologis hipofisis anterior dan posterior?",
+    "back": "Anterior dari ektoderm oral (kantong Rathke); posterior dari neuroektoderm diensefalon.",
+    "hint": "Anterior oral; posterior neural.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u09-r2",
+    "unit": "u09",
+    "front": "Dari mana asal korteks dan medula adrenal?",
+    "back": "Korteks dari mesoderm; medula dari sel krista neural.",
+    "hint": "Korteks mesoderm, medula neural crest.",
+    "sectionIndex": 0
+  },
+  {
+    "id": "u09-r3",
+    "unit": "u09",
+    "front": "Apa tiga pertanyaan awal saat menafsirkan sumbu hormon?",
+    "back": "Nilai hormon perifer? Apakah hormon pengendali merespons sesuai? Apakah pola lebih cocok gangguan primer atau sentral?",
+    "hint": "Jangan baca hormon sendirian.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u09-r4",
+    "unit": "u09",
+    "front": "Apa itu sekresi pulsatif?",
+    "back": "Pelepasan hormon dalam denyut/gelombang berkala, bukan konstan.",
+    "hint": "Seperti ketukan, bukan aliran datar.",
+    "sectionIndex": 1
+  },
+  {
+    "id": "u09-r5",
+    "unit": "u09",
+    "front": "Mengapa waktu pengambilan sampel penting?",
+    "back": "Sebagian hormon memiliki ritme sirkadian atau sekresi pulsatif; waktu, tidur, stres, obat, dan penyakit akut dapat memengaruhi hasil.",
+    "hint": "Jam pengambilan dapat mengubah interpretasi.",
+    "sectionIndex": 2
+  },
+  {
+    "id": "u01-s0-rnew",
+    "unit": "u01",
+    "sectionIndex": 0,
+    "front": "Sebutkan empat bentuk komunikasi antarsel yang perlu dibedakan dari endokrin.",
+    "back": "Endokrin (target relatif jauh via sirkulasi), parakrin (sel sekitar), autokrin (sel penghasil), dan sinaptik (neuron ke sel target melalui celah sinaps).",
+    "hint": "Ingat: jauh, tetangga, diri sendiri, sinaps."
+  },
+  {
+    "id": "u01-s1-rnew",
+    "unit": "u01",
+    "sectionIndex": 1,
+    "front": "Mengapa hormon tiroid menjadi pengecualian penting saat mengelompokkan hormon berdasarkan struktur kimia?",
+    "back": "T3/T4 berasal dari tirosin (amina), tetapi bersifat lipofilik dan terutama bekerja melalui reseptor nuklir/intraseluler.",
+    "hint": "Asal kimia tidak selalu memprediksi kelarutan dan lokasi reseptor tanpa pengecualian."
+  },
+  {
+    "id": "u01-s2-rnew",
+    "unit": "u01",
+    "sectionIndex": 2,
+    "front": "Sebutkan dua contoh second messenger pada jalur hormon.",
+    "back": "cAMP dan IP3/DAG atau Ca²⁺; molekul ini meneruskan sinyal di dalam sel setelah reseptor diaktifkan.",
+    "hint": "Kurir di dalam sel."
+  },
+  {
+    "id": "u01-s3-rnew",
+    "unit": "u01",
+    "sectionIndex": 3,
+    "front": "Apa perbedaan umpan balik negatif dan positif?",
+    "back": "Negatif mengurangi rangsangan/sekresi ketika keluaran cukup; positif memperkuat rangsangan sementara, misalnya refleks oksitosin pada persalinan.",
+    "hint": "Negatif = rem; positif = penguat proses."
+  },
+  {
+    "id": "u01-s4-rnew",
+    "unit": "u01",
+    "sectionIndex": 4,
+    "front": "Apa yang dimaksud waktu paruh hormon dan mengapa protein pengikat dapat memengaruhi durasi hormon?",
+    "back": "Waktu paruh adalah waktu untuk kadar plasma turun setengah. Protein pengikat dapat menjadi reservoir sirkulasi dan memperlambat klirens hormon lipofilik.",
+    "hint": "Setengah kadar; protein pengikat seperti tempat singgah/cadangan."
+  },
+  {
+    "id": "u02-s0-rnew",
+    "unit": "u02",
+    "sectionIndex": 0,
+    "front": "Apa perbedaan jalur vaskular utama yang mengatur hipofisis anterior dan hubungan saraf ke hipofisis posterior?",
+    "back": "Anterior terutama menerima faktor hipotalamus melalui sistem portal; posterior menerima akson neuron hipotalamus yang menyimpan dan melepas ADH serta oksitosin.",
+    "hint": "Anterior lewat pembuluh portal; posterior lewat akson."
+  },
+  {
+    "id": "u02-s1-rnew",
+    "unit": "u02",
+    "sectionIndex": 1,
+    "front": "Kelompokkan hormon hipofisis anterior yang termasuk tropik dan yang memiliki efek langsung luas.",
+    "back": "Tropik: TSH, ACTH, FSH, LH. GH dan prolaktin memiliki efek pada jaringan target; klasifikasi fungsi dapat memiliki nuansa sesuai konteks.",
+    "hint": "Tropik mengatur kelenjar/gonad lain."
+  },
+  {
+    "id": "u02-s2-rnew",
+    "unit": "u02",
+    "sectionIndex": 2,
+    "front": "Urutkan sumbu HPA dan sebutkan hormon akhir utamanya.",
+    "back": "Hipotalamus melepas CRH → hipofisis anterior melepas ACTH → korteks adrenal menghasilkan kortisol.",
+    "hint": "CRH–ACTH–kortisol."
+  },
+  {
+    "id": "u02-s3-rnew",
+    "unit": "u02",
+    "sectionIndex": 3,
+    "front": "Apa arti sekresi pulsatif dan berikan satu contoh hormon yang dilepas berdenyut.",
+    "back": "Sekresi pulsatif adalah pelepasan hormon dalam denyut berkala; contohnya GnRH dan GH.",
+    "hint": "Bukan aliran konstan, melainkan denyut."
+  },
+  {
+    "id": "u03-s0-rnew",
+    "unit": "u03",
+    "sectionIndex": 0,
+    "front": "Apa tiga komponen histologis yang perlu dikenali pada folikel tiroid?",
+    "back": "Sel folikular, lumen berisi koloid, dan jaringan interstisial/kapiler di sekitar folikel; sel C berada di antara folikel atau kelompok sel parafolikular.",
+    "hint": "Ingat lapisan sel, isi lumen, jaringan penyangga."
+  },
+  {
+    "id": "u03-s1-rnew",
+    "unit": "u03",
+    "sectionIndex": 1,
+    "front": "Apa peran NIS, TPO, dan tiroglobulin dalam sintesis T3/T4?",
+    "back": "NIS membawa iodida ke sel folikular; TPO mengatalisis oksidasi/organifikasi/coupling; tiroglobulin menjadi matriks protein tempat residu tirosin diiodinasi dan hormon dirakit.",
+    "hint": "NIS masuk, TPO memproses, tiroglobulin menjadi kerangka."
+  },
+  {
+    "id": "u03-s2-rnew",
+    "unit": "u03",
+    "sectionIndex": 2,
+    "front": "Apa beda T4 total dan FT4?",
+    "back": "T4 total mencakup fraksi terikat protein dan bebas; FT4 menggambarkan fraksi yang tidak terikat protein.",
+    "hint": "Total = terikat + bebas; FT4 = bebas."
+  },
+  {
+    "id": "u03-s3-rnew",
+    "unit": "u03",
+    "sectionIndex": 3,
+    "front": "Bagaimana pola umum TSH dan FT4 pada hipotiroidisme primer?",
+    "back": "FT4 cenderung rendah dan TSH meningkat sebagai respons hipofisis terhadap hormon tiroid yang rendah.",
+    "hint": "Kelenjar tiroid gagal → hipofisis menaikkan TSH."
+  },
+  {
+    "id": "u04-s0-rnew",
+    "unit": "u04",
+    "sectionIndex": 0,
+    "front": "Apa fungsi CaSR pada chief cell paratiroid?",
+    "back": "CaSR mendeteksi kalsium ekstraseluler; kalsium tinggi mengaktifkan reseptor dan menekan sekresi PTH, sedangkan kalsium rendah mengurangi sinyal rem.",
+    "hint": "CaSR adalah sensor kalsium."
+  },
+  {
+    "id": "u04-s1-rnew",
+    "unit": "u04",
+    "sectionIndex": 1,
+    "front": "Sebutkan tiga efek PTH pada ginjal.",
+    "back": "Meningkatkan reabsorpsi kalsium terutama di tubulus distal, menurunkan reabsorpsi fosfat di tubulus proksimal, dan merangsang 1α-hidroksilase.",
+    "hint": "Simpan Ca, buang fosfat, aktifkan vitamin D."
+  },
+  {
+    "id": "u04-s2-rnew",
+    "unit": "u04",
+    "sectionIndex": 2,
+    "front": "Urutkan aktivasi vitamin D menjadi kalsitriol.",
+    "back": "Kulit: UVB membentuk previtamin D3/D3; hati: 25-hidroksilasi menjadi 25(OH)D; ginjal: 1α-hidroksilasi menjadi 1,25(OH)₂D/kalsitriol.",
+    "hint": "Kulit–hati–ginjal."
+  },
+  {
+    "id": "u04-s3-rnew",
+    "unit": "u04",
+    "sectionIndex": 3,
+    "front": "Apa perbedaan peran PTH, kalsitriol, kalsitonin, dan FGF23 secara garis besar?",
+    "back": "PTH menaikkan kalsium dan fosfaturia; kalsitriol meningkatkan absorpsi Ca/fosfat usus; kalsitonin dapat menghambat osteoklas tetapi peran homeostasis harian dewasa lebih kecil; FGF23 membuang fosfat dan menekan kalsitriol.",
+    "hint": "PTH = Ca naik; kalsitriol = serap mineral; FGF23 = fosfat turun."
+  },
+  {
+    "id": "u05-s0-rnew",
+    "unit": "u05",
+    "sectionIndex": 0,
+    "front": "Urutkan lapisan korteks adrenal dari luar ke dalam dan sebutkan medulanya.",
+    "back": "Zona glomerulosa → zona fasciculata → zona reticularis → medula adrenal di bagian tengah.",
+    "hint": "G-F-R dari luar ke dalam."
+  },
+  {
+    "id": "u05-s1-rnew",
+    "unit": "u05",
+    "sectionIndex": 1,
+    "front": "Apa pasangan zona dan hormon utama korteks adrenal?",
+    "back": "Glomerulosa–aldosteron; fasciculata–kortisol; reticularis–androgen adrenal (DHEA/DHEA-S).",
+    "hint": "GFR: garam, gula, seks sebagai mnemonic."
+  },
+  {
+    "id": "u05-s2-rnew",
+    "unit": "u05",
+    "sectionIndex": 2,
+    "front": "Sebutkan tiga pemicu utama peningkatan renin.",
+    "back": "Penurunan perfusi/tekanan arteriol aferen ginjal, penurunan NaCl yang terdeteksi macula densa, dan stimulasi simpatis β1.",
+    "hint": "Perfusi turun, NaCl macula densa turun, simpatis naik."
+  },
+  {
+    "id": "u05-s3-rnew",
+    "unit": "u05",
+    "sectionIndex": 3,
+    "front": "Apa beda medula adrenal dan sumbu HPA pada respons stres?",
+    "back": "Medula adrenal memberi respons cepat melalui simpatis–katekolamin; sumbu HPA melalui CRH–ACTH–kortisol memberi respons hormonal yang lebih lambat/berkelanjutan.",
+    "hint": "Medula = cepat; HPA = lebih lambat dan berkelanjutan."
+  },
+  {
+    "id": "u06-s0-rnew",
+    "unit": "u06",
+    "sectionIndex": 0,
+    "front": "Sebutkan hormon utama sel alfa, beta, delta, dan PP pada pulau Langerhans.",
+    "back": "Alfa–glukagon; beta–insulin dan C-peptide; delta–somatostatin; PP/F–pancreatic polypeptide.",
+    "hint": "Alfa naikkan glukosa; beta turunkan; delta modulasi."
+  },
+  {
+    "id": "u06-s1-rnew",
+    "unit": "u06",
+    "sectionIndex": 1,
+    "front": "Urutkan mekanisme sekresi insulin yang dipicu glukosa pada sel beta.",
+    "back": "Glukosa dimetabolisme → ATP/ADP naik → kanal KATP menutup → depolarisasi → kanal Ca²⁺ terbuka → Ca²⁺ masuk → eksositosis granula insulin.",
+    "hint": "ATP naik, KATP tutup, Ca masuk, insulin keluar."
+  },
+  {
+    "id": "u06-s2-rnew",
+    "unit": "u06",
+    "sectionIndex": 2,
+    "front": "Mengapa jangan mengatakan bahwa semua jaringan membutuhkan insulin untuk mengambil glukosa?",
+    "back": "Transport glukosa berbeda antarjaringan. Insulin meningkatkan translokasi GLUT4 terutama pada otot rangka dan jaringan adiposa; otak dan eritrosit memiliki transporter yang tidak bergantung insulin untuk pengambilan dasar.",
+    "hint": "Efek GLUT4 bukan berlaku di semua jaringan."
+  },
+  {
+    "id": "u06-s3-rnew",
+    "unit": "u06",
+    "sectionIndex": 3,
+    "front": "Apa dua proses utama yang ditingkatkan glukagon di hati saat puasa?",
+    "back": "Glikogenolisis dan glukoneogenesis untuk mempertahankan pasokan glukosa darah.",
+    "hint": "Bongkar cadangan dan buat glukosa baru."
+  },
+  {
+    "id": "u06-s4-rnew",
+    "unit": "u06",
+    "sectionIndex": 4,
+    "front": "Apa efek utama incretin GIP dan GLP-1 setelah makan?",
+    "back": "Keduanya memperkuat sekresi insulin secara bergantung-glukosa; GLP-1 juga menekan glukagon secara bergantung konteks, memperlambat pengosongan lambung, dan meningkatkan rasa kenyang.",
+    "hint": "Sinyal dari usus yang memperkuat respons insulin."
+  },
+  {
+    "id": "u07-s0-rnew",
+    "unit": "u07",
+    "sectionIndex": 0,
+    "front": "Apa arti GnRH pulsatif dan hormon hipofisis apa yang dirangsangnya?",
+    "back": "GnRH dilepas berdenyut dan merangsang gonadotrof hipofisis anterior untuk melepas LH dan FSH.",
+    "hint": "Pulsa GnRH menjaga pengaturan LH/FSH."
+  },
+  {
+    "id": "u07-s1-rnew",
+    "unit": "u07",
+    "sectionIndex": 1,
+    "front": "Apa fungsi utama sel Leydig dan Sertoli?",
+    "back": "Leydig menghasilkan testosteron terutama setelah stimulasi LH; Sertoli mendukung spermatogenesis, blood-testis barrier, dan menghasilkan inhibin B.",
+    "hint": "Leydig = testosteron; Sertoli = dukung spermatogenesis."
+  },
+  {
+    "id": "u07-s2-rnew",
+    "unit": "u07",
+    "sectionIndex": 2,
+    "front": "Bagaimana pembagian kerja sel teka dan granulosa dalam sintesis estrogen?",
+    "back": "LH merangsang sel teka menghasilkan androgen; FSH merangsang sel granulosa mengekspresikan aromatase untuk mengubah androgen menjadi estrogen.",
+    "hint": "Teka buat bahan baku; granulosa aromatisasi."
+  },
+  {
+    "id": "u07-s3-rnew",
+    "unit": "u07",
+    "sectionIndex": 3,
+    "front": "Apa perbedaan prolaktin dan oksitosin pada proses menyusui?",
+    "back": "Prolaktin mendukung produksi ASI; oksitosin memicu kontraksi sel mioepitel untuk ejeksi/pengeluaran ASI.",
+    "hint": "Prolaktin membuat; oksitosin mengeluarkan."
+  },
+  {
+    "id": "u08-s0-rnew",
+    "unit": "u08",
+    "sectionIndex": 0,
+    "front": "Apa hubungan cahaya, SCN, dan melatonin?",
+    "back": "Informasi terang–gelap dari retina mencapai SCN, lalu memengaruhi jalur saraf yang mengatur sekresi melatonin oleh pineal; melatonin cenderung meningkat saat gelap.",
+    "hint": "Retina memberi info cahaya, SCN menyelaraskan jam, pineal melepas melatonin."
+  },
+  {
+    "id": "u08-s1-rnew",
+    "unit": "u08",
+    "sectionIndex": 1,
+    "front": "Sebutkan tiga fungsi endokrin ginjal.",
+    "back": "Renin memulai RAAS; EPO merangsang eritropoiesis; ginjal mengaktifkan vitamin D menjadi kalsitriol.",
+    "hint": "Renin, EPO, dan aktivasi vitamin D."
+  },
+  {
+    "id": "u08-s2-rnew",
+    "unit": "u08",
+    "sectionIndex": 2,
+    "front": "Sebutkan dua contoh hormon saluran cerna dan fungsi singkatnya.",
+    "back": "Gastrin merangsang sekresi asam lambung; sekretin merangsang bikarbonat pankreas; CCK merangsang enzim pankreas dan kontraksi kandung empedu; GIP/GLP-1 berperan sebagai incretin.",
+    "hint": "Gastrin–asam; sekretin–bikarbonat; CCK–enzim/empedu."
+  },
+  {
+    "id": "u09-s0-rnew",
+    "unit": "u09",
+    "sectionIndex": 0,
+    "front": "Apa asal embriologis hipofisis anterior dan posterior?",
+    "back": "Anterior berasal dari ektoderm oral melalui kantong Rathke; posterior berasal dari neuroektoderm diensefalon.",
+    "hint": "Depan dari mulut embrio; belakang dari jaringan saraf."
+  },
+  {
+    "id": "u09-s1-rnew",
+    "unit": "u09",
+    "sectionIndex": 1,
+    "front": "Apa pola hormonal umum setelah makan dibanding saat puasa?",
+    "back": "Setelah makan, insulin dan incretin meningkat untuk penggunaan/penyimpanan nutrien; saat puasa insulin turun relatif dan glukagon meningkat untuk mempertahankan produksi glukosa hati.",
+    "hint": "Fed = insulin; fasting = glukagon relatif."
+  },
+  {
+    "id": "u09-s2-rnew",
+    "unit": "u09",
+    "sectionIndex": 2,
+    "front": "Apa langkah awal saat menafsirkan hasil hormon?",
+    "back": "Lihat hormon perifer, nilai hormon pengendali yang sesuai, lalu nilai apakah pola lebih cocok gangguan primer atau sentral; pertimbangkan waktu, obat, kehamilan, dan penyakit akut.",
+    "hint": "Jangan baca satu angka sendirian."
+  },
+  {
+    "id": "u09-s3-rnew",
+    "unit": "u09",
+    "sectionIndex": 3,
+    "front": "Sebutkan asal korteks adrenal dan medula adrenal.",
+    "back": "Korteks adrenal berasal dari mesoderm; medula berasal dari sel krista neural.",
+    "hint": "Korteks = mesoderm; medula = neural crest/krista neural."
+  }
+]

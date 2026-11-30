@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">Skema folikel tiroid</title><desc id="d">Sel folikular mengelilingi koloid; sel C berada di antara folikel.</desc>
+<defs><style>.h{font:700 27px Arial,sans-serif;fill:#28454a}.s{font:500 18px Arial,sans-serif;fill:#516b70}.b{font:700 20px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2;rx:22}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1100" height="560" rx="30" fill="#fbfdfb"/>
+<text x="52" y="58" class="h">Skema folikel tiroid</text><text x="52" y="88" class="s">Sel folikular mengelilingi koloid; sel C berada di antara folikel.</text>
+
+<ellipse cx="540" cy="300" rx="330" ry="170" fill="#fff0da" stroke="#d6b878" stroke-width="5"/><ellipse cx="540" cy="300" rx="230" ry="112" fill="#f5e7c8" stroke="#c7a767" stroke-width="3"/><text x="465" y="305" class="b">KOLOID</text><text x="445" y="338" class="small">Tiroglobulin</text>
+<g fill="#e5f3ea" stroke="#4c9b84" stroke-width="3"><rect x="350" y="130" width="75" height="38" rx="12"/><rect x="470" y="120" width="75" height="38" rx="12"/><rect x="590" y="128" width="75" height="38" rx="12"/><rect x="705" y="160" width="75" height="38" rx="12"/><rect x="780" y="260" width="75" height="38" rx="12"/><rect x="715" y="400" width="75" height="38" rx="12"/><rect x="590" y="440" width="75" height="38" rx="12"/><rect x="470" y="440" width="75" height="38" rx="12"/><rect x="350" y="410" width="75" height="38" rx="12"/><rect x="230" y="260" width="75" height="38" rx="12"/></g>
+<text x="80" y="190" class="b">Sel folikular</text><path d="M260 195 L365 160" class="arr"/><text x="825" y="210" class="b">Koloid</text><path d="M825 225 L735 265" class="arr"/><rect x="80" y="370" width="230" height="80" class="box" fill="#f1eafa"/><text x="105" y="405" class="b">Sel C</text><text x="105" y="430" class="small">Kalsitonin</text>
+<text x="52" y="530" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

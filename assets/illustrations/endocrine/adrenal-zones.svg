@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="t d">
+<title id="t">Zona adrenal dan hormon utama</title><desc id="d">Urutan dari kapsul menuju pusat medula.</desc>
+<defs><style>.h{font:700 27px Arial,sans-serif;fill:#28454a}.s{font:500 18px Arial,sans-serif;fill:#516b70}.b{font:700 20px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2;rx:22}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1100" height="560" rx="30" fill="#fbfdfb"/>
+<text x="52" y="58" class="h">Zona adrenal dan hormon utama</text><text x="52" y="88" class="s">Urutan dari kapsul menuju pusat medula.</text>
+
+<rect x="130" y="135" width="840" height="360" rx="38" fill="#f5e3c5" stroke="#c7a767" stroke-width="4"/><text x="165" y="175" class="b">Kapsul</text>
+<rect x="180" y="205" width="740" height="65" rx="22" fill="#e7f3e8" stroke="#8bb79b" stroke-width="3"/><text x="220" y="245" class="b">Zona glomerulosa → Aldosteron</text>
+<rect x="180" y="285" width="740" height="75" rx="22" fill="#fff0da" stroke="#d9b878" stroke-width="3"/><text x="220" y="332" class="b">Zona fasciculata → Kortisol</text>
+<rect x="180" y="375" width="740" height="55" rx="22" fill="#f4e6f7" stroke="#ba9cc7" stroke-width="3"/><text x="220" y="410" class="b">Zona reticularis → DHEA / Androgen</text>
+<rect x="180" y="440" width="740" height="40" rx="18" fill="#e8edfa" stroke="#9aaad1" stroke-width="3"/><text x="220" y="468" class="b">Medula → Epinefrin / Norepinefrin</text>
+
+<text x="52" y="530" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

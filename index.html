@@ -674,7 +674,43 @@
         "Anatomi Rongga Mulut, Esofagus, dan Lambung","Anatomi Usus Halus dan Usus Besar","Anatomi Hati, Kandung Empedu, dan Pankreas","Histologi Dinding Saluran Cerna","Sistem Saraf Enterik dan Regulasi Motilitas","Fisiologi Menelan dan Peristaltik","Sekresi Saliva, Asam Lambung, dan Enzim Pencernaan","Pencernaan dan Absorpsi Karbohidrat","Pencernaan dan Absorpsi Protein","Pencernaan dan Absorpsi Lemak","Fisiologi Hati dan Metabolisme Bilirubin","Pembentukan dan Sirkulasi Empedu","Fungsi Eksokrin dan Endokrin Pankreas","Regulasi Nafsu Makan dan Rasa Kenyang","Mikrobiota Usus dan Fungsi Barrier Mukosa"
       ],
       "Blok Endokrin dan Metabolisme": [
-        "Anatomi dan Histologi Kelenjar Endokrin","Klasifikasi Hormon dan Mekanisme Kerjanya","Reseptor Hormon dan Second Messenger","Mekanisme Feedback Positif dan Negatif","Sumbu Hipotalamus-Hipofisis","Fisiologi Hormon Tiroid","Fisiologi Korteks dan Medula Adrenal","Regulasi Insulin dan Glukagon","Homeostasis Glukosa dan Metabolisme Karbohidrat","Metabolisme Lipid dan Lipoprotein","Metabolisme Protein dan Keseimbangan Nitrogen","Homeostasis Kalsium, Fosfat, dan Vitamin D","Fisiologi Hormon Reproduksi","Respons Hormon terhadap Stres","Korelasi Klinis: Dasar Resistensi Insulin"
+        "1. Apa yang dimaksud komunikasi endokrin?",
+        "2. Klasifikasi hormon",
+        "3. Reseptor dan jalur sinyal",
+        "4. Stimulus sekresi dan umpan balik",
+        "5. Transport, durasi kerja, dan metabolisme hormon",
+        "1. Anatomi dan hubungan vaskular",
+        "2. Hormon hipofisis anterior dan posterior",
+        "3. Empat sumbu hormon utama",
+        "4. Pola sekresi dan konsep klinis dasar",
+        "1. Anatomi dan histologi tiroid",
+        "2. Sintesis hormon T3 dan T4",
+        "3. Transport, konversi, dan kerja T3/T4",
+        "4. Regulasi sumbu HPT",
+        "1. Anatomi dan sel paratiroid",
+        "2. Aksi PTH pada tulang dan ginjal",
+        "3. Vitamin D dan kalsitriol",
+        "4. PTH, kalsitonin, dan FGF23",
+        "1. Anatomi dan histologi adrenal",
+        "2. Steroidogenesis dan hormon korteks",
+        "3. Sistem renin–angiotensin–aldosteron (RAAS)",
+        "4. Medula adrenal dan respons stres akut",
+        "1. Anatomi dan histologi pankreas",
+        "2. Sekresi insulin: dari glukosa ke eksositosis",
+        "3. Kerja insulin pada jaringan",
+        "4. Glukagon dan keadaan puasa",
+        "5. Incretin dan integrasi makan–puasa",
+        "1. Sumbu hipotalamus–hipofisis–gonad",
+        "2. Fisiologi testis",
+        "3. Fisiologi ovarium dan siklus menstruasi",
+        "4. Plasenta, kehamilan, dan laktasi",
+        "1. Pineal dan ritme sirkadian",
+        "2. Ginjal dan jantung sebagai organ endokrin",
+        "3. Saluran cerna dan jaringan metabolik",
+        "1. Asal embriologis struktur endokrin",
+        "2. Integrasi hormon dalam kondisi sehari-hari",
+        "3. Cara berpikir saat membaca hasil hormon",
+        "4. Peta korelasi klinis"
       ],
       "Blok Ginjal dan Urogenital": [
         "Anatomi Ginjal, Ureter, Vesika, dan Uretra","Histologi Nefron dan Apparatus Juxtaglomerular","Aliran Darah Ginjal dan Autoregulasi","Filtrasi Glomerulus dan GFR","Reabsorpsi dan Sekresi Tubulus","Transport Natrium, Kalium, dan Air","Mekanisme Pemekatan dan Pengenceran Urin","Regulasi Volume Cairan Ekstraseluler","RAAS dan Regulasi Tekanan Darah","Regulasi Keseimbangan Asam-Basa","Homeostasis Natrium, Kalium, Kalsium, dan Fosfat","Fisiologi Miksi dan Refleks Berkemih","Fungsi Endokrin Ginjal: Renin, EPO, dan Vitamin D","Korelasi Klinis: Dasar Edema dan Gangguan Filtrasi"
@@ -715,14 +751,51 @@
   };
   const slug = text => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
   const articleRoutes = {
-    "diabetes-melitus-tipe-2": "materials/clinical/diabetes-melitus-tipe-2.html?topic=diabetes-melitus-tipe-2",
-    "regulasi-insulin-dan-glukagon": "materials/preclinical/endokrin-homeostasis.html?topic=regulasi-insulin-dan-glukagon",
-    "homeostasis-glukosa-dan-metabolisme-karbohidrat": "materials/preclinical/endokrin-homeostasis.html?topic=homeostasis-glukosa-dan-metabolisme-karbohidrat",
-    "korelasi-klinis-dasar-resistensi-insulin": "materials/preclinical/endokrin-homeostasis.html?topic=korelasi-klinis-dasar-resistensi-insulin",
-    "anatomi-dan-histologi-kelenjar-endokrin": "materials/preclinical/endokrin-homeostasis.html?topic=anatomi-dan-histologi-kelenjar-endokrin",
-    "klasifikasi-hormon-dan-mekanisme-kerjanya": "materials/preclinical/endokrin-homeostasis.html?topic=klasifikasi-hormon-dan-mekanisme-kerjanya",
-    "reseptor-hormon-dan-second-messenger": "materials/preclinical/endokrin-homeostasis.html?topic=reseptor-hormon-dan-second-messenger",
-    "mekanisme-feedback-positif-dan-negatif": "materials/preclinical/endokrin-homeostasis.html?topic=mekanisme-feedback-positif-dan-negatif"
+    "diabetes-melitus-tipe-2": "materials/endokrin/diabetes-melitus.html",
+    "1-apa-yang-dimaksud-komunikasi-endokrin": "materials/preclinical/endokrinologi.html?unit=u01&topic=1-apa-yang-dimaksud-komunikasi-endokrin",
+    "2-klasifikasi-hormon": "materials/preclinical/endokrinologi.html?unit=u01&topic=2-klasifikasi-hormon",
+    "3-reseptor-dan-jalur-sinyal": "materials/preclinical/endokrinologi.html?unit=u01&topic=3-reseptor-dan-jalur-sinyal",
+    "4-stimulus-sekresi-dan-umpan-balik": "materials/preclinical/endokrinologi.html?unit=u01&topic=4-stimulus-sekresi-dan-umpan-balik",
+    "5-transport-durasi-kerja-dan-metabolisme-hormon": "materials/preclinical/endokrinologi.html?unit=u01&topic=5-transport-durasi-kerja-dan-metabolisme-hormon",
+    "1-anatomi-dan-hubungan-vaskular": "materials/preclinical/endokrinologi.html?unit=u02&topic=1-anatomi-dan-hubungan-vaskular",
+    "2-hormon-hipofisis-anterior-dan-posterior": "materials/preclinical/endokrinologi.html?unit=u02&topic=2-hormon-hipofisis-anterior-dan-posterior",
+    "3-empat-sumbu-hormon-utama": "materials/preclinical/endokrinologi.html?unit=u02&topic=3-empat-sumbu-hormon-utama",
+    "4-pola-sekresi-dan-konsep-klinis-dasar": "materials/preclinical/endokrinologi.html?unit=u02&topic=4-pola-sekresi-dan-konsep-klinis-dasar",
+    "1-anatomi-dan-histologi-tiroid": "materials/preclinical/endokrinologi.html?unit=u03&topic=1-anatomi-dan-histologi-tiroid",
+    "2-sintesis-hormon-t3-dan-t4": "materials/preclinical/endokrinologi.html?unit=u03&topic=2-sintesis-hormon-t3-dan-t4",
+    "3-transport-konversi-dan-kerja-t3-t4": "materials/preclinical/endokrinologi.html?unit=u03&topic=3-transport-konversi-dan-kerja-t3-t4",
+    "4-regulasi-sumbu-hpt": "materials/preclinical/endokrinologi.html?unit=u03&topic=4-regulasi-sumbu-hpt",
+    "1-anatomi-dan-sel-paratiroid": "materials/preclinical/endokrinologi.html?unit=u04&topic=1-anatomi-dan-sel-paratiroid",
+    "2-aksi-pth-pada-tulang-dan-ginjal": "materials/preclinical/endokrinologi.html?unit=u04&topic=2-aksi-pth-pada-tulang-dan-ginjal",
+    "3-vitamin-d-dan-kalsitriol": "materials/preclinical/endokrinologi.html?unit=u04&topic=3-vitamin-d-dan-kalsitriol",
+    "4-pth-kalsitonin-dan-fgf23": "materials/preclinical/endokrinologi.html?unit=u04&topic=4-pth-kalsitonin-dan-fgf23",
+    "1-anatomi-dan-histologi-adrenal": "materials/preclinical/endokrinologi.html?unit=u05&topic=1-anatomi-dan-histologi-adrenal",
+    "2-steroidogenesis-dan-hormon-korteks": "materials/preclinical/endokrinologi.html?unit=u05&topic=2-steroidogenesis-dan-hormon-korteks",
+    "3-sistem-renin-angiotensin-aldosteron-raas": "materials/preclinical/endokrinologi.html?unit=u05&topic=3-sistem-renin-angiotensin-aldosteron-raas",
+    "4-medula-adrenal-dan-respons-stres-akut": "materials/preclinical/endokrinologi.html?unit=u05&topic=4-medula-adrenal-dan-respons-stres-akut",
+    "1-anatomi-dan-histologi-pankreas": "materials/preclinical/endokrinologi.html?unit=u06&topic=1-anatomi-dan-histologi-pankreas",
+    "2-sekresi-insulin-dari-glukosa-ke-eksositosis": "materials/preclinical/endokrinologi.html?unit=u06&topic=2-sekresi-insulin-dari-glukosa-ke-eksositosis",
+    "3-kerja-insulin-pada-jaringan": "materials/preclinical/endokrinologi.html?unit=u06&topic=3-kerja-insulin-pada-jaringan",
+    "4-glukagon-dan-keadaan-puasa": "materials/preclinical/endokrinologi.html?unit=u06&topic=4-glukagon-dan-keadaan-puasa",
+    "5-incretin-dan-integrasi-makan-puasa": "materials/preclinical/endokrinologi.html?unit=u06&topic=5-incretin-dan-integrasi-makan-puasa",
+    "1-sumbu-hipotalamus-hipofisis-gonad": "materials/preclinical/endokrinologi.html?unit=u07&topic=1-sumbu-hipotalamus-hipofisis-gonad",
+    "2-fisiologi-testis": "materials/preclinical/endokrinologi.html?unit=u07&topic=2-fisiologi-testis",
+    "3-fisiologi-ovarium-dan-siklus-menstruasi": "materials/preclinical/endokrinologi.html?unit=u07&topic=3-fisiologi-ovarium-dan-siklus-menstruasi",
+    "4-plasenta-kehamilan-dan-laktasi": "materials/preclinical/endokrinologi.html?unit=u07&topic=4-plasenta-kehamilan-dan-laktasi",
+    "1-pineal-dan-ritme-sirkadian": "materials/preclinical/endokrinologi.html?unit=u08&topic=1-pineal-dan-ritme-sirkadian",
+    "2-ginjal-dan-jantung-sebagai-organ-endokrin": "materials/preclinical/endokrinologi.html?unit=u08&topic=2-ginjal-dan-jantung-sebagai-organ-endokrin",
+    "3-saluran-cerna-dan-jaringan-metabolik": "materials/preclinical/endokrinologi.html?unit=u08&topic=3-saluran-cerna-dan-jaringan-metabolik",
+    "1-asal-embriologis-struktur-endokrin": "materials/preclinical/endokrinologi.html?unit=u09&topic=1-asal-embriologis-struktur-endokrin",
+    "2-integrasi-hormon-dalam-kondisi-sehari-hari": "materials/preclinical/endokrinologi.html?unit=u09&topic=2-integrasi-hormon-dalam-kondisi-sehari-hari",
+    "3-cara-berpikir-saat-membaca-hasil-hormon": "materials/preclinical/endokrinologi.html?unit=u09&topic=3-cara-berpikir-saat-membaca-hasil-hormon",
+    "4-peta-korelasi-klinis": "materials/preclinical/endokrinologi.html?unit=u09&topic=4-peta-korelasi-klinis",
+    "regulasi-insulin-dan-glukagon": "materials/preclinical/endokrinologi.html?unit=u06&topic=regulasi-insulin-dan-glukagon",
+    "homeostasis-glukosa-dan-metabolisme-karbohidrat": "materials/preclinical/endokrinologi.html?unit=u06&topic=homeostasis-glukosa-dan-metabolisme-karbohidrat",
+    "korelasi-klinis-dasar-resistensi-insulin": "materials/preclinical/endokrinologi.html?unit=u06&topic=korelasi-klinis-dasar-resistensi-insulin",
+    "anatomi-dan-histologi-kelenjar-endokrin": "materials/preclinical/endokrinologi.html?unit=u01&topic=anatomi-dan-histologi-kelenjar-endokrin",
+    "klasifikasi-hormon-dan-mekanisme-kerjanya": "materials/preclinical/endokrinologi.html?unit=u01&topic=klasifikasi-hormon-dan-mekanisme-kerjanya",
+    "reseptor-hormon-dan-second-messenger": "materials/preclinical/endokrinologi.html?unit=u01&topic=reseptor-hormon-dan-second-messenger",
+    "mekanisme-feedback-positif-dan-negatif": "materials/preclinical/endokrinologi.html?unit=u01&topic=mekanisme-feedback-positif-dan-negatif"
   };
   const allTopics = [...new Set(Object.values(catalog).flatMap(group => Object.values(group).flat()))];
   let completed = read("completed", []);
@@ -910,7 +983,7 @@
     document.getElementById("catalogEyebrow").textContent = isPreclinical ? "PRECLINICAL LIBRARY · BY BLOCK" : (clinicalView === "system" ? "CLINICAL LIBRARY · ORGAN SYSTEMS" : "CLINICAL LIBRARY · CLINICAL DISCIPLINES");
     document.getElementById("categorySub").textContent = isPreclinical ? "Bangun fondasi dari anatomi, histologi, fisiologi, biokimia, hingga mekanisme penyakit. Materi dibuat bertahap dari dasar." : (clinicalView === "system" ? "Temukan penyakit dan pendekatan klinis berdasarkan sistem organ. Satu topik tetap terhubung ke artikel yang sama." : "Temukan materi klinis berdasarkan bidang praktik. Fokus pada diagnosis, penalaran klinis, tatalaksana, dan high-yield.");
     document.getElementById("libraryPageTitle").textContent = isPreclinical ? "Preclinical Library 📚" : "Clinical Library 🩺";
-    document.getElementById("libraryPageIntro").textContent = isPreclinical ? "Belajar dari nol, pahami konsepnya, lalu hubungkan dengan ilmu klinis. Nggak perlu buru-buru—kita mulai dari dasar." : "Pahami penyakit, latih clinical reasoning, dan ingat poin penting untuk praktik serta persiapan UKMPPD.";
+    document.getElementById("libraryPageIntro").textContent = isPreclinical ? "Belajar dari nol, pahami konsepnya, lalu hubungkan dengan ilmu klinis. Nggak perlu buru-buru—kita mulai dari dasar. Setiap blok punya unit dan subbab yang bisa dibuka satu per satu." : "Pahami penyakit, latih clinical reasoning, dan ingat poin penting untuk praktik serta persiapan UKMPPD.";
     document.getElementById("clinicalViewSwitch").hidden = isPreclinical;
     document.querySelectorAll("[data-clinical-view]").forEach(button=>button.classList.toggle("active",button.dataset.clinicalView===clinicalView));
     document.getElementById("libraryDisclaimer").textContent = isPreclinical ? "Ini peta belajar preklinik umum, bukan urutan kurikulum baku. Nama, urutan, dan cakupan blok dapat berbeda antaruniversitas. Materi detail akan dikembangkan bertahap; setiap blok mengutamakan ilmu dasar dan korelasi klinis, bukan tatalaksana penyakit." : "Clinical Library menggabungkan pencarian berdasarkan bidang klinis dan sistem organ. Materi yang sama menggunakan identitas topik yang sama agar progress dan bookmark tidak terduplikasi. Konten klinis akan dilengkapi referensi dan tanggal pembaruan.";

@@ -232,7 +232,13 @@
     @media(max-width:650px){.planner-form-grid{grid-template-columns:1fr}.countdown-grid{max-width:none}.countdown-unit strong{font-size:1.15rem}.streak-panel{align-items:flex-start}}
     @media(prefers-reduced-motion:reduce){.doki-image,.doki-image-wrap:before,.doki-image-wrap:after,.streak-flame{animation:none!important}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
-</style>
+.footer-socials{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:12px auto 0}
+    .footer-socials a{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid #dcebe3;border-radius:999px;background:#fff;color:#54766b;text-decoration:none;font-size:.68rem;font-weight:650;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+    .footer-socials a:hover{transform:translateY(-2px);background:#edf8f1;border-color:#a9d6bf;color:#287568}
+    .footer-socials svg{width:15px;height:15px;flex:0 0 15px}
+    .footer-socials strong{color:#287568;font-weight:850}
+    @media(max-width:520px){.footer-socials{gap:7px}.footer-socials a{font-size:.64rem;padding:7px 9px}}
+    </style>
 </head>
 <body>
 <div class="app">
@@ -501,6 +507,16 @@
     <div class="footer">
       <span>Made with 💚 for future doctors · Documeds · Belajar bareng, tumbuh bareng.</span>
       <span class="developer-credit">Developed by <strong>dr. Gilang Septian, MMRS</strong></span>
+      <div class="footer-socials" aria-label="Media sosial pengembang">
+        <a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @angah_gilang">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.7" r="1.15" fill="currentColor"/></svg>
+          <span>Instagram <strong>@angah_gilang</strong></span>
+        </a>
+        <a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer" aria-label="TikTok @gilang__septian">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.7 3c.3 2.1 1.5 3.6 3.8 3.8v3.1a8.5 8.5 0 0 1-3.8-1.1v6.5a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.3a3 3 0 1 0 1.8 2.8V3h3.2Z" fill="currentColor"/></svg>
+          <span>TikTok <strong>@gilang__septian</strong></span>
+        </a>
+      </div>
     </div>
   </main>
 </div>

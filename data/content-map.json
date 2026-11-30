@@ -1,0 +1,28 @@
+{
+  "preclinical": [
+    {
+      "title": "Endokrinologi Dasar: Insulin, Glukagon & Homeostasis Glukosa",
+      "path": "materials/preclinical/endokrin-homeostasis.html",
+      "topicIds": [
+        "homeostasis-glukosa-dan-metabolisme-karbohidrat",
+        "regulasi-insulin-dan-glukagon",
+        "anatomi-dan-histologi-kelenjar-endokrin",
+        "klasifikasi-hormon-dan-mekanisme-kerjanya",
+        "reseptor-hormon-dan-second-messenger",
+        "mekanisme-feedback-positif-dan-negatif",
+        "korelasi-klinis-dasar-resistensi-insulin"
+      ],
+      "status": "pilot"
+    }
+  ],
+  "clinical": [
+    {
+      "title": "Diabetes Melitus Tipe 2",
+      "path": "materials/clinical/diabetes-melitus-tipe-2.html",
+      "topicIds": [
+        "diabetes-melitus-tipe-2"
+      ],
+      "status": "pilot"
+    }
+  ]
+}

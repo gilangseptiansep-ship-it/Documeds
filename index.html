@@ -715,7 +715,14 @@
   };
   const slug = text => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
   const articleRoutes = {
-    "diabetes-melitus-tipe-2": "materials/endokrin/diabetes-melitus.html"
+    "diabetes-melitus-tipe-2": "materials/clinical/diabetes-melitus-tipe-2.html?topic=diabetes-melitus-tipe-2",
+    "regulasi-insulin-dan-glukagon": "materials/preclinical/endokrin-homeostasis.html?topic=regulasi-insulin-dan-glukagon",
+    "homeostasis-glukosa-dan-metabolisme-karbohidrat": "materials/preclinical/endokrin-homeostasis.html?topic=homeostasis-glukosa-dan-metabolisme-karbohidrat",
+    "korelasi-klinis-dasar-resistensi-insulin": "materials/preclinical/endokrin-homeostasis.html?topic=korelasi-klinis-dasar-resistensi-insulin",
+    "anatomi-dan-histologi-kelenjar-endokrin": "materials/preclinical/endokrin-homeostasis.html?topic=anatomi-dan-histologi-kelenjar-endokrin",
+    "klasifikasi-hormon-dan-mekanisme-kerjanya": "materials/preclinical/endokrin-homeostasis.html?topic=klasifikasi-hormon-dan-mekanisme-kerjanya",
+    "reseptor-hormon-dan-second-messenger": "materials/preclinical/endokrin-homeostasis.html?topic=reseptor-hormon-dan-second-messenger",
+    "mekanisme-feedback-positif-dan-negatif": "materials/preclinical/endokrin-homeostasis.html?topic=mekanisme-feedback-positif-dan-negatif"
   };
   const allTopics = [...new Set(Object.values(catalog).flatMap(group => Object.values(group).flat()))];
   let completed = read("completed", []);

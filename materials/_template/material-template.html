@@ -1,50 +1,48 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Materi belajar kedokteran Documeds dengan Quick Learn, Deep Learn, ilustrasi, analogi, dan latihan aktif.">
 <meta name="author" content="dr. Gilang Septian, MMRS">
-<title>[JUDUL MATERI] · Documeds</title>
-<!-- Gunakan kelas dan komponen visual dari diabetes-melitus.html sebagai pola desain. -->
+<title>Judul Materi | Documeds</title>
+<link rel="stylesheet" href="../../assets/css/materials.css">
 </head>
-<body>
-<!--
-DOCUMEDS MATERIAL TEMPLATE
-1) Duplikasi file ini ke materials/[kategori]/[slug-materi].html
-2) Ganti semua teks dalam [KURUNG SIKU].
-3) Pastikan tautan kembali ke homepage sesuai kedalaman folder.
-4) Simpan gambar di assets/images/ dan gunakan path relatif.
-5) Untuk video, gunakan embed dari kanal/sumber yang memang mengizinkan penyematan.
-6) Cantumkan sumber, tanggal akses/pembaruan, dan status review klinis.
-7) Jangan mengisi dosis/resep tanpa rujukan yang jelas dan tinjauan klinis.
-8) Slug topik untuk progress harus identik dengan fungsi slug() di homepage.
--->
-<main>
-  <header>
-    <p>[BIDANG] · MEDICAL NOTES</p>
-    <h1>[JUDUL MATERI]</h1>
-    <p>[PENGANTAR RAMAH MAHASISWA]</p>
-    <p>[LEVEL] · [ESTIMASI WAKTU] · [TANGGAL UPDATE]</p>
-    <img src="../../assets/doki/doki-happy.jpg" alt="DOKI menyapa">
-  </header>
-  <aside>
-    <a href="#overview">Overview</a>
-    <a href="#mechanism">Patofisiologi</a>
-    <a href="#clinical">Manifestasi klinis</a>
-    <a href="#diagnosis">Diagnosis</a>
-    <a href="#management">Tatalaksana</a>
-    <a href="#pearls">Clinical pearls</a>
-    <a href="#quiz">Quiz</a>
-    <a href="#references">Referensi</a>
-  </aside>
-  <section id="overview"><h2>Overview</h2><p>[DEFINISI MEDIS]</p><div>[ANALOGI SEDERHANA — JANGAN MENGGANTIKAN ISTILAH MEDIS]</div></section>
-  <section id="mechanism"><h2>Patofisiologi</h2><p>[URAIAN MEKANISME]</p><img src="../../assets/images/[NAMA-GAMBAR].webp" alt="[KETERANGAN GAMBAR]"><p>[KETERANGAN DAN SUMBER GAMBAR]</p></section>
-  <section id="clinical"><h2>Manifestasi klinis</h2><p>[TANDA DAN GEJALA]</p></section>
-  <section id="diagnosis"><h2>Diagnosis</h2><p>[KRITERIA, PEMERIKSAAN, INTERPRETASI]</p></section>
-  <section id="management"><h2>Prinsip tatalaksana</h2><p>[TATALAKSANA BERDASARKAN PEDOMAN DAN KONTEKS PASIEN]</p></section>
-  <section id="video"><h2>Video learning</h2><!-- Sisipkan iframe embed yang sah di sini; jangan unggah video besar ke GitHub. --></section>
-  <section id="pearls"><h2>Clinical pearls</h2><p>[KEYWORD, MNEMONIC, HAL YANG SERING DITANYAKAN]</p></section>
-  <section id="quiz"><h2>Quiz corner</h2><p>[VIGNETTE, OPSI, KUNCI, PEMBAHASAN]</p></section>
-  <section id="references"><h2>Referensi</h2><ol><li>[REFERENSI UTAMA + LINK]</li><li>[REFERENSI TAMBAHAN]</li></ol></section>
-  <button>[TANDAI SUDAH DIPELAJARI]</button>
+<body data-topic-id="ganti-dengan-topic-slug">
+<header class="topbar"><div class="wrap topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-mark">D+</span><span>documeds.</span></a>
+  <div class="top-actions"><a class="btn" href="../../index.html">← Kembali ke Documeds</a><a class="btn primary" href="../../index.html#page-library">Learning Library</a></div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="crumb"><a href="../../index.html">Home</a> / Kategori · Bidang</div>
+    <div class="meta-row"><span class="pill">Kategori · Bidang</span><span class="pill blue">Preclinical / Clinical · Level</span><span class="pill gold">Quick Learn + Deep Learn</span></div>
+    <h1>Judul Materi</h1><p>Deskripsi singkat: topik ini akan membahas apa dan kenapa penting untuk dipelajari.</p>
+    <div class="action-row"><button class="btn primary" data-mark-complete type="button">Tandai sudah dipelajari</button><button class="btn" data-bookmark type="button">☆ Simpan materi</button></div>
+    <div class="progress-status" data-progress-status></div>
+  </section>
+  <div class="layer-switch" role="tablist" aria-label="Pilih kedalaman belajar">
+    <button class="tab-btn" type="button" data-layer-tab="quick" aria-selected="true">⚡ Quick Learn</button>
+    <button class="tab-btn" type="button" data-layer-tab="deep" aria-selected="false">🔎 Deep Learn</button>
+  </div>
+  
+<section class="layer-panel" data-layer-panel="quick"><div class="layout"><div class="content">
+<article class="card"><h2>⚡ Quick Learn</h2><p class="lead">Tulis ringkasan konsep dalam 2–4 paragraf pendek.</p><div class="quick-grid"><div class="quick-item"><strong>Konsep 1</strong>Ringkasan inti.</div><div class="quick-item"><strong>Konsep 2</strong>Ringkasan inti.</div></div><div class="analogy"><strong>Analogi gampangnya 💚</strong>Tambahkan analogi yang membantu, lalu jelaskan batas analogi agar tidak menyesatkan.</div></article>
+<article class="card"><h2>🧠 High-yield / Must Know</h2><ul><li>Poin penting pertama.</li><li>Poin penting kedua.</li></ul></article>
+<article class="card"><h2>🔗 Hubungan ke materi lain</h2><p>Tambahkan tautan Knowledge Bridge.</p></article>
+</div><aside class="toc"><h3>Quick Learn</h3></aside></div></section>
+<section class="layer-panel" data-layer-panel="deep" hidden><div class="layout"><div class="content">
+<article class="card"><h2>1. Learning objectives</h2><ol><li>Tujuan belajar 1.</li><li>Tujuan belajar 2.</li></ol></article>
+<article class="card"><h2>2. Pembahasan mendalam</h2><p>Tulis materi ilmiah, gunakan gambar dari <code>../../assets/illustrations/</code> dan video embed resmi bila diperlukan.</p></article>
+<article class="card"><h2>3. Quiz Arena</h2><form class="quiz" data-quiz><fieldset class="question" data-question><legend>Tulis pertanyaan di sini.</legend><label class="option"><input type="radio" name="q1" data-correct="true" data-explanation="Tulis alasan jawaban benar."> A. Jawaban</label><label class="option"><input type="radio" name="q1" data-correct="false" data-explanation="Tulis alasan jawaban ini salah."> B. Jawaban</label><div class="question-feedback" data-feedback></div></fieldset><button class="btn primary" type="button" data-submit-quiz>Periksa jawaban</button><div class="quiz-result" data-quiz-result></div></form></article>
+<article class="card"><h2>4. Referensi</h2><ol class="source-list"><li>Masukkan sumber utama dan tanggal akses.</li></ol></article>
+</div><aside class="toc"><h3>Deep Learn</h3></aside></div></section>
+
 </main>
+
+<footer class="footer"><div class="wrap footer-inner">
+  <div><strong>documeds.</strong><br>Learn a little, grow a lot ♡<br><span class="review-stamp">Educational material · Tinjau klinis sebelum digunakan sebagai panduan praktik.</span></div>
+  <div><strong>Developed by dr. Gilang Septian, MMRS</strong><div class="footer-socials"><a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer">TikTok @gilang__septian</a></div></div>
+</div></footer>
+<script src="../../assets/js/materials.js" defer></script>
 </body></html>

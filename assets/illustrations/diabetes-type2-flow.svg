@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">Gambaran mekanisme diabetes melitus tipe 2</title>
+<desc id="desc">Resistensi insulin dan disfungsi sel beta menyebabkan kerja insulin tidak mencukupi, sehingga pengambilan glukosa oleh jaringan menurun dan produksi glukosa hati dapat meningkat. Akhirnya terjadi hiperglikemia.</desc>
+<defs><style>
+.t{font-family:Inter,Arial,sans-serif;fill:#244b4b}.h{font-size:28px;font-weight:800}.p{font-size:22px;font-weight:600}.s{font-size:17px;fill:#54716e}.box{stroke:#cfe5da;stroke-width:3}.arr{stroke:#4d9a83;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L10 6 L0 12" fill="none" stroke="#4d9a83" stroke-width="2"/></marker></defs>
+<rect width="1200" height="670" rx="34" fill="#f8fcf9"/>
+<text x="600" y="58" text-anchor="middle" class="t h">Mengapa glukosa darah meningkat pada DM tipe 2?</text>
+<rect x="65" y="115" width="480" height="142" rx="24" fill="#e4f3eb" class="box"/><text x="305" y="160" text-anchor="middle" class="t h">Resistensi insulin</text><text x="305" y="200" text-anchor="middle" class="t s">Jaringan merespons insulin dengan kurang efektif</text>
+<rect x="655" y="115" width="480" height="142" rx="24" fill="#eee9fb" class="box"/><text x="895" y="160" text-anchor="middle" class="t h">Disfungsi sel beta</text><text x="895" y="200" text-anchor="middle" class="t s">Sekresi insulin tidak mencukupi kebutuhan tubuh</text>
+<path d="M305 258 V315 H600 V354" class="arr" marker-end="url(#arrow)"/><path d="M895 258 V315 H600 V354" class="arr" marker-end="url(#arrow)"/>
+<rect x="270" y="365" width="660" height="112" rx="24" fill="#fff2d5" stroke="#efd89e" stroke-width="3"/><text x="600" y="409" text-anchor="middle" class="t h">Kerja insulin tidak mencukupi</text><text x="600" y="445" text-anchor="middle" class="t s">Kombinasi dan derajat gangguan dapat bervariasi</text>
+<path d="M600 478 V525" class="arr" marker-end="url(#arrow)"/>
+<rect x="270" y="535" width="660" height="92" rx="24" fill="#ffe8e1" stroke="#efc3b8" stroke-width="3"/><text x="600" y="575" text-anchor="middle" class="t h">Hiperglikemia</text><text x="600" y="605" text-anchor="middle" class="t s">Glukosa darah meningkat</text>
+<text x="600" y="650" text-anchor="middle" class="t s">Skema konsep sederhana · bukan gambaran seluruh jalur patofisiologi</text>
+</svg>

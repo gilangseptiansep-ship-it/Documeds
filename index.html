@@ -62,7 +62,7 @@
     .doki-copy p{margin:0;color:#557477;font-size:.9rem;max-width:360px}
     .doki-status{display:inline-flex;margin-top:13px;padding:6px 10px;background:#ffffffb8;border:1px solid #ffffff;border-radius:999px;font-size:.72rem;font-weight:850;color:#447b70}
     .doki-image-wrap{width:145px;min-width:120px;align-self:stretch;display:grid;place-items:center}
-    .doki-image{width:100%;max-height:168px;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 7px 7px #49635d20)}
+    .doki-image{width:100%;max-width:176px;max-height:184px;height:auto;object-fit:contain;object-position:center;display:block;background:transparent;mix-blend-mode:normal;filter:drop-shadow(0 8px 9px #49635d18)}\n    .doki-image-wrap img{border:0;border-radius:0;background:transparent;box-shadow:none}\n
     .stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
     .stat{border:1px solid var(--line);background:#fff;border-radius:20px;padding:16px;min-height:96px}
     .stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.75rem;font-weight:700}
@@ -510,12 +510,15 @@
 (() => {
   "use strict";
   const DOKI_ASSETS = {
-    happy: "assets/doki/doki-happy.jpg",
-    focused: "assets/doki/doki-focused.jpg",
-    reminder: "assets/doki/doki-reminder.jpg",
-    support: "assets/doki/doki-support.jpg",
-    celebrate: "assets/doki/doki-celebrate.jpg",
-    sleepy: "assets/doki/doki-sleepy.jpg",
+    happy: "assets/doki/doki-main.png",
+    calm: "assets/doki/doki-normal.png",
+    focused: "assets/doki/doki-focused.png",
+    reminder: "assets/doki/doki-reminder.png",
+    support: "assets/doki/doki-support.png",
+    celebrate: "assets/doki/doki-celebrate.png",
+    sleepy: "assets/doki/doki-sleepy.png",
+    clock: "assets/doki/doki-clock.png",
+    book: "assets/doki/doki-book.png",
     board: "assets/doki/doki-official-mood-board.jpg"
   };
   const KEY = "documeds.v1.";
@@ -665,7 +668,7 @@
     if (lastActivity === today()) {
       return {mood:"focused", label:"MOOD FOKUS · LAGI BELAJAR", title:"Kita fokus bareng, yuk! 📚", message:"Satu konsep yang benar-benar dipahami lebih berarti daripada buru-buru menuntaskan banyak halaman.", status:"🧠 DOKI ikut fokus nemenin kamu.", image:DOKI_ASSETS.focused, alt:"DOKI sedang fokus belajar dengan laptop"};
     }
-    return {mood:"calm", label:"MOOD CERIA · SIAP BELAJAR", title:"Haii! Aku DOKI! 💚", message:"Teman belajar kamu di Documeds. Yuk, belajar sedikit demi sedikit. Nggak harus buru-buru!", status:"🌱 Aku siap nemenin kamu.", image:DOKI_ASSETS.happy, alt:"DOKI tersenyum ceria menyambut sesi belajar"};
+    return {mood:"calm", label:"MOOD CERIA · SIAP BELAJAR", title:"Haii! Aku DOKI! 💚", message:"Teman belajar kamu di Documeds. Yuk, belajar sedikit demi sedikit. Nggak harus buru-buru!", status:"🌱 Aku siap nemenin kamu.", image:DOKI_ASSETS.calm, alt:"DOKI tersenyum ceria menyambut sesi belajar"};
   }
   function renderMood() {
     const mood = setMood();

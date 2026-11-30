@@ -6,6 +6,7 @@
   <meta name="description" content="Documeds — teman belajar kedokteran yang ramah, gratis, dan mudah dipahami.">
   <meta name="theme-color" content="#e8f5ef">
   <title>Documeds — Belajar Bareng, Tumbuh Bareng</title>
+  <meta name="author" content="dr. Gilang Septian, MMRS">
   <style>
     :root{
       --ink:#243e45;--muted:#71858a;--paper:#fbfcfa;--white:#fff;
@@ -230,6 +231,33 @@
     .empty.compact-empty{padding:12px}
     @media(max-width:900px){.planner-layout{grid-template-columns:1fr}.top-clock{display:none}}
     @media(max-width:650px){.planner-form-grid{grid-template-columns:1fr}.countdown-grid{max-width:none}.countdown-unit strong{font-size:1.15rem}.streak-panel{align-items:flex-start}}
+
+    /* Foundation v2: preclinical + clinical library architecture */
+    .clinical-view-switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:-2px 0 14px;color:var(--muted);font-size:.77rem;font-weight:750}.clinical-view-switch[hidden]{display:none}
+    .view-chip{border:1px solid var(--line);background:#fff;color:#61777a;border-radius:999px;padding:8px 12px;font-size:.74rem;font-weight:800;transition:.18s}
+    .view-chip:hover{border-color:#a8d8c2;background:#f6fbf8}
+    .view-chip.active{background:#e7f4ec;border-color:#c5e5d3;color:#287568}
+    .ukmppd-hero{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:15px;align-items:center;padding:23px;border:1px solid #dcece4;border-radius:24px;background:linear-gradient(115deg,#e5f4eb,#eff2ff);overflow:hidden}
+    .ukmppd-kicker{font-size:.68rem;letter-spacing:.12em;font-weight:900;color:#438c75}
+    .ukmppd-hero h2{margin:6px 0;font-size:1.42rem;letter-spacing:-.6px}
+    .ukmppd-hero p{margin:0 0 14px;max-width:590px;color:#60787b;font-size:.86rem}
+    .ukmppd-hero-doki{height:145px;display:grid;place-items:center}
+    .ukmppd-hero-doki img{max-height:145px;max-width:100%;width:auto;object-fit:contain;animation:dokiFloat 3.5s ease-in-out infinite;filter:drop-shadow(0 8px 9px #49635d18)}
+    .ukmppd-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:16px}
+    .ukmppd-module{display:flex;align-items:flex-start;gap:13px}
+    .ukmppd-module-icon{width:43px;height:43px;min-width:43px;display:grid;place-items:center;border-radius:14px;font-size:1.2rem}
+    .ukmppd-module h3{margin:1px 0 5px;font-size:.94rem}
+    .ukmppd-module p{margin:0;color:var(--muted);font-size:.78rem}
+    .module-status{display:inline-block;margin-top:9px;font-size:.65rem;font-weight:800;color:#65827a;background:#f1f7f3;padding:5px 8px;border-radius:999px}
+    .ukmppd-route{margin-top:16px}
+    .study-loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+    .study-loop>div{padding:12px;border:1px solid var(--line);border-radius:14px;background:#fbfdfb}
+    .study-loop strong{display:block;font-size:.76rem;color:#347964}
+    .study-loop span{display:block;margin-top:5px;font-size:.7rem;color:var(--muted)}
+    .ukmppd-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+    @media(max-width:760px){.ukmppd-hero{grid-template-columns:1fr 110px;padding:18px}.ukmppd-grid{grid-template-columns:1fr}.study-loop{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:480px){.ukmppd-hero{grid-template-columns:1fr}.ukmppd-hero-doki{height:110px;justify-content:start}.ukmppd-hero-doki img{max-height:110px}.study-loop{grid-template-columns:1fr 1fr}}
+
     @media(prefers-reduced-motion:reduce){.doki-image,.doki-image-wrap:before,.doki-image-wrap:after,.streak-flame{animation:none!important}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
 .footer-socials{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:12px auto 0}
@@ -252,7 +280,6 @@
       <nav class="nav-list" aria-label="Navigasi utama">
         <button class="nav-link active" data-page="home"><span class="ico">🏡</span> Beranda</button>
         <button class="nav-link" data-page="planner"><span class="ico">🗓️</span> Study Planner</button>
-        <button class="nav-link" data-page="library"><span class="ico">📚</span> Medical Notes</button>
         <button class="nav-link" data-page="daily"><span class="ico">✨</span> Daily Dose</button>
         <button class="nav-link" data-page="recall"><span class="ico">🧠</span> Recall Cards</button>
         <button class="nav-link" data-page="quiz"><span class="ico">🏆</span> Quiz Arena</button>
@@ -260,10 +287,16 @@
       </nav>
     </div>
     <div>
-      <div class="nav-label">Explore more</div>
-      <nav class="nav-list">
-        <button class="nav-link" data-page="library" data-library-mode="stase"><span class="ico">🩺</span> By Stase</button>
-        <button class="nav-link" data-page="library" data-library-mode="block"><span class="ico">🧩</span> By Block</button>
+      <div class="nav-label">Learning libraries</div>
+      <nav class="nav-list" aria-label="Perpustakaan belajar">
+        <button class="nav-link" data-page="library" data-library-mode="preclinical"><span class="ico">📚</span> Preclinical Library</button>
+        <button class="nav-link" data-page="library" data-library-mode="clinical"><span class="ico">🩺</span> Clinical Library</button>
+      </nav>
+    </div>
+    <div>
+      <div class="nav-label">Exam preparation</div>
+      <nav class="nav-list" aria-label="Persiapan ujian">
+        <button class="nav-link" data-page="ukmppd"><span class="ico">🎯</span> UKMPPD Prep</button>
       </nav>
     </div>
     <div class="sidebar-note">
@@ -352,7 +385,7 @@
 
       <div class="section-title"><div><h2>Keep going, you're doing great! 🌱</h2><p>Progress kecil tetap progress.</p></div><button class="text-link" data-go="library">Lihat materi →</button></div>
       <article class="card">
-        <div class="progress-row"><strong>Medical Notes</strong><strong id="overallProgressText">0% · 0 dari 20 topik</strong></div>
+        <div class="progress-row"><strong>Medical Notes</strong><strong id="overallProgressText">0% · 0 dari seluruh topik</strong></div>
         <div class="bar"><span id="overallProgressBar"></span></div>
         <p class="small-muted" style="margin-bottom:0">Centang topik yang sudah pernah kamu pelajari. Progres ini tersimpan di browser yang kamu gunakan.</p>
       </article>
@@ -419,13 +452,17 @@
       </article>
     </section>
 
-    <!-- LIBRARY -->
+    <!-- LEARNING LIBRARY -->
     <section class="page" id="page-library">
-      <div class="section-intro"><div class="eyebrow">YOUR MEDICAL LIBRARY</div><h1>Medical Notes 📚</h1><p>Cari ilmu sesuai kebutuhanmu. Mau berdasarkan sistem organ, stase, atau blok? Semuanya boleh!</p></div>
+      <div class="section-intro"><div class="eyebrow">YOUR MEDICAL LIBRARY</div><h1 id="libraryPageTitle">Clinical Library 🩺</h1><p id="libraryPageIntro">Belajar penyakit dan penalaran klinis dengan cara yang terarah, praktis, dan mudah diingat.</p></div>
       <div class="tab-row" id="libraryTabs">
-        <button class="tab active" data-mode="system">🫀 By System</button>
-        <button class="tab" data-mode="stase">🩺 By Stase</button>
-        <button class="tab" data-mode="block">🧩 By Block</button>
+        <button class="tab" data-mode="preclinical">📚 Preclinical Library</button>
+        <button class="tab active" data-mode="clinical">🩺 Clinical Library</button>
+      </div>
+      <div class="clinical-view-switch" id="clinicalViewSwitch">
+        <span>Jelajahi klinis berdasarkan:</span>
+        <button class="view-chip active" data-clinical-view="discipline">Bidang klinis</button>
+        <button class="view-chip" data-clinical-view="system">Sistem organ</button>
       </div>
       <div class="catalog-toolbar">
         <label class="catalog-search-wrap" for="catalogSearch"><span>🔎</span><input class="field catalog-search" id="catalogSearch" type="search" placeholder="Cari materi di bidang ini…" autocomplete="off"><span class="catalog-search-hint">Cari cepat</span></label>
@@ -446,7 +483,24 @@
           <div class="catalog-empty" id="catalogEmpty" hidden>Belum ketemu topik yang cocok. Coba kata kunci lain, ya! 🌱</div>
         </div>
       </div>
-      <p class="small-muted" style="margin-top:13px">Catatan: daftar ini adalah peta belajar awal. Topik yang belum memiliki artikel akan diberi label “materi segera disiapkan”. Konten klinis akan ditinjau dan dilengkapi referensi sebelum diterbitkan.</p>
+      <p class="small-muted" style="margin-top:13px" id="libraryDisclaimer">Preclinical disusun sebagai peta belajar umum. Nama dan urutan blok dapat berbeda antaruniversitas. Materi detail akan dilengkapi bertahap, dengan korelasi klinis sebagai penghubung.</p>
+    </section>
+
+    <!-- UKMPPD PREP -->
+    <section class="page" id="page-ukmppd">
+      <div class="section-intro"><div class="eyebrow">LET'S PREPARE SMARTER</div><h1>UKMPPD Prep 🎯</h1><p>Belajar klinis dengan fokus pada konsep penting, pola kasus, dan keputusan yang perlu kamu pahami. Bukan sekadar menghafal jawaban.</p></div>
+      <article class="ukmppd-hero">
+        <div class="ukmppd-hero-copy"><span class="ukmppd-kicker">YOUR EXAM COMPANION</span><h2>Pelan-pelan, kita siapin bareng.</h2><p>Gunakan Clinical Library untuk memahami topik, lalu lanjutkan dengan high-yield review, recall, dan latihan vignette.</p><button class="btn btn-primary" data-open-library="clinical">Jelajahi Clinical Library ↗</button></div>
+        <div class="ukmppd-hero-doki"><img src="assets/doki/doki-focused.png" alt="DOKI siap belajar" loading="lazy"></div>
+      </article>
+      <div class="ukmppd-grid">
+        <article class="card ukmppd-module"><span class="ukmppd-module-icon" style="background:#e5f3ea">⭐</span><div><h3>High-Yield Notes</h3><p>Ringkasan konsep penting, red flags, keyword, dan pembeda diagnosis.</p><span class="module-status">Kerangka disiapkan · konten bertahap</span></div></article>
+        <article class="card ukmppd-module"><span class="ukmppd-module-icon" style="background:#e9eafa">🧩</span><div><h3>Clinical Vignettes</h3><p>Latihan membaca skenario, mengenali petunjuk, dan memilih langkah berikutnya.</p><span class="module-status">Terhubung ke Quiz Arena</span></div></article>
+        <article class="card ukmppd-module"><span class="ukmppd-module-icon" style="background:#fff0dc">🚑</span><div><h3>Emergency Corner</h3><p>Alur pendekatan kegawatdaruratan, prioritas ABCDE, dan keputusan awal.</p><span class="module-status">Kerangka disiapkan · perlu validasi klinis</span></div></article>
+        <article class="card ukmppd-module"><span class="ukmppd-module-icon" style="background:#f8e9ed">💊</span><div><h3>Drug & Lab Review</h3><p>Obat penting, interpretasi laboratorium, dan pemeriksaan penunjang.</p><span class="module-status">Kerangka disiapkan · konten bertahap</span></div></article>
+      </div>
+      <div class="ukmppd-route card"><div class="card-head"><div><h3>🌱 Suggested study loop</h3><p>Alur sederhana yang bisa kamu ulang untuk setiap topik.</p></div><span class="tag">Study smart</span></div><div class="study-loop"><div><strong>01 · Understand</strong><span>Baca materi klinis dan pahami konsep.</span></div><div><strong>02 · Recall</strong><span>Tutup catatan, coba ingat poin penting.</span></div><div><strong>03 · Practice</strong><span>Kerjakan vignette dan evaluasi alasan jawaban.</span></div><div><strong>04 · Review</strong><span>Catat bagian yang masih perlu dipelajari.</span></div></div><p class="small-muted" style="margin-bottom:0">Catatan: halaman ini adalah kerangka persiapan. Bank soal dan materi high-yield akan ditambahkan bertahap setelah ditinjau.</p></div>
+      <div class="ukmppd-actions"><button class="btn btn-soft" data-go="recall">Buka Recall Cards</button><button class="btn btn-soft" data-go="quiz">Coba Quiz Arena</button><button class="btn btn-soft" data-open-library="clinical">Cari topik klinis</button></div>
     </section>
 
     <!-- DAILY -->
@@ -561,7 +615,7 @@
   }
 
   const catalog = {
-    system: {
+    clinicalSystem: {
       "Kardiovaskular": ["Hipertensi","Sindrom Koroner Akut","Infark Miokard","Angina Pektoris","Gagal Jantung","Aritmia","Fibrilasi Atrium","Takikardia Supraventrikular","Bradikardia","Penyakit Katup Jantung","Demam Reumatik","Endokarditis","Miokarditis","Perikarditis","Penyakit Jantung Bawaan","Penyakit Arteri Perifer","Syok Kardiogenik"],
       "Respirasi": ["Asma Bronkial","PPOK","Pneumonia","Tuberkulosis Paru","Bronkiektasis","Efusi Pleura","Pneumotoraks","Emboli Paru","Kanker Paru","Penyakit Paru Interstisial","Gagal Napas","ARDS","Hemoptisis","Obstructive Sleep Apnea"],
       "Gastrointestinal & Hepatobilier": ["GERD","Gastritis","Ulkus Peptikum","Perdarahan Saluran Cerna Atas","Perdarahan Saluran Cerna Bawah","Diare Akut","Konstipasi","Sindrom Iritasi Usus","Penyakit Radang Usus","Apendisitis","Hepatitis","Sirosis Hepatis","Asites","Pankreatitis Akut","Kolesistitis","Kolelitiasis","Obstruksi Usus"],
@@ -581,7 +635,9 @@
       "Kesehatan Masyarakat": ["Epidemiologi Dasar","Skrining dan Deteksi Dini","Sensitivitas dan Spesifisitas","Nilai Prediktif Positif dan Negatif","Surveilans Penyakit","Promosi Kesehatan","Kesehatan Ibu dan Anak","Imunisasi Masyarakat","Sanitasi dan Kesehatan Lingkungan","Kesehatan Kerja","Sistem Rujukan","Pembiayaan JKN dan BPJS","Manajemen Bencana"],
       "Anestesi & Kegawatdaruratan": ["Penilaian Pra-Anestesi","Anestesi Umum","Anestesi Regional","Manajemen Jalan Napas","Basic Life Support","Advanced Cardiovascular Life Support","Syok","Sepsis dan Syok Septik","Analgesia dan Sedasi","Perawatan Pasca-ROSC"]
     },
-    stase: {
+    clinicalDiscipline: {
+      "Penyakit Dalam": ["Pendekatan Klinis Pasien dengan Demam","Pendekatan Nyeri Dada","Pendekatan Sesak Napas","Pendekatan Nyeri Abdomen","Pendekatan Edema","Pendekatan Penurunan Kesadaran","Pendekatan Anemia","Pendekatan Ikterus","Pendekatan Penurunan Berat Badan","Interpretasi Tanda Vital dan Red Flags"],
+
       "Bedah": ["Abses dan Fistula Perianal","Apendisitis","ATLS dan Primary Survey","Atresia Duodenum","Atresia Esofagus","Bedah Anak: Overview","Bedah Digestif: Overview","Bedah Onkologi: Overview","Bedah Plastik: Overview","Bedah Saraf: Overview","Ca Prostat","Cedera Kulit dan Tulang","Cedera Otak Diffuse","Cleft Lip and Palate","Diabetic Foot","Divertikulum Meckel","Fissura Ani dan Prolaps Rektum","GERD Bayi","Hemoroid","Hernia Inguinalis","Hernia Lain","Hernia Umbilikalis dan Granuloma","Hirschsprung","Ileus","Kolesistitis dan Kolelitiasis","Luka Bakar","Peritonitis","Trauma Abdomen","Trauma Toraks","Tumor Payudara","Ulkus Diabetikum"],
       "Dermatovenereologi": ["Akne Vulgaris","Dermatitis Atopik","Dermatitis Kontak Iritan","Dermatitis Kontak Alergi","Psoriasis","Skabies","Tinea Korporis","Tinea Kapitis","Pitiriasis Versikolor","Impetigo","Folikulitis","Selulitis","Erisipelas","Urtikaria","Angioedema","Herpes Simpleks","Herpes Zoster","Varisela","Kusta","Sifilis","Gonore","Ulkus Genital","Kondiloma Akuminata","HIV dan Manifestasi Kulit","Stevens-Johnson Syndrome dan TEN"],
       "Endokrin": ["Diabetes Melitus Tipe 1","Diabetes Melitus Tipe 2","Diabetic Ketoacidosis","Hyperosmolar Hyperglycemic State","Hipoglikemia","Diabetic Foot","Hipertiroidisme","Hipotiroidisme","Struma dan Nodul Tiroid","Kanker Tiroid","Tiroiditis","Sindrom Cushing","Penyakit Addison","Akromegali","Defisiensi Growth Hormone","Diabetes Insipidus","SIADH","Hiperparatiroidisme","Hipoparatiroidisme","Obesitas dan Sindrom Metabolik","Dislipidemia"],
@@ -601,22 +657,55 @@
       "THT-KL": ["Otitis Eksterna","Otitis Media Akut","Otitis Media Kronis","Mastoiditis","Gangguan Pendengaran","Tuli Konduktif dan Sensorineural","Rinitis Alergi","Rinosinusitis Akut","Rinosinusitis Kronis","Epistaksis","Tonsilitis","Abses Peritonsil","Faringitis","Laringitis","Disfonia","Benda Asing Hidung dan Telinga","Vertigo Perifer","Obstructive Sleep Apnea","Trauma THT"],
       "Tropmed": ["Demam Dengue","Demam Berdarah Dengue","Malaria","Demam Tifoid","Leptospirosis","Chikungunya","Rabies","Filariasis","Amebiasis","Askariasis","Trikuriasis","Cacing Tambang","Strongyloidiasis","Skistosomiasis","Pedikulosis","Scabies","Infeksi Parasit pada Kehamilan","Pencegahan Penyakit Tropis"]
     },
-    block: {
-      "Blok Dasar Kedokteran": ["Anatomi Dasar","Histologi Dasar","Fisiologi Dasar","Biokimia Dasar","Biologi Sel dan Molekuler","Genetika Dasar","Imunologi Dasar","Mikrobiologi Dasar","Farmakologi Dasar","Patologi Umum"],
-      "Blok Muskuloskeletal": ["Anatomi Sistem Muskuloskeletal","Fisiologi Tulang dan Otot","Fraktur","Osteoartritis","Rheumatoid Arthritis","Artritis Gout","Osteoporosis","Infeksi Tulang dan Sendi"],
-      "Blok Kardiovaskular": ["Anatomi Jantung dan Pembuluh Darah","Fisiologi Kardiovaskular","Hipertensi","Aterosklerosis","Penyakit Jantung Koroner","Gagal Jantung","Aritmia","Penyakit Katup Jantung","Syok"],
-      "Blok Respirasi": ["Anatomi dan Fisiologi Respirasi","Asma","PPOK","Pneumonia","Tuberkulosis","Efusi Pleura","Pneumotoraks","Gagal Napas"],
-      "Blok Gastrointestinal": ["Anatomi dan Fisiologi Gastrointestinal","GERD","Gastritis dan Ulkus Peptikum","Diare dan Dehidrasi","Hepatitis","Sirosis Hepatis","Pankreatitis","Penyakit Bilier","Apendisitis"],
-      "Blok Endokrin & Metabolisme": ["Fisiologi Hormon","Diabetes Melitus","Hipoglikemia","Gangguan Tiroid","Gangguan Adrenal","Gangguan Hipofisis","Gangguan Kalsium dan Paratiroid","Obesitas dan Dislipidemia"],
-      "Blok Hematologi & Imunologi": ["Hematopoiesis","Anemia","Talasemia","Leukemia","Limfoma","Hemostasis dan Koagulasi","Transfusi Darah","Hipersensitivitas dan Autoimun"],
-      "Blok Ginjal & Urogenital": ["Anatomi dan Fisiologi Ginjal","Acute Kidney Injury","Penyakit Ginjal Kronis","Sindrom Nefrotik","Infeksi Saluran Kemih","Batu Ginjal","Gangguan Elektrolit dan Asam Basa","Sistem Reproduksi"],
-      "Blok Neurologi": ["Anatomi dan Fisiologi Sistem Saraf","Stroke","Epilepsi","Meningitis","Nyeri Kepala","Vertigo","Penyakit Neurodegeneratif","Neuropati Perifer"],
-      "Blok Reproduksi & Kehamilan": ["Siklus Menstruasi","Fertilisasi dan Implantasi","Kehamilan Normal","Antenatal Care","Persalinan","Preeklampsia","Perdarahan Obstetri","Kontrasepsi","Infertilitas"],
-      "Blok Tumbuh Kembang & Pediatri": ["Pertumbuhan dan Perkembangan","Nutrisi Anak","Imunisasi","Neonatologi","Diare Anak","Pneumonia Anak","Kejang Demam","Gangguan Tumbuh Kembang"],
-      "Blok Infeksi & Tropis": ["Prinsip Infeksi dan Inflamasi","Sepsis","Demam Dengue","Malaria","Demam Tifoid","Tuberkulosis","HIV dan AIDS","Infeksi Parasit","Antimikroba Dasar"],
-      "Blok Dermatologi & Indera": ["Struktur dan Fungsi Kulit","Dermatitis","Infeksi Kulit","Akne","Psoriasis","Pemeriksaan Mata","Gangguan THT","Kelainan Pendengaran"],
-      "Blok Kedaruratan & Trauma": ["Basic Life Support","Primary Survey ABCDE","Advanced Life Support","Syok","Trauma Kepala","Trauma Toraks","Trauma Abdomen","Luka Bakar","Kegawatdaruratan Anak"],
-      "Blok Kesehatan Masyarakat": ["Epidemiologi","Biostatistik","Uji Diagnostik","Skrining","Promosi Kesehatan","Kesehatan Lingkungan","Kesehatan Ibu dan Anak","Sistem Kesehatan dan Pembiayaan"]
+    preclinical: {
+      "Blok Dasar Kedokteran": [
+        "Orientasi Ilmu Kedokteran dan Homeostasis","Terminologi Anatomi, Posisi, dan Bidang Tubuh","Biologi Sel: Membran, Organel, dan Transport","Jaringan Dasar: Epitel, Ikat, Otot, dan Saraf","Histologi Dasar dan Teknik Mikroskopi","Biokimia: Karbohidrat, Protein, Lipid, dan Asam Nukleat","Enzim, ATP, dan Bioenergetika","Genetika: DNA, RNA, dan Ekspresi Gen","Dasar Biologi Molekuler dan Cell Signaling","Fisiologi Sel dan Mekanisme Umpan Balik","Dasar Imunologi dan Respons Inflamasi","Pengantar Mikrobiologi dan Parasitologi","Pengantar Patologi Umum","Pengantar Farmakologi dan Keselamatan Obat"
+      ],
+      "Blok Muskuloskeletal": [
+        "Anatomi Tulang dan Penanda Permukaan","Anatomi Sendi dan Ligamen","Anatomi Otot dan Kompartemen Ekstremitas","Histologi Tulang, Kartilago, dan Otot","Osteogenesis dan Remodeling Tulang","Fisiologi Kontraksi Otot Rangka","Neuromuscular Junction dan Unit Motorik","Biomekanika Gerak dan Tuas Tubuh","Fisiologi Sendi dan Propriosepsi","Penyembuhan Tulang: Tahap Biologis","Metabolisme Kalsium dan Fosfat","Korelasi Klinis: Dasar Osteoporosis dan Gangguan Mineral Tulang"
+      ],
+      "Blok Kardiovaskular": [
+        "Anatomi Makroskopis Jantung dan Mediastinum","Anatomi Pembuluh Darah dan Sirkulasi Koroner","Histologi Miokardium dan Pembuluh Darah","Embriologi Jantung dan Pembentukan Septum","Sistem Konduksi Jantung","Potensial Aksi Sel Pacemaker dan Miokardium","Siklus Jantung dan Bunyi Jantung","Curah Jantung, Preload, Afterload, dan Kontraktilitas","Kurva Pressure-Volume Ventrikel","Hemodinamika dan Aliran Darah","Regulasi Tekanan Darah: Baroreseptor dan RAAS","Mikrosirkulasi dan Pertukaran Kapiler","Dasar Elektrofisiologi dan Gelombang EKG","Transport Oksigen dan Perfusi Jaringan","Korelasi Klinis: Mekanisme Iskemia Miokard"
+      ],
+      "Blok Respirasi": [
+        "Anatomi Saluran Napas Atas dan Bawah","Anatomi Paru, Pleura, dan Dinding Toraks","Histologi Trakea, Bronkus, dan Alveolus","Embriologi Sistem Respirasi","Mekanika Ventilasi dan Kerja Napas","Compliance Paru dan Tegangan Permukaan","Volume dan Kapasitas Paru","Ventilasi Alveolar dan Ruang Rugi","Difusi Gas dan Membran Alveolus-Kapiler","Perfusi Paru dan Rasio Ventilasi-Perfusi","Transport Oksigen dan Karbon Dioksida","Regulasi Pernapasan oleh Pusat Respirasi","Kontrol Kimiawi Pernapasan dan Kemoreseptor","Hubungan Respirasi dengan Keseimbangan Asam-Basa","Korelasi Klinis: Dasar Hipoksemia dan Hiperkapnia"
+      ],
+      "Blok Gastrointestinal": [
+        "Anatomi Rongga Mulut, Esofagus, dan Lambung","Anatomi Usus Halus dan Usus Besar","Anatomi Hati, Kandung Empedu, dan Pankreas","Histologi Dinding Saluran Cerna","Sistem Saraf Enterik dan Regulasi Motilitas","Fisiologi Menelan dan Peristaltik","Sekresi Saliva, Asam Lambung, dan Enzim Pencernaan","Pencernaan dan Absorpsi Karbohidrat","Pencernaan dan Absorpsi Protein","Pencernaan dan Absorpsi Lemak","Fisiologi Hati dan Metabolisme Bilirubin","Pembentukan dan Sirkulasi Empedu","Fungsi Eksokrin dan Endokrin Pankreas","Regulasi Nafsu Makan dan Rasa Kenyang","Mikrobiota Usus dan Fungsi Barrier Mukosa"
+      ],
+      "Blok Endokrin dan Metabolisme": [
+        "Anatomi dan Histologi Kelenjar Endokrin","Klasifikasi Hormon dan Mekanisme Kerjanya","Reseptor Hormon dan Second Messenger","Mekanisme Feedback Positif dan Negatif","Sumbu Hipotalamus-Hipofisis","Fisiologi Hormon Tiroid","Fisiologi Korteks dan Medula Adrenal","Regulasi Insulin dan Glukagon","Homeostasis Glukosa dan Metabolisme Karbohidrat","Metabolisme Lipid dan Lipoprotein","Metabolisme Protein dan Keseimbangan Nitrogen","Homeostasis Kalsium, Fosfat, dan Vitamin D","Fisiologi Hormon Reproduksi","Respons Hormon terhadap Stres","Korelasi Klinis: Dasar Resistensi Insulin"
+      ],
+      "Blok Ginjal dan Urogenital": [
+        "Anatomi Ginjal, Ureter, Vesika, dan Uretra","Histologi Nefron dan Apparatus Juxtaglomerular","Aliran Darah Ginjal dan Autoregulasi","Filtrasi Glomerulus dan GFR","Reabsorpsi dan Sekresi Tubulus","Transport Natrium, Kalium, dan Air","Mekanisme Pemekatan dan Pengenceran Urin","Regulasi Volume Cairan Ekstraseluler","RAAS dan Regulasi Tekanan Darah","Regulasi Keseimbangan Asam-Basa","Homeostasis Natrium, Kalium, Kalsium, dan Fosfat","Fisiologi Miksi dan Refleks Berkemih","Fungsi Endokrin Ginjal: Renin, EPO, dan Vitamin D","Korelasi Klinis: Dasar Edema dan Gangguan Filtrasi"
+      ],
+      "Blok Hematologi dan Imunologi": [
+        "Hematopoiesis dan Regulasi Sumsum Tulang","Morfologi dan Fungsi Eritrosit","Hemoglobin: Struktur, Sintesis, dan Kurva Disosiasi Oksigen","Metabolisme Besi, Folat, dan Vitamin B12","Leukosit dan Diferensiasi Sel Darah","Trombosit dan Hemostasis Primer","Kaskade Koagulasi dan Fibrinolisis","Golongan Darah ABO dan Rhesus","Imunitas Innate: Barier, Fagosit, dan Komplement","Imunitas Adaptif: Sel T dan Sel B","Presentasi Antigen dan MHC","Antibodi dan Respons Imun Humoral","Hipersensitivitas Tipe I–IV","Toleransi Imun dan Autoimunitas","Dasar Transfusi dan Reaksi Imunologis"
+      ],
+      "Blok Neurologi dan Indra": [
+        "Organisasi Sistem Saraf Pusat dan Perifer","Anatomi Otak, Meninges, dan Ventrikel","Anatomi Medula Spinalis dan Traktus","Histologi Neuron, Glia, dan Sinaps","Potensial Aksi dan Transmisi Sinaptik","Neurotransmiter dan Reseptornya","Jalur Sensorik: Spinotalamik dan Kolumna Dorsalis","Jalur Motorik: Kortikospinal dan Ekstrapiramidal","Fungsi Ganglia Basalis dan Serebelum","Batang Otak dan Saraf Kranialis","Sistem Saraf Otonom","Cairan Serebrospinal dan Sawar Darah-Otak","Fisiologi Penglihatan dan Retina","Fisiologi Pendengaran dan Keseimbangan","Aliran Darah Otak dan Autoregulasi"
+      ],
+      "Blok Reproduksi dan Embriologi": [
+        "Anatomi dan Histologi Sistem Reproduksi Pria","Anatomi dan Histologi Sistem Reproduksi Perempuan","Gametogenesis: Spermatogenesis dan Oogenesis","Regulasi Hormonal Siklus Menstruasi","Ovulasi, Fertilisasi, dan Implantasi","Embriologi Minggu Pertama hingga Ketiga","Gastrulasi, Neurulasi, dan Organogenesis","Perkembangan Plasenta dan Membran Janin","Sirkulasi Janin dan Perubahan Saat Lahir","Fisiologi Kehamilan dan Adaptasi Maternal","Fisiologi Persalinan dan Laktasi","Perkembangan Sistem Organ Embrio","Dasar Teratologi dan Periode Kritis Perkembangan"
+      ],
+      "Blok Tumbuh Kembang": [
+        "Prinsip Pertumbuhan dan Perkembangan Manusia","Perkembangan Fisik dan Maturasi Organ","Perkembangan Sistem Saraf dan Kognitif","Perkembangan Motorik Kasar dan Halus","Perkembangan Bahasa dan Sosial-Emosional","Fisiologi Pertumbuhan Tulang dan Pubertas","Regulasi Hormon Pertumbuhan dan IGF-1","Kebutuhan Nutrisi pada Tiap Tahap Usia","Adaptasi Fisiologis Bayi Baru Lahir","Perkembangan Imunitas pada Anak","Dasar Penilaian Antropometri dan Kurva Pertumbuhan","Korelasi Klinis: Dasar Gangguan Pertumbuhan"
+      ],
+      "Blok Infeksi dan Tropis": [
+        "Struktur dan Klasifikasi Bakteri","Pertumbuhan Bakteri dan Faktor Virulensi","Pewarnaan Gram dan Prinsip Identifikasi Bakteri","Struktur Virus dan Siklus Replikasi","Klasifikasi dan Struktur Jamur Medis","Protozoa: Struktur dan Siklus Hidup","Helminth: Klasifikasi dan Siklus Hidup","Vektor dan Penularan Penyakit Tropis","Interaksi Host-Pathogen","Respons Inflamasi terhadap Infeksi","Dasar Kultur dan Pemeriksaan Mikrobiologi","Prinsip Sterilisasi dan Disinfeksi","Mekanisme Kerja Dasar Antimikroba","Resistensi Antimikroba: Mekanisme Dasar","Korelasi Klinis: Demam dan Respons Fase Akut"
+      ],
+      "Blok Dermatologi dan Organ Indra": [
+        "Anatomi dan Histologi Kulit","Epidermis, Dermis, dan Adneksa Kulit","Fungsi Barrier Kulit dan Transepidermal Water Loss","Melanosit dan Pigmentasi Kulit","Fisiologi Keringat dan Termoregulasi","Imunitas dan Inflamasi pada Kulit","Struktur dan Fungsi Rambut serta Kuku","Anatomi dan Histologi Bola Mata","Retina, Fototransduksi, dan Jalur Visual","Fisiologi Akomodasi dan Refleks Pupil","Anatomi Telinga Luar, Tengah, dan Dalam","Transduksi Suara dan Fisiologi Pendengaran","Sistem Vestibular dan Keseimbangan","Pengecapan dan Penciuman"
+      ],
+      "Blok Patologi dan Mekanisme Penyakit": [
+        "Adaptasi Sel: Atrofi, Hipertrofi, Hiperplasia, Metaplasia","Cedera Sel Reversibel dan Irreversibel","Nekrosis dan Apoptosis","Stres Oksidatif dan Kerusakan Sel","Inflamasi Akut dan Mediator Inflamasi","Inflamasi Kronis dan Granuloma","Perbaikan Jaringan dan Penyembuhan Luka","Gangguan Hemodinamik: Edema, Hiperemia, dan Kongesti","Trombosis, Emboli, dan Infark","Gangguan Imunitas dan Hipersensitivitas","Dasar Neoplasia dan Karsinogenesis","Mutasi Genetik dan Perubahan Molekuler pada Kanker","Pengantar Patologi Anatomi dan Sitologi","Pengantar Patologi Klinik dan Interpretasi Hasil Dasar"
+      ],
+      "Blok Farmakologi Dasar": [
+        "Prinsip Farmakokinetik: Absorpsi dan Distribusi","Metabolisme dan Eliminasi Obat","Bioavailabilitas dan First-Pass Effect","Farmakodinamik dan Hubungan Dosis-Respons","Reseptor: Agonis, Antagonis, dan Potensi","Indeks Terapeutik dan Keamanan Obat","Rute Pemberian dan Bentuk Sediaan","Variasi Respons Obat dan Farmakogenetik","Efek Samping, Adverse Drug Reaction, dan Interaksi","Prinsip Dosis pada Populasi Khusus","Dasar Farmakologi Sistem Saraf Otonom","Prinsip Antimikroba dan Resistensi","Rasionalitas Penggunaan Obat dan Medication Safety"
+      ],
+      "Blok Kesehatan Masyarakat dan Biostatistik": [
+        "Konsep Sehat, Sakit, dan Determinan Kesehatan","Epidemiologi Deskriptif: Person, Place, Time","Insidens, Prevalens, dan Ukuran Frekuensi Penyakit","Desain Studi Observasional dan Eksperimental","Bias, Confounding, dan Validitas Studi","Dasar Biostatistik Deskriptif","Distribusi Data dan Ukuran Pemusatan","Uji Hipotesis dan Nilai p","Confidence Interval dan Makna Klinis","Sensitivitas, Spesifisitas, PPV, dan NPV","Likelihood Ratio dan Kurva ROC","Skrining dan Pencegahan Penyakit","Promosi Kesehatan dan Perilaku Kesehatan","Sistem Pelayanan Kesehatan dan Pembiayaan Kesehatan"
+      ]
     }
   };
   const icons = {
@@ -640,9 +729,14 @@
   if (!activityDays.length && lastActivity) { activityDays=[lastActivity]; write("activityDays",activityDays); }
   write("tasks",tasks);
   let name = read("name", "Future Doctor");
-  let currentMode = "system";
-  let currentCategory = "Kardiovaskular";
+  let currentMode = "clinical";
+  let clinicalView = "discipline";
+  let currentCategory = "Penyakit Dalam";
   let catalogSearch = "";
+  function getActiveCatalogGroups(){
+    if(currentMode === "preclinical") return catalog.preclinical;
+    return clinicalView === "system" ? catalog.clinicalSystem : catalog.clinicalDiscipline;
+  }
   let currentFlash = 0;
   let flashBack = false;
 
@@ -789,7 +883,7 @@
     if(date) date.textContent=now.toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
   }
   function renderLibrary() {
-    const groups = catalog[currentMode];
+    const groups = getActiveCatalogGroups();
     if (!groups[currentCategory]) currentCategory = Object.keys(groups)[0];
     const query = catalogSearch.trim().toLocaleLowerCase("id-ID");
     const categoryList = document.getElementById("categoryList");
@@ -805,8 +899,14 @@
     const doneCount = topics.filter(topic => completed.includes(slug(topic))).length;
     const pct = topics.length ? Math.round(doneCount/topics.length*100) : 0;
     document.getElementById("categoryTitle").textContent = currentCategory;
-    document.getElementById("catalogEyebrow").textContent = currentMode === "system" ? "MEDICAL BY SYSTEM" : currentMode === "stase" ? "MEDICAL BY STASE" : "MEDICAL BY BLOCK";
-    document.getElementById("categorySub").textContent = currentMode==="system"?"Belajar berdasarkan sistem organ dan rumpun ilmu.":currentMode==="stase"?"Kumpulan topik yang sering ditemui selama stase klinik.":"Peta topik berdasarkan blok pembelajaran preklinik.";
+    const isPreclinical = currentMode === "preclinical";
+    document.getElementById("catalogEyebrow").textContent = isPreclinical ? "PRECLINICAL LIBRARY · BY BLOCK" : (clinicalView === "system" ? "CLINICAL LIBRARY · ORGAN SYSTEMS" : "CLINICAL LIBRARY · CLINICAL DISCIPLINES");
+    document.getElementById("categorySub").textContent = isPreclinical ? "Bangun fondasi dari anatomi, histologi, fisiologi, biokimia, hingga mekanisme penyakit. Materi dibuat bertahap dari dasar." : (clinicalView === "system" ? "Temukan penyakit dan pendekatan klinis berdasarkan sistem organ. Satu topik tetap terhubung ke artikel yang sama." : "Temukan materi klinis berdasarkan bidang praktik. Fokus pada diagnosis, penalaran klinis, tatalaksana, dan high-yield.");
+    document.getElementById("libraryPageTitle").textContent = isPreclinical ? "Preclinical Library 📚" : "Clinical Library 🩺";
+    document.getElementById("libraryPageIntro").textContent = isPreclinical ? "Belajar dari nol, pahami konsepnya, lalu hubungkan dengan ilmu klinis. Nggak perlu buru-buru—kita mulai dari dasar." : "Pahami penyakit, latih clinical reasoning, dan ingat poin penting untuk praktik serta persiapan UKMPPD.";
+    document.getElementById("clinicalViewSwitch").hidden = isPreclinical;
+    document.querySelectorAll("[data-clinical-view]").forEach(button=>button.classList.toggle("active",button.dataset.clinicalView===clinicalView));
+    document.getElementById("libraryDisclaimer").textContent = isPreclinical ? "Ini peta belajar preklinik umum, bukan urutan kurikulum baku. Nama, urutan, dan cakupan blok dapat berbeda antaruniversitas. Materi detail akan dikembangkan bertahap; setiap blok mengutamakan ilmu dasar dan korelasi klinis, bukan tatalaksana penyakit." : "Clinical Library menggabungkan pencarian berdasarkan bidang klinis dan sistem organ. Materi yang sama menggunakan identitas topik yang sama agar progress dan bookmark tidak terduplikasi. Konten klinis akan dilengkapi referensi dan tanggal pembaruan.";
     document.getElementById("categoryCount").textContent = topics.length + " topik";
     document.getElementById("categoryDoneCount").textContent = doneCount + " sudah dipelajari";
     document.getElementById("categoryProgressText").textContent = pct + "%";
@@ -841,12 +941,21 @@
   function showPage(page, label) {
     document.querySelectorAll(".page").forEach(section=>section.classList.toggle("active",section.id==="page-"+page));
     document.querySelectorAll(".nav-link").forEach(link=>link.classList.toggle("active",link.dataset.page===page && (!link.dataset.libraryMode || link.dataset.libraryMode===currentMode)));
-    document.getElementById("crumbText").textContent=label||({home:"Beranda",planner:"Study Planner",library:"Medical Notes",daily:"Daily Dose",recall:"Recall Cards",quiz:"Quiz Arena",mynotes:"My Notes"}[page]||"Documeds");
+    const libraryCrumb = currentMode === "preclinical" ? "Preclinical Library" : "Clinical Library";
+    document.getElementById("crumbText").textContent=label||({home:"Beranda",planner:"Study Planner",library:libraryCrumb,ukmppd:"UKMPPD Prep",daily:"Daily Dose",recall:"Recall Cards",quiz:"Quiz Arena",mynotes:"My Notes"}[page]||"Documeds");
     document.getElementById("sidebar").classList.remove("open");
     window.scrollTo({top:0,behavior:"smooth"});
   }
   document.querySelectorAll("[data-page]").forEach(button => button.addEventListener("click", () => {
-    if (button.dataset.libraryMode) { currentMode=button.dataset.libraryMode; currentCategory=Object.keys(catalog[currentMode])[0]; catalogSearch=""; document.getElementById("catalogSearch").value=""; document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode)); renderLibrary(); }
+    if (button.dataset.libraryMode) {
+      currentMode=button.dataset.libraryMode;
+      if(currentMode === "clinical") { clinicalView="discipline"; currentCategory=Object.keys(catalog.clinicalDiscipline)[0]; }
+      else { currentCategory=Object.keys(catalog.preclinical)[0]; }
+      catalogSearch=""; document.getElementById("catalogSearch").value="";
+      document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
+      document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));
+      renderLibrary();
+    }
     const page=button.dataset.page; showPage(page);
   }));
   document.querySelectorAll("[data-go]").forEach(button=>button.addEventListener("click",()=>showPage(button.dataset.go)));
@@ -928,13 +1037,34 @@
   const notes=document.getElementById("personalNotes");notes.value=read("notes","");
   document.getElementById("saveNotes").addEventListener("click",()=>{write("notes",notes.value);document.getElementById("notesStatus").textContent="Tersimpan di browser ini · "+new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});toast("Catatanmu tersimpan. 💚");});
 
-  document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>{currentMode=button.dataset.mode;currentCategory=Object.keys(catalog[currentMode])[0];catalogSearch="";document.getElementById("catalogSearch").value="";document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t===button));renderLibrary();}));
+  document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>{
+    currentMode=button.dataset.mode;
+    if(currentMode === "clinical") currentCategory=Object.keys(getActiveCatalogGroups())[0];
+    else currentCategory=Object.keys(catalog.preclinical)[0];
+    catalogSearch="";document.getElementById("catalogSearch").value="";
+    document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t===button));
+    renderLibrary();
+  }));
+  document.querySelectorAll("[data-clinical-view]").forEach(button=>button.addEventListener("click",()=>{
+    clinicalView=button.dataset.clinicalView;currentMode="clinical";currentCategory=Object.keys(getActiveCatalogGroups())[0];
+    document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t===button));
+    document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode==="clinical"));
+    catalogSearch="";document.getElementById("catalogSearch").value="";renderLibrary();
+  }));
+  document.querySelectorAll("[data-open-library]").forEach(button=>button.addEventListener("click",()=>{
+    currentMode=button.dataset.openLibrary||"clinical";clinicalView="discipline";currentCategory=Object.keys(getActiveCatalogGroups())[0];
+    document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
+    document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));
+    catalogSearch="";document.getElementById("catalogSearch").value="";renderLibrary();showPage("library");
+  }));
   document.getElementById("plannerDate").textContent=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long"});
   document.getElementById("planStart").value=today();
   document.getElementById("planEnd").value=addDays(today(),7);
   document.getElementById("taskDate").value=today();
   document.getElementById("nameDisplay").textContent=name;
   document.getElementById("dokiMoodBoard").src = DOKI_ASSETS.board;
+  document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
+  document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));
   renderTasks("allTasks");renderTasks("homeTasks",true);renderPlannerProgress();renderPlans();renderEventList();renderCountdown();renderClock();renderStreakPanel();renderStats();renderMood();renderLibrary();renderDose();renderFlash();
   setInterval(()=>{renderClock();renderCountdown();},1000);
 })();

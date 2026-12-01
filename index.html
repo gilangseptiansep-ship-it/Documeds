@@ -1098,26 +1098,7 @@
     document.getElementById("doseList").innerHTML=doses.map((d,i)=>`<button class="quick" data-dose="${i}"><span class="quick-icon" style="background:${["#fff0d5","#e5f2fa","#fce9e2","#e9e4fa"][i]}">${["🩸","🫁","🍽️","🧪"][i]}</span><span><strong>${escapeHTML(d.tag)}</strong><small>${escapeHTML(d.title)}</small></span></button>`).join("");
     document.querySelectorAll("[data-dose]").forEach(btn=>btn.addEventListener("click",()=>{const selected=doses[Number(btn.dataset.dose)];document.getElementById("dailyPageTitle").textContent=selected.title;document.getElementById("dailyPageText").textContent=selected.text;document.getElementById("dailyPageTag").textContent=selected.tag;document.getElementById("dailyWhy").textContent=selected.why;document.getElementById("dailyQuestion").textContent=selected.question;showPage("daily");}));
   }
-  const flashcards=[
-    {q:"Apa tiga gejala adrenergik yang dapat muncul pada hipoglikemia?",a:"Keringat dingin, tremor, dan palpitasi. Gejala terjadi akibat aktivasi respons simpatis."},
-    {q:"Apa istilah untuk muntah darah?",a:"Hematemesis. Berbeda dengan melena, yaitu feses hitam seperti ter."},
-    {q:"Apa suara napas tambahan yang sering ditemukan pada penyempitan saluran napas?",a:"Wheezing (mengi), sering terdengar saat ekspirasi pada asma."}
-  ];
-  function renderFlash(){const card=flashcards[currentFlash];document.getElementById("flashCount").textContent=`Card ${currentFlash+1} / ${flashcards.length}`;document.getElementById("flashLabel").textContent=flashBack?"ANSWER":"QUESTION";document.getElementById("flashText").textContent=flashBack?card.a:card.q;document.getElementById("flashHint").textContent=flashBack?"Sudah ingat? Lanjut ke kartu berikutnya.":"Klik untuk membalik kartu ↻";}
-  function flipFlash(){flashBack=!flashBack;renderFlash();if(flashBack)updateStreak();}
-  document.getElementById("flashcard").addEventListener("click",flipFlash);document.getElementById("flashcard").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flipFlash();}});
-  document.getElementById("nextFlash").addEventListener("click",()=>{currentFlash=(currentFlash+1)%flashcards.length;flashBack=false;renderFlash();});
-  document.getElementById("prevFlash").addEventListener("click",()=>{currentFlash=(currentFlash-1+flashcards.length)%flashcards.length;flashBack=false;renderFlash();});
-  document.getElementById("quizOptions").querySelectorAll(".quiz-option").forEach(button=>button.addEventListener("click",()=>{
-    const options=[...document.querySelectorAll(".quiz-option")];if(options.some(o=>o.disabled))return;
-    const correct=button.dataset.correct==="true";
-    options.forEach(o=>{o.disabled=true;if(o.dataset.correct==="true")o.classList.add("correct");});
-    if(!correct)button.classList.add("wrong");
-    const score=correct?100:0;lastQuiz={score,date:today()};write("lastQuiz",lastQuiz);updateStreak();
-    const fb=document.getElementById("quizFeedback");fb.style.display="block";fb.textContent=correct?"Betul! 🎉 Pada pasien dengan penurunan kesadaran, lakukan penilaian ABC dan pemeriksaan glukosa darah segera. Jangan memberikan asupan oral pada pasien yang tidak sadar.":"Belum tepat, tapi nggak apa-apa! Jawaban yang tepat adalah B. Nilai latihan bukan ukuran kemampuanmu. Yuk, pahami pembahasannya dan coba lagi.";
-    renderStats();renderMood();
-  }));
-  document.getElementById("quizReset").addEventListener("click",()=>{document.querySelectorAll(".quiz-option").forEach(o=>{o.disabled=false;o.classList.remove("correct","wrong");});const fb=document.getElementById("quizFeedback");fb.style.display="none";fb.textContent="";});
+  // Legacy inline flashcard/mini-quiz handlers removed. Recall and Quiz now run in pages/exam-center.html.
   const notes=document.getElementById("personalNotes");notes.value=read("notes","");
   document.getElementById("saveNotes").addEventListener("click",()=>{write("notes",notes.value);document.getElementById("notesStatus").textContent="Tersimpan di browser ini · "+new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});toast("Catatanmu tersimpan. 💚");});
 
@@ -1149,8 +1130,27 @@
   document.getElementById("dokiMoodBoard").src = DOKI_ASSETS.board;
   document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
   document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));
-  renderTasks("allTasks");renderTasks("homeTasks",true);renderPlannerProgress();renderPlans();renderEventList();renderCountdown();renderClock();renderStreakPanel();renderStats();renderMood();renderLibrary();renderDose();renderFlash();
-  setInterval(()=>{renderClock();renderCountdown();},1000);
+  // Initialize independent dashboard components defensively. A failure in one optional panel
+  // should not prevent the clock, DOKI, Daily Dose, and other homepage areas from rendering.
+  const bootSteps = [
+    ["tasks", () => { renderTasks("allTasks"); renderTasks("homeTasks", true); }],
+    ["planner", () => { renderPlannerProgress(); renderPlans(); }],
+    ["events", () => { renderEventList(); renderCountdown(); }],
+    ["clock", renderClock],
+    ["streak", renderStreakPanel],
+    ["stats", renderStats],
+    ["doki", renderMood],
+    ["library", renderLibrary],
+    ["daily-dose", renderDose]
+  ];
+  for (const [component, initialize] of bootSteps) {
+    try { initialize(); }
+    catch (error) { console.error("Documeds component failed:", component, error); }
+  }
+  setInterval(() => {
+    try { renderClock(); } catch (error) { console.error("Clock update failed", error); }
+    try { renderCountdown(); } catch (error) { console.error("Countdown update failed", error); }
+  }, 1000);
 })();
 </script>
 

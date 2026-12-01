@@ -1,0 +1,34 @@
+{
+  "title": "DOCUMEDS Assessment Question Bank — pilot",
+  "version": "1.0.0",
+  "lastUpdated": "2026-12-01",
+  "notice": "Bank percontohan untuk pengembangan dan review. Belum merupakan soal resmi UKMPPD atau ujian universitas dan belum mendapat review independen semua item.",
+  "counts": {
+    "preclinicalEndocrine": 100,
+    "clinicalDM2": 10,
+    "total": 110,
+    "preclinicalRecall": 100,
+    "clinicalRecall": 12,
+    "totalRecall": 112,
+    "ukmppdTOPlanned": 10,
+    "ukmppdQuestionsPerTO": 150,
+    "ukmppdApprovedQuestions": 0
+  },
+  "sources": [
+    {
+      "title": "OpenStax Anatomy & Physiology 2e — Chapter 17: The Endocrine System",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction",
+      "scope": "Preclinical endocrinology; konsep hormon dan organ endokrin."
+    },
+    {
+      "title": "Kemenkes RI — PNPK Tatalaksana DM Tipe 2 Dewasa 2026, KMK HK.01.07/MENKES/302/2026",
+      "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026",
+      "scope": "Diagnosis, tata laksana, pemantauan DM2 dewasa."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026",
+      "url": "https://professional.diabetes.org/standards-of-care",
+      "scope": "Diagnosis dan konfirmasi DM; pendamping pedoman nasional."
+    }
+  ]
+}

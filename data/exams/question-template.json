@@ -1,0 +1,48 @@
+{
+  "id": "clinical-cardio-001",
+  "track": "clinical",
+  "discipline": "Kardiovaskular",
+  "system": "Kardiovaskular",
+  "topic": "Nyeri dada akut",
+  "subtopic": "Sindrom koroner akut",
+  "difficulty": "analysis",
+  "format": "single-best-answer-vignette",
+  "stem": "Skenario klinis lengkap dengan usia, keluhan, durasi, faktor risiko, temuan pemeriksaan, dan data penunjang yang relevan.",
+  "options": [
+    {
+      "text": "Opsi A",
+      "correct": false,
+      "explanation": "Mengapa opsi ini tidak tepat."
+    },
+    {
+      "text": "Opsi B",
+      "correct": true,
+      "explanation": "Mengapa opsi ini paling tepat."
+    },
+    {
+      "text": "Opsi C",
+      "correct": false,
+      "explanation": "Mengapa opsi ini tidak tepat."
+    },
+    {
+      "text": "Opsi D",
+      "correct": false,
+      "explanation": "Mengapa opsi ini tidak tepat."
+    }
+  ],
+  "keyPoint": "Satu prinsip inti untuk diingat.",
+  "reasoningSteps": [
+    "Identifikasi masalah utama",
+    "Temukan petunjuk kunci",
+    "Pilih keputusan paling tepat"
+  ],
+  "references": [
+    {
+      "title": "Pedoman/buku/jurnal yang digunakan",
+      "url": "https://example.org"
+    }
+  ],
+  "reviewStatus": "draft-review-needed",
+  "reviewer": "",
+  "reviewDate": ""
+}

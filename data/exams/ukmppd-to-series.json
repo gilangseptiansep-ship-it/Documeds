@@ -1,0 +1,120 @@
+{
+  "title": "10 Try Out UKMPPD — target 150 soal per paket",
+  "totalPackages": 10,
+  "questionsPerPackage": 150,
+  "targetQuestionCount": 1500,
+  "status": "in-development",
+  "notice": "Sepuluh slot disiapkan dengan target 150 soal unik per paket. Durasi dan distribusi blueprint belum dikunci sampai format resmi terbaru diverifikasi. Semua slot masih dalam penyusunan; setiap soal wajib memiliki kunci, rasional seluruh opsi, sumber, dan review akademik/klinis.",
+  "packages": [
+    {
+      "id": "ukmppd-to-01",
+      "title": "Try Out UKMPPD 01",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-02",
+      "title": "Try Out UKMPPD 02",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-03",
+      "title": "Try Out UKMPPD 03",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-04",
+      "title": "Try Out UKMPPD 04",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-05",
+      "title": "Try Out UKMPPD 05",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-06",
+      "title": "Try Out UKMPPD 06",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-07",
+      "title": "Try Out UKMPPD 07",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-08",
+      "title": "Try Out UKMPPD 08",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-09",
+      "title": "Try Out UKMPPD 09",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    },
+    {
+      "id": "ukmppd-to-10",
+      "title": "Try Out UKMPPD 10",
+      "targetQuestions": 150,
+      "approvedQuestions": 0,
+      "status": "in-development",
+      "durationMinutes": null,
+      "description": "Paket campuran lintas disiplin. Belum dapat dibuka sampai 150 soal unik selesai ditulis, diberi sumber, dan ditinjau.",
+      "durationStatus": "menunggu verifikasi format resmi terbaru",
+      "blueprintStatus": "distribusi bidang/topik akan ditetapkan setelah crosswalk ke standar kompetensi dan dokumen ujian resmi terbaru; belum dikunci"
+    }
+  ]
+}

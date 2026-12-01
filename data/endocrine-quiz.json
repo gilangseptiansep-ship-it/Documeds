@@ -26,7 +26,28 @@
         "explanation": "Sinaptik menggunakan pelepasan neurotransmiter di celah sinaps."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Apa yang dimaksud komunikasi endokrin?",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Apa yang dimaksud komunikasi endokrin?",
+    "keyPoint": "Komunikasi endokrin menggunakan sirkulasi untuk mencapai target yang relatif jauh.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01q2",
@@ -55,7 +76,28 @@
         "explanation": "Glikoprotein adalah protein dengan komponen karbohidrat, bukan turunan kolesterol."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Klasifikasi hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Klasifikasi hormon",
+    "keyPoint": "Hormon steroid disintesis dari kolesterol.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01q3",
@@ -84,7 +126,28 @@
         "explanation": "Banyak hormon bekerja melalui reseptor membran; tidak semuanya masuk ke inti."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Klasifikasi hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Klasifikasi hormon",
+    "keyPoint": "T3/T4 adalah amina yang bersifat lipofilik dan terutama bekerja melalui reseptor nuklir.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01q4",
@@ -113,7 +176,28 @@
         "explanation": "Ini bukan komunikasi sinaptik."
       }
     ],
-    "sectionIndex": 3
+    "sectionIndex": 3,
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Stimulus sekresi dan umpan balik",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Stimulus sekresi dan umpan balik",
+    "keyPoint": "Produk akhir sumbu menekan rangsangan di tingkat hipotalamus dan hipofisis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01q5",
@@ -142,7 +226,28 @@
         "explanation": "Hormon peptida dan banyak hormon lain bekerja melalui reseptor membran."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Reseptor dan jalur sinyal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Reseptor dan jalur sinyal",
+    "keyPoint": "Respons ditentukan oleh keberadaan reseptor dan jalur sinyal pada sel target.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02q1",
@@ -171,7 +276,28 @@
         "explanation": "Pineal menghasilkan melatonin."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Hormon hipofisis anterior dan posterior",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Hormon hipofisis anterior dan posterior",
+    "keyPoint": "ADH dan oksitosin disintesis di neuron hipotalamus.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02q2",
@@ -200,7 +326,28 @@
         "explanation": "Prolaktin berperan dalam produksi ASI."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Hormon hipofisis anterior dan posterior",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Hormon hipofisis anterior dan posterior",
+    "keyPoint": "ACTH merangsang korteks adrenal, terutama zona fasciculata untuk produksi kortisol.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02q3",
@@ -229,7 +376,28 @@
         "explanation": "Impuls saraf tidak secara langsung diubah menjadi steroid."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Anatomi dan hubungan vaskular",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan hubungan vaskular",
+    "keyPoint": "Sistem portal membawa releasing/inhibiting hormones langsung dari hipotalamus ke adenohipofisis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02q4",
@@ -258,7 +426,28 @@
         "explanation": "GHRH merangsang GH, yang mendukung produksi IGF-1."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Empat sumbu hormon utama",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Empat sumbu hormon utama",
+    "keyPoint": "TRH dari hipotalamus merangsang TSH, yang menstimulasi tiroid menghasilkan T3/T4.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02q5",
@@ -287,7 +476,28 @@
         "explanation": "Sekresi TSH otonom cenderung meningkatkan hormon tiroid, bukan menghasilkan T4 rendah."
       }
     ],
-    "sectionIndex": 3
+    "sectionIndex": 3,
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Pola sekresi dan konsep klinis dasar",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Pola sekresi dan konsep klinis dasar",
+    "keyPoint": "Kelenjar tiroid gagal menghasilkan hormon memadai sehingga TSH meningkat sebagai kompensasi.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03q1",
@@ -316,7 +526,28 @@
         "explanation": "Korpuskel Hassall terdapat pada medula timus."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Anatomi dan histologi tiroid",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi tiroid",
+    "keyPoint": "Folikel tiroid dilapisi sel folikular dan berisi koloid.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03q2",
@@ -345,7 +576,28 @@
         "explanation": "TSH dibuat hipofisis anterior."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Anatomi dan histologi tiroid",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi tiroid",
+    "keyPoint": "Sel C menghasilkan kalsitonin.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03q3",
@@ -374,7 +626,28 @@
         "explanation": "Glukokinase berperan pada metabolisme glukosa, termasuk sel beta pankreas."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Sintesis hormon T3 dan T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sintesis hormon T3 dan T4",
+    "keyPoint": "TPO berperan pada beberapa tahap utama sintesis T3/T4.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03q4",
@@ -403,7 +676,28 @@
         "explanation": "TSH merangsang kelenjar, bukan menjadi komponen hormon T3."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Sintesis hormon T3 dan T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sintesis hormon T3 dan T4",
+    "keyPoint": "MIT + DIT membentuk T3.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03q5",
@@ -432,7 +726,28 @@
         "explanation": "ADH adalah hormon peptida yang disintesis di hipotalamus."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Sintesis hormon T3 dan T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sintesis hormon T3 dan T4",
+    "keyPoint": "Iodium diperlukan untuk iodinisasi tiroglobulin dan pembentukan T3/T4.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04q1",
@@ -461,7 +776,28 @@
         "explanation": "Sel kromafin menghasilkan katekolamin di medula adrenal."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Anatomi dan sel paratiroid",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan sel paratiroid",
+    "keyPoint": "Chief cells menghasilkan PTH.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04q2",
@@ -490,7 +826,28 @@
         "explanation": "Kalsitonin adalah hormon sel C tiroid."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Vitamin D dan kalsitriol",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Vitamin D dan kalsitriol",
+    "keyPoint": "Kalsitriol adalah bentuk aktif vitamin D.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04q3",
@@ -519,7 +876,28 @@
         "explanation": "PTH merangsang pembentukan kalsitriol."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Aksi PTH pada tulang dan ginjal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Aksi PTH pada tulang dan ginjal",
+    "keyPoint": "PTH meningkatkan reabsorpsi kalsium distal, meningkatkan fosfaturia, dan merangsang 1α-hidroksilase.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04q4",
@@ -548,7 +926,28 @@
         "explanation": "Kalsitonin berasal dari sel C dan cenderung menghambat osteoklas."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Aksi PTH pada tulang dan ginjal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Aksi PTH pada tulang dan ginjal",
+    "keyPoint": "PTH bekerja pada osteoblas/osteosit yang mengatur diferensiasi dan aktivitas osteoklas melalui RANKL dan sinyal terkait.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04q5",
@@ -577,7 +976,28 @@
         "explanation": "Insulin terutama diatur oleh glukosa dan sinyal terkait."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Anatomi dan sel paratiroid",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan sel paratiroid",
+    "keyPoint": "Kalsium rendah mengurangi aktivasi CaSR dan mendorong sekresi PTH.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05q1",
@@ -606,7 +1026,28 @@
         "explanation": "Zona fasciculata terletak di tengah, bukan terdalam."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Anatomi dan histologi adrenal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi adrenal",
+    "keyPoint": "Zona glomerulosa terluar, fasciculata tengah, reticularis terdalam.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05q2",
@@ -635,7 +1076,28 @@
         "explanation": "Epinefrin dihasilkan medula adrenal."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Steroidogenesis dan hormon korteks",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Steroidogenesis dan hormon korteks",
+    "keyPoint": "Zona fasciculata menghasilkan glukokortikoid terutama kortisol.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05q3",
@@ -664,7 +1126,28 @@
         "explanation": "FSH/LH mengatur gonad."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "keyPoint": "Sistem renin–angiotensin dan kalium plasma merupakan pengatur utama aldosteron; ACTH dapat memberi efek minor/transien.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05q4",
@@ -693,7 +1176,28 @@
         "explanation": "Pernyataan ini tidak menggambarkan medula adrenal."
       }
     ],
-    "sectionIndex": 3
+    "sectionIndex": 3,
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Medula adrenal dan respons stres akut",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Medula adrenal dan respons stres akut",
+    "keyPoint": "Sel kromafin menerima input simpatis preganglionik dan melepas epinefrin/norepinefrin ke darah.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05q5",
@@ -722,7 +1226,28 @@
         "explanation": "Melatonin dibuat pineal."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "keyPoint": "Kalium tinggi merangsang sekresi aldosteron dari zona glomerulosa.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06q1",
@@ -751,7 +1276,28 @@
         "explanation": "Sel PP menghasilkan polipeptida pankreas."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Anatomi dan histologi pankreas",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi pankreas",
+    "keyPoint": "Sel alfa menghasilkan glukagon.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06q2",
@@ -780,7 +1326,28 @@
         "explanation": "Penutupan KATP mengurangi keluarnya K⁺ dan mendorong depolarisasi."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Sekresi insulin: dari glukosa ke eksositosis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sekresi insulin: dari glukosa ke eksositosis",
+    "keyPoint": "ATP mengikat kanal KATP dan mendorong penutupan kanal.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06q3",
@@ -809,7 +1376,28 @@
         "explanation": "GLUT4 bukan transporter utama yang diatur insulin pada kedua jenis sel itu."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Kerja insulin pada jaringan",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Kerja insulin pada jaringan",
+    "keyPoint": "Insulin meningkatkan translokasi GLUT4 ke membran pada otot rangka dan jaringan adiposa.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06q4",
@@ -838,7 +1426,28 @@
         "explanation": "GLUT4 di otot terutama diatur insulin dan kontraksi otot."
       }
     ],
-    "sectionIndex": 3
+    "sectionIndex": 3,
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Glukagon dan keadaan puasa",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Glukagon dan keadaan puasa",
+    "keyPoint": "Glukagon mendorong produksi glukosa hati melalui glikogenolisis dan glukoneogenesis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06q5",
@@ -867,7 +1476,28 @@
         "explanation": "Glukagon tidak bekerja melalui reseptor nuklir untuk memicu sekresi insulin."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Sekresi insulin: dari glukosa ke eksositosis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sekresi insulin: dari glukosa ke eksositosis",
+    "keyPoint": "Ini urutan utama sekresi insulin yang dipicu glukosa pada sel beta.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07q1",
@@ -896,7 +1526,28 @@
         "explanation": "GHRH merangsang GH."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Sumbu hipotalamus–hipofisis–gonad",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sumbu hipotalamus–hipofisis–gonad",
+    "keyPoint": "GnRH merangsang hipofisis anterior melepaskan LH dan FSH.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07q2",
@@ -925,7 +1576,28 @@
         "explanation": "Sel teka berada di ovarium."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi testis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi testis",
+    "keyPoint": "LH merangsang sel Leydig memproduksi testosteron.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07q3",
@@ -954,7 +1626,28 @@
         "explanation": "FSH meningkatkan aktivitas aromatase di sel granulosa."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi ovarium dan siklus menstruasi",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi ovarium dan siklus menstruasi",
+    "keyPoint": "Androgen dari sel teka menjadi substrat aromatase pada sel granulosa untuk sintesis estrogen.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07q4",
@@ -983,7 +1676,28 @@
         "explanation": "Prolaktin bukan pemicu fisiologis utama LH surge."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi ovarium dan siklus menstruasi",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi ovarium dan siklus menstruasi",
+    "keyPoint": "Estradiol tinggi yang menetap menjelang ovulasi dapat beralih dari umpan balik negatif menjadi positif dan memicu LH surge.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07q5",
@@ -1012,7 +1726,28 @@
         "explanation": "hCG mempertahankan korpus luteum pada awal kehamilan."
       }
     ],
-    "sectionIndex": 3
+    "sectionIndex": 3,
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Plasenta, kehamilan, dan laktasi",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Plasenta, kehamilan, dan laktasi",
+    "keyPoint": "Oksitosin memicu kontraksi sel mioepitel dan ejeksi ASI.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08q1",
@@ -1041,7 +1776,28 @@
         "explanation": "Insulin dibuat sel beta pankreas."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Pineal dan ritme sirkadian",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Pineal dan ritme sirkadian",
+    "keyPoint": "Pineal menghasilkan melatonin yang membantu menyelaraskan ritme sirkadian.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08q2",
@@ -1070,7 +1826,28 @@
         "explanation": "Leptin terutama dihasilkan jaringan adiposa."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Ginjal dan jantung sebagai organ endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Ginjal dan jantung sebagai organ endokrin",
+    "keyPoint": "EPO merangsang eritropoiesis di sumsum tulang.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08q3",
@@ -1099,7 +1876,28 @@
         "explanation": "TSH berasal dari hipofisis anterior."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Ginjal dan jantung sebagai organ endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Ginjal dan jantung sebagai organ endokrin",
+    "keyPoint": "ANP dilepas oleh sel atrium dan membantu natriuresis serta penurunan volume/tekanan.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08q4",
@@ -1128,7 +1926,28 @@
         "explanation": "Leptin dan adiponektin berasal dari jaringan adiposa."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Saluran cerna dan jaringan metabolik",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Saluran cerna dan jaringan metabolik",
+    "keyPoint": "GLP-1 dan GIP meningkatkan sekresi insulin secara glucose-dependent setelah makan.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08q5",
@@ -1157,7 +1976,28 @@
         "explanation": "Aldosteron dibuat korteks adrenal."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Ginjal dan jantung sebagai organ endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Ginjal dan jantung sebagai organ endokrin",
+    "keyPoint": "Ginjal mengubah 25(OH)D menjadi kalsitriol melalui 1α-hidroksilase.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09q1",
@@ -1186,7 +2026,28 @@
         "explanation": "Krista neural membentuk banyak struktur saraf dan medula adrenal, bukan hipofisis anterior."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Asal embriologis struktur endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Asal embriologis struktur endokrin",
+    "keyPoint": "Adenohipofisis berasal dari kantong Rathke, suatu invaginasi ektoderm oral.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09q2",
@@ -1215,7 +2076,28 @@
         "explanation": "Ektoderm oral membentuk adenohipofisis."
       }
     ],
-    "sectionIndex": 0
+    "sectionIndex": 0,
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Asal embriologis struktur endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Asal embriologis struktur endokrin",
+    "keyPoint": "Sel kromafin medula adrenal berasal dari garis keturunan krista neural.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09q3",
@@ -1244,7 +2126,28 @@
         "explanation": "Interpretasi laboratorium memerlukan konteks klinis dan kadang pemeriksaan konfirmasi."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Cara berpikir saat membaca hasil hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Cara berpikir saat membaca hasil hormon",
+    "keyPoint": "Hubungan hormon perifer dan hormon pengendalinya membantu membedakan gangguan primer dan sentral.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09q4",
@@ -1273,7 +2176,28 @@
         "explanation": "Eksokrin mengalirkan produk melalui duktus ke permukaan/lumen."
       }
     ],
-    "sectionIndex": 1
+    "sectionIndex": 1,
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Integrasi hormon dalam kondisi sehari-hari",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Integrasi hormon dalam kondisi sehari-hari",
+    "keyPoint": "Sekresi pulsatif terjadi dalam denyut atau lonjakan berkala.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09q5",
@@ -1302,7 +2226,28 @@
         "explanation": "Sekresi TSH otonom biasanya meningkatkan TSH dan dapat meningkatkan hormon tiroid."
       }
     ],
-    "sectionIndex": 2
+    "sectionIndex": 2,
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Cara berpikir saat membaca hasil hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Cara berpikir saat membaca hasil hormon",
+    "keyPoint": "Bila T4 rendah, TSH semestinya meningkat pada respons normal; TSH rendah/tidak sesuai mengarah pada kemungkinan gangguan sentral, setelah faktor lain dinilai.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01-s0-qnew",
@@ -1331,7 +2276,28 @@
         "correct": false,
         "explanation": "Sinaptik berlangsung melalui neurotransmiter di celah sinaps."
       }
-    ]
+    ],
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Apa yang dimaksud komunikasi endokrin?",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Apa yang dimaksud komunikasi endokrin?",
+    "keyPoint": "Hormon mencapai target jauh melalui sirkulasi.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01-s1-qnew",
@@ -1360,7 +2326,28 @@
         "correct": false,
         "explanation": "Asam arakidonat menjadi prekursor eikosanoid."
       }
-    ]
+    ],
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Klasifikasi hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Klasifikasi hormon",
+    "keyPoint": "Hormon steroid disintesis dari kolesterol melalui jalur steroidogenesis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01-s2-qnew",
@@ -1389,7 +2376,28 @@
         "correct": false,
         "explanation": "Banyak hormon bekerja melalui reseptor membran dan second messenger."
       }
-    ]
+    ],
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Reseptor dan jalur sinyal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Reseptor dan jalur sinyal",
+    "keyPoint": "Respons hormon memerlukan reseptor yang sesuai dan mesin pensinyalan yang dapat bekerja.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01-s3-qnew",
@@ -1418,7 +2426,28 @@
         "correct": false,
         "explanation": "Sinaptik adalah komunikasi antarsel saraf melalui sinaps."
       }
-    ]
+    ],
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Stimulus sekresi dan umpan balik",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Stimulus sekresi dan umpan balik",
+    "keyPoint": "Perubahan komposisi zat dalam darah merupakan stimulus humoral.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u01-s4-qnew",
@@ -1447,7 +2476,28 @@
         "correct": false,
         "explanation": "Eritrosit bukan definisi fraksi hormon bebas."
       }
-    ]
+    ],
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Transport, durasi kerja, dan metabolisme hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Transport, durasi kerja, dan metabolisme hormon",
+    "keyPoint": "Fraksi bebas tidak terikat protein pembawa dan tersedia untuk masuk ke jaringan.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02-s0-qnew",
@@ -1476,7 +2526,28 @@
         "correct": false,
         "explanation": "Vena porta hepatika menghubungkan saluran cerna dan hati."
       }
-    ]
+    ],
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Anatomi dan hubungan vaskular",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan hubungan vaskular",
+    "keyPoint": "Pembuluh portal membawa hormon pengatur secara langsung ke adenohipofisis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02-s1-qnew",
@@ -1505,7 +2576,28 @@
         "correct": false,
         "explanation": "Melatonin terutama dihasilkan kelenjar pineal."
       }
-    ]
+    ],
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Hormon hipofisis anterior dan posterior",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Hormon hipofisis anterior dan posterior",
+    "keyPoint": "GH diproduksi somatotrof adenohipofisis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02-s2-qnew",
@@ -1534,7 +2626,28 @@
         "correct": false,
         "explanation": "GHRH merangsang GH, bukan melatonin."
       }
-    ]
+    ],
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Empat sumbu hormon utama",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Empat sumbu hormon utama",
+    "keyPoint": "Hipotalamus melepas CRH, hipofisis anterior melepas ACTH, lalu korteks adrenal menghasilkan kortisol.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u02-s3-qnew",
@@ -1563,7 +2676,28 @@
         "correct": false,
         "explanation": "ACTH merupakan regulator utama kortisol."
       }
-    ]
+    ],
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Pola sekresi dan konsep klinis dasar",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Pola sekresi dan konsep klinis dasar",
+    "keyPoint": "Sekresi kortisol mengikuti ritme sirkadian dan dipengaruhi keadaan fisiologis maupun penyakit.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03-s0-qnew",
@@ -1592,7 +2726,28 @@
         "correct": false,
         "explanation": "Glomerulus merupakan bagian nefron ginjal."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Anatomi dan histologi tiroid",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi tiroid",
+    "keyPoint": "Folikel merupakan unit struktur khas tiroid, dengan lumen berisi koloid.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03-s1-qnew",
@@ -1621,7 +2776,28 @@
         "correct": false,
         "explanation": "Tiroglobulin menjadi matriks penyimpanan hormon di koloid."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Sintesis hormon T3 dan T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sintesis hormon T3 dan T4",
+    "keyPoint": "TPO berperan pada tahapan penting pembentukan hormon tiroid di permukaan apikal/koloid.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03-s2-qnew",
@@ -1650,7 +2826,28 @@
         "correct": false,
         "explanation": "FT4 tidak mengukur simpanan iodium tulang."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Transport, konversi, dan kerja T3/T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Transport, konversi, dan kerja T3/T4",
+    "keyPoint": "FT4 adalah fraksi bebas T4 dalam sirkulasi.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u03-s3-qnew",
@@ -1679,7 +2876,28 @@
         "correct": false,
         "explanation": "Transport iodida merupakan tahap sintesis, bukan pola umpan balik."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Regulasi sumbu HPT",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Regulasi sumbu HPT",
+    "keyPoint": "Hormon akhir menekan sinyal pengendali di tingkat hipotalamus dan hipofisis.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04-s0-qnew",
@@ -1708,7 +2926,28 @@
         "correct": false,
         "explanation": "PTH bekerja pada osteoblas/osteosit untuk memodulasi RANKL; bukan melalui reseptor PTH langsung pada osteoklas."
       }
-    ]
+    ],
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Anatomi dan sel paratiroid",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan sel paratiroid",
+    "keyPoint": "Aktivasi CaSR oleh kalsium tinggi menekan pelepasan PTH.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04-s1-qnew",
@@ -1737,7 +2976,28 @@
         "correct": false,
         "explanation": "PTH cenderung mempertahankan kalsium dan membuang fosfat."
       }
-    ]
+    ],
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Aksi PTH pada tulang dan ginjal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Aksi PTH pada tulang dan ginjal",
+    "keyPoint": "PTH menghemat kalsium terutama di tubulus distal dan meningkatkan fosfaturia melalui penurunan reabsorpsi fosfat.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04-s2-qnew",
@@ -1766,7 +3026,28 @@
         "correct": false,
         "explanation": "Ergosterol merupakan prekursor vitamin D2 pada jamur/tumbuhan, bukan bentuk aktif manusia."
       }
-    ]
+    ],
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Vitamin D dan kalsitriol",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Vitamin D dan kalsitriol",
+    "keyPoint": "Kalsitriol adalah bentuk aktif vitamin D.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u04-s3-qnew",
@@ -1795,7 +3076,28 @@
         "correct": false,
         "explanation": "ADH diatur oleh osmolalitas/volume dan dibuat oleh hipotalamus."
       }
-    ]
+    ],
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "PTH, kalsitonin, dan FGF23",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "PTH, kalsitonin, dan FGF23",
+    "keyPoint": "FGF23 membantu mengurangi fosfat dan menurunkan aktivitas 1α-hidroksilase.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05-s0-qnew",
@@ -1824,7 +3126,28 @@
         "correct": false,
         "explanation": "Medula adrenal menghasilkan katekolamin."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Anatomi dan histologi adrenal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi adrenal",
+    "keyPoint": "Zona glomerulosa merupakan lapisan terluar dan menghasilkan mineralokortikoid.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05-s1-qnew",
@@ -1853,7 +3176,28 @@
         "correct": false,
         "explanation": "Ukuran zona bukan penentu utama jenis hormon."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Steroidogenesis dan hormon korteks",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Steroidogenesis dan hormon korteks",
+    "keyPoint": "Komposisi enzim pada tiap zona menentukan jalur dan produk steroid.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05-s2-qnew",
@@ -1882,7 +3226,28 @@
         "correct": false,
         "explanation": "Keduanya merupakan peptida berbeda dan tidak saling dikonversi oleh ACE."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "keyPoint": "ACE mengubah angiotensin I menjadi angiotensin II.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u05-s3-qnew",
@@ -1911,7 +3276,28 @@
         "correct": false,
         "explanation": "Sel folikular berada di tiroid."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Medula adrenal dan respons stres akut",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Medula adrenal dan respons stres akut",
+    "keyPoint": "Sel kromafin menerima asetilkolin dari serabut simpatis preganglionik dan melepas katekolamin.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06-s0-qnew",
@@ -1940,7 +3326,28 @@
         "correct": false,
         "explanation": "EPO terutama dihasilkan ginjal."
       }
-    ]
+    ],
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Anatomi dan histologi pankreas",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Anatomi dan histologi pankreas",
+    "keyPoint": "Sel delta menghasilkan somatostatin yang memodulasi sekresi sel pulau lain.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06-s1-qnew",
@@ -1969,7 +3376,28 @@
         "correct": false,
         "explanation": "Penutupan KATP memicu sekresi insulin, bukan degradasi granula."
       }
-    ]
+    ],
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Sekresi insulin: dari glukosa ke eksositosis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sekresi insulin: dari glukosa ke eksositosis",
+    "keyPoint": "Penutupan kanal KATP mengurangi efluks K⁺ sehingga membran terdepolarisasi.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06-s2-qnew",
@@ -1998,7 +3426,28 @@
         "correct": false,
         "explanation": "Tidak semua jaringan bergantung pada insulin/GLUT4 untuk pengambilan glukosa."
       }
-    ]
+    ],
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Kerja insulin pada jaringan",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Kerja insulin pada jaringan",
+    "keyPoint": "GLUT4 responsif terhadap insulin terutama pada otot rangka dan jaringan adiposa.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06-s3-qnew",
@@ -2027,7 +3476,28 @@
         "correct": false,
         "explanation": "Glukagon terutama bekerja meningkatkan produksi glukosa hati; efek pada sel beta bukan jawaban utama di sini."
       }
-    ]
+    ],
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Glukagon dan keadaan puasa",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Glukagon dan keadaan puasa",
+    "keyPoint": "Glukagon mendorong produksi glukosa hati melalui dua jalur tersebut.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u06-s4-qnew",
@@ -2056,7 +3526,28 @@
         "correct": false,
         "explanation": "Keduanya hormon berbeda, bukan enzim konversi."
       }
-    ]
+    ],
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Incretin dan integrasi makan–puasa",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Incretin dan integrasi makan–puasa",
+    "keyPoint": "Incretin meningkatkan respons insulin terhadap glukosa yang masuk melalui saluran cerna.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07-s0-qnew",
@@ -2085,7 +3576,28 @@
         "correct": false,
         "explanation": "GnRH menstimulasi pelepasan LH dan FSH."
       }
-    ]
+    ],
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Sumbu hipotalamus–hipofisis–gonad",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sumbu hipotalamus–hipofisis–gonad",
+    "keyPoint": "Frekuensi dan amplitudo pulsa GnRH memengaruhi respons gonadotropin.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07-s1-qnew",
@@ -2114,7 +3626,28 @@
         "correct": false,
         "explanation": "Melatonin terutama dihasilkan kelenjar pineal."
       }
-    ]
+    ],
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi testis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi testis",
+    "keyPoint": "Sel Sertoli memberi dukungan struktural dan nutrisi bagi sel germinal serta membentuk blood-testis barrier.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07-s2-qnew",
@@ -2143,7 +3676,28 @@
         "correct": false,
         "explanation": "Sel granulosa memiliki reseptor FSH."
       }
-    ]
+    ],
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi ovarium dan siklus menstruasi",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi ovarium dan siklus menstruasi",
+    "keyPoint": "Model dua sel–dua gonadotropin: LH pada teka, FSH pada granulosa, aromatase mengubah androgen menjadi estrogen.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u07-s3-qnew",
@@ -2172,7 +3726,28 @@
         "correct": false,
         "explanation": "Keduanya hormon berbeda dengan fungsi berbeda."
       }
-    ]
+    ],
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Plasenta, kehamilan, dan laktasi",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Plasenta, kehamilan, dan laktasi",
+    "keyPoint": "hCG mempertahankan korpus luteum pada fase awal sampai produksi hormon plasenta memadai.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08-s0-qnew",
@@ -2201,7 +3776,28 @@
         "correct": false,
         "explanation": "Aktivitas otot bukan pengatur utama sekresi pineal."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Pineal dan ritme sirkadian",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Pineal dan ritme sirkadian",
+    "keyPoint": "Sinyal gelap melalui jalur retina-SCN memengaruhi peningkatan melatonin.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08-s1-qnew",
@@ -2230,7 +3826,28 @@
         "correct": false,
         "explanation": "Itu merupakan fungsi incretin, bukan ANP."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Ginjal dan jantung sebagai organ endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Ginjal dan jantung sebagai organ endokrin",
+    "keyPoint": "ANP mendorong ekskresi natrium dan air serta menentang sistem retensi volume.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u08-s2-qnew",
@@ -2259,7 +3876,28 @@
         "correct": false,
         "explanation": "Melatonin adalah hormon pineal."
       }
-    ]
+    ],
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Saluran cerna dan jaringan metabolik",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Saluran cerna dan jaringan metabolik",
+    "keyPoint": "Sekretin merangsang sekresi bikarbonat untuk menetralkan isi asam duodenum.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09-s0-qnew",
@@ -2288,7 +3926,28 @@
         "correct": false,
         "explanation": "Endoderm usus belakang bukan asal adenohipofisis."
       }
-    ]
+    ],
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Asal embriologis struktur endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Asal embriologis struktur endokrin",
+    "keyPoint": "Adenohipofisis berasal dari ektoderm oral yang membentuk kantong Rathke.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09-s1-qnew",
@@ -2317,7 +3976,28 @@
         "correct": false,
         "explanation": "PTH terutama mengatur homeostasis mineral."
       }
-    ]
+    ],
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Integrasi hormon dalam kondisi sehari-hari",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Integrasi hormon dalam kondisi sehari-hari",
+    "keyPoint": "Keadaan fed umumnya meningkatkan insulin dan menurunkan glukagon relatif.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09-s2-qnew",
@@ -2346,7 +4026,28 @@
         "correct": false,
         "explanation": "Melatonin tidak menjelaskan pola hormon tiroid ini."
       }
-    ]
+    ],
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Cara berpikir saat membaca hasil hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Cara berpikir saat membaca hasil hormon",
+    "keyPoint": "Pada hipotiroidisme sentral, TSH dapat rendah atau tidak sesuai terhadap FT4 yang rendah.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   },
   {
     "id": "u09-s3-qnew",
@@ -2375,6 +4076,927 @@
         "correct": false,
         "explanation": "Kantong Rathke membentuk adenohipofisis."
       }
-    ]
+    ],
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Peta korelasi klinis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Peta korelasi klinis",
+    "keyPoint": "Sel kromafin medula adrenal berasal dari garis keturunan krista neural.",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u01x1",
+    "unit": "u01",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "Pada kultur sel, kadar hormon peptida di medium dibuat tetap. Setelah paparan hormon tinggi berkepanjangan, jumlah reseptor membran pada sel target menurun dan respons sel melemah. Mekanisme adaptasi yang paling sesuai adalah…",
+    "options": [
+      {
+        "text": "Down-regulation reseptor",
+        "correct": true,
+        "explanation": "Paparan agonis berkepanjangan dapat menurunkan jumlah atau sensitivitas reseptor sehingga respons terhadap konsentrasi hormon yang sama berkurang."
+      },
+      {
+        "text": "Up-regulation reseptor",
+        "correct": false,
+        "explanation": "Up-regulation meningkatkan jumlah reseptor; tidak sesuai dengan temuan reseptor menurun."
+      },
+      {
+        "text": "Umpan balik positif sistemik",
+        "correct": false,
+        "explanation": "Temuan yang diberikan terjadi pada tingkat respons sel target, bukan bukti loop umpan balik positif sistemik."
+      },
+      {
+        "text": "Peningkatan afinitas reseptor",
+        "correct": false,
+        "explanation": "Peningkatan afinitas cenderung memperkuat ikatan pada konsentrasi yang sama, bukan menjelaskan penurunan respons akibat berkurangnya reseptor."
+      }
+    ],
+    "keyPoint": "Paparan agonis lama dapat menimbulkan desensitisasi/down-regulation; jumlah reseptor ikut menentukan respons hormon.",
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Reseptor dan jalur sinyal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Reseptor dan jalur sinyal",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u01x2",
+    "unit": "u01",
+    "sectionIndex": 4,
+    "difficulty": "analysis",
+    "stem": "Dua pasien memiliki kadar hormon steroid total yang sama. Pasien pertama memiliki kadar protein pengikat hormon jauh lebih tinggi, sedangkan kadar hormon bebasnya lebih rendah. Mengapa aktivitas biologis dapat berbeda meskipun kadar total sama?",
+    "options": [
+      {
+        "text": "Fraksi hormon bebas lebih mudah tersedia untuk berdifusi dan berikatan dengan reseptor",
+        "correct": true,
+        "explanation": "Hormon steroid banyak terikat protein plasma. Fraksi bebas merupakan fraksi yang dapat berdifusi menuju jaringan dan berinteraksi dengan reseptor; kadar total tidak selalu mencerminkan fraksi bebas."
+      },
+      {
+        "text": "Protein pengikat mengubah semua hormon steroid menjadi hormon peptida",
+        "correct": false,
+        "explanation": "Protein pengikat tidak mengubah struktur kimia hormon."
+      },
+      {
+        "text": "Hormon yang terikat protein selalu lebih aktif daripada hormon bebas",
+        "correct": false,
+        "explanation": "Ikatan protein terutama berperan dalam transport dan reservoir; fraksi bebas yang tersedia untuk masuk ke jaringan."
+      },
+      {
+        "text": "Kadar total selalu identik dengan aktivitas biologis",
+        "correct": false,
+        "explanation": "Kadar total dapat dipengaruhi protein pengikat sehingga tidak selalu mencerminkan fraksi bebas."
+      }
+    ],
+    "keyPoint": "Untuk hormon lipofilik, bedakan kadar total dan fraksi bebas; protein pengikat memengaruhi transport dan interpretasi pemeriksaan.",
+    "unitTitle": "Fondasi Sistem Endokrin",
+    "sectionTitle": "Transport, durasi kerja, dan metabolisme hormon",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Transport, durasi kerja, dan metabolisme hormon",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.1 Gambaran sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system",
+        "note": "Komunikasi endokrin, homeostasis, organ dan jaringan endokrin."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.2 Hormon",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+        "note": "Klasifikasi hormon, reseptor, second messenger, dan umpan balik."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u02x1",
+    "unit": "u02",
+    "sectionIndex": 1,
+    "difficulty": "application",
+    "stem": "Seorang pasien mengalami peningkatan prolaktin setelah terjadi gangguan pada tangkai hipofisis. Penjelasan fisiologis yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Berkurangnya penghantaran dopamin hipotalamus ke hipofisis anterior",
+        "correct": true,
+        "explanation": "Dopamin dari hipotalamus memberi inhibisi tonik pada sekresi prolaktin. Gangguan tangkai dapat mengurangi inhibisi ini dan meningkatkan prolaktin."
+      },
+      {
+        "text": "Peningkatan TRH selalu menekan prolaktin",
+        "correct": false,
+        "explanation": "TRH dapat merangsang prolaktin, bukan menekannya."
+      },
+      {
+        "text": "Hilangnya oksitosin meningkatkan sekresi prolaktin",
+        "correct": false,
+        "explanation": "Oksitosin terutama berkaitan dengan kontraksi uterus dan ejeksi ASI, bukan inhibisi tonik prolaktin."
+      },
+      {
+        "text": "Peningkatan GnRH langsung meningkatkan prolaktin",
+        "correct": false,
+        "explanation": "GnRH terutama mengatur gonadotropin LH dan FSH."
+      }
+    ],
+    "keyPoint": "Ingat: dopamin adalah rem tonik prolaktin. Gangguan tangkai hipofisis dapat menyebabkan hiperprolaktinemia.",
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Hormon hipofisis anterior dan posterior",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Hormon hipofisis anterior dan posterior",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u02x2",
+    "unit": "u02",
+    "sectionIndex": 2,
+    "difficulty": "analysis",
+    "stem": "Hasil laboratorium menunjukkan FT4 rendah dengan TSH yang rendah atau tidak meningkat secara semestinya. Pola ini lebih mengarah pada gangguan di tingkat…",
+    "options": [
+      {
+        "text": "Hipotalamus atau hipofisis (hipotiroidisme sentral)",
+        "correct": true,
+        "explanation": "Jika FT4 rendah akibat kegagalan tiroid primer, TSH umumnya meningkat. FT4 rendah dengan TSH rendah atau tidak semestinya normal mengarah ke gangguan sentral."
+      },
+      {
+        "text": "Tiroid primer dengan respons hipofisis utuh",
+        "correct": false,
+        "explanation": "Pada hipotiroidisme primer, hipofisis yang berfungsi biasanya meningkatkan TSH sebagai kompensasi."
+      },
+      {
+        "text": "Kelebihan hormon tiroid",
+        "correct": false,
+        "explanation": "Tirotoksikosis umumnya menekan TSH dan meningkatkan hormon tiroid bebas."
+      },
+      {
+        "text": "Kelenjar paratiroid",
+        "correct": false,
+        "explanation": "Paratiroid mengatur kalsium-fosfat, bukan sumbu TSH–FT4."
+      }
+    ],
+    "keyPoint": "Interpretasi sumbu: FT4 rendah + TSH tinggi → primer; FT4 rendah + TSH rendah/tidak sesuai → pertimbangkan sentral.",
+    "unitTitle": "Hipotalamus & Hipofisis",
+    "sectionTitle": "Empat sumbu hormon utama",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Empat sumbu hormon utama",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.3 Hipofisis dan hipotalamus",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+        "note": "Anatomi, hubungan hipotalamus-hipofisis, hormon anterior dan posterior."
+      },
+      {
+        "title": "NCBI Bookshelf · Hypothalamic–Pituitary–Gonadal Axis",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK13386/",
+        "note": "Tambahan untuk memahami salah satu sumbu hipotalamus-hipofisis-gonad."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u03x1",
+    "unit": "u03",
+    "sectionIndex": 1,
+    "difficulty": "application",
+    "stem": "Iodium merupakan bahan baku hormon tiroid. Bila asupan iodium sangat rendah dalam waktu lama, perubahan kompensatorik yang paling mungkin terjadi adalah…",
+    "options": [
+      {
+        "text": "Produksi T3/T4 menurun dan stimulasi TSH dapat meningkat",
+        "correct": true,
+        "explanation": "Iodium dibutuhkan untuk sintesis hormon tiroid. Penurunan hormon tiroid mengurangi umpan balik negatif sehingga TSH dapat meningkat dan merangsang pertumbuhan tiroid."
+      },
+      {
+        "text": "Produksi T3/T4 meningkat tanpa perubahan TSH",
+        "correct": false,
+        "explanation": "Ketersediaan substrat iodium yang kurang membatasi sintesis hormon."
+      },
+      {
+        "text": "TSH selalu menjadi tidak terdeteksi",
+        "correct": false,
+        "explanation": "Penurunan hormon tiroid biasanya mengurangi umpan balik negatif dan meningkatkan TSH bila hipofisis utuh."
+      },
+      {
+        "text": "Kelenjar paratiroid menggantikan produksi T3/T4",
+        "correct": false,
+        "explanation": "Paratiroid tidak memproduksi hormon tiroid."
+      }
+    ],
+    "keyPoint": "Iodium adalah substrat sintesis T3/T4; hormon rendah dapat meningkatkan TSH melalui hilangnya umpan balik negatif.",
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Sintesis hormon T3 dan T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sintesis hormon T3 dan T4",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u03x2",
+    "unit": "u03",
+    "sectionIndex": 2,
+    "difficulty": "analysis",
+    "stem": "Seseorang memiliki peningkatan TBG akibat perubahan hormonal fisiologis. Hasil total T4 meningkat, tetapi FT4 tetap dalam rentang normal setelah tercapai keseimbangan baru. Interpretasi paling tepat adalah…",
+    "options": [
+      {
+        "text": "Kadar hormon total dapat berubah karena protein pengikat, tanpa berarti hipertiroidisme",
+        "correct": true,
+        "explanation": "TBG yang meningkat mengikat lebih banyak T4 sehingga total T4 dapat meningkat. Fraksi bebas dan umpan balik biasanya menyesuaikan; interpretasi perlu melihat FT4 dan konteks klinis."
+      },
+      {
+        "text": "Total T4 tinggi selalu membuktikan hipertiroidisme",
+        "correct": false,
+        "explanation": "Total hormon dipengaruhi konsentrasi protein pengikat; tidak boleh ditafsirkan sendirian."
+      },
+      {
+        "text": "TBG adalah enzim yang mengubah T4 menjadi T3",
+        "correct": false,
+        "explanation": "TBG adalah protein pengikat, bukan enzim deiodinase."
+      },
+      {
+        "text": "TSH tidak berperan dalam regulasi tiroid",
+        "correct": false,
+        "explanation": "TSH merupakan pengatur utama sintesis dan sekresi hormon tiroid."
+      }
+    ],
+    "keyPoint": "Perhatikan protein pengikat: total T4 dapat berubah, sedangkan FT4 lebih mencerminkan fraksi bebas yang tersedia.",
+    "unitTitle": "Kelenjar Tiroid",
+    "sectionTitle": "Transport, konversi, dan kerja T3/T4",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Transport, konversi, dan kerja T3/T4",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.4 Kelenjar tiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland",
+        "note": "Anatomi, histologi folikel, dan fungsi T3/T4."
+      },
+      {
+        "title": "NCBI Bookshelf · Thyroid Hormone Synthesis and Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285550/",
+        "note": "NIS, TPO, tiroglobulin, organifikasi, coupling MIT/DIT, dan pelepasan hormon."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u04x1",
+    "unit": "u04",
+    "sectionIndex": 1,
+    "difficulty": "application",
+    "stem": "Pada pasien dengan PTH meningkat, ginjal meningkatkan reabsorpsi kalsium di tubulus distal dan meningkatkan ekskresi fosfat. Efek tersebut membantu…",
+    "options": [
+      {
+        "text": "Menaikkan atau mempertahankan kalsium plasma sekaligus menurunkan fosfat plasma",
+        "correct": true,
+        "explanation": "PTH meningkatkan reabsorpsi kalsium terutama di tubulus distal dan menurunkan reabsorpsi fosfat di tubulus proksimal sehingga fosfaturia meningkat."
+      },
+      {
+        "text": "Menurunkan kalsium dan menahan fosfat",
+        "correct": false,
+        "explanation": "Arah efek ginjal PTH adalah mempertahankan kalsium dan meningkatkan ekskresi fosfat."
+      },
+      {
+        "text": "Meningkatkan ekskresi kalsium dan reabsorpsi fosfat",
+        "correct": false,
+        "explanation": "Ini berlawanan dengan efek utama PTH pada ginjal."
+      },
+      {
+        "text": "Menghambat aktivasi vitamin D di ginjal",
+        "correct": false,
+        "explanation": "PTH justru merangsang aktivitas 1α-hidroksilase ginjal untuk membentuk kalsitriol."
+      }
+    ],
+    "keyPoint": "PTH: calcium goes up, phosphate excretion goes up. Jangan tertukar efek tubulus distal dan proksimal.",
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Aksi PTH pada tulang dan ginjal",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Aksi PTH pada tulang dan ginjal",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u04x2",
+    "unit": "u04",
+    "sectionIndex": 2,
+    "difficulty": "analysis",
+    "stem": "Pasien penyakit ginjal kronis lanjut menunjukkan fosfat meningkat, kalsitriol menurun, dan PTH meningkat. Rangkaian mekanisme yang paling sesuai adalah…",
+    "options": [
+      {
+        "text": "Retensi fosfat dan berkurangnya aktivasi vitamin D berkontribusi pada gangguan mineral-tulang serta hiperparatiroidisme sekunder",
+        "correct": true,
+        "explanation": "Ginjal yang menurun fungsinya lebih sulit mengekskresikan fosfat dan mengaktifkan vitamin D. Perubahan kalsium-fosfat dan faktor regulator lain dapat merangsang sekresi PTH."
+      },
+      {
+        "text": "Ginjal menghasilkan terlalu banyak kalsitriol sehingga PTH meningkat",
+        "correct": false,
+        "explanation": "Kalsitriol yang menurun, bukan meningkat, merupakan bagian dari pola ini."
+      },
+      {
+        "text": "PTH meningkat karena fosfat selalu rendah",
+        "correct": false,
+        "explanation": "Pada CKD lanjut, fosfat dapat tertahan dan meningkat."
+      },
+      {
+        "text": "Kondisi ini menunjukkan hipoparatiroidisme primer",
+        "correct": false,
+        "explanation": "PTH meningkat, sehingga tidak sesuai dengan hipoparatiroidisme primer."
+      }
+    ],
+    "keyPoint": "CKD dapat memicu secondary hyperparathyroidism melalui retensi fosfat dan penurunan produksi kalsitriol.",
+    "unitTitle": "Paratiroid & Homeostasis Kalsium",
+    "sectionTitle": "Vitamin D dan kalsitriol",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Vitamin D dan kalsitriol",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.5 Kelenjar paratiroid",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+        "note": "PTH dan regulasi konsentrasi kalsium."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Parathyroid Hormone",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499940/",
+        "note": "Aksi PTH pada tulang, ginjal, fosfat, dan aktivasi vitamin D."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u05x1",
+    "unit": "u05",
+    "sectionIndex": 1,
+    "difficulty": "application",
+    "stem": "Pasien dengan insufisiensi adrenal primer memiliki kortisol rendah dan ACTH tinggi. Hiperpigmentasi kulit dapat terjadi karena…",
+    "options": [
+      {
+        "text": "Peningkatan prekursor POMC yang berkaitan dengan peningkatan aktivitas peptida mirip MSH",
+        "correct": true,
+        "explanation": "Pada insufisiensi adrenal primer, hilangnya umpan balik kortisol meningkatkan POMC/ACTH; aktivitas peptida terkait MSH dapat berkontribusi pada hiperpigmentasi."
+      },
+      {
+        "text": "Kortisol tinggi merangsang melanin secara langsung",
+        "correct": false,
+        "explanation": "Kortisol justru rendah pada insufisiensi adrenal primer."
+      },
+      {
+        "text": "TSH mengaktifkan melanosit sebagai mekanisme utama",
+        "correct": false,
+        "explanation": "TSH bukan mekanisme utama hiperpigmentasi pada insufisiensi adrenal primer."
+      },
+      {
+        "text": "Aldosteron tinggi menghambat pembentukan melanin",
+        "correct": false,
+        "explanation": "Hiperpigmentasi terkait peningkatan prekursor POMC/ACTH, bukan aldosteron tinggi."
+      }
+    ],
+    "keyPoint": "Insufisiensi adrenal primer: kortisol rendah → ACTH/POMC meningkat → dapat timbul hiperpigmentasi.",
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Steroidogenesis dan hormon korteks",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Steroidogenesis dan hormon korteks",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u05x2",
+    "unit": "u05",
+    "sectionIndex": 2,
+    "difficulty": "analysis",
+    "stem": "Pasien mengalami hipertensi menetap, hipokalemia, alkalosis metabolik, aldosteron meningkat, dan renin tertekan. Pola tersebut paling mendukung…",
+    "options": [
+      {
+        "text": "Hiperaldosteronisme primer",
+        "correct": true,
+        "explanation": "Produksi aldosteron yang relatif otonom menyebabkan retensi natrium, peningkatan ekskresi kalium dan ion hidrogen; renin tertekan karena ekspansi volume."
+      },
+      {
+        "text": "Hiperaldosteronisme sekunder akibat renin tinggi",
+        "correct": false,
+        "explanation": "Pada hiperaldosteronisme sekunder, renin biasanya meningkat sebagai pendorong aldosteron."
+      },
+      {
+        "text": "Insufisiensi adrenal primer",
+        "correct": false,
+        "explanation": "Insufisiensi adrenal primer biasanya menyebabkan aldosteron rendah, hipotensi/hiperkalemia dapat terjadi."
+      },
+      {
+        "text": "SIADH",
+        "correct": false,
+        "explanation": "SIADH berhubungan dengan retensi air bebas dan hiponatremia, bukan pola aldosteron tinggi-renin rendah."
+      }
+    ],
+    "keyPoint": "Aldosteron tinggi + renin rendah mengarahkan ke sumber primer; nilai kalium dan tekanan darah membantu konteks.",
+    "unitTitle": "Kelenjar Adrenal",
+    "sectionTitle": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sistem renin–angiotensin–aldosteron (RAAS)",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.6 Kelenjar adrenal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+        "note": "Zona korteks adrenal, medula, dan hormon yang dihasilkan."
+      },
+      {
+        "title": "NCBI Bookshelf · Adrenal Cortex: Development, Anatomy, Histology and Physiology",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278945/",
+        "note": "Steroidogenesis, zona glomerulosa/fasciculata/reticularis, dan regulasi."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u06x1",
+    "unit": "u06",
+    "sectionIndex": 1,
+    "difficulty": "application",
+    "stem": "Pada sel beta pankreas, glukosa dimetabolisme sehingga rasio ATP/ADP meningkat. Perubahan berikutnya yang memicu depolarisasi membran adalah…",
+    "options": [
+      {
+        "text": "Penutupan kanal KATP sehingga aliran keluar K⁺ berkurang",
+        "correct": true,
+        "explanation": "Peningkatan ATP menutup kanal KATP, mengurangi efluks kalium, menyebabkan depolarisasi membran dan membuka kanal Ca²⁺ berpintu tegangan."
+      },
+      {
+        "text": "Pembukaan kanal KATP sehingga K⁺ keluar lebih banyak",
+        "correct": false,
+        "explanation": "Pembukaan KATP meningkatkan efluks K⁺ dan cenderung mempertahankan hiperpolarisasi."
+      },
+      {
+        "text": "Penutupan kanal Ca²⁺ sehingga eksositosis meningkat",
+        "correct": false,
+        "explanation": "Masuknya Ca²⁺ melalui kanal berpintu tegangan diperlukan untuk memicu eksositosis granula insulin."
+      },
+      {
+        "text": "Penurunan ATP menyebabkan depolarisasi",
+        "correct": false,
+        "explanation": "Dalam mekanisme klasik, peningkatan ATP setelah metabolisme glukosa menutup kanal KATP."
+      }
+    ],
+    "keyPoint": "Urutan sekresi insulin: glukosa masuk → ATP naik → KATP menutup → depolarisasi → Ca²⁺ masuk → insulin dieksositosis.",
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Sekresi insulin: dari glukosa ke eksositosis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Sekresi insulin: dari glukosa ke eksositosis",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u06x2",
+    "unit": "u06",
+    "sectionIndex": 4,
+    "difficulty": "analysis",
+    "stem": "Pada kadar glukosa yang setara, respons insulin setelah glukosa oral lebih besar dibandingkan pemberian glukosa intravena. Fenomena ini terutama dijelaskan oleh…",
+    "options": [
+      {
+        "text": "Efek inkretin dari hormon usus seperti GLP-1 dan GIP",
+        "correct": true,
+        "explanation": "Glukosa oral merangsang pelepasan inkretin dari usus; GLP-1 dan GIP meningkatkan sekresi insulin secara bergantung glukosa."
+      },
+      {
+        "text": "Glukagon selalu menghambat insulin setelah makan",
+        "correct": false,
+        "explanation": "Glukagon tidak menjelaskan peningkatan respons insulin oral; inkretin adalah mekanisme utama efek ini."
+      },
+      {
+        "text": "Pankreas menerima glukosa oral langsung melalui duktus pankreatikus",
+        "correct": false,
+        "explanation": "Glukosa diserap dari usus ke sirkulasi, bukan dialirkan langsung ke pankreas melalui duktus."
+      },
+      {
+        "text": "Insulin hanya dilepas saat glukosa diberikan secara intravena",
+        "correct": false,
+        "explanation": "Insulin dilepas setelah glukosa oral maupun intravena; respons oral biasanya lebih besar karena inkretin."
+      }
+    ],
+    "keyPoint": "Efek inkretin: glukosa oral memicu respons insulin lebih besar daripada glukosa IV dengan kadar glukosa yang sebanding.",
+    "unitTitle": "Pankreas Endokrin & Homeostasis Glukosa",
+    "sectionTitle": "Incretin dan integrasi makan–puasa",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Incretin dan integrasi makan–puasa",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.9 Pankreas endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+        "note": "Pulau Langerhans, insulin, glukagon, dan homeostasis glukosa."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology, Insulin",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+        "note": "Fisiologi insulin dan regulasi sekresinya."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u07x1",
+    "unit": "u07",
+    "sectionIndex": 2,
+    "difficulty": "application",
+    "stem": "Pada siklus ovarium, kadar estradiol yang tinggi dan menetap menjelang ovulasi beralih memberi umpan balik positif pada hipotalamus–hipofisis. Konsekuensi utama yang terjadi adalah…",
+    "options": [
+      {
+        "text": "Lonjakan LH (LH surge) yang memicu ovulasi",
+        "correct": true,
+        "explanation": "Estradiol tinggi yang menetap dapat memicu umpan balik positif dan lonjakan LH, yang berperan penting dalam ovulasi."
+      },
+      {
+        "text": "Penekanan LH total sepanjang siklus",
+        "correct": false,
+        "explanation": "Kadar estrogen rendah/moderat umumnya memberi umpan balik negatif; kadar tinggi yang menetap menjelang ovulasi dapat mengubahnya menjadi positif."
+      },
+      {
+        "text": "Peningkatan prolaktin sebagai pemicu utama ovulasi",
+        "correct": false,
+        "explanation": "Prolaktin bukan pemicu utama lonjakan ovulasi."
+      },
+      {
+        "text": "Penurunan FSH dan LH tanpa perubahan ovarium",
+        "correct": false,
+        "explanation": "Fenomena khas menjelang ovulasi adalah lonjakan LH."
+      }
+    ],
+    "keyPoint": "Estrogen tidak selalu negatif feedback: kadar tinggi dan menetap menjelang ovulasi dapat memicu LH surge.",
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi ovarium dan siklus menstruasi",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi ovarium dan siklus menstruasi",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u07x2",
+    "unit": "u07",
+    "sectionIndex": 1,
+    "difficulty": "application",
+    "stem": "Pada testis, LH dan FSH memiliki target sel utama yang berbeda. Pasangan yang benar adalah…",
+    "options": [
+      {
+        "text": "LH pada sel Leydig; FSH pada sel Sertoli",
+        "correct": true,
+        "explanation": "LH merangsang sel Leydig menghasilkan testosteron; FSH bekerja pada sel Sertoli untuk mendukung spermatogenesis."
+      },
+      {
+        "text": "LH pada sel Sertoli; FSH pada sel Leydig",
+        "correct": false,
+        "explanation": "Pasangan target ini tertukar."
+      },
+      {
+        "text": "Keduanya hanya bekerja pada sel germinal",
+        "correct": false,
+        "explanation": "Target utama gonadotropin testis adalah sel Leydig dan Sertoli."
+      },
+      {
+        "text": "FSH menghambat inhibin dan LH menghambat testosteron",
+        "correct": false,
+        "explanation": "FSH mendukung fungsi Sertoli dan inhibin; LH merangsang produksi testosteron oleh Leydig."
+      }
+    ],
+    "keyPoint": "Shortcut: LH → Leydig → testosteron; FSH → Sertoli → dukung spermatogenesis.",
+    "unitTitle": "Endokrinologi Reproduksi",
+    "sectionTitle": "Fisiologi testis",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Fisiologi testis",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.8 Hormon gonad dan plasenta",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-8-gonadal-and-placental-hormones",
+        "note": "Hormon reproduksi, gonad, dan plasenta."
+      },
+      {
+        "title": "NCBI Bookshelf · Physiology of GnRH and Gonadotrophin Secretion",
+        "type": "Referensi NCBI",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/",
+        "note": "Sekresi GnRH pulsatif dan regulasi LH/FSH."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u08x1",
+    "unit": "u08",
+    "sectionIndex": 0,
+    "difficulty": "application",
+    "stem": "Paparan cahaya berkurang pada malam hari. Jalur fisiologis yang paling sesuai untuk peningkatan melatonin adalah…",
+    "options": [
+      {
+        "text": "Sinyal dari retina melalui suprachiasmatic nucleus memodulasi jalur simpatis menuju pineal",
+        "correct": true,
+        "explanation": "Informasi cahaya dari retina disampaikan ke SCN, yang mengatur jalur otonom ke kelenjar pineal; kondisi gelap meningkatkan sekresi melatonin."
+      },
+      {
+        "text": "Adenohipofisis melepaskan melatonin langsung ke darah",
+        "correct": false,
+        "explanation": "Melatonin terutama diproduksi oleh kelenjar pineal."
+      },
+      {
+        "text": "Korteks adrenal mengubah kortisol menjadi melatonin",
+        "correct": false,
+        "explanation": "Melatonin disintesis di pineal dari serotonin, bukan dari kortisol adrenal."
+      },
+      {
+        "text": "TSH merangsang pineal sebagai satu-satunya pengendali",
+        "correct": false,
+        "explanation": "Regulasi utama ritme melatonin berkaitan dengan jalur retina–SCN–pineal."
+      }
+    ],
+    "keyPoint": "Cahaya–retina–SCN–jalur simpatis–pineal; gelap umumnya meningkatkan melatonin.",
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Pineal dan ritme sirkadian",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Pineal dan ritme sirkadian",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u08x2",
+    "unit": "u08",
+    "sectionIndex": 1,
+    "difficulty": "understanding",
+    "stem": "Ketika jaringan ginjal mendeteksi penurunan oksigen, hormon yang terutama meningkat untuk merangsang pembentukan eritrosit adalah…",
+    "options": [
+      {
+        "text": "Eritropoietin (EPO)",
+        "correct": true,
+        "explanation": "Hipoksia jaringan ginjal merangsang produksi EPO, yang bekerja pada prekursor eritroid di sumsum tulang."
+      },
+      {
+        "text": "Renin sebagai hormon utama pembentuk eritrosit",
+        "correct": false,
+        "explanation": "Renin mengawali sistem RAAS dan tidak menjadi hormon utama untuk eritropoiesis."
+      },
+      {
+        "text": "Kalsitriol",
+        "correct": false,
+        "explanation": "Kalsitriol berperan dalam homeostasis kalsium-fosfat."
+      },
+      {
+        "text": "ANP",
+        "correct": false,
+        "explanation": "ANP berperan dalam regulasi natriuresis dan volume/tekanan darah."
+      }
+    ],
+    "keyPoint": "Ginjal juga organ endokrin: hipoksia → EPO → stimulasi eritropoiesis di sumsum tulang.",
+    "unitTitle": "Kelenjar Pineal & Organ Endokrin Lain",
+    "sectionTitle": "Ginjal dan jantung sebagai organ endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Ginjal dan jantung sebagai organ endokrin",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.7 Kelenjar pineal",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland",
+        "note": "Melatonin dan ritme sirkadian."
+      },
+      {
+        "title": "OpenStax A&P 2e · 17.10 Organ dengan fungsi endokrin sekunder",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-10-organs-with-secondary-endocrine-functions",
+        "note": "Ginjal, jantung, saluran cerna, hati, adiposa, tulang, kulit, dan timus."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u09x1",
+    "unit": "u09",
+    "sectionIndex": 1,
+    "difficulty": "analysis",
+    "stem": "Pasien menggunakan glukokortikoid dosis tinggi dalam waktu lama. Mengapa penghentian mendadak dapat berisiko menimbulkan insufisiensi adrenal?",
+    "options": [
+      {
+        "text": "Umpan balik negatif menekan CRH dan ACTH sehingga korteks adrenal dapat mengalami atrofi fungsional",
+        "correct": true,
+        "explanation": "Glukokortikoid eksogen memberi umpan balik negatif pada hipotalamus dan hipofisis; paparan lama menekan ACTH dan dapat mengurangi kemampuan adrenal menghasilkan kortisol endogen."
+      },
+      {
+        "text": "Glukokortikoid eksogen meningkatkan ACTH terus-menerus",
+        "correct": false,
+        "explanation": "Glukokortikoid umumnya menekan CRH dan ACTH melalui umpan balik negatif."
+      },
+      {
+        "text": "Korteks adrenal tidak dipengaruhi ACTH",
+        "correct": false,
+        "explanation": "ACTH merupakan regulator penting zona fasikulata dan retikularis."
+      },
+      {
+        "text": "Penghentian mendadak meningkatkan aldosteron sehingga terjadi insufisiensi",
+        "correct": false,
+        "explanation": "Risiko utama adalah penekanan sumbu HPA dan kurangnya respons kortisol, bukan peningkatan aldosteron."
+      }
+    ],
+    "keyPoint": "Glukokortikoid lama menekan sumbu HPA. Penghentian harus mengikuti rencana klinis; jangan menghentikan obat sendiri.",
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Integrasi hormon dalam kondisi sehari-hari",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Integrasi hormon dalam kondisi sehari-hari",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "u09x2",
+    "unit": "u09",
+    "sectionIndex": 0,
+    "difficulty": "application",
+    "stem": "Dalam embriologi adrenal, pasangan asal perkembangan yang benar adalah…",
+    "options": [
+      {
+        "text": "Korteks adrenal dari mesoderm; medula adrenal dari sel krista neural",
+        "correct": true,
+        "explanation": "Korteks dan medula adrenal memiliki asal embriologis berbeda: korteks berasal dari mesoderm, medula dari sel krista neural."
+      },
+      {
+        "text": "Korteks dan medula seluruhnya berasal dari endoderm",
+        "correct": false,
+        "explanation": "Keduanya tidak berasal dari endoderm."
+      },
+      {
+        "text": "Korteks dari krista neural; medula dari mesoderm",
+        "correct": false,
+        "explanation": "Pasangan asal ini terbalik."
+      },
+      {
+        "text": "Korteks dari kantong Rathke; medula dari endoderm faring",
+        "correct": false,
+        "explanation": "Kantong Rathke membentuk adenohipofisis; bukan asal adrenal."
+      }
+    ],
+    "keyPoint": "Adrenal punya dua asal: cortex = mesoderm; medulla = neural crest.",
+    "unitTitle": "Embriologi & Integrasi Endokrin",
+    "sectionTitle": "Asal embriologis struktur endokrin",
+    "track": "preclinical",
+    "discipline": "Endokrinologi",
+    "topic": "Asal embriologis struktur endokrin",
+    "references": [
+      {
+        "title": "OpenStax A&P 2e · 17.11 Perkembangan dan penuaan sistem endokrin",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-11-development-and-aging-of-the-endocrine-system",
+        "note": "Asal embriologis sejumlah kelenjar endokrin dan perubahan terkait usia."
+      },
+      {
+        "title": "OpenStax A&P 2e · Chapter Review: Endocrine System",
+        "type": "Buku ajar terbuka",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-chapter-review",
+        "note": "Review integratif seluruh sistem endokrin."
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   }
 ]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "dm2-pilot-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Diagnosis",
+    "difficulty": "application",
+    "stem": "Perempuan 49 tahun datang untuk skrining. Glukosa plasma puasa setelah puasa 9 jam adalah 132 mg/dL. Ia tidak memiliki gejala klasik dan tidak sedang mengalami krisis hiperglikemik. Interpretasi dan langkah berikut yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Hasil berada pada rentang diabetes; lakukan pemeriksaan konfirmasi abnormal secara tepat waktu",
+        "correct": true,
+        "explanation": "GDP ≥126 mg/dL berada pada rentang diabetes. Karena pasien tanpa gejala klasik atau hiperglikemia tegas, diagnosis perlu dikonfirmasi dengan hasil abnormal kedua sesuai prinsip ADA 2026; gunakan pemeriksaan yang tepat dan interpretasikan secara klinis."
+      },
+      {
+        "text": "Prediabetes; tidak perlu pemeriksaan ulang",
+        "correct": false,
+        "explanation": "GDP 132 mg/dL berada di atas ambang diabetes 126 mg/dL, bukan rentang prediabetes 100–125 mg/dL."
+      },
+      {
+        "text": "Normal karena pasien tidak memiliki gejala",
+        "correct": false,
+        "explanation": "Tidak adanya gejala tidak meniadakan hasil laboratorium; hasil berada pada rentang diabetes tetapi perlu konfirmasi."
+      },
+      {
+        "text": "Diagnosis diabetes insipidus",
+        "correct": false,
+        "explanation": "Diabetes insipidus adalah gangguan keseimbangan air terkait ADH, bukan diagnosis dari GDP tinggi."
+      }
+    ],
+    "keyPoint": "Asimtomatik: hasil di rentang diabetes harus dikonfirmasi. Jangan menyamakan hasil satu kali dengan diagnosis final bila tidak ada hiperglikemia tegas.",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diagnosis"
+    ]
+  },
+  {
+    "id": "dm2-pilot-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Diagnosis",
+    "difficulty": "application",
+    "stem": "2. Pasien memiliki poliuria, polidipsia, dan glukosa plasma sewaktu 235 mg/dL. Interpretasi yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Memenuhi kriteria diabetes",
+        "correct": true,
+        "explanation": "Glukosa sewaktu ≥200 mg/dL disertai gejala klasik memenuhi kriteria diagnosis diabetes. Evaluasi klinis dan klasifikasi tetap diperlukan. ✅"
+      },
+      {
+        "text": "Normal",
+        "correct": false,
+        "explanation": "Nilai tersebut tidak termasuk normal."
+      },
+      {
+        "text": "Prediabetes",
+        "correct": false,
+        "explanation": "Kriteria prediabetes untuk glukosa sewaktu tidak disamakan dengan angka ini."
+      },
+      {
+        "text": "Diagnosis belum dapat dipikirkan",
+        "correct": false,
+        "explanation": "Diagnosis tidak dapat ditegakkan hanya dengan gejala tanpa pemeriksaan; pada kasus ini pemeriksaan sudah tersedia."
+      }
+    ],
+    "keyPoint": "Glukosa sewaktu ≥200 mg/dL disertai gejala klasik memenuhi kriteria diagnosis diabetes. Evaluasi klinis dan klasifikasi tetap diperlukan. ✅",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diagnosis"
+    ]
+  },
+  {
+    "id": "dm2-pilot-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Prediabetes",
+    "difficulty": "application",
+    "stem": "3. Hasil HbA1c 6,1%, GDP 118 mg/dL, dan TTGO 2 jam 160 mg/dL paling sesuai dengan…",
+    "options": [
+      {
+        "text": "Diabetes melitus",
+        "correct": false,
+        "explanation": "Ambang diabetes HbA1c ≥6,5%, GDP ≥126, atau TTGO 2 jam ≥200 mg/dL."
+      },
+      {
+        "text": "Prediabetes",
+        "correct": true,
+        "explanation": "HbA1c 5,7–6,4%, GDP 100–125, dan TTGO 2 jam 140–199 termasuk rentang prediabetes. ✅"
+      },
+      {
+        "text": "Normoglikemia",
+        "correct": false,
+        "explanation": "Ketiga hasil lebih tinggi dari rentang normal yang dirujuk untuk skrining ini."
+      },
+      {
+        "text": "Diabetes tipe 1",
+        "correct": false,
+        "explanation": "Tidak ada dasar untuk menyebutkan diabetes tipe 1 dari data ini."
+      }
+    ],
+    "keyPoint": "HbA1c 5,7–6,4%, GDP 100–125, dan TTGO 2 jam 140–199 termasuk rentang prediabetes. ✅",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Prediabetes"
+    ]
+  },
+  {
+    "id": "dm2-pilot-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Farmakologi",
+    "difficulty": "understanding",
+    "stem": "4. Mekanisme utama metformin yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Merangsang sekresi insulin langsung dari sel β",
+        "correct": false,
+        "explanation": "Merangsang sekresi insulin merupakan mekanisme sulfonilurea, bukan metformin."
+      },
+      {
+        "text": "Mengurangi produksi glukosa hati dan memperbaiki sensitivitas insulin",
+        "correct": true,
+        "explanation": "Metformin terutama mengurangi produksi glukosa hati dan memperbaiki sensitivitas insulin; ia tidak bekerja dengan merangsang sekresi insulin. ✅"
+      },
+      {
+        "text": "Menghambat reabsorpsi glukosa ginjal",
+        "correct": false,
+        "explanation": "Menghambat reabsorpsi glukosa ginjal adalah mekanisme SGLT2 inhibitor."
+      },
+      {
+        "text": "Menghambat enzim alfa-glukosidase di usus",
+        "correct": false,
+        "explanation": "Menghambat alfa-glukosidase bekerja pada pencernaan/absorpsi karbohidrat di usus."
+      }
+    ],
+    "keyPoint": "Metformin terutama mengurangi produksi glukosa hati dan memperbaiki sensitivitas insulin; ia tidak bekerja dengan merangsang sekresi insulin. ✅",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Farmakologi"
+    ]
+  },
+  {
+    "id": "dm2-pilot-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Komorbiditas kardiovaskular",
+    "difficulty": "application",
+    "stem": "5. Pasien DM tipe 2 memiliki penyakit kardiovaskular aterosklerotik. Saat memilih obat tambahan, pertimbangan penting menurut PNPK adalah…",
+    "options": [
+      {
+        "text": "Pertimbangkan SGLT2 inhibitor dan/atau GLP-1 RA dengan manfaat kardiovaskular",
+        "correct": true,
+        "explanation": "Pada ASCVD, SGLT2 inhibitor dan/atau agonis reseptor GLP-1 dengan manfaat kardiovaskular perlu dipertimbangkan, sesuai fungsi ginjal, ketersediaan, risiko, dan kondisi pasien. ✅"
+      },
+      {
+        "text": "Pilih obat hanya berdasarkan angka HbA1c tanpa melihat komorbiditas",
+        "correct": false,
+        "explanation": "Pilihan obat tidak ditentukan oleh HbA1c saja; komorbiditas kardiovaskular penting."
+      },
+      {
+        "text": "Semua pasien harus memakai sulfonilurea",
+        "correct": false,
+        "explanation": "Sulfonilurea dapat dipertimbangkan pada situasi tertentu tetapi bukan satu-satunya opsi dengan manfaat kardiovaskular khusus."
+      },
+      {
+        "text": "Semua pasien langsung menggunakan insulin basal-bolus",
+        "correct": false,
+        "explanation": "Insulin tidak otomatis menjadi satu-satunya pilihan pada semua pasien dengan ASCVD."
+      }
+    ],
+    "keyPoint": "Pada ASCVD, SGLT2 inhibitor dan/atau agonis reseptor GLP-1 dengan manfaat kardiovaskular perlu dipertimbangkan, sesuai fungsi ginjal, ketersediaan, risiko, dan kondisi pasien. ✅",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Komorbiditas kardiovaskular"
+    ]
+  },
+  {
+    "id": "dm2-pilot-06",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Diagnosis",
+    "difficulty": "analysis",
+    "stem": "Perempuan 52 tahun tanpa gejala klasik menjalani skrining. HbA1c laboratorium terstandar 6,7% pada satu pemeriksaan. Apa langkah interpretasi yang paling tepat?",
+    "options": [
+      {
+        "text": "Hasil berada pada rentang diabetes; konfirmasi dengan pemeriksaan abnormal kedua secara tepat waktu karena belum ada hiperglikemia yang tegas secara klinis",
+        "correct": true,
+        "explanation": "Ambang HbA1c ≥6,5% berada pada rentang diabetes, tetapi pada orang tanpa gejala klasik atau krisis hiperglikemik diagnosis perlu dikonfirmasi dengan dua hasil abnormal, pada waktu yang sama atau dua waktu berbeda."
+      },
+      {
+        "text": "Langsung menyatakan diagnosis pasti tanpa konfirmasi dalam semua keadaan",
+        "correct": false,
+        "explanation": "Pada orang tanpa gejala klasik/hiperglikemia tegas, pemeriksaan konfirmasi diperlukan."
+      },
+      {
+        "text": "Mengabaikan HbA1c dan hanya memakai glukosuria",
+        "correct": false,
+        "explanation": "Glukosuria bukan dasar tunggal penegakan diagnosis DM."
+      },
+      {
+        "text": "Menyatakan hasil normal karena HbA1c di bawah 7%",
+        "correct": false,
+        "explanation": "Ambang diagnosis HbA1c adalah ≥6,5%, bukan 7%. Target terapi HbA1c dan ambang diagnosis adalah konsep berbeda."
+      }
+    ],
+    "keyPoint": "Ambang diagnosis HbA1c ≥6,5%; tanpa hiperglikemia tegas, lakukan konfirmasi. Jangan mencampur ambang diagnosis dan target terapi.",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diagnosis"
+    ]
+  },
+  {
+    "id": "dm2-pilot-07",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Tatalaksana",
+    "difficulty": "analysis",
+    "stem": "Pria 48 tahun dengan DM tipe 2 baru terdiagnosis memiliki HbA1c 9,6%. Ia tidak mengalami penurunan berat badan cepat, ketosis, atau tanda dekompensasi metabolik. Setelah evaluasi klinis, pendekatan awal yang sesuai dengan ringkasan algoritma PNPK 2026 adalah…",
+    "options": [
+      {
+        "text": "Pertimbangkan kombinasi dua atau tiga obat antihiperglikemia bersama intervensi gaya hidup, dengan pemilihan individual",
+        "correct": true,
+        "explanation": "PNPK membedakan HbA1c >9% tanpa dekompensasi/penurunan berat badan cepat—kombinasi dua atau tiga obat dapat dipertimbangkan—dari pasien dengan dekompensasi yang mungkin memerlukan insulin."
+      },
+      {
+        "text": "Semua pasien dengan HbA1c >9% otomatis harus mendapat basal-bolus insulin",
+        "correct": false,
+        "explanation": "PNPK tidak menyamakan semua HbA1c >9% dengan indikasi otomatis basal-bolus; kondisi dekompensasi dan gambaran klinis perlu dinilai."
+      },
+      {
+        "text": "Tidak perlu intervensi karena HbA1c belum 10%",
+        "correct": false,
+        "explanation": "HbA1c 9,6% menunjukkan hiperglikemia yang memerlukan evaluasi dan intensifikasi sesuai kondisi pasien."
+      },
+      {
+        "text": "Hanya edukasi tanpa rencana farmakoterapi atau follow-up",
+        "correct": false,
+        "explanation": "Intervensi gaya hidup penting tetapi tidak menggantikan penilaian kebutuhan terapi farmakologis."
+      }
+    ],
+    "keyPoint": "Jebakan ujian: HbA1c >9% tidak otomatis sama dengan insulin untuk semua pasien; lihat dekompensasi metabolik dan penurunan berat badan cepat.",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Tatalaksana"
+    ]
+  },
+  {
+    "id": "dm2-pilot-08",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Tatalaksana",
+    "difficulty": "analysis",
+    "stem": "Pasien DM tipe 2 memiliki HbA1c 10,2%, penurunan berat badan cepat, poliuria berat, dan tanda dehidrasi. Berdasarkan prinsip PNPK 2026, pendekatan yang perlu dipertimbangkan adalah…",
+    "options": [
+      {
+        "text": "Evaluasi segera kondisi klinis dan dekompensasi; kombinasi insulin dengan obat antihiperglikemia lain dapat diperlukan",
+        "correct": true,
+        "explanation": "PNPK membedakan hiperglikemia >9% dengan dekompensasi metabolik/penurunan berat badan cepat; insulin bersama terapi lain dapat dipertimbangkan sesuai penilaian klinis."
+      },
+      {
+        "text": "Hanya observasi tiga bulan tanpa evaluasi",
+        "correct": false,
+        "explanation": "Gejala dehidrasi dan penurunan berat badan cepat memerlukan evaluasi segera, termasuk kemungkinan krisis hiperglikemik."
+      },
+      {
+        "text": "Memberi obat berdasarkan angka HbA1c saja tanpa menilai keadaan umum",
+        "correct": false,
+        "explanation": "Status klinis, dehidrasi, kemungkinan krisis, komorbiditas, dan faktor keselamatan harus dievaluasi."
+      },
+      {
+        "text": "Menunda evaluasi sampai pemeriksaan HbA1c berikutnya",
+        "correct": false,
+        "explanation": "Pasien bergejala dan dehidrasi tidak boleh menunggu evaluasi rutin."
+      }
+    ],
+    "keyPoint": "Pasien hiperglikemia berat dengan gejala dekompensasi perlu dinilai segera; keputusan insulin ditentukan oleh keadaan klinis, bukan angka tunggal saja.",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Tatalaksana"
+    ]
+  },
+  {
+    "id": "dm2-pilot-09",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Monitoring",
+    "difficulty": "application",
+    "stem": "Pasien DM tipe 2 sudah mencapai target glikemik dan terapi stabil tanpa perubahan regimen. Frekuensi pemeriksaan HbA1c yang disebut sebagai minimal pada kondisi stabil dalam PNPK 2026 adalah…",
+    "options": [
+      {
+        "text": "Sekurang-kurangnya dua kali setahun",
+        "correct": true,
+        "explanation": "PNPK menyebut minimal dua kali setahun bila sasaran tercapai dan kontrol stabil; evaluasi dapat lebih sering bila terapi berubah atau target belum tercapai."
+      },
+      {
+        "text": "Setiap minggu",
+        "correct": false,
+        "explanation": "Pemeriksaan HbA1c mingguan tidak diperlukan untuk pemantauan rutin."
+      },
+      {
+        "text": "Sekali setiap lima tahun",
+        "correct": false,
+        "explanation": "Interval ini terlalu panjang untuk pemantauan diabetes."
+      },
+      {
+        "text": "Tidak perlu diperiksa lagi setelah target tercapai",
+        "correct": false,
+        "explanation": "Kontrol stabil tetap memerlukan pemantauan berkala."
+      }
+    ],
+    "keyPoint": "HbA1c stabil dan sesuai target: minimal dua kali per tahun; lebih sering jika terapi berubah atau target belum tercapai.",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Monitoring"
+    ]
+  },
+  {
+    "id": "dm2-pilot-10",
+    "topic": "Diabetes Melitus Tipe 2",
+    "subtopic": "Monitoring",
+    "difficulty": "application",
+    "stem": "Pasien DM tipe 2 baru mengalami perubahan terapi karena HbA1c masih di atas target. Kapan evaluasi HbA1c berikutnya umumnya lebih tepat dilakukan menurut ringkasan PNPK 2026?",
+    "options": [
+      {
+        "text": "Sekitar tiga bulan, sesuai kondisi dan perubahan terapi",
+        "correct": true,
+        "explanation": "PNPK menyebut pemantauan lebih sering, misalnya tiap tiga bulan, bila terapi berubah atau target belum tercapai."
+      },
+      {
+        "text": "Tujuh hari setelah perubahan terapi untuk menilai HbA1c baru",
+        "correct": false,
+        "explanation": "HbA1c mencerminkan paparan glukosa beberapa bulan; tujuh hari terlalu singkat untuk menilai perubahan secara memadai."
+      },
+      {
+        "text": "Dua tahun kemudian",
+        "correct": false,
+        "explanation": "Terlalu lama bila target belum tercapai atau regimen baru diubah."
+      },
+      {
+        "text": "Hanya jika pasien mengalami hipoglikemia berat",
+        "correct": false,
+        "explanation": "Pemantauan HbA1c digunakan untuk evaluasi pencapaian target, bukan hanya setelah hipoglikemia."
+      }
+    ],
+    "keyPoint": "Terapi berubah atau target belum tercapai: pertimbangkan evaluasi HbA1c lebih sering, umumnya sekitar 3 bulan.",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "references": [
+      {
+        "title": "PNPK Tatalaksana DM Tipe 2 Dewasa, KMK HK.01.07/MENKES/302/2026",
+        "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes3022026"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026",
+        "url": "https://professional.diabetes.org/standards-of-care"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Monitoring"
+    ]
+  }
+]

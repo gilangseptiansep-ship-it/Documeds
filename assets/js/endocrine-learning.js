@@ -42,8 +42,9 @@
   const params=new URLSearchParams(location.search);
   const requestedUnit=params.get("unit")||"u01";
   const requestedTopic=params.get("topic")||"";
+  let currentTopic=requestedTopic;
   let curriculum=[], glossary=[], quizBank=[], recallBank=[];
-  let currentUnit="u01", layer="quick", currentQuiz=[], quizIndex=0, quizScore=0, answered=false;
+  let currentUnit="u01", layer=(params.get("layer")||"quick"), currentMainTab=(params.get("tab")||"library"), currentQuiz=[], quizIndex=0, quizScore=0, answered=false;
   let currentRecall=[], recallIndex=0, recallRevealed=false;
   const unitById=id=>curriculum.find(u=>u.id===id);
   const titleForUnit=id=>unitById(id)?.title||id;
@@ -76,10 +77,24 @@
     $("#unitProgressText").textContent=`${done}/${curriculum.length} unit`;
     $("#unitProgressBar").style.width=`${done/curriculum.length*100}%`;
   }
+  function syncLearningUrl(){
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set("unit", currentUnit);
+      url.searchParams.set("layer", layer);
+      url.searchParams.set("tab", currentMainTab);
+      if(currentTopic) url.searchParams.set("topic", currentTopic);
+      else url.searchParams.delete("topic");
+      history.replaceState(history.state, "", url.pathname + url.search + url.hash);
+    } catch (error) {
+      console.warn("Documeds: URL state tidak dapat disinkronkan", error);
+    }
+  }
   function selectUnit(id){
     if(!unitById(id)) return;
+    if(id !== currentUnit) currentTopic = "";
     currentUnit=id; renderNav(); renderUnit();
-    const url=new URL(location.href); url.searchParams.set("unit",id); history.replaceState({},"",url);
+    syncLearningUrl();
   }
   function linkGlossaryTerms(root){
     if(!root || !glossary.length) return;
@@ -129,26 +144,97 @@
       if(changed){ if(cursor<text.length) fragment.append(document.createTextNode(text.slice(cursor))); node.replaceWith(fragment); }
     }
   }
+  function renderInlineMedia(unitId, sectionIndex){
+    const item = window.DOCUMEDS_ENDOCRINE_MEDIA?.[unitId]?.[sectionIndex];
+    if(!item) return "";
+    const visuals = (item.visuals||[]).map(v=>{
+      const label=escapeHTML(v.label||"VISUAL LEARNING"), title=escapeHTML(v.title||"Visual pendamping"), note=escapeHTML(v.note||""), focus=escapeHTML(v.focus||""), source=escapeHTML(v.source||"Sumber eksternal"), url=escapeHTML(v.url||"#");
+      if(v.kind==="image"){
+        const src=escapeHTML(v.src||""), alt=escapeHTML(v.alt||v.title||"Gambar pembelajaran"), caption=escapeHTML(v.caption||""), sourceUrl=escapeHTML(v.sourceUrl||"#"), licenseUrl=escapeHTML(v.licenseUrl||"#");
+        const contextNote=note?`<p class="dm-image-context">${note}</p>`:"";
+        const legend=Array.isArray(v.legend)&&v.legend.length?`<ul class="dm-image-legend">${v.legend.map(entry=>`<li><strong>${escapeHTML(entry.term||"")}</strong><span>${escapeHTML(entry.definition||"")}</span></li>`).join("")}</ul>`:"";
+        return `<article class="dm-media-card dm-inline-media-card"><span class="dm-media-label">${label}</span><h4>${title}</h4>${contextNote}<figure class="dm-media-figure"><button class="dm-image-trigger" type="button" data-dm-image-open data-title="${title}"><img data-dm-fallback src="${src}" alt="${alt}" loading="lazy" decoding="async"><span class="dm-zoom-hint">Klik untuk perbesar ⤢</span></button><figcaption>${caption}</figcaption></figure>${legend}${focus?`<div class="dm-visual-explanation"><strong>Yang perlu kamu lihat</strong><p>${focus}</p></div>`:""}<details class="dm-source-note"><summary>Sumber, pembuat & lisensi</summary><p>${source}</p><p><a href="${sourceUrl}" target="_blank" rel="noopener noreferrer">Halaman sumber ↗</a> · <a href="${licenseUrl}" target="_blank" rel="noopener noreferrer">Baca lisensi ↗</a></p></details></article>`;
+      }
+      if(v.kind==="diagram"){
+        const src=escapeHTML(v.src||""), alt=escapeHTML(v.alt||v.title||"Skema konsep"), caption=escapeHTML(v.caption||"");
+        const contextNote=note?`<p class="dm-image-context">${note}</p>`:"";
+        return `<article class="dm-media-card dm-inline-media-card"><span class="dm-media-label">${label}</span><h4>${title}</h4>${contextNote}<figure class="dm-media-figure"><button class="dm-image-trigger" type="button" data-dm-image-open data-title="${title}"><img src="${src}" alt="${alt}" loading="lazy" decoding="async"><span class="dm-zoom-hint">Klik untuk perbesar ⤢</span></button><figcaption>${caption}</figcaption></figure>${focus?`<div class="dm-visual-explanation"><strong>Fokus belajar</strong><p>${focus}</p></div>`:""}<p class="dm-source-note">${source}</p></article>`;
+      }
+      return `<article class="dm-media-card dm-inline-media-card"><span class="dm-media-label">${label}</span><h4>${title}</h4><p>${note}</p>${focus?`<div class="dm-visual-explanation"><strong>Yang perlu diamati</strong><p>${focus}</p></div>`:""}<a class="dm-resource-link" href="${url}" target="_blank" rel="noopener noreferrer">Buka visual / viewer asli ↗</a><p class="dm-source-note">${source}</p></article>`;
+    }).join("");
+    const videos = (item.videos||[]).map(v=>{
+      const title=escapeHTML(v.title||"Video pembelajaran"), id=escapeHTML(v.id||""), creator=escapeHTML(v.creator||"Kanal YouTube"), language=escapeHTML(v.language||"Bahasa belum dicantumkan"), note=escapeHTML(v.note||""), source=escapeHTML(v.source||`https://www.youtube.com/watch?v=${v.id||""}`), sourceNote=escapeHTML(v.sourceNote||"");
+      return `<article class="dm-curated-video"><div class="dm-curated-video-intro"><span class="dm-media-label">VIDEO PENDAMPING · ${language.toUpperCase()}</span><h4>${title}</h4><p>${note}</p><p class="dm-video-byline">Oleh: <strong>${creator}</strong></p></div><div class="dm-video-embed" data-youtube-id="${id}" data-title="${title}" data-creator="${creator}" data-source-url="${source}"></div><div class="dm-video-source-note">${sourceNote} <a href="${source}" target="_blank" rel="noopener noreferrer">Buka video di YouTube ↗</a></div></article>`;
+    }).join("");
+    if(!visuals.length && !videos.length) return "";
+    return `<section class="dm-inline-learning-media"><div class="dm-inline-section-title"><span>VISUAL & VIDEO PENDAMPING</span><small>Disusun sesuai subbab yang sedang dipelajari</small></div>${visuals?`<div class="dm-media-grid">${visuals}</div>`:""}${videos?`<div class="dm-curated-video-list">${videos}</div>`:""}</section>`;
+  }
+  function visualKindLabel(item){
+    const kinds=new Set((item.visuals||[]).map(v=>v.kind));
+    const hasVideo=(item.videos||[]).length>0;
+    const labels=[];
+    if(kinds.has("image")) labels.push("Foto / gambar");
+    if(kinds.has("diagram")) labels.push("Diagram");
+    if(kinds.has("reference")) labels.push("Viewer / referensi");
+    if(hasVideo) labels.push("Video");
+    return labels.join(" · ") || "Visual pendamping";
+  }
+  function visualIndexMarkup(unit){
+    const map=window.DOCUMEDS_ENDOCRINE_MEDIA?.[unit.id]||{};
+    const entries=unit.sections.map((section,index)=>({section,index,item:map[String(index)]||map[index]}))
+      .filter(entry=>entry.item && (((entry.item.visuals||[]).length)||((entry.item.videos||[]).length)));
+    if(!entries.length) return `<div class="empty">Belum ada visual terkurasi untuk unit ini. Materi teks dan referensi utama tetap tersedia.</div>`;
+    return `<div class="dm-visual-index-grid">${entries.map(({section,index,item})=>{
+      const visuals=item.visuals||[], videos=item.videos||[];
+      const thumb=visuals.find(v=>(v.kind==="image"||v.kind==="diagram")&&v.src);
+      const thumbHtml=thumb?`<div class="dm-visual-index-thumb"><img src="${escapeHTML(thumb.src)}" alt="${escapeHTML(thumb.alt||thumb.title||section.title)}" loading="lazy" decoding="async"></div>`:`<div class="dm-visual-index-thumb dm-visual-index-placeholder"><span>${videos.length?"▶":"✦"}</span></div>`;
+      const names=[...visuals.map(v=>v.title),...videos.map(v=>v.title)].slice(0,5);
+      const summary=visuals.map(v=>v.focus||v.note||v.caption||"").find(Boolean)||videos[0]?.note||"Visual pendamping untuk membantu membentuk gambaran sebelum mengingat detail.";
+      return `<article class="dm-visual-index-card">${thumbHtml}<div class="dm-visual-index-body"><span class="dm-media-label">${escapeHTML(visualKindLabel(item))}</span><h3>${escapeHTML(section.title)}</h3><p class="dm-visual-index-summary">${escapeHTML(summary)}</p><ul>${names.map(n=>`<li>${escapeHTML(n)}</li>`).join("")}</ul><div class="dm-visual-index-meta"><span>${visuals.length} visual</span><span>${videos.length} video</span></div><button type="button" class="btn primary" data-visual-jump data-visual-unit="${unit.id}" data-visual-section="${index}">Lihat pada subbab ↗</button></div></article>`;
+    }).join("")}</div>`;
+  }
+  function renderVisualIndexes(unit){
+    const markup=visualIndexMarkup(unit);
+    ["#unitVisualIndexLayer","#unitVisualIndexMain"].forEach(selector=>{
+      const target=$(selector);
+      if(target) target.innerHTML=markup;
+    });
+    $$('[data-visual-jump]').forEach(button=>button.addEventListener('click',()=>{
+      const targetUnit=button.dataset.visualUnit;
+      const sectionIndex=Number(button.dataset.visualSection);
+      if(!unitById(targetUnit) || !Number.isInteger(sectionIndex)) return;
+      if(currentUnit!==targetUnit) selectUnit(targetUnit);
+      setMainTab("library");
+      setLayer("deep");
+      requestAnimationFrame(()=>{
+        const section=document.getElementById(`section-${targetUnit}-${sectionIndex}`);
+        if(section){
+          section.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+          section.setAttribute('tabindex','-1');
+          section.focus({preventScroll:true});
+        }
+      });
+    }));
+  }
   function renderUnit(){
     const unit=unitById(currentUnit); if(!unit) return;
     const index=curriculum.indexOf(unit)+1;
     const completed=readStore("completed",[]);
     const unitDone=completed.includes(`endokrin-${unit.id}`);
-    const topicDone=requestedTopic && completed.includes(requestedTopic);
+    const topicDone=currentTopic && completed.includes(currentTopic);
     const sections=unit.sections.map((s,i)=>{
-      const img=s.diagram?`<figure class="figure"><img loading="lazy" src="../../assets/illustrations/endocrine/${escapeHTML(s.diagram)}" alt="Skema konsep: ${escapeHTML(s.title)}"><figcaption>Skema konsep orisinal Documeds. Ini diagram penjelasan, bukan foto anatomi atau preparat histologi asli.</figcaption></figure>`:"";
-      return `<article class="section-card" id="section-${unit.id}-${i}"><h3>${escapeHTML(s.title)}</h3>${img}${s.html}</article>`;
+      const img=s.diagram?`<figure class="figure endocrine-schematic"><img loading="lazy" src="../../assets/illustrations/endocrine/${escapeHTML(s.diagram)}" alt="Skema konsep: ${escapeHTML(s.title)}"><figcaption>Skema konsep orisinal Documeds — bukan foto anatomi atau preparat histologi asli.</figcaption></figure>`:"";
+      const inlineMedia=renderInlineMedia(unit.id,i);
+      return `<article class="section-card" id="section-${unit.id}-${i}"><h3>${escapeHTML(s.title)}</h3>${s.html}${img}${inlineMedia}</article>`;
     }).join("");
     const objectives=unit.objectives.map(x=>`<li>${escapeHTML(x)}</li>`).join("");
     const quick=unit.quick_points.map(x=>`<div class="quick-point"><span>✓</span><div>${escapeHTML(x)}</div></div>`).join("");
     const references=unit.references||[];
-    const visuals=unit.visual_sources||[];
     const referenceCards=references.map(r=>`<div class="resource"><span class="resource-type">${escapeHTML(r.type||'Sumber belajar')}</span><strong>${escapeHTML(r.title)}</strong><p>${escapeHTML(r.note||'')}</p><a href="${escapeHTML(r.url)}" target="_blank" rel="noopener noreferrer">Buka referensi ↗</a></div>`).join("");
-    const visualCards=visuals.map(r=>`<div class="resource"><span class="resource-type">Visual asli / sumber eksternal</span><strong>${escapeHTML(r.title)}</strong><p>${escapeHTML(r.note||'')}</p><a href="${escapeHTML(r.url)}" target="_blank" rel="noopener noreferrer">Buka visual di sumber asli ↗</a></div>`).join("");
     $("#unitContent").innerHTML=`
       <section class="panel">
         <div class="unit-head"><div><div class="meta-row"><span class="pill">PRECLINICAL · UNIT ${String(index).padStart(2,"0")}</span><span class="pill lav">${escapeHTML(unit.level)}</span><span class="pill peach">Quick Learn + Deep Learn</span></div><h2>${escapeHTML(unit.title)}</h2><p>${escapeHTML(unit.subtitle)}</p></div><div class="unit-icon" aria-hidden="true">${unit.icon}</div></div>
-        <div class="actions"><button class="action-btn ${unitDone?"active":""}" id="unitComplete">${unitDone?"✓ Unit selesai":"Tandai unit selesai"}</button>${requestedTopic?`<button class="action-btn ${topicDone?"active":""}" id="topicComplete">${topicDone?"✓ Topik katalog dipelajari":"Tandai topik ini dipelajari"}</button>`:""}<span class="unit-complete" id="unitSaveStatus">Progress tersimpan di browser ini.</span></div>
+        <div class="actions"><button class="action-btn ${unitDone?"active":""}" id="unitComplete">${unitDone?"✓ Unit selesai":"Tandai unit selesai"}</button>${currentTopic?`<button class="action-btn ${topicDone?"active":""}" id="topicComplete">${topicDone?"✓ Topik katalog dipelajari":"Tandai topik ini dipelajari"}</button>`:""}<span class="unit-complete" id="unitSaveStatus">Progress tersimpan di browser ini.</span></div>
       </section>
       <div class="tabs" role="tablist" aria-label="Lapisan pembelajaran"><button class="tab ${layer==="quick"?"active":""}" data-layer="quick" role="tab" aria-selected="${layer==="quick"}">⚡ Quick Learn</button><button class="tab ${layer==="deep"?"active":""}" data-layer="deep" role="tab" aria-selected="${layer==="deep"}">🔎 Deep Learn</button><button class="tab" data-layer="visual" role="tab" aria-selected="false">🖼️ Visual & preparat</button></div>
       <section class="layer" id="layer-quick" ${layer!=="quick"?"hidden":""}>
@@ -161,9 +247,11 @@
         <article class="panel"><h2>🧠 Recall cepat unit ini</h2><p>Sudah selesai membaca? Coba panggil kembali konsep utama tanpa melihat catatan.</p><button class="btn primary" data-jump="recall" data-recall-unit="${unit.id}">Mulai Recall Unit Ini →</button></article>
       </section>
       <section class="layer" id="layer-visual" ${layer!=="visual"?"hidden":""}>
-        <article class="panel"><h2>🖼️ Visual Learning</h2><p>Diagram di dalam Documeds adalah <strong>skema konsep orisinal</strong> untuk menjelaskan alur. Untuk melihat foto anatomi atau mikrograf/preparat asli, buka sumber aslinya melalui tautan di bawah. Kami tidak mengunduh atau mengunggah ulang gambar yang hak ciptanya tidak mengizinkan.</p><div class="resource-grid">${visualCards}</div><div class="callout warning"><strong>Hak cipta visual:</strong> foto preparat Histology Guide dibuka langsung di situs pemiliknya. Documeds tidak mengunduh, menyalin, menyimpan, atau menayangkan ulang gambar tersebut. Skema SVG di materi dibuat khusus untuk Documeds dan diberi label sebagai skema konsep, bukan foto asli.</div><div class="callout info"><strong>Tips melihat preparat:</strong> mulai dari pembesaran rendah untuk mengenali susunan umum jaringan, lalu perbesar untuk melihat sel/struktur spesifik. Cocokkan dengan keterangan sumber, jangan menebak hanya dari warna.</div></article>
+        <article class="panel"><h2>🖼️ Visual Learning untuk unit ini</h2><p>Visual utama sudah ditempatkan langsung setelah subbab yang menjelaskannya. Gunakan peta ini untuk melompat ke anatomi, histologi, diagram fisiologi, viewer preparat, atau video yang sesuai.</p><div id="unitVisualIndexLayer"></div><div class="callout info"><strong>Cara mengamati:</strong> mulai dari orientasi dan pembesaran rendah, kenali struktur besar, baru periksa detail. Baca caption dan “Yang perlu kamu lihat”. Label yang diterjemahkan ke Bahasa Indonesia adalah keterangan Documeds; label asli gambar tetap dihormati.</div></article>
       </section>`;
+    renderVisualIndexes(unit);
     linkGlossaryTerms($("#unitContent"));
+    if(window.DocumedsMedia) window.DocumedsMedia.init($("#unitContent"));
     $$('[data-layer]').forEach(btn=>btn.addEventListener("click",()=>setLayer(btn.dataset.layer)));
     $$('[data-jump]').forEach(btn=>btn.addEventListener("click",()=>{
       const target=btn.dataset.jump;
@@ -178,18 +266,20 @@
       renderNav(); renderUnit(); toast(done.includes(key)?"Yeay! Unit ini tercatat selesai. 💚":"Status unit diperbarui.");
     });
     $("#topicComplete")?.addEventListener("click",()=>{
-      let done=readStore("completed",[]); done=done.includes(requestedTopic)?done.filter(x=>x!==requestedTopic):[...done,requestedTopic]; writeStore("completed",done); if(done.includes(requestedTopic))recordActivity();
-      renderUnit(); renderNav(); toast(done.includes(requestedTopic)?"Topik katalog berhasil ditandai. 💚":"Tanda topik dibatalkan.");
+      let done=readStore("completed",[]); done=done.includes(currentTopic)?done.filter(x=>x!==currentTopic):[...done,currentTopic]; writeStore("completed",done); if(done.includes(currentTopic))recordActivity();
+      renderUnit(); renderNav(); toast(done.includes(currentTopic)?"Topik katalog berhasil ditandai. 💚":"Tanda topik dibatalkan.");
     });
   }
   function setLayer(name){
     layer=name;
     $$("[data-layer]").forEach(btn=>{btn.classList.toggle("active",btn.dataset.layer===name);btn.setAttribute("aria-selected",String(btn.dataset.layer===name));});
     $$(".layer").forEach(section=>section.hidden=section.id!==`layer-${name}`);
+    syncLearningUrl();
   }
   function setMainTab(name){
     $$("[data-main-tab]").forEach(btn=>{btn.classList.toggle("active",btn.dataset.mainTab===name);btn.setAttribute("aria-selected",String(btn.dataset.mainTab===name));});
     $$(".main-panel").forEach(panel=>panel.hidden=panel.id!==`main-${name}`);
+    syncLearningUrl();
   }
   function resourceForUnit(id){
     const commonHist="https://www.histologyguide.org/galleryview/13-endocrine-glands.html";
@@ -344,6 +434,9 @@
   }
   function renderAll(){
     renderNav();populateSelectors();renderUnit();renderGlossary();bindPage();
+    setMainTab(["library","quiz","recall","glossary","visual"].includes(currentMainTab)?currentMainTab:"library");
+    setLayer(["quick","deep","visual"].includes(layer)?layer:"quick");
+    syncLearningUrl();
   }
   document.addEventListener("DOMContentLoaded",loadData);
 })();

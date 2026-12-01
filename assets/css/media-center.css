@@ -52,3 +52,53 @@
 .dm-unavailable{padding:16px;border:1px dashed #d9bcae;border-radius:12px;background:#fff8f4;color:#87695e;font-size:.82rem}
 @media(max-width:760px){.dm-media-grid{grid-template-columns:1fr}.dm-video-form{grid-template-columns:1fr}.dm-video-form button{width:100%}.dm-media-card{padding:11px}.dm-hotspot-diagram{min-height:190px}}
 @media(prefers-reduced-motion:reduce){.dm-image-trigger img,.dm-hotspot-diagram .dm-node rect{transition:none}}
+
+/* v2: inline, topic-matched media blocks for preclinical units */
+.dm-inline-learning-media{margin:18px 0 6px;padding:15px;border:1px solid #e0ece5;border-radius:19px;background:linear-gradient(135deg,#f8fcf9,#f7f5fc)}
+.dm-inline-section-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.dm-inline-section-title span{font-size:.68rem;letter-spacing:.1em;font-weight:950;color:#4d8b7c}
+.dm-inline-section-title small{font-size:.72rem;color:#7c9091}
+.dm-inline-media-card{box-shadow:none;padding:13px}
+.dm-inline-media-card h4,.dm-curated-video h4{margin:0 0 7px;color:#29434a;font-size:.98rem}
+.dm-inline-media-card>p{font-size:.82rem;line-height:1.55;color:#60777a}
+.dm-visual-explanation{margin:10px 0;padding:11px 13px;border-radius:13px;background:#f0f7f3;border:1px solid #dcece4}
+.dm-visual-explanation strong{display:block;color:#367568;font-size:.78rem;margin-bottom:4px}
+.dm-visual-explanation p{margin:0;color:#566f70;font-size:.8rem;line-height:1.55}
+.dm-resource-link{display:inline-flex;align-items:center;margin-top:9px;padding:8px 11px;border-radius:10px;background:#eaf4ee;color:#347467;font-weight:850;text-decoration:none;font-size:.78rem}
+.dm-resource-link:hover{background:#dff0e6}
+.dm-curated-video-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:13px}
+.dm-curated-video{min-width:0;padding:12px;border-radius:16px;background:#fff;border:1px solid #e2ece6}
+.dm-curated-video-intro p{margin:5px 0;color:#647a7d;font-size:.79rem;line-height:1.5}
+.dm-video-byline{font-size:.74rem!important;color:#55756c!important}
+.dm-video-source-note{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:7px;color:#718589;font-size:.72rem}
+.dm-video-source-note a{color:#327b70;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.endocrine-schematic{margin-top:14px}
+.endocrine-schematic img{background:#fbfdfb;border:1px solid #e5eee8;border-radius:15px;padding:5px}
+@media(max-width:760px){.dm-curated-video-list{grid-template-columns:1fr}.dm-inline-learning-media{padding:10px}.dm-inline-section-title{align-items:flex-start;flex-direction:column;gap:3px}}
+
+.dm-image-context{margin:0 0 10px;color:#60777a;font-size:.82rem;line-height:1.55}
+.dm-image-legend{display:grid;gap:8px;margin:10px 0;padding:12px 14px;list-style:none;background:#fbfdfb;border:1px solid #e3eee7;border-radius:14px}
+.dm-image-legend li{display:grid;grid-template-columns:minmax(100px,.75fr) minmax(0,1.7fr);gap:10px;align-items:start;font-size:.79rem;line-height:1.5}
+.dm-image-legend strong{color:#347568}
+.dm-image-legend span{color:#5e7477}
+@media(max-width:520px){.dm-image-legend li{grid-template-columns:1fr;gap:2px}}
+
+
+/* v3: unit-aware visual index and media-first reading flow */
+.dm-visual-index-note{margin:12px 0 16px;padding:13px 15px;border-radius:14px;background:#f0f7f3;border:1px solid #dcece4;color:#55736c;font-size:.84rem;line-height:1.6}
+.dm-visual-index-note strong{color:#347568}
+.dm-visual-index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.dm-visual-index-card{overflow:hidden;display:flex;flex-direction:column;min-width:0;border:1px solid #e0eae5;border-radius:17px;background:#fff;box-shadow:0 5px 18px rgba(38,79,67,.045)}
+.dm-visual-index-thumb{height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#f0f7f3,#f1effa)}
+.dm-visual-index-thumb img{width:100%;height:100%;object-fit:contain;padding:9px}
+.dm-visual-index-placeholder span{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#fff;color:#4d8b7c;font-size:1.2rem;box-shadow:0 5px 16px rgba(38,79,67,.08)}
+.dm-visual-index-body{padding:14px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.dm-visual-index-body h3{margin:5px 0 7px;color:#29434a;font-size:1rem;line-height:1.35}
+.dm-visual-index-summary{margin:0 0 8px;color:#62797a;font-size:.8rem;line-height:1.55}
+.dm-visual-index-body ul{margin:4px 0 10px;padding-left:18px;color:#607779;font-size:.78rem;line-height:1.5}
+.dm-visual-index-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;margin-bottom:11px;color:#68817e;font-size:.7rem;font-weight:800}
+.dm-visual-index-meta span{padding:4px 8px;border-radius:999px;background:#f2f7f4}
+.dm-visual-index-card .btn{margin-top:0}
+.dm-inline-learning-media{scroll-margin-top:88px}
+.section-card[id^="section-"]{scroll-margin-top:86px}
+@media(max-width:760px){.dm-visual-index-grid{grid-template-columns:1fr}.dm-visual-index-thumb{height:180px}}

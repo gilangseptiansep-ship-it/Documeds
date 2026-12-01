@@ -1,44 +1,81 @@
-# DOCUMEDS — Media Sources & Licenses (Visual Learning v1)
+# Documeds Visual Learning v2 — Sources & Licenses
 
-Tanggal pemeriksaan halaman sumber: 1 Desember 2026. Aset pihak ketiga berikut ditampilkan langsung dari host Wikimedia Commons; file tidak diubah. Jika nanti file diunduh dan disimpan lokal, salin informasi atribusi ini dan cek ulang halaman lisensi sebelum distribusi.
+## Prinsip penempatan
+- Visual ditempatkan setelah paragraf konsep yang relevan pada subbabnya, bukan dikumpulkan terpisah tanpa konteks.
+- Setiap gambar memiliki alt text, caption, “yang perlu diamati”, dan tautan sumber/lisensi.
+- Skema SVG buatan Documeds selalu diberi label “skema konsep”, bukan mikrograf atau foto anatomi asli.
+- Preparat Histology Guide tetap dibuka pada viewer pemilik; Documeds tidak menyalin atau meng-host ulang slide yang tidak memiliki izin re-use.
 
-## 1. Diagram anatomi tiroid tampak anterior
-- File: `Anterior thyroid.jpg`
-- Pembuat: CFCF
-- Sumber: https://commons.wikimedia.org/wiki/File:Anterior_thyroid.jpg
-- Media URL: https://upload.wikimedia.org/wikipedia/commons/e/e1/Anterior_thyroid.jpg
-- Lisensi: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
-- Perubahan: tidak ada; label asli berbahasa Inggris. Terjemahan disediakan sebagai legenda teks terpisah.
-- Atribusi yang ditampilkan: “Anterior thyroid.jpg” oleh CFCF, Wikimedia Commons, CC BY-SA 3.0.
+## Gambar dari Wikimedia Commons yang ditampilkan inline
+1. **Tiroid — anatomi anterior**: CFCF, “Anterior thyroid.jpg”, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Anterior_thyroid.jpg
+2. **Tiroid — histologi H&E**: Bhavya akula, “Histology of Thyroid gland.jpg”, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Histology_of_Thyroid_gland.jpg
+3. **Hipofisis — anatomi**: Bnulrich, “Pituitary Gland.png”, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Pituitary_Gland.png
+4. **Hipofisis — histologi pars distalis**: Mikael Häggström, M.D., “Histology of pars distalis of the anterior pituitary with chromophobes, basophils, and acidophils.jpg”, CC0 1.0. https://commons.wikimedia.org/wiki/File:Histology_of_pars_distalis_of_the_anterior_pituitary_with_chromophobes,_basophils,_and_acidophils.jpg
+5. **Peta sistem endokrin manusia**: OpenStax, Tomáš Kebert, dan umimeto.org, “Endocrine English.svg”, CC BY-SA 4.0. Label Inggris diberi legenda padanan Indonesia di halaman Documeds. https://commons.wikimedia.org/wiki/File:Endocrine_English.svg
+6. **Paratiroid — histologi H&E**: Mikael Häggström, M.D., “Parathyroid oxyphil and chief cells - annotated.jpg”, CC0 1.0. https://commons.wikimedia.org/wiki/File:Parathyroid_oxyphil_and_chief_cells_-_annotated.jpg
+7. **Adrenal — histologi**: Jpogi (diunggah ke Commons oleh Tilifa Ocaufa), “Adrenal cortex labelled.jpg”, CC0 1.0. https://commons.wikimedia.org/wiki/File:Adrenal_cortex_labelled.jpg
+8. **Pankreas — histologi low power**: Netha Hussain, “Histology of the pancreas.jpg”, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Histology_of_the_pancreas.jpg
 
-## 2. Preparat histologi tiroid H&E
-- File: `Histology of Thyroid gland.jpg`
-- Pembuat: Bhavya akula
-- Sumber: https://commons.wikimedia.org/wiki/File:Histology_of_Thyroid_gland.jpg
-- Media URL: https://upload.wikimedia.org/wikipedia/commons/b/bf/Histology_of_Thyroid_gland.jpg
-- Lisensi: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-- Perubahan: tidak ada.
-- Atribusi yang ditampilkan: “Histology of Thyroid gland.jpg” oleh Bhavya akula, Wikimedia Commons, CC BY-SA 4.0.
+Catatan lisensi: atribusi, tautan lisensi, dan indikasi bahwa gambar tidak dimodifikasi ditampilkan bersama gambar. Untuk aset CC BY-SA, adaptasi/redistribusi harus mematuhi ketentuan ShareAlike. Pada versi ini gambar tersebut dipanggil langsung dari Wikimedia Commons, bukan disimpan ulang di repository.
 
-## 3. Diagram patofisiologi DM tipe 2
-- File: `assets/illustrations/t2dm-pathophysiology.svg`
-- Pembuat: Documeds (diagram skematik original)
-- Keterangan: skema edukasi; bukan foto anatomi, histologi, atau hasil pemeriksaan pasien.
+## Viewer histologi eksternal
+- Histology Guide — Endocrine glands: https://www.histologyguide.org/galleryview/13-endocrine-glands.html
+- Slide yang relevan: hipofisis MH 149/MH 150a; tiroid MH 151; paratiroid MH 154; adrenal MH 155a/MHS 216; pankreas MH 131/MHS 211/MH 133/UCSF 295.
+- Tautan slide hanya berfungsi sebagai navigasi dan panduan pengamatan. Ikuti terms pemilik situs; jangan mengunduh, menyalin, atau menayangkan ulang tanpa izin.
 
-## 4. Diagram sumbu HPT
-- Dibuat untuk Documeds sebagai skema original; disusun sebagai ringkasan pembelajaran berdasarkan OpenStax, Anatomy & Physiology 2e, Section 17.3 dan 17.4.
-- Rujukan: https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus dan https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland.
-- Diagram disederhanakan dan bukan pengganti uraian fisiologi lengkap.
+## Video terkurasi — tautan dan bahasa
+Video dipanggil menggunakan YouTube Embed resmi (youtube-nocookie) setelah pengguna menekan Play. Link langsung disediakan sebagai fallback. Judul, kanal, dan bahasa ditampilkan. Ketersediaan embed dapat berubah sesuai pengaturan kanal dan YouTube.
 
-## 5. Video YouTube
-- Hanya gunakan URL video yang dikurasi. Embed menggunakan domain `youtube-nocookie.com` setelah pengguna menekan tombol Play.
-- Cantumkan judul, kanal/pembuat, URL sumber, dan tanggal kurasi pada halaman materi.
-- Jangan mengunduh atau mengunggah ulang video orang lain tanpa izin. Embedding bukan bukti bahwa seluruh isi video bebas dari klaim hak cipta. Video dapat tidak tersedia jika pemilik menonaktifkan embedding, membatasi usia/geografi, atau menghapus video.
+### Bahasa Indonesia
+- **Anatomi dan Fisiologi Sistem Endokrin** — Ns. Sandra, M.Kep., Sp.Kep.MB; tautan video direferensikan dalam modul Ilmu Biomedik Dasar repositori HTP: https://youtu.be/8E26iXJhhN4. Modul institusi: https://repo.htp.ac.id/id/eprint/478/2/MODUL%20M.A%20ILMU%20BIOMEDIK%20DASAR.pdf
+- **Kelenjar Hipofisis — Modul Adrenal dan Hipofisis** — dr. Reza Rinadhi Bramantya, SpPD-KEMD; kanal Endokrin Metabolik Indonesia: https://www.youtube.com/watch?v=PU86qrSGD7Q
 
-## Aturan umum
-1. Periksa lisensi setiap file sebelum memasukkannya.
-2. Jangan menganggap semua gambar dari hasil pencarian bebas digunakan.
-3. Pertahankan atribusi dan tautan lisensi yang diwajibkan.
-4. Jangan mengedit foto klinis/histologi sehingga mengubah makna diagnostik tanpa menyatakan perubahan.
-5. Foto pasien memerlukan dasar izin/consent yang tepat dan harus bebas dari identitas pribadi.
-6. Gambar AI hanya untuk ilustrasi konsep; jangan diberi label sebagai foto spesimen atau pencitraan klinis asli.
+### English — gunakan subtitle bila tersedia
+- Ninja Nerd, **Hypothalamus: Posterior Pituitary Connection**: https://www.youtube.com/watch?v=13yGwDAvbQI
+- Ninja Nerd, **Thyroid Overview**: https://www.youtube.com/watch?v=5aq_rxTbtws
+- Ninja Nerd, **Synthesis of Thyroid Hormone**: https://www.youtube.com/watch?v=BeI0-xw_cSQ
+- Ninja Nerd, **Parathyroid Gland | Calcitonin**: https://www.youtube.com/watch?v=y64aXKCkHk4
+- Ninja Nerd, **Adrenal Gland: Cortisol**: https://www.youtube.com/watch?v=rk2b3X6CU4w
+- Ninja Nerd, **Adrenal Medulla | Catecholamines**: https://www.youtube.com/watch?v=afzWLmd72Rk
+- Ninja Nerd, **Pancreas: Insulin Function**: https://www.youtube.com/watch?v=w4jHtPUNg6E
+- Ninja Nerd, **Pancreas: Glucagon Function**: https://www.youtube.com/watch?v=b2Kcp5hJBXE
+- Ninja Nerd, **Female Reproductive Cycle | Ovulation**: https://www.youtube.com/watch?v=pzgUbyD6mCM
+- Ninja Nerd, **Pineal Gland**: https://www.youtube.com/watch?v=58WaZYZCV_4
+
+Video eksternal adalah materi pendamping dari pemilik kanal. Documeds tidak mengklaim kepemilikan video dan tidak mengunggah ulang salinannya. Link dicek saat kurasi; jika video dihapus, diprivatkan, atau embedding dimatikan, tautan mungkin tidak lagi berfungsi.
+
+## Referensi inti pembelajaran
+- OpenStax, Anatomy & Physiology 2e, Chapter 17: https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction
+- NCBI Bookshelf, The Pituitary Gland: https://www.ncbi.nlm.nih.gov/sites/books/NBK27/
+- NCBI Bookshelf, Adrenal gland physiology: https://www.ncbi.nlm.nih.gov/sites/books/NBK537260/
+- NCBI Bookshelf, Parathyroid hormone physiology: https://www.ncbi.nlm.nih.gov/sites/books/NBK499940/
+
+## Navigation and reading position
+The Back button uses same-origin browser history when available. Endocrine unit, layer (Quick/Deep/Visual), and tab (Library/Quiz/Recall/Glossary/Visual) are preserved in the URL query. If history/referrer is unavailable, the same-tab fallback restores the saved page URL and scroll position from sessionStorage.
+
+
+## Catatan teknis verifikasi media (1 Desember 2026)
+- URL gambar langsung pituitari dan pankreas telah dicocokkan dengan tautan Original file di halaman Wikimedia Commons.
+- Mikrograf pankreas yang digunakan adalah foto pembesaran rendah; tidak digunakan untuk klaim identifikasi sel alfa/beta/delta.
+- Mikrograf hipofisis memperlihatkan pars distalis; tidak dipakai untuk menyimpulkan kadar atau jenis hormon hanya berdasarkan warna sel.
+- Teks legenda Indonesia merupakan penjelasan Documeds; label asli gambar tidak diubah.
+
+## Penempatan menurut subbab (Visual Learning v2)
+- Peta anatomi sistem endokrin berada setelah subbab pengantar organ endokrin (Unit 01).
+- Anatomi dan histologi hipofisis berada setelah subbab pengenalan hipotalamus/hipofisis (Unit 02); video hipofisis ditempatkan setelah penjelasan hubungan hipotalamus–neurohipofisis.
+- Anatomi dan histologi tiroid berada setelah subbab anatomi/histologi tiroid; video overview berada setelah pengantar kelenjar, sedangkan video sintesis T3/T4 berada setelah subbab sintesis.
+- Histologi paratiroid berada setelah pengenalan anatomi/histologi; skema PTH ditempatkan pada subbab homeostasis kalsium.
+- Histologi adrenal berada setelah pengenalan korteks dan medula; video kortisol dan katekolamin ditempatkan di subbab masing-masing.
+- Histologi pankreas low-power berada setelah anatomi/histologi pulau Langerhans; diagram sekresi insulin/glukagon dan video fungsinya berada pada subbab mekanisme yang sesuai.
+- Setiap gambar diberi caption, penjelasan orientasi, “Yang perlu kamu lihat”, sumber, pembuat, dan lisensi. Gambar low-power pankreas tidak digunakan untuk identifikasi jenis sel pulau satu per satu.
+
+## Navigasi kembali yang sinkron
+- Tombol kembali pada modul materi menggunakan browser history same-origin bila pengguna datang dari halaman Documeds; posisi scroll dan state sebelumnya dipertahankan oleh browser.
+- URL modul Endokrin menyimpan unit, layer (Quick/Deep/Visual), dan tab (Materi/Quiz/Recall/Glossary/Visual) sebagai query parameters.
+- Jika modul dibuka langsung dari bookmark atau tab baru tanpa riwayat asal, tombol kembali menggunakan fallback ke katalog Preclinical Library.
+- Visual Lab adalah indeks untuk melompat ke subbab pemilik visual; media utama tetap ditempatkan inline setelah konsep yang relevan, bukan diduplikasi pada halaman terpisah.
+
+## Video yang dipasang pada subbab
+- Video YouTube memakai embed resmi dengan `youtube-nocookie.com` dan hanya dimuat setelah pengguna menekan tombol play.
+- Tautan langsung ke video/kanal tetap ditampilkan jika pemilik menonaktifkan embed atau player gagal dimuat.
+- Video dari Ninja Nerd berbahasa Inggris; gunakan subtitle bila tersedia. Dua pengantar berbahasa Indonesia berasal dari sumber yang dicantumkan pada daftar video di bawah.

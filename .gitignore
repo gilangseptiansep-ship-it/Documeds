@@ -1,0 +1,16 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor / workspace files
+.vscode/
+.idea/
+
+# Local dependencies and generated output (if added in the future)
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.log
+*.tmp

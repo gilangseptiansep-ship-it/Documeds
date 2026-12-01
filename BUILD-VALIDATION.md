@@ -1,7 +1,5 @@
-# Build Validation — Recovery v3
+# Build Validation
 
-- JavaScript syntax checked with Node.js `--check`.
-- Dashboard loaded in headless Chromium via DOM injection after the patch.
-- Verified the clock/date, Daily Dose, DOKI mood label, DOKI mood image source, and DOKI mood-board image source initialize.
-- Verified there are no uncaught page errors during initial page setup in the test harness.
-- Asset path existence checked against the bundled DOKI asset files.
+Catatan validasi terbaru ada di [`docs/BUILD-VALIDATION.md`](docs/BUILD-VALIDATION.md).
+
+Untuk menjalankan pemeriksaan manual sebelum publikasi, ikuti checklist smoke test pada dokumen tersebut. Aplikasi harus dijalankan melalui server lokal atau GitHub Pages, bukan langsung melalui `file://`.

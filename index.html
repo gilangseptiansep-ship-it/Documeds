@@ -266,7 +266,18 @@
     .footer-socials svg{width:15px;height:15px;flex:0 0 15px}
     .footer-socials strong{color:#287568;font-weight:850}
     @media(max-width:520px){.footer-socials{gap:7px}.footer-socials a{font-size:.64rem;padding:7px 9px}}
-    </style>
+    
+/* Integrated Quiz / Recall Center embeds */
+.learning-embed-shell{background:linear-gradient(135deg,#f3faf5,#f3f2fc);border:1px solid #e1ece5;border-radius:22px;padding:12px;overflow:hidden}
+.learning-embed-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:3px 6px 11px;flex-wrap:wrap}
+.learning-embed-head strong{font-size:.88rem;color:var(--ink)}
+.learning-embed-head span{font-size:.73rem;color:var(--muted)}
+.learning-embed-head a{font-size:.76rem;font-weight:800;color:#328f83;text-decoration:none}
+.learning-engine-frame{display:block;width:100%;height:1120px;border:0;border-radius:15px;background:#f8fbf8;transition:height .18s ease}
+.learning-embed-caption{font-size:.7rem;color:#84948f;padding:9px 6px 1px}
+@media(max-width:760px){.learning-embed-shell{padding:7px;border-radius:16px}.learning-embed-head{padding:4px 5px 9px}.learning-engine-frame{height:1450px;border-radius:12px}}
+
+</style>
 </head>
 <body>
 <div class="app">
@@ -521,34 +532,24 @@
       <div class="quick-grid" id="doseList"></div>
     </section>
 
-    <!-- RECALL -->
+    <!-- RECALL: full Recall Center embedded directly on this page -->
     <section class="page" id="page-recall">
-      <div class="section-intro"><div class="eyebrow">ACTIVE RECALL TIME</div><h1>Recall Cards 🧠</h1><p>Coba jawab dari ingatan sebelum membalik kartu. Sedikit latihan, lama-lama nempel!</p></div>
-      <div class="notice blue" style="margin-bottom:14px;padding:12px 14px;border-radius:14px;background:#eef5fb;border:1px solid #d6e4f2;color:#4b6981;font-size:.8rem">Mau pilih kartu berdasarkan unit, subbab, dan jadwal recall? <a href="pages/exam-center.html" style="font-weight:800;text-decoration:underline">Buka Recall Center lengkap ↗</a></div>
-      <article class="card" style="max-width:760px">
-        <div class="card-head"><div><h3 id="flashCount">Card 1 / 3</h3><p>Tap kartu untuk melihat jawaban.</p></div><span class="tag">Active recall</span></div>
-        <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="Balik kartu flashcard"><div><div class="fc-label" id="flashLabel">QUESTION</div><h3 id="flashText"></h3><p id="flashHint">Klik untuk membalik kartu ↻</p></div></div>
-        <div class="flash-controls"><button class="btn btn-soft" id="prevFlash">← Sebelumnya</button><button class="btn btn-primary" id="nextFlash">Berikutnya →</button></div>
-      </article>
+      <div class="section-intro"><div class="eyebrow">ACTIVE RECALL TIME</div><h1>Recall Cards 🧠</h1><p>Pilih jalur, unit, subbab, dan kartu yang ingin diulang. Balik kartu, nilai tingkat ingatanmu, lalu biarkan DOKI membantu mengatur pengulangan berikutnya.</p></div>
+      <div class="learning-embed-shell">
+        <div class="learning-embed-head"><div><strong>Recall Center · semua fitur langsung di sini</strong><br><span>Filter materi, kartu baru, kartu jatuh tempo, dan jadwal pengulangan.</span></div><a href="pages/exam-center.html?tab=recall" target="_blank" rel="noopener">Buka layar penuh ↗</a></div>
+        <iframe class="learning-engine-frame" data-exam-embed="recall" src="pages/exam-center.html?embed=1&amp;tab=recall&amp;view=recall" title="Recall Center Documeds" loading="lazy"></iframe>
+        <div class="learning-embed-caption">Progres recall pada versi ini tersimpan di browser/perangkat ini. Sinkronisasi akun akan disiapkan pada tahap berikutnya.</div>
+      </div>
     </section>
 
-    <!-- QUIZ -->
+    <!-- QUIZ: full Quiz Arena embedded directly on this page -->
     <section class="page" id="page-quiz">
-      <div class="section-intro"><div class="eyebrow">LET'S TEST YOUR KNOWLEDGE</div><h1>Quiz Arena 🏆</h1><p>Nggak harus langsung benar. Yang penting pahami alasan di balik jawabannya.</p></div>
-      <div class="notice blue" style="margin-bottom:14px;padding:12px 14px;border-radius:14px;background:#eef5fb;border:1px solid #d6e4f2;color:#4b6981;font-size:.8rem">Ingin membuat ujian sendiri, memilih jumlah soal, tingkat kesulitan, dan mode pembahasan? <a href="pages/exam-center.html" style="font-weight:800;text-decoration:underline">Buka Quiz Arena lengkap ↗</a></div>
-      <article class="card" style="max-width:780px">
-        <div class="card-head"><div><h3>Mini Clinical Quiz · 01</h3><p>Contoh soal edukasi dasar.</p></div><span class="tag">1 soal</span></div>
-        <p style="font-weight:800;font-size:1rem">Pasien dewasa datang dengan penurunan kesadaran. Pada pemeriksaan awal, tindakan pendekatan yang paling tepat adalah...</p>
-        <div class="quiz-options" id="quizOptions">
-          <button class="quiz-option" data-correct="false">A. Langsung memberikan minuman manis melalui mulut</button>
-          <button class="quiz-option" data-correct="true">B. Melakukan penilaian ABC dan pemeriksaan glukosa darah segera</button>
-          <button class="quiz-option" data-correct="false">C. Menunggu hasil pemeriksaan HbA1c</button>
-          <button class="quiz-option" data-correct="false">D. Memberikan insulin kerja cepat</button>
-        </div>
-        <div class="feedback" id="quizFeedback" role="status"></div>
-        <div style="display:flex;justify-content:flex-end;margin-top:12px"><button class="btn btn-soft" id="quizReset">Ulangi soal ↻</button></div>
-        <p class="small-muted">Ini soal demo untuk pembelajaran. Penanganan pasien nyata harus mengikuti penilaian klinis, kewenangan, dan protokol fasilitas kesehatan.</p>
-      </article>
+      <div class="section-intro"><div class="eyebrow">LET'S TEST YOUR KNOWLEDGE</div><h1>Quiz Arena 🏆</h1><p>Buat latihan sesuai kebutuhanmu: pilih jalur, unit, subbab, tingkat kesulitan, jumlah soal, durasi, dan kapan pembahasan muncul.</p></div>
+      <div class="learning-embed-shell">
+        <div class="learning-embed-head"><div><strong>Quiz Arena · atur latihan tanpa pindah halaman</strong><br><span>Ujian bebas, ujian blok, try out, hasil belajar, dan random challenge tersedia di panel ini.</span></div><a href="pages/exam-center.html?tab=quiz" target="_blank" rel="noopener">Buka layar penuh ↗</a></div>
+        <iframe class="learning-engine-frame" data-exam-embed="quiz" src="pages/exam-center.html?embed=1&amp;tab=quiz&amp;view=quiz" title="Quiz Arena Documeds" loading="lazy"></iframe>
+        <div class="learning-embed-caption">Bank soal saat ini masih merupakan bank percontohan dan berstatus perlu review akademik/klinis. Hasil latihan bukan prediksi kelulusan ujian nasional.</div>
+      </div>
     </section>
 
     <!-- MY NOTES -->
@@ -1152,5 +1153,18 @@
   setInterval(()=>{renderClock();renderCountdown();},1000);
 })();
 </script>
+
+<script>
+// Resize the embedded Exam Center to its content height; same-origin messages only.
+window.addEventListener('message', function (event) {
+  if (event.origin !== window.location.origin) return;
+  const data = event.data || {};
+  if (data.type !== 'documeds-exam-embed-height') return;
+  const frame = document.querySelector(`iframe[data-exam-embed="${data.view}"]`);
+  if (!frame || !Number.isFinite(data.height)) return;
+  frame.style.height = Math.max(850, Math.min(data.height + 18, 12000)) + 'px';
+});
+</script>
+
 </body>
 </html>

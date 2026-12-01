@@ -2,70 +2,25 @@
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="author" content="dr. Gilang Septian, MMRS">
+<meta name="author" content="dr. Gilang Septian, MMRS"><meta name="description" content="Materi pembelajaran Documeds dengan gambar, video embed, diagram interaktif, dan sumber yang jelas.">
 <title>[JUDUL MATERI] · Documeds</title>
-<!-- Gunakan kelas dan komponen visual dari diabetes-melitus.html sebagai pola desain. -->
+<link rel="stylesheet" href="../../assets/css/media-center.css">
 <style>
-.documeds-credit{text-align:center;padding:24px 12px;color:#70858a;font:13px/1.6 system-ui,sans-serif;border-top:1px solid #e4ece7}
-.documeds-credit a{color:#287568;text-decoration:none}
-.footer-socials{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:12px auto 0}
-.footer-socials a{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid #dcebe3;border-radius:999px;background:#fff;color:#54766b;text-decoration:none;font-size:12px;font-weight:650}
-.footer-socials svg{width:15px;height:15px;flex:0 0 15px}
+body{margin:0;background:#f7fbf8;color:#29434a;font-family:Inter,system-ui,sans-serif;line-height:1.65}.dm-material-wrap{width:min(1040px,calc(100% - 32px));margin:30px auto}.dm-material-card{background:#fff;border:1px solid #e1ebe6;border-radius:22px;padding:clamp(18px,3vw,30px);margin:16px 0;box-shadow:0 10px 28px rgba(40,80,67,.06)}.dm-material-card h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15}.dm-material-card h2{font-size:1.35rem}.dm-muted{color:#71868a}.dm-credit{text-align:center;padding:24px 12px;color:#70858a;font-size:13px;border-top:1px solid #e4ece7}.dm-credit a{color:#287568}
 </style>
 </head>
 <body>
-<!--
-DOCUMEDS MATERIAL TEMPLATE
-1) Duplikasi file ini ke materials/[kategori]/[slug-materi].html
-2) Ganti semua teks dalam [KURUNG SIKU].
-3) Pastikan tautan kembali ke homepage sesuai kedalaman folder.
-4) Simpan gambar di assets/images/ dan gunakan path relatif.
-5) Untuk video, gunakan embed dari kanal/sumber yang memang mengizinkan penyematan.
-6) Cantumkan sumber, tanggal akses/pembaruan, dan status review klinis.
-7) Jangan mengisi dosis/resep tanpa rujukan yang jelas dan tinjauan klinis.
-8) Slug topik untuk progress harus identik dengan fungsi slug() di homepage.
--->
-<main>
-  <header>
-    <p>[BIDANG] · MEDICAL NOTES</p>
-    <h1>[JUDUL MATERI]</h1>
-    <p>[PENGANTAR RAMAH MAHASISWA]</p>
-    <p>[LEVEL] · [ESTIMASI WAKTU] · [TANGGAL UPDATE]</p>
-    <img src="../../assets/doki/doki-happy.jpg" alt="DOKI menyapa">
-  </header>
-  <aside>
-    <a href="#overview">Overview</a>
-    <a href="#mechanism">Patofisiologi</a>
-    <a href="#clinical">Manifestasi klinis</a>
-    <a href="#diagnosis">Diagnosis</a>
-    <a href="#management">Tatalaksana</a>
-    <a href="#pearls">Clinical pearls</a>
-    <a href="#quiz">Quiz</a>
-    <a href="#references">Referensi</a>
-  </aside>
-  <section id="overview"><h2>Overview</h2><p>[DEFINISI MEDIS]</p><div>[ANALOGI SEDERHANA — JANGAN MENGGANTIKAN ISTILAH MEDIS]</div></section>
-  <section id="mechanism"><h2>Patofisiologi</h2><p>[URAIAN MEKANISME]</p><img src="../../assets/images/[NAMA-GAMBAR].webp" alt="[KETERANGAN GAMBAR]"><p>[KETERANGAN DAN SUMBER GAMBAR]</p></section>
-  <section id="clinical"><h2>Manifestasi klinis</h2><p>[TANDA DAN GEJALA]</p></section>
-  <section id="diagnosis"><h2>Diagnosis</h2><p>[KRITERIA, PEMERIKSAAN, INTERPRETASI]</p></section>
-  <section id="management"><h2>Prinsip tatalaksana</h2><p>[TATALAKSANA BERDASARKAN PEDOMAN DAN KONTEKS PASIEN]</p></section>
-  <section id="video"><h2>Video learning</h2><!-- Sisipkan iframe embed yang sah di sini; jangan unggah video besar ke GitHub. --></section>
-  <section id="pearls"><h2>Clinical pearls</h2><p>[KEYWORD, MNEMONIC, HAL YANG SERING DITANYAKAN]</p></section>
-  <section id="quiz"><h2>Quiz corner</h2><p>[VIGNETTE, OPSI, KUNCI, PEMBAHASAN]</p></section>
-  <section id="references"><h2>Referensi</h2><ol><li>[REFERENSI UTAMA + LINK]</li><li>[REFERENSI TAMBAHAN]</li></ol></section>
-  <button>[TANDAI SUDAH DIPELAJARI]</button>
+<main class="dm-material-wrap">
+  <header class="dm-material-card"><p><a href="../../pages/visual-learning.html">🖼️ Visual Learning Center</a></p><p class="dm-eyebrow">[BIDANG] · MEDICAL NOTES</p><h1>[JUDUL MATERI]</h1><p>[PENGANTAR RAMAH MAHASISWA]</p><p class="dm-muted">[LEVEL] · [ESTIMASI WAKTU] · Diperbarui: [TANGGAL]</p></header>
+  <article class="dm-material-card" id="overview"><h2>Quick Learn</h2><p>[DEFINISI MEDIS DENGAN ISTILAH YANG BENAR]</p><div class="dm-note">[ANALOGI SEDERHANA — analogi membantu memahami, tetapi tidak menggantikan penjelasan ilmiah.]</div></article>
+  <article class="dm-material-card" id="visuals"><h2>Visual Learning</h2><p class="dm-muted">Gambar tampil langsung. Klik gambar untuk memperbesar. Selalu cantumkan sumber dan lisensinya.</p>
+    <figure class="dm-media-figure"><button class="dm-image-trigger" type="button" data-dm-image-open data-title="[JUDUL GAMBAR]"><img src="../../assets/images/[NAMA-FILE].webp" alt="[DESKRIPSI AKURAT GAMBAR]" loading="lazy" decoding="async"><span class="dm-zoom-hint">Klik untuk perbesar ⤢</span></button><figcaption>[KETERANGAN GAMBAR DAN HUBUNGANNYA DENGAN TEKS]</figcaption><details class="dm-source-note"><summary>Sumber & lisensi</summary><p>Pembuat: [NAMA] · Sumber: [TAUTAN] · Lisensi: [LISENSI] · Perubahan: [TIDAK ADA / JELASKAN].</p></details></figure>
+  </article>
+  <article class="dm-material-card"><h2>Video Learning</h2><p class="dm-muted">Isi atribut data-youtube-url hanya setelah video dan izin embed diperiksa.</p><div class="dm-video-embed" data-youtube-url="" data-title="[JUDUL VIDEO]" data-creator="[NAMA KANAL]" data-source-url="[TAUTAN SUMBER]"></div></article>
+  <article class="dm-material-card"><h2>Interactive Diagram</h2><p>[TAMBAHKAN SVG INLINE DENGAN ELEMEN data-dm-hotspot DAN PANEL data-dm-detail. Lihat pages/visual-learning.html sebagai contoh.]</p></article>
+  <article class="dm-material-card"><h2>Deep Learn</h2><p>[URAIAN MATERI, MEKANISME, KLINIS, DAN KORELASI.]</p></article>
+  <article class="dm-material-card"><h2>Referensi</h2><ol><li>[REFERENSI UTAMA + LINK]</li><li>[SUMBER GAMBAR + LISENSI]</li><li>[SUMBER VIDEO + KANAL]</li></ol></article>
 </main>
-<footer class="documeds-credit">
-  <div>© 2026 Documeds · Learn a little, grow a lot ♡</div>
-  <div>Developed by <strong>dr. Gilang Septian, MMRS</strong></div>
-  <div class="footer-socials" aria-label="Media sosial pengembang">
-        <a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @angah_gilang">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.7" r="1.15" fill="currentColor"/></svg>
-          <span>Instagram <strong>@angah_gilang</strong></span>
-        </a>
-        <a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer" aria-label="TikTok @gilang__septian">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.7 3c.3 2.1 1.5 3.6 3.8 3.8v3.1a8.5 8.5 0 0 1-3.8-1.1v6.5a6.2 6.2 0 1 1-6.2-6.2c.4 0 .8 0 1.2.1v3.3a3 3 0 1 0 1.8 2.8V3h3.2Z" fill="currentColor"/></svg>
-          <span>TikTok <strong>@gilang__septian</strong></span>
-        </a>
-      </div>
-</footer>
+<footer class="dm-credit"><div>© 2026 Documeds · Learn a little, grow a lot ♡</div><div>Developed by <strong>dr. Gilang Septian, MMRS</strong></div><div><a href="https://www.instagram.com/angah_gilang/">Instagram @angah_gilang</a> · <a href="https://www.tiktok.com/@gilang__septian">TikTok @gilang__septian</a></div></footer>
+<script src="../../assets/js/media-center.js" defer></script>
 </body></html>

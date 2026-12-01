@@ -1,0 +1,54 @@
+/* DOCUMEDS Visual Learning components v1 */
+:root{--dm-ink:#29434a;--dm-muted:#6f8589;--dm-line:#e1ebe6;--dm-mint:#e8f5ee;--dm-teal:#4d9185;--dm-lav:#f0ecfb;--dm-peach:#fff0e8;--dm-gold:#fff4db;--dm-shadow:0 12px 30px rgba(39,77,67,.08)}
+.dm-media-figure{margin:18px 0 22px;padding:12px;border:1px solid var(--dm-line);border-radius:20px;background:#fff;box-shadow:var(--dm-shadow);overflow:hidden}
+.dm-image-trigger{display:block;position:relative;width:100%;padding:0;border:0;background:#f6faf7;border-radius:14px;overflow:hidden;cursor:zoom-in;text-align:inherit}
+.dm-image-trigger img{display:block;width:100%;max-height:560px;object-fit:contain;background:#f8fbf9;transition:transform .25s ease}
+.dm-image-trigger:hover img{transform:scale(1.012)}
+.dm-zoom-hint{position:absolute;right:10px;bottom:10px;padding:6px 10px;border-radius:999px;background:rgba(35,58,61,.82);color:#fff;font-size:.72rem;font-weight:750}
+.dm-media-figure figcaption{padding:10px 3px 2px;color:#526b70;font-size:.85rem;line-height:1.55}
+.dm-source-note{margin-top:9px;padding:9px 11px;border:1px solid #e6eee9;border-radius:12px;background:#fbfdfb;color:#60777a;font-size:.78rem;line-height:1.55}
+.dm-source-note summary{cursor:pointer;color:#38796e;font-weight:800}
+.dm-source-note a{color:#327b70;text-decoration:underline;text-underline-offset:2px}
+.dm-source-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.dm-source-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:999px;background:#edf6f1;color:#4c7166;font-size:.7rem;font-weight:750}
+.dm-video-embed{border:1px solid var(--dm-line);border-radius:20px;background:linear-gradient(130deg,#f1f5ff,#eef8f2);padding:14px;margin:18px 0;overflow:hidden}
+.dm-video-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:11px}
+.dm-video-head h3{margin:0;font-size:1rem;color:var(--dm-ink)}
+.dm-video-head p{margin:4px 0 0;color:var(--dm-muted);font-size:.8rem}
+.dm-video-stage{position:relative;display:grid;place-items:center;min-height:190px;aspect-ratio:16/9;border-radius:14px;background:radial-gradient(circle at 25% 22%,#e4f1ec,transparent 45%),linear-gradient(135deg,#dfeaf8,#f7ede6);overflow:hidden}
+.dm-video-placeholder{display:grid;place-items:center;gap:8px;text-align:center;padding:20px;color:#587477}
+.dm-video-play{width:58px;height:58px;border:0;border-radius:50%;background:#fff;color:#328b7c;box-shadow:0 8px 24px rgba(36,77,67,.16);font-size:1.4rem;cursor:pointer}
+.dm-video-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dm-video-credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:10px;color:#718589;font-size:.75rem}
+.dm-video-credit a{color:#327b70;text-decoration:underline;text-underline-offset:2px}
+.dm-hotspot-diagram{width:100%;height:auto;display:block;border-radius:18px;background:linear-gradient(135deg,#f3f8f5,#f4f1fc);border:1px solid var(--dm-line)}
+.dm-hotspot-diagram .dm-node{cursor:pointer;outline:none}
+.dm-hotspot-diagram .dm-node rect{stroke:#bfd9ce;stroke-width:2;transition:stroke .2s,filter .2s}
+.dm-hotspot-diagram .dm-node:focus rect,.dm-hotspot-diagram .dm-node[aria-pressed="true"] rect{stroke:#328f83;stroke-width:4;filter:drop-shadow(0 4px 5px rgba(45,113,99,.18))}
+.dm-hotspot-diagram .dm-node text{font-family:Inter,Arial,sans-serif;pointer-events:none}
+.dm-diagram-help{margin:8px 0 0;color:#71858a;font-size:.77rem}
+.dm-hotspot-detail{margin-top:12px;padding:14px 16px;border:1px solid #dcece4;border-radius:15px;background:#f1f8f4;min-height:82px}
+.dm-hotspot-detail strong{display:block;color:#2c7164;margin-bottom:4px}
+.dm-hotspot-detail p{margin:0;color:#526c70;font-size:.88rem;line-height:1.6}
+.dm-media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.dm-media-card{min-width:0;padding:14px;border:1px solid var(--dm-line);border-radius:20px;background:#fff;box-shadow:var(--dm-shadow)}
+.dm-media-card h3{margin:0 0 5px;font-size:1.02rem;color:var(--dm-ink)}
+.dm-media-card>p{margin:0 0 10px;color:var(--dm-muted);font-size:.82rem}
+.dm-media-label{display:inline-flex;padding:5px 9px;border-radius:999px;background:#edf6f1;color:#39796c;font-size:.68rem;font-weight:850;letter-spacing:.04em;margin-bottom:8px}
+.dm-glossary-legend{display:grid;gap:7px;margin:10px 0 0;padding:0;list-style:none}
+.dm-glossary-legend li{display:flex;gap:8px;align-items:flex-start;color:#596f74;font-size:.81rem}
+.dm-glossary-legend b{color:#2f6e63;min-width:105px}
+.dm-video-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;margin-top:12px}
+.dm-video-form input{min-width:0;border:1px solid #dbe8e2;border-radius:12px;padding:11px 12px;background:#fff;color:var(--dm-ink);font:inherit}
+.dm-video-form button{border:0;border-radius:12px;padding:10px 14px;background:#4e9185;color:#fff;font-weight:800;cursor:pointer}
+.dm-form-note{margin:7px 0 0;color:#718589;font-size:.75rem}
+.dm-empty-media{padding:22px;border:1px dashed #bed5ca;border-radius:16px;background:#fbfdfb;color:#718589;text-align:center}
+.dm-lightbox{width:min(94vw,1100px);max-width:1100px;max-height:92vh;padding:12px;border:1px solid #dce8e2;border-radius:20px;background:#fff;box-shadow:0 24px 80px rgba(18,42,37,.3)}
+.dm-lightbox::backdrop{background:rgba(20,39,42,.78);backdrop-filter:blur(4px)}
+.dm-lightbox-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 2px 10px;color:#516a6d;font-size:.84rem}
+.dm-lightbox-close{border:0;border-radius:10px;background:#edf5f0;color:#2e7165;padding:8px 12px;font-weight:800;cursor:pointer}
+.dm-lightbox img{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;margin:auto;object-fit:contain;border-radius:12px;background:#f5f8f6}
+.dm-lightbox-caption{margin:9px 2px 2px;color:#667d80;font-size:.78rem}
+.dm-unavailable{padding:16px;border:1px dashed #d9bcae;border-radius:12px;background:#fff8f4;color:#87695e;font-size:.82rem}
+@media(max-width:760px){.dm-media-grid{grid-template-columns:1fr}.dm-video-form{grid-template-columns:1fr}.dm-video-form button{width:100%}.dm-media-card{padding:11px}.dm-hotspot-diagram{min-height:190px}}
+@media(prefers-reduced-motion:reduce){.dm-image-trigger img,.dm-hotspot-diagram .dm-node rect{transition:none}}

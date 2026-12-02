@@ -1,153 +1,160 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Preclinical Endocrine Library Documeds: anatomi, histologi, fisiologi, biokimia, hormon, Quiz Arena, Recall Cards, dan glossary.">
-  <meta name="author" content="dr. Gilang Septian, MMRS">
-  <meta name="theme-color" content="#e6f5ed">
-  <title>Endocrine System · Preclinical Library | Documeds</title>
-  <link rel="stylesheet" href="../../assets/css/endocrine-learning.css">
-  <link rel="stylesheet" href="../../assets/css/media-center.css">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Preclinical Endocrine Library Documeds: anatomi, histologi, fisiologi, biokimia, hormon, Quiz Arena, Recall Cards, dan glossary." name="description"/>
+<meta content="dr. Gilang Septian, MMRS" name="author"/>
+<meta content="#e6f5ed" name="theme-color"/>
+<title>Endocrine System · Preclinical Library | Documeds</title>
+<link href="../../assets/css/endocrine-learning.css" rel="stylesheet"/>
+<link href="../../assets/css/media-center.css" rel="stylesheet"/>
+<link href="../../assets/css/doki-learning-notes.css" rel="stylesheet"/></head>
 <body>
 <header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="../../index.html"><span class="brand-mark">D+</span><span class="brand-name">documeds.</span></a>
-    <div class="top-actions">
-      <span class="note-small" id="liveDate"></span>
-      <span class="pill" id="liveTime">--:--</span>
-      <a class="btn" href="../../pages/visual-learning.html">Visual Learning</a><a class="btn" data-smart-back href="../../index.html#page-library">← Kembali ke halaman sebelumnya</a>
-    </div>
-  </div>
+<div class="wrap topbar-inner">
+<a class="brand" href="../../index.html"><span class="brand-mark">D+</span><span class="brand-name">documeds.</span></a>
+<div class="top-actions">
+<span class="note-small" id="liveDate"></span>
+<span class="pill" id="liveTime">--:--</span>
+<a class="btn" href="../../pages/visual-learning.html">Visual Learning</a><a class="btn" data-smart-back="" href="../../index.html#page-library">← Kembali ke halaman sebelumnya</a>
+</div>
+</div>
 </header>
 <section class="hero wrap">
-  <div class="crumb"><a href="../../index.html">Home</a> / Preclinical Library / Blok Endokrin dan Metabolisme</div>
-  <div class="hero-grid">
-    <div>
-      <div class="eyebrow">PRECLINICAL LIBRARY · QUICK LEARN + DEEP LEARN</div>
-      <h1>Endocrine System 🧠</h1>
-      <p>Yuk, kenali seluruh sistem endokrin—bukan hanya insulin. Kita mulai dari cara hormon bekerja, lalu pelajari hipofisis, tiroid, paratiroid, adrenal, pankreas, reproduksi, sampai organ lain yang ikut menghasilkan hormon.</p>
-      <div class="meta-row" style="margin-top:12px"><span class="pill">9 unit pembelajaran</span><span class="pill lav">82 soal evaluasi</span><span class="pill peach">82 recall cards</span></div>
-    </div>
-    <div class="doki-card"><img src="../../assets/doki/doki-main.png" alt="DOKI, teman belajar Documeds" onerror="this.src='../../assets/doki/doki-happy.png'"></div>
-  </div>
+<div class="crumb"><a href="../../index.html">Home</a> / Preclinical Library / Blok Endokrin dan Metabolisme</div>
+<div class="hero-grid">
+<div>
+<div class="eyebrow">PRECLINICAL LIBRARY · QUICK LEARN + DEEP LEARN</div>
+<h1>Endocrine System 🧠</h1>
+<p>Yuk, kenali seluruh sistem endokrin—bukan hanya insulin. Kita mulai dari cara hormon bekerja, lalu pelajari hipofisis, tiroid, paratiroid, adrenal, pankreas, reproduksi, sampai organ lain yang ikut menghasilkan hormon.</p>
+<div class="meta-row" style="margin-top:12px"><span class="pill">9 unit pembelajaran</span><span class="pill lav">82 soal evaluasi</span><span class="pill peach">82 recall cards</span></div>
+</div>
+<div class="doki-card"><img alt="DOKI, teman belajar Documeds" onerror="this.src='../../assets/doki/doki-happy.png'" src="../../assets/doki/doki-main.png"/></div>
+</div>
 </section>
 <main class="wrap layout">
-  <aside class="side">
-    <section class="side-card">
-      <p class="side-title">Unit pembelajaran</p>
-      <nav class="unit-nav" id="unitNav" aria-label="Daftar unit Endokrin"></nav>
-      <div class="progress-mini">
-        <div class="progress-caption"><span>Progress blok</span><strong id="unitProgressText">0/9 unit</strong></div>
-        <div class="progress-line"><span id="unitProgressBar"></span></div>
-      </div>
-    </section>
-    <section class="side-card">
-      <p class="side-title">DOKI says 💚</p>
-      <p style="font-size:.8rem;margin:0;color:#526d70">“Nggak harus langsung hafal semuanya. Pahami satu konsep dulu, lalu hubungkan dengan konsep berikutnya.”</p>
-      <p class="note-small" style="margin:9px 0 0">🔥 Study streak di browser ini: <strong id="streakValue">0 hari</strong></p>
-    </section>
-    <section class="side-card">
-      <p class="side-title">Knowledge Bridge</p>
-      <p class="note-small">Setelah memahami dasar pankreas endokrin, lanjutkan ke penerapan klinis DM tipe 2.</p>
-      <a class="btn soft" style="width:100%;margin-top:7px" href="../clinical/diabetes-melitus-tipe-2.html">Clinical DM Tipe 2 ↗</a>
-    </section>
-  </aside>
-
-  <div class="main">
-    <nav class="tabs" aria-label="Fitur unit">
-      <button class="tab active" data-main-tab="library" aria-selected="true">📚 Materi</button>
-      <button class="tab" data-main-tab="quiz" aria-selected="false">🧠 Quiz Arena</button>
-      <button class="tab" data-main-tab="recall" aria-selected="false">🔁 Recall Center</button>
-      <button class="tab" data-main-tab="glossary" aria-selected="false">📖 Medical Glossary</button>
-      <button class="tab" data-main-tab="visual" aria-selected="false">🖼️ Visual Lab</button>
-    </nav>
-
-    <section class="main-panel" id="main-library">
-      <div id="unitContent"><div class="loading">DOKI sedang menyiapkan materi…</div></div>
-    </section>
-
-    <section class="main-panel" id="main-quiz" hidden>
-      <article class="panel">
-        <div class="meta-row"><span class="pill">ACTIVE RECALL</span><span class="pill lav">82 soal latihan percontohan</span></div>
-        <h2>🧠 Quiz Arena — Endokrinologi</h2>
-        <p>Pilih unit, bagian, tingkat kesulitan, dan jumlah soal. Setiap pilihan jawaban dilengkapi alasan agar kamu memahami konsep, bukan hanya menghafal kunci.</p>
-        <div class="quiz-tools">
-          <label><span class="note-small">Pilih unit</span><select class="field" id="quizUnit"></select></label>
-          <label><span class="note-small">Pilih bagian</span><select class="field" id="quizSection"><option value="all">Semua bagian</option></select></label>
-          <label><span class="note-small">Tingkat kesulitan</span><select class="field" id="quizDifficulty"><option value="all">Semua tingkat</option><option value="basic">Basic</option><option value="understanding">Understanding</option><option value="application">Application</option></select></label>
-        </div>
-        <div class="quiz-tools">
-          <label><span class="note-small">Jumlah soal</span><select class="field" id="quizCount"><option value="5">5 soal</option><option value="10">10 soal</option><option value="20">20 soal</option><option value="50">50 soal</option><option value="all">Semua tersedia</option></select></label>
-          <div style="grid-column:span 2;display:flex;align-items:end;gap:10px;justify-content:space-between;flex-wrap:wrap"><span class="note-small" id="quizBankCount">Memuat bank soal…</span><button class="btn primary" id="startQuiz">Mulai latihan ✨</button></div>
-        </div>
-        <div class="callout info"><strong>Tips DOKI:</strong> pilih “Semua unit” untuk latihan campuran. Kalau sedang memperdalam satu bab, pilih unit dan bagian tertentu. Jumlah soal akan menyesuaikan jumlah soal yang tersedia pada filter.</div>
-      </article>
-      <div class="quiz-area" id="quizArea"><div class="empty">Pilih unit dan tekan “Mulai latihan”, ya.</div></div>
-      <div class="quiz-result" id="quizResult" aria-live="polite"></div>
-      <article class="panel"><h2>Riwayat latihan</h2><p class="note-small" id="quizStats">Hasil latihan disimpan di browser ini.</p><p class="note-small">Data ini tidak tersinkron ke perangkat lain sebelum Documeds memiliki sistem akun.</p></article>
-    </section>
-
-    <section class="main-panel" id="main-recall" hidden>
-      <article class="panel">
-        <div class="meta-row"><span class="pill">SPACED REPETITION</span><span class="pill lav">82 kartu percontohan</span></div>
-        <h2>🔁 Recall Center — panggil kembali ingatanmu</h2>
-        <p>Jangan langsung membuka catatan. Coba jawab dulu dari ingatan, lalu nilai seberapa mudah kamu mengingatnya.</p>
-        <div class="recall-tools">
-          <label><span class="note-small">Pilih unit</span><select class="field" id="recallUnit"></select></label>
-          <label><span class="note-small">Pilih bagian</span><select class="field" id="recallSection"><option value="all">Semua bagian</option></select></label>
-          <label><span class="note-small">Filter kartu</span><select class="field" id="recallFilter"><option value="all">Semua kartu</option><option value="new">Belum pernah diulang</option><option value="due">Jadwal ulang sekarang</option></select></label>
-        </div>
-        <div class="note-small" id="recallAvailable">Memuat kartu…</div>
-        <div id="recallCard" style="margin-top:12px"><div class="loading">Menyiapkan kartu…</div></div>
-        <p class="note-small" id="recallCounter" style="text-align:center;margin-top:8px"></p>
-        <div id="recallControls" hidden>
-          <div style="display:flex;justify-content:center;margin:10px"><button class="btn primary" id="revealRecall">Tampilkan jawaban</button></div>
-          <div class="rating-row">
-            <button class="rating" data-rating="again">Again · ulang segera</button>
-            <button class="rating" data-rating="hard">Hard · sulit</button>
-            <button class="rating" data-rating="good">Good · cukup ingat</button>
-            <button class="rating" data-rating="easy">Easy · lancar</button>
-          </div>
-          <div style="text-align:center;margin-top:12px"><button class="btn" id="nextRecall">Lewati kartu →</button></div>
-        </div>
-        <div class="callout info" style="margin-top:15px"><strong>Jadwal pengulangan awal:</strong> Again = hari ini, Hard = 1 hari, Good = 3 hari, Easy = 7 hari. Ini heuristik awal Documeds, bukan interval yang telah divalidasi untuk semua orang; jadwal bisa disesuaikan setelah penggunaan dan evaluasi.</div>
-      </article>
-    </section>
-
-    <section class="main-panel" id="main-visual" hidden>
-      <article class="panel">
-        <div class="meta-row"><span class="pill">VISUAL LEARNING</span><span class="pill lav">Mengikuti unit yang sedang dipelajari</span></div>
-        <h2>🖼️ Visual Lab — temukan gambar sesuai subbab</h2>
-        <p>Gambar, preparat, diagram, dan video utama sudah ditempatkan setelah penjelasan subbab yang relevan di Deep Learn. Halaman ini adalah peta visual: pilih satu item untuk kembali ke bagian materi tempat visual tersebut dijelaskan.</p>
-        <div class="dm-visual-index-note"><strong>Tips belajar:</strong> baca konsep singkatnya terlebih dahulu, amati gambar dari gambaran umum ke detail, lalu baca bagian “Yang perlu kamu lihat”. Untuk preparat, periksa pembesaran dan pewarnaan sebelum mengidentifikasi struktur.</div>
-        <div id="unitVisualIndexMain"><div class="loading">DOKI sedang menyusun peta visual unit…</div></div>
-      </article>
-    </section>
-    <section class="main-panel" id="main-glossary" hidden>
-      <article class="panel">
-        <div class="meta-row"><span class="pill">MEDICAL TERMINOLOGY HELPER</span></div>
-        <h2>📖 Medical Glossary</h2>
-        <p>Ketemu istilah yang bikin dahi berkerut? Cari di sini. Definisi formal tetap dipertahankan, lalu DOKI bantu menerjemahkannya ke bahasa yang lebih mudah.</p>
-        <div class="glossary-tools"><input class="field" id="glossarySearch" type="search" placeholder="Cari istilah, misalnya depolarisasi…" style="grid-column:span 2"><button class="btn" id="showAllGlossary">Tampilkan semua</button></div>
-        <div class="note-small" id="glossaryCount"></div>
-        <div class="glossary-list" id="glossaryList" style="margin-top:12px"></div>
-      </article>
-    </section>
-  </div>
+<aside class="side">
+<section class="side-card">
+<p class="side-title">Unit pembelajaran</p>
+<nav aria-label="Daftar unit Endokrin" class="unit-nav" id="unitNav"></nav>
+<div class="progress-mini">
+<div class="progress-caption"><span>Progress blok</span><strong id="unitProgressText">0/9 unit</strong></div>
+<div class="progress-line"><span id="unitProgressBar"></span></div>
+</div>
+</section>
+<section class="side-card">
+<p class="side-title">DOKI says 💚</p>
+<p style="font-size:.8rem;margin:0;color:#526d70">“Nggak harus langsung hafal semuanya. Pahami satu konsep dulu, lalu hubungkan dengan konsep berikutnya.”</p>
+<p class="note-small" style="margin:9px 0 0">🔥 Study streak di browser ini: <strong id="streakValue">0 hari</strong></p>
+</section>
+<section class="side-card">
+<p class="side-title">Knowledge Bridge</p>
+<p class="note-small">Setelah memahami dasar pankreas endokrin, lanjutkan ke penerapan klinis DM tipe 2.</p>
+<a class="btn soft" href="../clinical/diabetes-melitus-tipe-2.html" style="width:100%;margin-top:7px">Clinical DM Tipe 2 ↗</a>
+</section>
+</aside>
+<div class="main">
+<nav aria-label="Fitur unit" class="tabs">
+<button aria-selected="true" class="tab active" data-main-tab="library">📚 Materi</button>
+<button aria-selected="false" class="tab" data-main-tab="quiz">🧠 Quiz Arena</button>
+<button aria-selected="false" class="tab" data-main-tab="recall">🔁 Recall Center</button>
+<button aria-selected="false" class="tab" data-main-tab="glossary">📖 Medical Glossary</button>
+<button aria-selected="false" class="tab" data-main-tab="visual">🖼️ Visual Lab</button>
+</nav>
+<section class="main-panel" id="main-library">
+<section aria-label="Galeri anatomi organ endokrin" class="endocrine-source-gallery">
+<div class="endocrine-source-gallery__intro"><span class="eyebrow">DOKI VISUAL STARTER</span><h2>Kenalan dulu dengan organ endokrin 👀</h2><p>Sebelum menghafal hormon, lihat dulu “pabriknya”. Tiap gambar punya sumber dan lisensi di bawahnya.</p></div>
+<div class="endocrine-source-gallery__grid">
+<article class="endocrine-source-card"><img alt="Pulau Langerhans pada pankreas" loading="lazy" referrerpolicy="no-referrer" src="https://smart.servier.com/wp-content/uploads/2016/10/langherans2.png"/><h3>Pankreas endokrin</h3><p>Pulau Langerhans berisi sel alfa, beta, dan delta. Ingat cepat: beta membuat insulin.</p><small>Gambar: <a href="https://smart.servier.com/smart_image/smart-islet-of-langerhans/" rel="noopener noreferrer" target="_blank">Servier Medical Art</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a>.</small></article>
+<article class="endocrine-source-card"><img alt="Kelenjar tiroid normal" loading="lazy" referrerpolicy="no-referrer" src="https://smart.servier.com/wp-content/uploads/2016/10/Thyroide_normale.png"/><h3>Tiroid</h3><p>Kelenjar berbentuk seperti kupu-kupu di depan leher. T3 dan T4 membantu mengatur “kecepatan mesin” tubuh.</p><small>Gambar: <a href="https://smart.servier.com/smart_image/normal-thyroid/" rel="noopener noreferrer" target="_blank">Servier Medical Art</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a>.</small></article>
+<article class="endocrine-source-card"><img alt="Lapisan sel kelenjar adrenal" loading="lazy" referrerpolicy="no-referrer" src="https://smart.servier.com/wp-content/uploads/2016/10/Adrenal-gland-Cell-types.png"/><h3>Adrenal</h3><p>Bagian luar (korteks) membuat kortisol, aldosteron, dan androgen. Bagian dalam (medula) membuat katekolamin.</p><small>Gambar: <a href="https://smart.servier.com/smart_image/adrenal-gland-cells/" rel="noopener noreferrer" target="_blank">Servier Medical Art</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer" target="_blank">CC BY 4.0</a>.</small></article>
+</div>
+<div class="endocrine-thyroid-compare"><h3>Tiroid bisa membesar pada kondisi yang berbeda</h3><div class="endocrine-thyroid-compare__grid">
+<figure><img alt="Tiroid normal" loading="lazy" referrerpolicy="no-referrer" src="https://smart.servier.com/wp-content/uploads/2016/10/Thyroide_normale.png"/><figcaption><strong>Normal</strong><small>Servier Medical Art · CC BY 4.0</small></figcaption></figure>
+<figure><img alt="Ilustrasi pembesaran tiroid pada hipertiroidisme" loading="lazy" referrerpolicy="no-referrer" src="https://smart.servier.com/wp-content/uploads/2016/10/Thyroide_hyper.png"/><figcaption><strong>Hipertiroidisme</strong><small>Servier Medical Art · CC BY 4.0</small></figcaption></figure>
+<figure><img alt="Ilustrasi hipotiroidisme" loading="lazy" referrerpolicy="no-referrer" src="https://smart.servier.com/wp-content/uploads/2016/10/Thyroide_hypo.png"/><figcaption><strong>Hipotiroidisme</strong><small>Servier Medical Art · CC BY 4.0</small></figcaption></figure>
+</div><p class="note-small">Catatan: ilustrasi ini bersifat edukatif. Ukuran kelenjar saja tidak cukup untuk menentukan apakah pasien hipertiroid atau hipotiroid; gunakan gejala dan pemeriksaan TSH/FT4.</p><p class="note-small">Sumber gambar: <a href="https://smart.servier.com/smart_image/normal-thyroid/" rel="noopener noreferrer" target="_blank">tiroid normal</a>, <a href="https://smart.servier.com/smart_image/hyperthyroidism/" rel="noopener noreferrer" target="_blank">hipertiroidisme</a>, dan <a href="https://smart.servier.com/smart_image/thyroid-hypothyroidism/" rel="noopener noreferrer" target="_blank">hipotiroidisme</a> — Servier Medical Art, CC BY 4.0.</p></div>
+</section><div id="unitContent"><div class="loading">DOKI sedang menyiapkan materi…</div></div>
+</section>
+<section class="main-panel" hidden="" id="main-quiz">
+<article class="panel">
+<div class="meta-row"><span class="pill">ACTIVE RECALL</span><span class="pill lav">82 soal latihan percontohan</span></div>
+<h2>🧠 Quiz Arena — Endokrinologi</h2>
+<p>Pilih unit, bagian, tingkat kesulitan, dan jumlah soal. Setiap pilihan jawaban dilengkapi alasan agar kamu memahami konsep, bukan hanya menghafal kunci.</p>
+<div class="quiz-tools">
+<label><span class="note-small">Pilih unit</span><select class="field" id="quizUnit"></select></label>
+<label><span class="note-small">Pilih bagian</span><select class="field" id="quizSection"><option value="all">Semua bagian</option></select></label>
+<label><span class="note-small">Tingkat kesulitan</span><select class="field" id="quizDifficulty"><option value="all">Semua tingkat</option><option value="basic">Basic</option><option value="understanding">Understanding</option><option value="application">Application</option></select></label>
+</div>
+<div class="quiz-tools">
+<label><span class="note-small">Jumlah soal</span><select class="field" id="quizCount"><option value="5">5 soal</option><option value="10">10 soal</option><option value="20">20 soal</option><option value="50">50 soal</option><option value="all">Semua tersedia</option></select></label>
+<div style="grid-column:span 2;display:flex;align-items:end;gap:10px;justify-content:space-between;flex-wrap:wrap"><span class="note-small" id="quizBankCount">Memuat bank soal…</span><button class="btn primary" id="startQuiz">Mulai latihan ✨</button></div>
+</div>
+<div class="callout info"><strong>Tips DOKI:</strong> pilih “Semua unit” untuk latihan campuran. Kalau sedang memperdalam satu bab, pilih unit dan bagian tertentu. Jumlah soal akan menyesuaikan jumlah soal yang tersedia pada filter.</div>
+</article>
+<div class="quiz-area" id="quizArea"><div class="empty">Pilih unit dan tekan “Mulai latihan”, ya.</div></div>
+<div aria-live="polite" class="quiz-result" id="quizResult"></div>
+<article class="panel"><h2>Riwayat latihan</h2><p class="note-small" id="quizStats">Hasil latihan disimpan di browser ini.</p><p class="note-small">Data ini tidak tersinkron ke perangkat lain sebelum Documeds memiliki sistem akun.</p></article>
+</section>
+<section class="main-panel" hidden="" id="main-recall">
+<article class="panel">
+<div class="meta-row"><span class="pill">SPACED REPETITION</span><span class="pill lav">82 kartu percontohan</span></div>
+<h2>🔁 Recall Center — panggil kembali ingatanmu</h2>
+<p>Jangan langsung membuka catatan. Coba jawab dulu dari ingatan, lalu nilai seberapa mudah kamu mengingatnya.</p>
+<div class="recall-tools">
+<label><span class="note-small">Pilih unit</span><select class="field" id="recallUnit"></select></label>
+<label><span class="note-small">Pilih bagian</span><select class="field" id="recallSection"><option value="all">Semua bagian</option></select></label>
+<label><span class="note-small">Filter kartu</span><select class="field" id="recallFilter"><option value="all">Semua kartu</option><option value="new">Belum pernah diulang</option><option value="due">Jadwal ulang sekarang</option></select></label>
+</div>
+<div class="note-small" id="recallAvailable">Memuat kartu…</div>
+<div id="recallCard" style="margin-top:12px"><div class="loading">Menyiapkan kartu…</div></div>
+<p class="note-small" id="recallCounter" style="text-align:center;margin-top:8px"></p>
+<div hidden="" id="recallControls">
+<div style="display:flex;justify-content:center;margin:10px"><button class="btn primary" id="revealRecall">Tampilkan jawaban</button></div>
+<div class="rating-row">
+<button class="rating" data-rating="again">Again · ulang segera</button>
+<button class="rating" data-rating="hard">Hard · sulit</button>
+<button class="rating" data-rating="good">Good · cukup ingat</button>
+<button class="rating" data-rating="easy">Easy · lancar</button>
+</div>
+<div style="text-align:center;margin-top:12px"><button class="btn" id="nextRecall">Lewati kartu →</button></div>
+</div>
+<div class="callout info" style="margin-top:15px"><strong>Jadwal pengulangan awal:</strong> Again = hari ini, Hard = 1 hari, Good = 3 hari, Easy = 7 hari. Ini heuristik awal Documeds, bukan interval yang telah divalidasi untuk semua orang; jadwal bisa disesuaikan setelah penggunaan dan evaluasi.</div>
+</article>
+</section>
+<section class="main-panel" hidden="" id="main-visual">
+<article class="panel">
+<div class="meta-row"><span class="pill">VISUAL LEARNING</span><span class="pill lav">Mengikuti unit yang sedang dipelajari</span></div>
+<h2>🖼️ Visual Lab — temukan gambar sesuai subbab</h2>
+<p>Gambar, preparat, diagram, dan video utama sudah ditempatkan setelah penjelasan subbab yang relevan di Deep Learn. Halaman ini adalah peta visual: pilih satu item untuk kembali ke bagian materi tempat visual tersebut dijelaskan.</p>
+<div class="dm-visual-index-note"><strong>Tips belajar:</strong> baca konsep singkatnya terlebih dahulu, amati gambar dari gambaran umum ke detail, lalu baca bagian “Yang perlu kamu lihat”. Untuk preparat, periksa pembesaran dan pewarnaan sebelum mengidentifikasi struktur.</div>
+<div id="unitVisualIndexMain"><div class="loading">DOKI sedang menyusun peta visual unit…</div></div>
+</article>
+</section>
+<section class="main-panel" hidden="" id="main-glossary">
+<article class="panel">
+<div class="meta-row"><span class="pill">MEDICAL TERMINOLOGY HELPER</span></div>
+<h2>📖 Medical Glossary</h2>
+<p>Ketemu istilah yang bikin dahi berkerut? Cari di sini. Definisi formal tetap dipertahankan, lalu DOKI bantu menerjemahkannya ke bahasa yang lebih mudah.</p>
+<div class="glossary-tools"><input class="field" id="glossarySearch" placeholder="Cari istilah, misalnya depolarisasi…" style="grid-column:span 2" type="search"/><button class="btn" id="showAllGlossary">Tampilkan semua</button></div>
+<div class="note-small" id="glossaryCount"></div>
+<div class="glossary-list" id="glossaryList" style="margin-top:12px"></div>
+</article>
+</section>
+</div>
 </main>
-
 <footer class="footer">
-  <div class="wrap footer-inner">
-    <div class="footer-note"><strong>documeds.</strong><div class="muted">Learn a little, grow a lot ♡ · Preclinical learning module.</div><div class="muted">Materi edukasi mahasiswa; bukan pengganti penilaian klinis. Periksa sumber dan pedoman terkini saat menerapkan ilmu dalam pelayanan.</div></div>
-    <div><strong>Developed by dr. Gilang Septian, MMRS</strong><div class="socials"><a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer">TikTok @gilang__septian</a></div><div class="muted">© 2026 DOCUMEDS</div></div>
-  </div>
+<div class="wrap footer-inner">
+<div class="footer-note"><strong>documeds.</strong><div class="muted">Learn a little, grow a lot ♡ · Preclinical learning module.</div><div class="muted">Materi edukasi mahasiswa; bukan pengganti penilaian klinis. Periksa sumber dan pedoman terkini saat menerapkan ilmu dalam pelayanan.</div></div>
+<div><strong>Developed by dr. Gilang Septian, MMRS</strong><div class="socials"><a href="https://www.instagram.com/angah_gilang/" rel="noopener noreferrer" target="_blank">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" rel="noopener noreferrer" target="_blank">TikTok @gilang__septian</a></div><div class="muted">© 2026 DOCUMEDS</div></div>
+</div>
 </footer>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="../../assets/js/endocrine-media-map.js" defer></script>
-<script src="../../assets/js/navigation.js" defer></script>
-<script src="../../assets/js/endocrine-learning.js" defer></script>
-<script src="../../assets/js/media-center.js" defer></script>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<script defer="" src="../../assets/js/endocrine-media-map.js"></script>
+<script defer="" src="../../assets/js/navigation.js"></script>
+<script defer="" src="../../assets/js/endocrine-learning.js"></script>
+<script defer="" src="../../assets/js/media-center.js"></script>
 </body>
 </html>

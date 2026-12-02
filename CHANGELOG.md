@@ -54,3 +54,12 @@
 - Added 9 draft clinical MCQs and 9 draft recall cards, connected them to Exam Center, dashboard routes, and content map.
 - Updated sources using ADA Standards of Care 2026, the ADA/EASD 2026 Type 1 Diabetes Consensus Report (published December 2026), and Kemenkes RI's 20 November 2026 GDM explainer.
 - All new clinical questions and content remain draft pending independent clinician review.
+
+
+## v7 — sourced visuals and simpler Indonesian explanations
+- Added licensed Servier Medical Art illustrations with individual CC BY 4.0 attribution below each image.
+- Added pancreas/islet and glucose meter visuals to relevant clinical pages; added diabetic-foot visual to chronic complications.
+- Added a sourced endocrine anatomy gallery (pancreas, thyroid, adrenal) and thyroid normal/hyper/hypo comparison to Preclinical Endocrinology.
+- Rewrote DOKI 6-Lapis cards in more conversational Indonesian while retaining the formal medical terms.
+- Added a “Kamus DOKI” to clinical diabetes pages to translate key medical terms into everyday language.
+- Added a media source ledger and copyright notes.

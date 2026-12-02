@@ -79,3 +79,26 @@ The Back button uses same-origin browser history when available. Endocrine unit,
 - Video YouTube memakai embed resmi dengan `youtube-nocookie.com` dan hanya dimuat setelah pengguna menekan tombol play.
 - Tautan langsung ke video/kanal tetap ditampilkan jika pemilik menonaktifkan embed atau player gagal dimuat.
 - Video dari Ninja Nerd berbahasa Inggris; gunakan subtitle bila tersedia. Dua pengantar berbahasa Indonesia berasal dari sumber yang dicantumkan pada daftar video di bawah.
+
+
+## Sourced images used in Endocrine Learning v7
+
+The following images are embedded from Servier Medical Art. Servier Medical Art states that its medical illustrations are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution is shown directly below each in-page image. Images are embedded without modification; the surrounding Indonesian explanatory text is original Documeds content.
+
+- Pancreas – Islet of Langerhans: https://smart.servier.com/smart_image/smart-islet-of-langerhans/
+- Thyroid – Front view: https://smart.servier.com/smart_image/thyroid/
+- Normal thyroid: https://smart.servier.com/smart_image/normal-thyroid/
+- Hyperthyroidism: https://smart.servier.com/smart_image/hyperthyroidism/
+- Hypothyroidism: https://smart.servier.com/smart_image/thyroid-hypothyroidism/
+- Adrenal gland – Cell types: https://smart.servier.com/smart_image/adrenal-gland-cells/
+- Diabetic foot: https://smart.servier.com/smart_image/diabetic-foot/
+- Glucometer: https://smart.servier.com/smart_image/glucometer/
+
+License: https://creativecommons.org/licenses/by/4.0/
+Required attribution: “Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0.”
+
+Note: these images load from Servier's website, so an internet connection is required. Before redistribution in a downloadable/offline edition, download the image files from their source pages and retain the same attribution. Do not reuse other site content, logos, or page layouts under the image license.
+
+## Source material provided by the project owner
+
+The two Endocrinology PDFs supplied in this project were used to map topic coverage and identify concepts students want explained. Their protected slide layouts, illustrations, tables, question wording, and branded materials were not copied into Documeds. All new prose, study mnemonics, diagrams, and practice questions are written or drawn for Documeds and should be checked against current clinical guidance before publication.

@@ -54,3 +54,40 @@
 /* Source links under original Documeds illustrations */
 .doki-source a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;font-weight:700}
 .doki-source a:hover{text-decoration-style:solid}
+
+
+/* v7: sourced medical illustrations and plain-language glossary */
+.figure--licensed{margin:16px 0;padding:12px;border:1px solid #e3ece7;border-radius:16px;background:#fff}
+.figure--licensed .licensed-image-link{display:flex;justify-content:center;align-items:center;min-height:150px;background:#fbfcfb;border-radius:12px;padding:8px}
+.figure--licensed img{display:block;max-width:100%;max-height:360px;width:auto;height:auto;object-fit:contain;margin:auto}
+.figure--licensed figcaption{margin-top:8px;color:#48636a;font-size:.82rem;line-height:1.55}
+.doki-translation{margin-top:14px;padding:14px;border-radius:16px;background:#fff;border:1px solid #dce9e3}
+.doki-translation h3{margin:0 0 4px;color:#23584c;font-size:1rem}
+.doki-translation>p{margin:0 0 10px;color:#657c7b;font-size:.82rem}
+.doki-translation__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.doki-translation__item{display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:11px;background:#f6faf7}
+.doki-translation__item strong{color:#315e54;font-size:.82rem}
+.doki-translation__item span{color:#536a6e;font-size:.82rem;line-height:1.45}
+.endocrine-source-gallery{margin:0 0 18px;padding:18px;border:1px solid #dce9e2;border-radius:20px;background:linear-gradient(145deg,#f5fbf7,#f6f8fd)}
+.endocrine-source-gallery__intro h2{margin:4px 0;color:#244f4a;font-size:1.25rem}
+.endocrine-source-gallery__intro p{margin:0 0 13px;color:#607a78;font-size:.9rem}
+.endocrine-source-gallery__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.endocrine-source-card{padding:12px;border-radius:15px;background:#fff;border:1px solid #e1ebe6;min-width:0}
+.endocrine-source-card img{width:100%;height:160px;object-fit:contain;background:#fbfcfb;border-radius:10px}
+.endocrine-source-card h3{margin:9px 0 4px;color:#294f4c;font-size:.98rem}
+.endocrine-source-card p{margin:0 0 7px;color:#4c6568;font-size:.84rem;line-height:1.5}
+.endocrine-source-card small{font-size:.7rem;line-height:1.45;color:#76878a}
+.endocrine-source-card a,.endocrine-thyroid-compare a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.endocrine-thyroid-compare{margin-top:14px;padding-top:13px;border-top:1px solid #dce8e2}
+.endocrine-thyroid-compare h3{margin:0 0 9px;font-size:1rem;color:#31564f}
+.endocrine-thyroid-compare__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.endocrine-thyroid-compare figure{margin:0;padding:9px;border-radius:12px;border:1px solid #e1ebe6;background:#fff;text-align:center}
+.endocrine-thyroid-compare figure img{width:100%;height:125px;object-fit:contain}
+.endocrine-thyroid-compare figcaption{display:flex;flex-direction:column;gap:2px;color:#405d5a;font-size:.8rem}
+.endocrine-thyroid-compare figcaption small{font-size:.68rem;color:#7a8a88}
+@media(max-width:760px){.endocrine-source-gallery__grid{grid-template-columns:1fr}.endocrine-source-card img{height:135px}}
+@media(max-width:640px){.doki-translation__grid,.endocrine-thyroid-compare__grid{grid-template-columns:1fr}.endocrine-thyroid-compare figure img{height:145px}}
+
+.doki-gampangnya{margin:13px 0 0;padding:12px 14px;border-radius:14px;background:#edf7f0;border:1px solid #d4e9db;color:#315c4a}
+.doki-gampangnya strong{display:block;font-size:.8rem;margin-bottom:4px;color:#277653}
+.doki-gampangnya p{margin:0;font-size:.91rem;line-height:1.55;color:#3f6254}

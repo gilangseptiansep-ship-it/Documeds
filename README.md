@@ -125,3 +125,7 @@ Lihat `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md`, `docs/LEARNING-NOTES-STYLE-GUIDE.md`, 
 - Materi tambahan: DM tipe 1, MODY/LADA, dan DM gestasional.
 - Diagram SVG baru adalah ilustrasi orisinal Documeds; setiap gambar memiliki caption dan rujukan konsep.
 - Soal baru pada Exam Center masih berstatus draft dan perlu review klinis independen.
+
+
+### Endocrine Learning v7
+This iteration prioritizes easier Indonesian explanations and source-credited medical visuals. Sourced Servier Medical Art images are embedded from the publisher's site under CC BY 4.0, with attribution on each figure. See `docs/MEDIA-SOURCES-AND-LICENSES.md` for the complete image ledger.

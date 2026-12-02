@@ -1,6 +1,14 @@
-# Build Validation — Documeds Cleanup
+# Build Validation — Documeds Clinical Expansion v2
 
 Tanggal pemeriksaan: 2 Desember 2026
+
+## Pembaruan Clinical Endokrinologi
+
+- Menambahkan materi dewasa DKA & HHS dengan Quick Learn, Deep Learn, kriteria diagnosis, klasifikasi derajat DKA, tatalaksana, monitoring, kriteria resolusi, mnemonic, video pelengkap, dan lima soal in-page.
+- Menambahkan 10 soal klinis DKA/HHS dan 11 kartu recall klinis.
+- Menghubungkan rute DKA/HHS pada Clinical Library dan tautan pembahasan dari Exam Center.
+- Total bank saat ini: 120 soal (100 preklinik Endokrin, 10 klinis DM2, 10 klinis DKA/HHS) dan 123 kartu recall (100 preklinik, 23 klinis).
+- Semua soal dan kartu baru tetap `draft-review-needed`; materi klinis berstatus `pilot` dan memerlukan review klinis independen.
 
 ## Perubahan pada pembaruan ini
 
@@ -13,11 +21,11 @@ Tanggal pemeriksaan: 2 Desember 2026
 
 ## Pemeriksaan yang dilakukan
 
-- Semua berkas JavaScript di `assets/js/` lolos `node --check`.
-- Seluruh 10 berkas JSON dapat diparse.
+- Semua berkas JavaScript di `assets/js/` serta skrip inline Exam Center lolos pemeriksaan sintaks `node --check`.
+- Seluruh 11 berkas JSON dapat diparse.
 - Semua referensi lokal HTML diperiksa. Satu referensi yang tidak ada berada pada gambar placeholder di `materials/_template/material-template.html` dan memang harus diganti saat template digunakan.
-- File dashboard hasil ekstraksi berasal dari skrip inline yang sudah ada; perubahan logika aplikasi dibatasi pada rute DM2.
-- Bank soal dan recall dihitung ulang dari berkas JSON: 100 soal preklinik Endokrin, 10 soal klinis DM2, 100 recall preklinik, dan 12 recall klinis.
+- File dashboard hasil ekstraksi berasal dari skrip inline yang sudah ada; pembaruan rute katalog mencakup DM2, DKA, dan HHS.
+- Bank soal dan recall dihitung ulang dari berkas JSON: 100 soal preklinik Endokrin, 10 soal klinis DM2, 10 soal klinis DKA/HHS, 100 recall preklinik, dan 23 recall klinis.
 - Try Out UKMPPD memiliki 10 slot rencana dengan 0 soal disetujui; paket tidak boleh dianggap siap digunakan.
 
 ## Batas pemeriksaan
@@ -29,9 +37,11 @@ Browser headless di lingkungan kerja ini memblokir akses ke alamat lokal `file:/
 - [ ] Dashboard tampil dan DOKI muncul.
 - [ ] Menu Clinical Library dan Preclinical Library dapat dibuka.
 - [ ] Topik Diabetes Melitus Tipe 2 membuka halaman Clinical yang benar.
+- [ ] DKA dan HHS membuka artikel kegawatdaruratan hiperglikemik dengan progress topic terpisah.
 - [ ] Alamat DM2 lama mengalihkan ke halaman Clinical.
 - [ ] Exam Center dapat memuat seluruh berkas JSON.
 - [ ] Satu sesi quiz dapat dimulai dan diselesaikan.
 - [ ] Satu kartu recall dapat dibuka dan dinilai.
+- [ ] Filter Clinical recall menampilkan DM2 serta DKA/HHS.
 - [ ] Visual Learning dapat dibuka dan navigasi kembali berfungsi.
 - [ ] Tidak ada error baru di Console browser.

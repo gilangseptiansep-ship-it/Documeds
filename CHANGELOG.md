@@ -8,3 +8,15 @@
 - Menambahkan `.gitignore`.
 - Menulis ulang README menjadi panduan berbahasa Indonesia.
 - Menambahkan panduan pengembangan dan dokumentasi validasi.
+
+## 2026-12-02 — Clinical Endocrine content expansion
+
+- Added a combined adult learning article for diabetic ketoacidosis (DKA) and hyperosmolar hyperglycemic state (HHS).
+- Added separate Clinical Library routes so DKA and HHS keep independent completion/bookmark identifiers while sharing one article.
+- Added an original DKA-vs-HHS comparison illustration, a five-question in-page quiz, clinical pearls, monitoring and transition notes, curated supplementary video links, and source references.
+- Updated `data/content-map.json` and `docs/CONTENT-QA.md`.
+- Content status remains `pilot` pending independent clinical review.
+
+- Added 10 pilot clinical DKA/HHS questions and 11 recall cards to Exam Center.
+- Connected clinical question and recall items to the DKA/HHS learning page.
+- Updated question-bank metadata and review documentation; all new items remain `draft-review-needed`.

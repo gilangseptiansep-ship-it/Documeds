@@ -23,6 +23,16 @@
         "diabetes-melitus-tipe-2"
       ],
       "status": "pilot"
+    },
+    {
+      "title": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+      "path": "materials/clinical/kegawatdaruratan-hiperglikemik.html",
+      "topicIds": [
+        "diabetic-ketoacidosis",
+        "hyperosmolar-hyperglycemic-state"
+      ],
+      "status": "pilot",
+      "scope": "Materi dewasa berbasis ADA Standards of Care 2026 dan konsensus krisis hiperglikemik 2024; perlu review klinis independen."
     }
   ]
 }

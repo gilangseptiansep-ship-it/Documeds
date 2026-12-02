@@ -1,0 +1,482 @@
+[
+  {
+    "id": "dka-hhs-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Diagnosis DKA",
+    "difficulty": "application",
+    "stem": "Perempuan 22 tahun dengan riwayat DM tipe 1 datang dengan muntah dan nyeri abdomen. Glukosa 230 mg/dL, β-hidroksibutirat 3,8 mmol/L, pH vena 7,24, dan HCO₃⁻ 15 mmol/L. Diagnosis paling tepat adalah…",
+    "options": [
+      {
+        "text": "Diabetic ketoacidosis (DKA)",
+        "correct": true,
+        "explanation": "Terdapat diabetes/hiperglikemia, ketosis bermakna (β-hidroksibutirat ≥3,0 mmol/L), dan asidosis (pH <7,3 dan/atau HCO₃⁻ <18 mmol/L). Ketiga komponen terpenuhi."
+      },
+      {
+        "text": "Hyperosmolar hyperglycemic state (HHS)",
+        "correct": false,
+        "explanation": "HHS umumnya memerlukan glukosa ≥600 mg/dL dan hiperosmolalitas, tanpa ketonemia atau asidosis bermakna."
+      },
+      {
+        "text": "Hipoglikemia berat",
+        "correct": false,
+        "explanation": "Glukosa pasien 230 mg/dL, dan adanya ketosis plus asidosis mendukung DKA."
+      },
+      {
+        "text": "Diabetes tanpa krisis akut",
+        "correct": false,
+        "explanation": "Ketosis dan asidosis pada pasien dengan diabetes menunjukkan krisis hiperglikemik."
+      }
+    ],
+    "keyPoint": "DKA didiagnosis bila tiga komponen terpenuhi: diabetes/hiperglikemia, ketosis, dan asidosis metabolik.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "DKA",
+      "Diagnosis"
+    ]
+  },
+  {
+    "id": "dka-hhs-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Diagnosis HHS",
+    "difficulty": "application",
+    "stem": "Laki-laki 72 tahun dengan DM tipe 2 datang dengan dehidrasi berat dan penurunan kesadaran. Glukosa 680 mg/dL, osmolalitas efektif 315 mOsm/kg, β-hidroksibutirat 1,2 mmol/L, pH 7,35, dan HCO₃⁻ 20 mmol/L. Diagnosis paling sesuai adalah…",
+    "options": [
+      {
+        "text": "DKA",
+        "correct": false,
+        "explanation": "Tidak ada ketosis bermakna atau asidosis yang memenuhi kriteria DKA."
+      },
+      {
+        "text": "HHS",
+        "correct": true,
+        "explanation": "Glukosa ≥600 mg/dL, osmolalitas efektif >300 mOsm/kg, β-hidroksibutirat <3,0 mmol/L, serta pH ≥7,3 dan HCO₃⁻ ≥15 mmol/L memenuhi empat komponen HHS."
+      },
+      {
+        "text": "Euglycemic DKA",
+        "correct": false,
+        "explanation": "Kasus menunjukkan hiperglikemia berat dan hiperosmolalitas tanpa ketosis/asidosis bermakna."
+      },
+      {
+        "text": "Prediabetes",
+        "correct": false,
+        "explanation": "Temuan menunjukkan krisis hiperglikemik, bukan prediabetes."
+      }
+    ],
+    "keyPoint": "HHS memerlukan empat kriteria: glukosa ≥600, hiperosmolalitas, tanpa ketonemia bermakna, dan tanpa asidosis bermakna.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "HHS",
+      "Diagnosis"
+    ]
+  },
+  {
+    "id": "dka-hhs-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Kalium dan keamanan insulin",
+    "difficulty": "application",
+    "stem": "Pasien dewasa dengan DKA memiliki kadar kalium serum 3,2 mmol/L sebelum insulin dimulai. Langkah paling tepat adalah…",
+    "options": [
+      {
+        "text": "Mulai insulin IV segera karena keton tinggi",
+        "correct": false,
+        "explanation": "Insulin menggeser kalium ke dalam sel dan dapat memperberat hipokalemia."
+      },
+      {
+        "text": "Tunda insulin sementara dan koreksi kalium dengan monitoring",
+        "correct": true,
+        "explanation": "Pada K⁺ <3,5 mmol/L, insulin ditunda sementara dan kalium dikoreksi terpantau sampai kadar melewati ambang aman sesuai protokol."
+      },
+      {
+        "text": "Berikan natrium bikarbonat sebagai pengganti kalium",
+        "correct": false,
+        "explanation": "Bikarbonat tidak menggantikan koreksi kalium dan bukan terapi rutin DKA."
+      },
+      {
+        "text": "Hentikan seluruh terapi cairan sampai kalium normal",
+        "correct": false,
+        "explanation": "Cairan dan koreksi elektrolit dapat berjalan sesuai kondisi; yang ditunda adalah insulin sampai kalium aman."
+      }
+    ],
+    "keyPoint": "K <3,5 mmol/L: tunda insulin sementara, koreksi kalium, lalu mulai insulin ketika kalium aman.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Kalium",
+      "Tatalaksana"
+    ]
+  },
+  {
+    "id": "dka-hhs-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Dextrose selama terapi DKA",
+    "difficulty": "understanding",
+    "stem": "Selama terapi DKA, glukosa pasien turun menjadi 225 mg/dL, tetapi β-hidroksibutirat dan asidosis belum memenuhi kriteria resolusi. Prinsip tindakan selanjutnya adalah…",
+    "options": [
+      {
+        "text": "Hentikan insulin karena glukosa sudah <250 mg/dL",
+        "correct": false,
+        "explanation": "Turunnya glukosa tidak berarti ketosis sudah selesai; menghentikan insulin terlalu cepat dapat menyebabkan ketosis berlanjut."
+      },
+      {
+        "text": "Tambahkan dextrose 5–10% dan lanjutkan insulin dengan penyesuaian laju sesuai protokol",
+        "correct": true,
+        "explanation": "Dextrose ditambahkan saat glukosa <250 mg/dL agar insulin tetap dapat diberikan sampai ketonemia dan asidosis teratasi."
+      },
+      {
+        "text": "Hentikan monitoring elektrolit",
+        "correct": false,
+        "explanation": "Monitoring elektrolit dan status asam-basa tetap diperlukan selama terapi."
+      },
+      {
+        "text": "Ganti insulin dengan cairan hipotonik saja",
+        "correct": false,
+        "explanation": "Cairan saja tidak menyelesaikan ketogenesis DKA."
+      }
+    ],
+    "keyPoint": "Pada DKA, dextrose ditambahkan saat glukosa <250 mg/dL agar insulin dapat diteruskan sampai krisis teratasi.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Dextrose",
+      "Monitoring"
+    ]
+  },
+  {
+    "id": "dka-hhs-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Insulin pada HHS",
+    "difficulty": "understanding",
+    "stem": "Pada pasien dewasa dengan HHS yang memerlukan insulin IV menurut alur standar ADA 2026, laju infus fixed-rate yang diringkas adalah…",
+    "options": [
+      {
+        "text": "0,01 unit/kg/jam",
+        "correct": false,
+        "explanation": "Angka ini terlalu rendah dan bukan laju fixed-rate standar yang diringkas pada alur HHS."
+      },
+      {
+        "text": "0,05 unit/kg/jam",
+        "correct": true,
+        "explanation": "Alur ADA 2026 merangkum insulin regular IV sekitar 0,05 unit/kg/jam untuk HHS, dengan penyesuaian dan monitoring ketat."
+      },
+      {
+        "text": "0,1 unit/kg/jam untuk semua HHS tanpa pengecualian",
+        "correct": false,
+        "explanation": "0,1 unit/kg/jam merupakan laju yang digunakan pada DKA; HHS umumnya memakai laju lebih rendah 0,05 unit/kg/jam dalam alur ini."
+      },
+      {
+        "text": "Insulin tidak pernah digunakan pada HHS",
+        "correct": false,
+        "explanation": "Insulin merupakan bagian dari terapi HHS, bersama cairan, elektrolit, monitoring, dan tata laksana pencetus."
+      }
+    ],
+    "keyPoint": "HHS: insulin IV sekitar 0,05 unit/kg/jam; DKA sedang–berat: sekitar 0,1 unit/kg/jam dalam protokol dewasa.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Insulin",
+      "HHS"
+    ]
+  },
+  {
+    "id": "dka-hhs-06",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Insulin pada DKA",
+    "difficulty": "application",
+    "stem": "Pasien dewasa dengan DKA sedang, kalium sudah aman, dan tidak ada kontraindikasi terhadap protokol infus. Laju fixed-rate insulin regular IV yang umumnya digunakan adalah…",
+    "options": [
+      {
+        "text": "0,05 unit/kg/jam",
+        "correct": false,
+        "explanation": "Laju 0,05 unit/kg/jam digunakan pada HHS dalam alur ADA 2026, bukan DKA sedang–berat."
+      },
+      {
+        "text": "0,1 unit/kg/jam",
+        "correct": true,
+        "explanation": "Pada DKA sedang–berat, alur dewasa merangkum insulin regular IV fixed-rate sekitar 0,1 unit/kg/jam setelah kalium dinilai aman."
+      },
+      {
+        "text": "1 unit/kg/jam",
+        "correct": false,
+        "explanation": "Laju ini jauh lebih tinggi daripada dosis infus standar yang diringkas dan berisiko menyebabkan komplikasi."
+      },
+      {
+        "text": "0,1 unit/hari",
+        "correct": false,
+        "explanation": "Insulin akut DKA menggunakan protokol dosis berbasis berat badan per jam, bukan per hari."
+      }
+    ],
+    "keyPoint": "DKA sedang–berat: insulin regular IV fixed-rate sekitar 0,1 unit/kg/jam; selalu cek dan koreksi kalium terlebih dahulu.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Insulin",
+      "DKA"
+    ]
+  },
+  {
+    "id": "dka-hhs-07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Euglycemic DKA",
+    "difficulty": "analysis",
+    "stem": "Perempuan 30 tahun pengguna SGLT2 inhibitor datang dengan mual, napas cepat, β-hidroksibutirat meningkat, pH 7,24, dan glukosa 185 mg/dL. Interpretasi terbaik adalah…",
+    "options": [
+      {
+        "text": "DKA tersingkir karena glukosa <200 mg/dL",
+        "correct": false,
+        "explanation": "DKA dapat terjadi dengan glukosa <200 mg/dL (euglycemic DKA), terutama pada beberapa faktor pencetus termasuk SGLT2 inhibitor."
+      },
+      {
+        "text": "Curiga euglycemic DKA; evaluasi keton dan asam-basa tetap dilanjutkan",
+        "correct": true,
+        "explanation": "Ketonemia dan asidosis pada pengguna SGLT2 inhibitor tetap mendukung kecurigaan euglycemic DKA meskipun glukosa tidak tinggi."
+      },
+      {
+        "text": "Diagnosis HHS",
+        "correct": false,
+        "explanation": "HHS memerlukan hiperglikemia sangat tinggi dan hiperosmolalitas tanpa ketonemia/asidosis bermakna."
+      },
+      {
+        "text": "Temuan dapat dijelaskan oleh hipoglikemia",
+        "correct": false,
+        "explanation": "Glukosa 185 mg/dL bukan hipoglikemia, sedangkan ketonemia dan asidosis membutuhkan evaluasi akut."
+      }
+    ],
+    "keyPoint": "Jangan menyingkirkan DKA hanya karena glukosa <200 mg/dL; waspadai euglycemic DKA pada pengguna SGLT2 inhibitor.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "SGLT2 inhibitor",
+      "Euglycemic DKA"
+    ]
+  },
+  {
+    "id": "dka-hhs-08",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Terapi cairan",
+    "difficulty": "understanding",
+    "stem": "Pada dewasa dengan DKA/HHS tanpa gangguan jantung atau ginjal yang bermakna, rekomendasi awal cairan kristaloid isotonic atau balanced crystalloid dari konsensus 2024 adalah sekitar…",
+    "options": [
+      {
+        "text": "50 mL/jam selama 24 jam pertama",
+        "correct": false,
+        "explanation": "Laju tersebut terlalu rendah untuk resusitasi awal pasien tanpa kontraindikasi."
+      },
+      {
+        "text": "500–1.000 mL/jam selama 2–4 jam pertama, kemudian disesuaikan dengan kondisi klinis",
+        "correct": true,
+        "explanation": "Konsensus 2024 menyarankan 500–1.000 mL/jam pada 2–4 jam pertama bagi dewasa tanpa kompromi jantung/ginjal, lalu menyesuaikan status volume, hemodinamik, dan natrium."
+      },
+      {
+        "text": "3.000 mL dalam 10 menit pada semua pasien",
+        "correct": false,
+        "explanation": "Bolus sangat cepat dan seragam tidak aman; cairan harus disesuaikan kondisi hemodinamik, jantung, ginjal, dan usia."
+      },
+      {
+        "text": "Tidak perlu cairan bila glukosa sangat tinggi",
+        "correct": false,
+        "explanation": "Penggantian cairan adalah komponen utama terapi krisis hiperglikemik."
+      }
+    ],
+    "keyPoint": "Cairan awal dewasa tanpa kompromi jantung/ginjal: 500–1.000 mL/jam selama 2–4 jam pertama, lalu individualisasi.",
+    "references": [
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Cairan",
+      "Tatalaksana awal"
+    ]
+  },
+  {
+    "id": "dka-hhs-09",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Bikarbonat",
+    "difficulty": "understanding",
+    "stem": "Seorang pasien DKA memiliki pH 7,18. Pernyataan paling tepat mengenai penggunaan natrium bikarbonat adalah…",
+    "options": [
+      {
+        "text": "Selalu diberikan pada setiap DKA",
+        "correct": false,
+        "explanation": "Bikarbonat tidak direkomendasikan secara rutin karena tidak terbukti mempercepat resolusi DKA dan dapat menimbulkan risiko."
+      },
+      {
+        "text": "Tidak diberikan rutin; konsensus menyebut dapat dipertimbangkan pada pH <7,0",
+        "correct": true,
+        "explanation": "Bikarbonat tidak rutin untuk DKA; konsensus 2024 menyatakan dapat dipertimbangkan pada asidemia sangat berat, pH <7,0, dengan monitoring."
+      },
+      {
+        "text": "Menggantikan insulin dan cairan",
+        "correct": false,
+        "explanation": "Bikarbonat tidak menggantikan terapi utama berupa cairan, insulin, elektrolit, dan penanganan pencetus."
+      },
+      {
+        "text": "Diberikan untuk semua pasien dengan glukosa >250 mg/dL",
+        "correct": false,
+        "explanation": "Indikasi tidak ditentukan oleh glukosa semata; bikarbonat bukan terapi rutin."
+      }
+    ],
+    "keyPoint": "Bikarbonat tidak rutin pada DKA; pertimbangkan hanya pada asidemia sangat berat (pH <7,0) sesuai protokol dan supervisi.",
+    "references": [
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Bikarbonat",
+      "Tatalaksana"
+    ]
+  },
+  {
+    "id": "dka-hhs-10",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Kegawatdaruratan Hiperglikemik: DKA & HHS",
+    "subtopic": "Monitoring dan pencetus",
+    "difficulty": "analysis",
+    "stem": "Pasien DKA mulai membaik setelah cairan dan insulin. Kombinasi pemantauan dan evaluasi yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Pantau glukosa setiap 8 jam dan hentikan pencarian pencetus",
+        "correct": false,
+        "explanation": "Pemantauan harus lebih sering selama infus insulin dan pencetus akut tetap perlu diidentifikasi/ditangani."
+      },
+      {
+        "text": "Pantau glukosa tiap 1–2 jam, periksa elektrolit/fungsi ginjal/keton/pH berkala, dan tangani pencetus",
+        "correct": true,
+        "explanation": "Glukosa dipantau sering; elektrolit, fungsi ginjal, β-hidroksibutirat dan pH vena diperiksa berkala (sering tiap 4 jam pada DKA). Penyebab seperti infeksi atau infark harus dievaluasi."
+      },
+      {
+        "text": "Cukup pantau kadar glukosa; kalium tidak perlu diperiksa ulang",
+        "correct": false,
+        "explanation": "Kalium dapat turun selama terapi insulin dan cairan, sehingga perlu monitoring serial."
+      },
+      {
+        "text": "Hentikan insulin segera setelah glukosa <250 mg/dL",
+        "correct": false,
+        "explanation": "Insulin diteruskan dengan penyesuaian dan dextrose sampai kriteria resolusi DKA tercapai."
+      }
+    ],
+    "keyPoint": "Monitoring intensif dan pengobatan pencetus merupakan bagian terapi, bukan tambahan opsional.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Monitoring",
+      "Pencetus"
+    ]
+  }
+]

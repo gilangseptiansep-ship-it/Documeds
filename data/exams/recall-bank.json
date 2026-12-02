@@ -1486,5 +1486,225 @@
         "url": "https://professional.diabetes.org/standards-of-care"
       }
     ]
+  },
+  {
+    "id": "dka-hhs-r01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Kriteria utama DKA apa saja?",
+    "back": "Tiga komponen: diabetes/hiperglikemia (glukosa ≥200 mg/dL atau riwayat DM), ketosis (β-hidroksibutirat ≥3,0 mmol/L atau keton urine ≥2+), dan asidosis (pH <7,3 dan/atau HCO₃⁻ <18 mmol/L).",
+    "hint": "Ingat: Diabetes + Keton + Asidosis.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Apa empat komponen kriteria HHS?",
+    "back": "Glukosa plasma ≥600 mg/dL; hiperosmolalitas (efektif >300 atau total >320 mOsm/kg); tanpa ketonemia bermakna (β-hidroksibutirat <3,0 atau keton urine <2+); tanpa asidosis bermakna (pH ≥7,3 dan HCO₃⁻ ≥15 mmol/L).",
+    "hint": "HHS = gula tinggi + darah pekat, tanpa keton/asidosis bermakna.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Kapan insulin harus ditunda pada DKA/HHS karena kalium?",
+    "back": "Bila K⁺ <3,5 mmol/L, insulin ditunda sementara sambil melakukan koreksi kalium terpantau sampai melewati ambang aman sesuai protokol.",
+    "hint": "K rendah? Tunda insulin dahulu.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Berapa laju insulin IV fixed-rate yang diringkas ADA 2026 untuk DKA sedang–berat?",
+    "back": "Insulin regular IV sekitar 0,1 unit/kg/jam, setelah kalium aman dan sesuai protokol rumah sakit.",
+    "hint": "DKA: 0,1 unit/kg/jam.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Berapa laju insulin IV fixed-rate yang diringkas ADA 2026 untuk HHS?",
+    "back": "Insulin regular IV sekitar 0,05 unit/kg/jam dengan pemantauan ketat dan penyesuaian klinis.",
+    "hint": "HHS: 0,05 unit/kg/jam.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r06",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Kapan dextrose ditambahkan pada terapi DKA/HHS?",
+    "back": "Saat glukosa turun menjadi <250 mg/dL, tambahkan dextrose 5–10% agar insulin dapat dilanjutkan sampai keton/asidosis DKA atau kriteria resolusi krisis terpenuhi.",
+    "hint": "Gula turun bukan berarti krisis selesai.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Apa itu euglycemic DKA dan faktor pencetus pentingnya?",
+    "back": "DKA dengan glukosa <200 mg/dL tetapi tetap ada ketosis dan asidosis. Faktor terkait meliputi SGLT2 inhibitor, kehamilan, asupan rendah/puasa, dan kondisi akut tertentu.",
+    "hint": "Glukosa tidak terlalu tinggi tidak menyingkirkan DKA.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r08",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Apa rumus osmolalitas efektif jika Na dan glukosa dalam mmol/L?",
+    "back": "Osmolalitas efektif = 2 × Na⁺ + glukosa. Osmolalitas total = 2 × Na⁺ + glukosa + urea. Pastikan satuan konsisten.",
+    "hint": "Jangan campur mg/dL dengan mmol/L.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r09",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Apa kriteria resolusi DKA?",
+    "back": "β-hidroksibutirat <0,6 mmol/L dan pH vena ≥7,3 atau bikarbonat ≥18 mmol/L. Gunakan keseluruhan kondisi klinis dan protokol lokal.",
+    "hint": "Keton harus teratasi; glukosa saja tidak cukup.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r10",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Apa penyebab akut yang wajib dicari saat menangani DKA/HHS?",
+    "back": "Cari infeksi, insulin yang terlewat/tidak cukup, infark miokard, stroke, pankreatitis, obat pemicu, dan penyakit akut lain sesuai gejala.",
+    "hint": "Jangan hanya mengobati angka glukosa.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Umpierrez et al. Consensus Report 2024",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dka-hhs-r11",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "DKA & HHS",
+    "front": "Pada HHS, seberapa cepat glukosa dan osmolalitas boleh diturunkan?",
+    "back": "Secara umum, penurunan glukosa tidak melebihi 90–120 mg/dL/jam; penurunan natrium tidak melebihi 10 mmol/L dalam 24 jam; dan penurunan osmolalitas sekitar 3–8 mOsm/kg/jam. Pantau sesuai protokol dan kondisi pasien.",
+    "hint": "Koreksi HHS harus terkontrol: jangan turunkan angka terlalu cepat.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 16",
+        "url": "https://doi.org/10.2337/dc26-S016"
+      },
+      {
+        "title": "Rodriguez Alvarez et al. Hyperglycemic crises in adults: A look at the 2024 consensus report. Cleveland Clinic Journal of Medicine. 2025",
+        "url": "https://www.ccjm.org/content/ccjom/92/3/152.full"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   }
 ]

@@ -37,3 +37,13 @@ Gunakan checklist ini sebelum artikel dipublikasikan atau diperbarui.
 - [ ] Reviewer akademik/klinis dicatat bila sudah dilakukan.
 - [ ] Materi klinis telah dibandingkan dengan PNPK/guideline yang berlaku.
 - [ ] Jika belum ada review ahli independen, status harus ditulis jelas sebagai “draft edukasi — perlu review”.
+
+
+## Clinical pilot: DKA & HHS
+
+- Article: `materials/clinical/kegawatdaruratan-hiperglikemik.html`
+- Dashboard routes: `Diabetic Ketoacidosis` and `Hyperosmolar Hyperglycemic State`
+- Core sources: ADA Standards of Care 2026, Section 16; Umpierrez et al. 2024 consensus report; Cleveland Clinic Journal of Medicine 2025 review. HHS correction-rate safety limits are included in monitoring notes.
+- Scope: adult educational overview. Pediatric, pregnancy, heart failure, and advanced kidney disease pathways are not covered as treatment protocols.
+- Status: `pilot` — content is source-linked and code-checked, but it has not yet received independent clinical review.
+- Video links are supplementary; learners must use the 2026 standard and local protocols for current thresholds and treatment decisions.

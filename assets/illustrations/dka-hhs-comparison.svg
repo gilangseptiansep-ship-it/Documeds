@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Perbandingan DKA dan HHS</title><desc id="desc">DKA ditandai ketosis dan asidosis; HHS ditandai hiperglikemia berat dan hiperosmolalitas tanpa ketosis atau asidosis bermakna.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f2faf6"/><stop offset="1" stop-color="#edf4fb"/></linearGradient></defs>
+<rect width="1200" height="520" rx="28" fill="url(#bg)"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="29" fill="#173b4b">Dua pola krisis hiperglikemik</text>
+<rect x="55" y="95" width="520" height="350" rx="22" fill="#fff" stroke="#e3c7bd" stroke-width="3"/>
+<rect x="625" y="95" width="520" height="350" rx="22" fill="#fff" stroke="#c6d8e8" stroke-width="3"/>
+<rect x="55" y="95" width="520" height="66" rx="22" fill="#f8e8e4"/>
+<rect x="625" y="95" width="520" height="66" rx="22" fill="#e7f0fa"/>
+<text x="315" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#9b4f3f">DKA</text>
+<text x="885" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#3c6592">HHS</text>
+<g font-family="Arial,sans-serif" fill="#173b4b">
+<text x="95" y="212" font-size="23" font-weight="700">Masalah dominan</text>
+<text x="95" y="250" font-size="20">Ketosis + asidosis metabolik</text>
+<text x="95" y="304" font-size="23" font-weight="700">Petunjuk klinis</text>
+<text x="95" y="341" font-size="19">Muntah · nyeri perut · napas Kussmaul</text>
+<text x="95" y="395" font-size="17" fill="#66808a">Onset: jam hingga beberapa hari</text>
+<text x="665" y="212" font-size="23" font-weight="700">Masalah dominan</text>
+<text x="665" y="250" font-size="20">Hiperglikemia + hiperosmolalitas</text>
+<text x="665" y="304" font-size="23" font-weight="700">Petunjuk klinis</text>
+<text x="665" y="341" font-size="19">Dehidrasi berat · perubahan kesadaran</text>
+<text x="665" y="395" font-size="17" fill="#66808a">Onset: beberapa hari hingga sekitar 1 minggu</text>
+</g>
+<rect x="200" y="464" width="800" height="38" rx="19" fill="#247b78"/>
+<text x="600" y="490" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">Keduanya: cairan + insulin sesuai indikasi + elektrolit + obati pencetus + monitoring</text>
+</svg>

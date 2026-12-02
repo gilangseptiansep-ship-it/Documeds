@@ -173,6 +173,8 @@
   const slug = text => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
   const articleRoutes = {
     "diabetes-melitus-tipe-2": "materials/clinical/diabetes-melitus-tipe-2.html",
+    "diabetic-ketoacidosis": "materials/clinical/kegawatdaruratan-hiperglikemik.html?topic=diabetic-ketoacidosis",
+    "hyperosmolar-hyperglycemic-state": "materials/clinical/kegawatdaruratan-hiperglikemik.html?topic=hyperosmolar-hyperglycemic-state#quick-diagnosis",
     "1-apa-yang-dimaksud-komunikasi-endokrin": "materials/preclinical/endokrinologi.html?unit=u01&topic=1-apa-yang-dimaksud-komunikasi-endokrin",
     "2-klasifikasi-hormon": "materials/preclinical/endokrinologi.html?unit=u01&topic=2-klasifikasi-hormon",
     "3-reseptor-dan-jalur-sinyal": "materials/preclinical/endokrinologi.html?unit=u01&topic=3-reseptor-dan-jalur-sinyal",

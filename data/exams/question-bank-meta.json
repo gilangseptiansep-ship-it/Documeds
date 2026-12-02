@@ -1,18 +1,19 @@
 {
   "title": "DOCUMEDS Assessment Question Bank — pilot",
   "version": "1.0.0",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "notice": "Bank percontohan untuk pengembangan dan review. Belum merupakan soal resmi UKMPPD atau ujian universitas dan belum mendapat review independen semua item.",
   "counts": {
     "preclinicalEndocrine": 100,
     "clinicalDM2": 10,
-    "total": 110,
+    "total": 120,
     "preclinicalRecall": 100,
-    "clinicalRecall": 12,
-    "totalRecall": 112,
+    "clinicalRecall": 23,
+    "totalRecall": 123,
     "ukmppdTOPlanned": 10,
     "ukmppdQuestionsPerTO": 150,
-    "ukmppdApprovedQuestions": 0
+    "ukmppdApprovedQuestions": 0,
+    "clinicalDKAHHS": 10
   },
   "sources": [
     {
@@ -29,6 +30,21 @@
       "title": "ADA Standards of Care in Diabetes—2026",
       "url": "https://professional.diabetes.org/standards-of-care",
       "scope": "Diagnosis dan konfirmasi DM; pendamping pedoman nasional."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 16: Diabetes Care in the Hospital",
+      "url": "https://doi.org/10.2337/dc26-S016",
+      "scope": "Kriteria diagnosis DKA/HHS, alur cairan, insulin, kalium, monitoring, dan transisi."
+    },
+    {
+      "title": "Umpierrez et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024",
+      "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+      "scope": "Konsensus internasional tentang diagnosis dan tatalaksana DKA/HHS dewasa."
+    },
+    {
+      "title": "Rodriguez Alvarez et al. Hyperglycemic crises in adults: A look at the 2024 consensus report. Cleveland Clinic Journal of Medicine. 2025;92(3):152–160",
+      "url": "https://www.ccjm.org/content/ccjom/92/3/152.full",
+      "scope": "Klasifikasi derajat DKA, monitoring, batas laju koreksi HHS, dan kriteria resolusi."
     }
   ]
 }

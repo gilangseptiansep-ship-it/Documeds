@@ -42,3 +42,10 @@ Gunakan `data/exams/question-template.json`. Setiap butir wajib memiliki:
 
 ## Status
 `draft-review-needed` = belum boleh dianggap tervalidasi. `approved` hanya setelah review akademik/klinis tercatat.
+
+
+## Bank klinis DKA & HHS (pilot)
+
+- File: `data/exams/clinical-dka-hhs-questions.json`.
+- Sepuluh soal orisinal berbasis ADA Standards of Care 2026 Section 16 dan konsensus internasional 2024; bank recall DKA/HHS memiliki 11 kartu.
+- Semua item tetap berstatus `draft-review-needed` dan harus menjalani review independen sebelum dianggap siap untuk ujian formal.

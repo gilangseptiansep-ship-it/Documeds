@@ -17,3 +17,8 @@ Untuk pemeriksaan manual sebelum publikasi, ikuti `docs/ASSESSMENT-VALIDATION.md
 - Atribusi Servier Medical Art CC BY 4.0 ditampilkan dan dicatat dalam media source ledger.
 - Gambar tambahan yang asal/lisensinya belum jelas tidak dimasukkan ke publikasi.
 - Uji tampilan langsung di browser/HP tetap harus dilakukan setelah GitHub Pages deploy.
+
+
+## v14 content expansion
+- Added Hipertiroidisme & Graves Disease article, 10 clinical questions, 10 recall cards, 4 original SVGs, source/roadmap documentation, and Clinical Library/Exam Center integration.
+- See `docs/BUILD-VALIDATION-v14.md`.

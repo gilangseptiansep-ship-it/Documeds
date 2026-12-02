@@ -96,3 +96,14 @@ Tidak semua topik memerlukan seluruh subbagian dengan kedalaman sama. Hindari me
 - [ ] Review independen klinisi/endokrinolog dan validasi tampilan interaktif di browser.
 
 Semua diagram baru dibuat untuk Documeds. Referensi yang tercantum di bawah gambar adalah sumber dasar konsep, bukan klaim bahwa diagram guideline/buku direproduksi.
+
+
+## Hipertiroidisme & Graves Disease — expansion v14 (3 December 2026)
+
+- [x] Halaman clinical baru: istilah, etiologi, patofisiologi Graves, manifestasi, diagnosis, dan diagnosis banding.
+- [x] Tatalaksana dewasa: beta-blocker, thionamide, RAI, operasi, keamanan obat, pemantauan, dan kehamilan.
+- [x] Thyroid eye disease dan thyroid storm berbasis konsensus internasional 2026.
+- [x] Diagram SVG orisinal: efek hormon berlebih, mekanisme Graves, pola uptake, dan alur thyroid storm.
+- [x] Dua video pendamping Bahasa Indonesia dari Endokrin Metabolik Indonesia.
+- [x] Tambahkan 10 soal vignette klinis dan 10 recall cards ke Exam Center.
+- [ ] Review independen oleh klinisi/endokrinolog dan uji interaktif di browser/ponsel.

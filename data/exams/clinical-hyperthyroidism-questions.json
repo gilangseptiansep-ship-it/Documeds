@@ -1,0 +1,524 @@
+[
+  {
+    "id": "thyroid-hyper-pilot-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Diagnosis biokimia",
+    "difficulty": "basic",
+    "stem": "Perempuan 31 tahun datang dengan keluhan jantung berdebar, mudah berkeringat, sulit tidur, dan berat badan turun meski nafsu makan meningkat. TSH sangat rendah, FT4 meningkat, dan FT3 meningkat. Interpretasi paling tepat adalah…",
+    "options": [
+      {
+        "text": "Hipertiroidisme nyata (overt hyperthyroidism)",
+        "correct": true,
+        "explanation": "TSH tersupresi disertai peningkatan FT4 dan/atau FT3 menunjukkan hipertiroidisme nyata."
+      },
+      {
+        "text": "Hipotiroidisme primer",
+        "correct": false,
+        "explanation": "Hipotiroidisme primer umumnya menunjukkan TSH tinggi dengan FT4 rendah."
+      },
+      {
+        "text": "Hipotiroidisme subklinis",
+        "correct": false,
+        "explanation": "Hipotiroidisme subklinis memiliki TSH tinggi dengan FT4 normal."
+      },
+      {
+        "text": "Hipertiroidisme subklinis",
+        "correct": false,
+        "explanation": "Pada subklinis, TSH rendah tetapi FT4 dan FT3 masih dalam rentang rujukan."
+      },
+      {
+        "text": "Eutiroid karena tidak ada goiter",
+        "correct": false,
+        "explanation": "Diagnosis fungsi tiroid ditentukan oleh pemeriksaan hormon; goiter bukan syarat wajib."
+      }
+    ],
+    "keyPoint": "TSH rendah + FT4 dan/atau FT3 tinggi = hipertiroidisme nyata. Jangan butuh goiter untuk menegakkan pola biokimia.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Interpretasi laboratorium",
+      "Hipertiroidisme"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Graves Disease",
+    "difficulty": "application",
+    "stem": "Perempuan 27 tahun memiliki penurunan berat badan, tremor halus, palpitasi, goiter difus dengan bruit, dan kelopak mata tertarik. TSH tersupresi dan FT4 meningkat. Pemeriksaan yang paling membantu mengonfirmasi Graves Disease adalah…",
+    "options": [
+      {
+        "text": "Antibodi reseptor TSH (TRAb)",
+        "correct": true,
+        "explanation": "TRAb merupakan pemeriksaan pilihan untuk mendukung konfirmasi Graves pada pasien dengan hipertiroidisme."
+      },
+      {
+        "text": "Anti-dsDNA",
+        "correct": false,
+        "explanation": "Anti-dsDNA digunakan untuk konteks lupus, bukan konfirmasi Graves."
+      },
+      {
+        "text": "Anti-CCP",
+        "correct": false,
+        "explanation": "Anti-CCP mendukung diagnosis rheumatoid arthritis."
+      },
+      {
+        "text": "Kadar kortisol pagi",
+        "correct": false,
+        "explanation": "Kortisol pagi menilai sumbu adrenal, bukan penyebab hipertiroidisme."
+      },
+      {
+        "text": "C-peptide",
+        "correct": false,
+        "explanation": "C-peptide membantu menilai sekresi insulin endogen, bukan diagnosis Graves."
+      }
+    ],
+    "keyPoint": "Goiter difus + bruit + tanda mata + hipertiroidisme mengarah ke Graves; TRAb membantu konfirmasi.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Autoimunitas",
+      "TRAb"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Diagnosis banding",
+    "difficulty": "application",
+    "stem": "Laki-laki 72 tahun mengalami penurunan berat badan perlahan dan fibrilasi atrium. Tiroid teraba bernodul multipel. TSH rendah, FT4 meningkat, TRAb negatif, dan skintigrafi menunjukkan uptake tinggi bercak-bercak (patchy). Diagnosis paling mungkin adalah…",
+    "options": [
+      {
+        "text": "Toxic multinodular goiter",
+        "correct": true,
+        "explanation": "Usia lebih tua, goiter multinodular, dan uptake tinggi patchy mendukung toxic multinodular goiter."
+      },
+      {
+        "text": "Graves Disease",
+        "correct": false,
+        "explanation": "Graves biasanya menyebabkan pembesaran difus dan uptake tinggi yang merata; TRAb sering positif."
+      },
+      {
+        "text": "Tiroiditis subakut",
+        "correct": false,
+        "explanation": "Tiroiditis destruktif umumnya menunjukkan uptake rendah, bukan tinggi patchy."
+      },
+      {
+        "text": "Hipotiroidisme Hashimoto",
+        "correct": false,
+        "explanation": "Pola hormon dan uptake tidak mendukung hipotiroidisme."
+      },
+      {
+        "text": "Tirotoksikosis factitia",
+        "correct": false,
+        "explanation": "Hormon dari luar umumnya menekan uptake tiroid; riwayat obat juga perlu ditelusuri."
+      }
+    ],
+    "keyPoint": "Usia tua + nodul multipel + uptake patchy tinggi → toxic multinodular goiter.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diagnosis banding",
+      "Uptake"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Tiroiditis",
+    "difficulty": "application",
+    "stem": "Perempuan 38 tahun mengalami nyeri leher bagian depan setelah infeksi saluran napas atas. Tiroid nyeri saat dipalpasi, LED meningkat, TSH rendah, FT4 meningkat, dan uptake radioiodin rendah. Prinsip terapi yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Terapi simptomatik dan antiinflamasi sesuai kondisi; antitiroid tidak rutin bermanfaat",
+        "correct": true,
+        "explanation": "Tiroiditis destruktif melepaskan hormon yang sudah tersimpan. Bukan peningkatan sintesis hormon baru, sehingga thionamide biasanya tidak membantu."
+      },
+      {
+        "text": "Methimazole dosis tinggi untuk semua pasien",
+        "correct": false,
+        "explanation": "Methimazole menghambat sintesis hormon baru; mekanisme tiroiditis adalah pelepasan hormon yang sudah tersimpan."
+      },
+      {
+        "text": "Radioiodine segera",
+        "correct": false,
+        "explanation": "RAI tidak sesuai untuk fase tirotoksikosis akibat destruksi tiroid dan uptake rendah."
+      },
+      {
+        "text": "Levothyroxine dosis tinggi",
+        "correct": false,
+        "explanation": "Pemberian hormon tiroid akan memperburuk paparan hormon yang sudah berlebih."
+      },
+      {
+        "text": "Tiroidektomi total sebagai terapi awal",
+        "correct": false,
+        "explanation": "Tidak merupakan terapi awal untuk tiroiditis subakut tanpa indikasi khusus."
+      }
+    ],
+    "keyPoint": "Tiroiditis = hormon bocor, uptake rendah; antitiroid tidak rutin bermanfaat.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Tiroiditis",
+      "Mekanisme terapi"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Hipertiroidisme subklinis",
+    "difficulty": "basic",
+    "stem": "Pasien menjalani pemeriksaan karena palpitasi ringan. TSH rendah, tetapi FT4 dan FT3 masih berada dalam rentang rujukan. Istilah yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Hipertiroidisme subklinis",
+        "correct": true,
+        "explanation": "Hipertiroidisme subklinis memiliki TSH rendah dengan FT4 dan FT3 normal."
+      },
+      {
+        "text": "Hipertiroidisme nyata",
+        "correct": false,
+        "explanation": "Hipertiroidisme nyata memerlukan kenaikan FT4 dan/atau FT3."
+      },
+      {
+        "text": "Hipotiroidisme subklinis",
+        "correct": false,
+        "explanation": "Hipotiroidisme subklinis menunjukkan TSH tinggi dan FT4 normal."
+      },
+      {
+        "text": "Hipotiroidisme sentral",
+        "correct": false,
+        "explanation": "Hipotiroidisme sentral umumnya memiliki FT4 rendah dengan TSH rendah atau tidak sesuai."
+      },
+      {
+        "text": "Sindrom eutiroid sakit pasti",
+        "correct": false,
+        "explanation": "Tidak dapat dipastikan hanya dari pola tersebut; perlu konteks klinis, obat, dan pengulangan pemeriksaan bila perlu."
+      }
+    ],
+    "keyPoint": "TSH rendah + FT4/FT3 normal = pola subklinis; keputusan terapi bergantung risiko dan konteks pasien.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Pola laboratorium",
+      "Subklinis"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-06",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Efek samping antitiroid",
+    "difficulty": "application",
+    "stem": "Pasien Graves telah minum methimazole selama 4 minggu. Ia datang karena demam dan nyeri tenggorokan. Tindakan paling tepat adalah…",
+    "options": [
+      {
+        "text": "Hentikan sementara methimazole dan segera periksa darah lengkap untuk menilai agranulositosis",
+        "correct": true,
+        "explanation": "Demam dan sakit tenggorokan pada pengguna thionamide adalah red flag agranulositosis. Obat perlu dihentikan segera dan CBC diperiksa tanpa menunggu kontrol rutin."
+      },
+      {
+        "text": "Naikkan dosis methimazole",
+        "correct": false,
+        "explanation": "Menaikkan dosis saat ada gejala infeksi dapat berbahaya bila terjadi agranulositosis."
+      },
+      {
+        "text": "Tambahkan aspirin dan lanjutkan obat",
+        "correct": false,
+        "explanation": "Aspirin bukan tindakan untuk dugaan agranulositosis dan obat tidak boleh diteruskan sebelum evaluasi."
+      },
+      {
+        "text": "Ganti langsung ke PTU tanpa pemeriksaan",
+        "correct": false,
+        "explanation": "Ada kemungkinan reaktivitas silang antarthionamide; keputusan terapi perlu evaluasi segera dan spesialis."
+      },
+      {
+        "text": "Tunggu sampai jadwal kontrol 6 minggu",
+        "correct": false,
+        "explanation": "Gejala ini perlu penilaian segera, bukan menunggu jadwal rutin."
+      }
+    ],
+    "keyPoint": "Fever/sore throat saat memakai methimazole/PTU → stop obat dan CBC segera untuk menilai agranulositosis.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Farmakologi",
+      "Efek samping"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Terapi Graves",
+    "difficulty": "application",
+    "stem": "Perempuan 30 tahun dengan Graves ringan, goiter kecil, tidak memiliki thyroid eye disease, dan ingin mencoba terapi obat terlebih dahulu. Pilihan yang sesuai untuk dibahas bersama pasien adalah…",
+    "options": [
+      {
+        "text": "Methimazole sebagai terapi antitiroid awal dengan rencana terapi sekitar 12–18 bulan dan pemantauan",
+        "correct": true,
+        "explanation": "Pada Graves ringan yang peluang remisinya cukup baik, terapi thionamide 12–18 bulan dapat menjadi pilihan. Keputusan akhir mempertimbangkan preferensi, risiko, TRAb, dan pemantauan."
+      },
+      {
+        "text": "Radioiodine wajib diberikan pada semua pasien Graves",
+        "correct": false,
+        "explanation": "RAI bukan satu-satunya terapi; pilihan dibahas bersama pasien dan RAI memiliki kontraindikasi tertentu."
+      },
+      {
+        "text": "Levothyroxine untuk menekan TSH",
+        "correct": false,
+        "explanation": "Levothyroxine menambah hormon tiroid dan bukan terapi hipertiroidisme aktif."
+      },
+      {
+        "text": "Tidak perlu terapi walau FT4 meningkat",
+        "correct": false,
+        "explanation": "Hipertiroidisme nyata umumnya memerlukan terapi untuk mengurangi gejala dan risiko komplikasi."
+      },
+      {
+        "text": "Tiroidektomi emergensi sebagai pilihan pertama bagi semua pasien",
+        "correct": false,
+        "explanation": "Operasi tidak wajib bagi semua pasien; dipilih berdasarkan indikasi, komorbid, ukuran goiter, risiko, dan preferensi."
+      }
+    ],
+    "keyPoint": "Graves ringan dapat ditangani dengan thionamide sekitar 12–18 bulan bila sesuai; tidak semua pasien harus RAI atau operasi.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Terapi Graves",
+      "Shared decision-making"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-08",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Kehamilan",
+    "difficulty": "application",
+    "stem": "Perempuan dengan Graves yang membutuhkan antitiroid berada pada trimester pertama kehamilan. Bila terapi obat memang diperlukan, obat yang umumnya lebih dipilih pada trimester ini adalah…",
+    "options": [
+      {
+        "text": "Propylthiouracil (PTU), dengan dosis efektif terendah dan pemantauan spesialis",
+        "correct": true,
+        "explanation": "PTU umumnya dipilih pada trimester pertama karena pola kelainan bawaan terkait methimazole/carbimazole cenderung lebih berat. PTU tetap memiliki risiko hepatotoksisitas dan harus dikelola spesialis."
+      },
+      {
+        "text": "Radioiodine (I-131)",
+        "correct": false,
+        "explanation": "Radioiodine kontraindikasi pada kehamilan."
+      },
+      {
+        "text": "Methimazole dosis tinggi tanpa pemantauan",
+        "correct": false,
+        "explanation": "Methimazole/carbimazole umumnya dihindari pada trimester pertama bila PTU dapat digunakan; dosis harus efektif terendah."
+      },
+      {
+        "text": "Levothyroxine untuk menurunkan hormon tiroid",
+        "correct": false,
+        "explanation": "Levothyroxine menambah hormon tiroid dan bukan terapi Graves aktif."
+      },
+      {
+        "text": "Lugol jangka panjang sebagai monoterapi",
+        "correct": false,
+        "explanation": "Iodida bukan terapi jangka panjang standar Graves dan dapat memiliki efek terbatas/transien."
+      }
+    ],
+    "keyPoint": "Kehamilan trimester 1: bila antitiroid perlu, PTU umumnya dipilih; RAI kontraindikasi. Kelola bersama spesialis.",
+    "references": [
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (2026), Preconception and Pregnancy",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Kehamilan",
+      "Pemilihan obat"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-09",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Thyroid storm",
+    "difficulty": "application",
+    "stem": "Pasien dengan riwayat hipertiroidisme datang dengan demam 39,5°C, nadi 148/menit, agitasi, muntah, dan fibrilasi atrium setelah infeksi. Pernyataan paling tepat adalah…",
+    "options": [
+      {
+        "text": "Curigai thyroid storm; diagnosis bersifat klinis dan pasien perlu stabilisasi serta perawatan intensif segera",
+        "correct": true,
+        "explanation": "Terdapat hipertermia, takikardia berat, gangguan sistem saraf pusat, gejala gastrointestinal, aritmia, dan pencetus infeksi. Jangan menunggu angka hormon untuk memulai penanganan."
+      },
+      {
+        "text": "Tunggu hasil TRAb sebelum melakukan tindakan",
+        "correct": false,
+        "explanation": "TRAb membantu mencari penyebab Graves, tetapi bukan syarat untuk mengenali dan menstabilkan thyroid storm."
+      },
+      {
+        "text": "Diagnosis pasti dapat ditentukan hanya dari TSH",
+        "correct": false,
+        "explanation": "Thyroid storm adalah diagnosis klinis dengan disfungsi multi-organ; TSH tidak mengukur derajat dekompensasi klinis."
+      },
+      {
+        "text": "Berikan aspirin dosis tinggi untuk menurunkan demam",
+        "correct": false,
+        "explanation": "Aspirin sebaiknya dihindari karena dapat meningkatkan fraksi hormon tiroid bebas."
+      },
+      {
+        "text": "Pulang dengan beta-blocker oral dan kontrol satu minggu",
+        "correct": false,
+        "explanation": "Gambaran ini mengarah ke kegawatdaruratan yang memerlukan stabilisasi segera dan perawatan intensif."
+      }
+    ],
+    "keyPoint": "Thyroid storm = krisis klinis multi-organ. Kenali dan stabilisasi segera; skor BWPS/JTA membantu tetapi tidak menggantikan penilaian klinis.",
+    "references": [
+      {
+        "title": "Joint consensus statement on management of thyroid storm (ETA/BTA/Society for Endocrinology/Welsh Endocrine and Diabetes Society), 2026",
+        "url": "https://doi.org/10.1530/ETJ-26-0043"
+      },
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Kegawatdaruratan",
+      "Thyroid storm"
+    ]
+  },
+  {
+    "id": "thyroid-hyper-pilot-10",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipertiroidisme dan Graves Disease",
+    "subtopic": "Thyroid storm",
+    "difficulty": "application",
+    "stem": "Dalam tata laksana thyroid storm, urutan pemberian antitiroid dan iodida yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Berikan thionamide terlebih dahulu, lalu iodida setidaknya 1 jam kemudian",
+        "correct": true,
+        "explanation": "Iodida diberikan setelah thionamide untuk menghindari tersedianya iodium sebagai substrat sintesis hormon sebelum proses sintesis diblokir."
+      },
+      {
+        "text": "Berikan iodida terlebih dahulu, lalu thionamide 24 jam kemudian",
+        "correct": false,
+        "explanation": "Iodida tidak diberikan lebih dulu pada urutan standar; konsensus 2026 menyarankan menunggu minimal satu jam setelah antitiroid."
+      },
+      {
+        "text": "Berikan levothyroxine sebelum iodida",
+        "correct": false,
+        "explanation": "Levothyroxine menambah hormon tiroid dan tidak digunakan untuk thyroid storm."
+      },
+      {
+        "text": "Hindari semua antitiroid dan berikan beta-blocker saja",
+        "correct": false,
+        "explanation": "Beta-blocker membantu gejala adrenergik tetapi tidak menghentikan sintesis hormon."
+      },
+      {
+        "text": "Iodida tidak boleh digunakan pada semua kasus thyroid storm",
+        "correct": false,
+        "explanation": "Iodida dapat menjadi bagian terapi pada penyebab dengan sintesis hormon meningkat, dengan urutan dan konteks yang tepat."
+      }
+    ],
+    "keyPoint": "Urutan penting: thionamide dulu → tunggu ≥1 jam → iodida. Tata laksana dilakukan di ICU/HDU.",
+    "references": [
+      {
+        "title": "Joint consensus statement on management of thyroid storm (ETA/BTA/Society for Endocrinology/Welsh Endocrine and Diabetes Society), 2026",
+        "url": "https://doi.org/10.1530/ETJ-26-0043"
+      },
+      {
+        "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 Jan 2026)",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Farmakologi emergensi",
+      "Urutan terapi"
+    ]
+  }
+]

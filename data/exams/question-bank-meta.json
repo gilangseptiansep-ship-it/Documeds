@@ -1,25 +1,26 @@
 {
   "title": "DOCUMEDS Assessment Question Bank — pilot",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "lastUpdated": "2026-12-03",
   "notice": "Bank percontohan untuk pengembangan dan review. Belum merupakan soal resmi UKMPPD atau ujian universitas dan belum mendapat review independen semua item.",
   "counts": {
     "preclinicalEndocrine": 100,
     "clinicalDM2": 10,
-    "total": 143,
+    "total": 153,
     "preclinicalRecall": 100,
-    "clinicalRecall": 48,
-    "totalRecall": 148,
+    "clinicalRecall": 58,
+    "totalRecall": 158,
     "ukmppdTOPlanned": 10,
     "ukmppdQuestionsPerTO": 150,
     "ukmppdApprovedQuestions": 0,
     "clinicalDKAHHS": 10,
     "clinicalHypoglycemia": 6,
     "clinicalDiabetesComplications": 8,
-    "clinicalTotal": 43,
+    "clinicalTotal": 53,
     "clinicalDM1": 3,
     "clinicalMODYLADA": 3,
-    "clinicalGDM": 3
+    "clinicalGDM": 3,
+    "clinicalHyperthyroidism": 10
   },
   "sources": [
     {
@@ -91,6 +92,26 @@
       "title": "Gandolfi A, Philipson LH, Naylor RN. Diagnosis and Clinical Management of Monogenic Diabetes. NCBI Bookshelf. Updated 12 August 2026.",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK563964/",
       "scope": "MODY dan diabetes monogenik: pola klinis, tes genetik, dan prinsip tata laksana menurut subtipe."
+    },
+    {
+      "title": "Endotext — Diagnosis and Treatment of Graves’ Disease (updated 10 January 2026)",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK285548/"
+    },
+    {
+      "title": "NICE NG145 — Thyroid disease: assessment and management",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+    },
+    {
+      "title": "Joint consensus statement on management of thyroid storm, European Thyroid Journal 2026",
+      "url": "https://doi.org/10.1530/ETJ-26-0043"
+    },
+    {
+      "title": "Endokrin Metabolik Indonesia — Hipertiroid: Epidemiologi dan Penyebab (video Bahasa Indonesia, 2023)",
+      "url": "https://www.youtube.com/watch?v=RuNzCG-5uds"
+    },
+    {
+      "title": "Endokrin Metabolik Indonesia — Pertimbangan Klinis dalam Tatalaksana Hipertiroid (video Bahasa Indonesia, 2023)",
+      "url": "https://www.youtube.com/watch?v=MCC6liiDZSA"
     }
   ]
 }

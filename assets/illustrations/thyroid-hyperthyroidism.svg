@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<title id="title">Mesin tubuh yang terlalu cepat pada hipertiroidisme</title><desc id="desc">Ilustrasi orisinal tentang hormon tiroid berlebih yang mempercepat kerja banyak organ tubuh.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#edf8f2"/><stop offset="1" stop-color="#f0f3fc"/></linearGradient><linearGradient id="hot" x1="0" x2="1"><stop stop-color="#ffdfce"/><stop offset="1" stop-color="#f59d88"/></linearGradient></defs>
+<rect width="1000" height="560" rx="28" fill="url(#bg)"/>
+<text x="500" y="54" text-anchor="middle" font-size="30" font-weight="800" fill="#244c4b">Hipertiroidisme: “mesin tubuh” terlalu cepat</text>
+<text x="500" y="88" text-anchor="middle" font-size="18" fill="#5d7778">Hormon T3/T4 berlebih membuat banyak organ bekerja lebih aktif</text>
+<rect x="365" y="145" width="270" height="116" rx="24" fill="#fff" stroke="#c8e2d5" stroke-width="3"/>
+<path d="M452 174 C424 154 405 182 418 208 C430 231 455 230 500 203 C545 230 570 231 582 208 C595 182 576 154 548 174 C528 187 520 197 500 203 C480 197 472 187 452 174Z" fill="#f3a08f" stroke="#b86c66" stroke-width="3"/>
+<text x="500" y="240" text-anchor="middle" font-size="19" font-weight="800" fill="#31575a">Tiroid melepas T3/T4 ↑</text>
+<path d="M500 262 V310" stroke="#418f7a" stroke-width="5" stroke-linecap="round"/><path d="M486 297 L500 313 L514 297" fill="none" stroke="#418f7a" stroke-width="5" stroke-linecap="round"/>
+<rect x="385" y="318" width="230" height="76" rx="19" fill="url(#hot)" stroke="#df9b83" stroke-width="2"/>
+<text x="500" y="349" text-anchor="middle" font-size="20" font-weight="800" fill="#693e3c">Metabolisme meningkat</text><text x="500" y="376" text-anchor="middle" font-size="16" fill="#754d49">“mesin” tubuh ngebut</text>
+<g font-size="18" fill="#244c4b" font-weight="750">
+ <rect x="62" y="142" width="240" height="84" rx="18" fill="#fff" stroke="#d8e8e2" stroke-width="2"/><text x="182" y="177" text-anchor="middle">❤️ Jantung</text><text x="182" y="204" text-anchor="middle" font-size="15" font-weight="500">berdebar, nadi cepat</text>
+ <rect x="698" y="142" width="240" height="84" rx="18" fill="#fff" stroke="#d8e8e2" stroke-width="2"/><text x="818" y="177" text-anchor="middle">🌡️ Suhu tubuh</text><text x="818" y="204" text-anchor="middle" font-size="15" font-weight="500">mudah gerah, berkeringat</text>
+ <rect x="62" y="420" width="240" height="84" rx="18" fill="#fff" stroke="#d8e8e2" stroke-width="2"/><text x="182" y="455" text-anchor="middle">🍽️ Usus</text><text x="182" y="482" text-anchor="middle" font-size="15" font-weight="500">BAB lebih sering</text>
+ <rect x="698" y="420" width="240" height="84" rx="18" fill="#fff" stroke="#d8e8e2" stroke-width="2"/><text x="818" y="455" text-anchor="middle">💪 Otot &amp; saraf</text><text x="818" y="482" text-anchor="middle" font-size="15" font-weight="500">tremor, lemah, gelisah</text>
+</g>
+<path d="M385 354 C320 330 300 260 302 222 M615 354 C680 330 700 260 698 222 M385 374 C320 390 300 425 302 461 M615 374 C680 390 700 425 698 461" fill="none" stroke="#83b8a6" stroke-width="3" stroke-dasharray="8 8"/>
+</svg>

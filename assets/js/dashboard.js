@@ -172,6 +172,8 @@
   };
   const slug = text => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
   const articleRoutes = {
+    "hipertiroidisme": "materials/clinical/hipertiroidisme-graves.html",
+    "graves-disease-dan-thyroid-eye-disease": "materials/clinical/hipertiroidisme-graves.html",
     "diabetes-melitus-tipe-1": "materials/clinical/diabetes-melitus-tipe-1.html",
     "diabetes-melitus-tipe-2": "materials/clinical/diabetes-melitus-tipe-2.html",
     "diabetes-melitus-gestasional": "materials/clinical/diabetes-melitus-gestasional.html",

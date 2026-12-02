@@ -110,3 +110,11 @@
 - Mengubah kartu subbab Deep Learn menjadi disclosure/accordion yang dapat dibuka satu per satu, dengan tombol Buka Semua/Tutup Semua dan dukungan tautan daftar isi. Quick Learn tetap terbuka.
 - Menambahkan lima ilustrasi pengganti lokal orisinal untuk gambar eksternal yang gagal dimuat; kredit dan tautan sumber/licence pihak ketiga tetap dipertahankan. Gambar sumber aslinya masih di-embed dari situs pemilik dan memerlukan internet.
 - Menambahkan panduan QA UX dan fallback media.
+
+
+## v14 — Hipertiroidisme & Graves Disease (3 Desember 2026)
+- Tambah halaman Clinical Library untuk hipertiroidisme, Graves, diagnosis banding, obat, thyroid eye disease, dan thyroid storm.
+- Tambah 3 diagram SVG orisinal: MESIN tubuh, jalur Graves, pola uptake, dan alur thyroid storm (4 diagram).
+- Tambah 2 video Bahasa Indonesia dari Endokrin Metabolik Indonesia.
+- Tambah 10 soal klinis dan 10 recall cards; seluruh item tetap draft-review-needed.
+- Integrasi rute ke Clinical Library, Exam Center, dan Recall Center.

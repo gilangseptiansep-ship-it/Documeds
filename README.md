@@ -157,3 +157,7 @@ Documeds saat ini adalah website statis. Fitur inti tidak memakai API AI berbaya
 
 ## v12 — pengalaman belajar di ponsel
 Deep Learn sekarang dapat dibuka per subbab, sementara Quick Learn tetap menjadi ringkasan yang langsung terlihat. Bagian DOKI 6-Lapis distandardisasi sebagai Memory Lab. Gambar eksternal memiliki fallback ilustrasi lokal jika host sumber tidak tersedia; atribusi dan tautan lisensi sumber tetap dipertahankan. Lihat `docs/MOBILE-AND-DEEP-LEARN-UX-v12.md`.
+
+
+### Materi klinis Endokrin terbaru
+- Hipertiroidisme & Graves Disease: `materials/clinical/hipertiroidisme-graves.html` (pilot, perlu review klinis independen).

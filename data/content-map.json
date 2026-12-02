@@ -83,6 +83,18 @@
       ],
       "status": "pilot",
       "scope": "Skrining, kriteria satu tahap TTGO 75 g, target glukosa, prinsip terapi, dan follow-up postpartum; perlu review klinis independen."
+    },
+    {
+      "title": "Hipertiroidisme & Graves Disease",
+      "path": "materials/clinical/hipertiroidisme-graves.html",
+      "topicIds": [
+        "hipertiroidisme-graves",
+        "graves-disease",
+        "thyroid-storm",
+        "thyroid-eye-disease"
+      ],
+      "status": "pilot",
+      "scope": "Hipertiroidisme nyata/subklinis, penyebab, Graves, diagnosis banding, antitiroid, terapi definitif, thyroid eye disease, dan thyroid storm dewasa. Berbasis Endotext 2026, NICE NG145, dan konsensus thyroid storm 2026; perlu review independen."
     }
   ]
 }

@@ -108,3 +108,18 @@ The two Endocrinology PDFs supplied in this project were used to map topic cover
 Gambar pihak ketiga yang ditampilkan inline tetap dimuat dari sumber pemilik sesuai lisensinya; proyek ini tidak mengunduh atau menyimpan salinan gambar pihak ketiga. Untuk menghindari area gambar kosong saat host eksternal tidak dapat diakses, Documeds menyediakan ilustrasi pengganti orisinal di `assets/illustrations/` melalui `assets/js/media-fallback.js`. Saat fallback dipakai, halaman menampilkan keterangan bahwa gambar yang terlihat adalah ilustrasi pengganti Documeds, sementara tautan dan atribusi sumber asli tetap tersedia.
 
 Fallback yang tersedia meliputi skema anatomi tiroid, skema folikel tiroid, glucometer, kaki diabetes, perbandingan fungsi tiroid, serta diagram lokal pankreas/adrenal yang sudah ada. Ilustrasi pengganti tidak diklaim sebagai gambar Servier atau Wikimedia dan tidak menggantikan mikrograf/foto asli untuk identifikasi histologi.
+
+
+## v13 — gambar tiroid normal lokal dari pengguna
+
+- Aset `assets/images/thyroid/normal-thyroid-servier-cropped.jpg` berasal dari gambar yang diunggah pemilik proyek dan dicocokkan dengan ilustrasi **Normal thyroid** dari Servier Medical Art.
+- Halaman sumber: https://smart.servier.com/smart_image/normal-thyroid/
+- Lisensi: Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+- Atribusi pada halaman: “Image provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0. Cropped for presentation.”
+- Gambar disimpan lokal agar Visual Lab tidak bergantung pada request gambar normal tiroid ke server eksternal. Penggunaan tetap berada di galeri Visual Lab opsional; gambar tidak mengganggu alur materi utama.
+
+## Aset tiroid yang masih menunggu verifikasi asal-usul
+
+Dua file gambar tambahan dari pemilik proyek (perbandingan wajah/tiroid sehat vs hipertiroidisme, dan ilustrasi close-up pembesaran tiroid) belum dimasukkan ke website publik pada v13. URL sumber dan status lisensinya belum dapat dipastikan. Minta pemilik proyek mengirim URL halaman sumber atau mengonfirmasi bahwa aset tersebut dibuat sendiri/dihasilkan dengan alat AI dan boleh dipublikasikan.
+
+Catatan akurasi untuk gambar perbandingan: proptosis/thyroid eye disease terutama terkait Graves, bukan ciri wajib pada semua pasien hipertiroidisme. Gambar close-up pembesaran tiroid hanya menunjukkan pembesaran anatomi; gambar tersebut sendiri tidak dapat menentukan fungsi tiroid atau penyebab goiter.

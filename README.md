@@ -1,5 +1,7 @@
 # Documeds
 
+> Pembaruan terbaru: **v13** — aset anatomi tiroid normal kini tersedia secara lokal di Visual Lab opsional, dengan atribusi dan lisensi.
+
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
 > Proyek ini masih dikembangkan bertahap. Konten yang tersedia belum mewakili seluruh materi kedokteran atau seluruh cakupan UKMPPD.
@@ -39,6 +41,7 @@ Kelengkapan materi dan bank soal berbeda untuk setiap topik. Status pilot atau p
 Documeds/
 ├── index.html                 # Halaman utama / dashboard
 ├── assets/
+│   ├── images/                # Aset foto/ilustrasi berlisensi yang di-host lokal
 │   ├── css/                   # Stylesheet
 │   ├── doki/                  # Ilustrasi karakter DOKI
 │   ├── illustrations/         # Diagram pembelajaran

@@ -1,3 +1,10 @@
+## v13 — Integrasi gambar tiroid lokal (3 December 2026)
+- Menambahkan satu gambar anatomi tiroid normal yang diunggah pengguna ke `assets/images/thyroid/` dan menggunakannya secara lokal di galeri Visual Lab opsional.
+- Mengganti dua pemanggilan gambar normal tiroid eksternal pada Preclinical Endocrinology dengan file lokal agar gambar inti tetap tampil saat jaringan ke Servier bermasalah.
+- Mempertahankan atribusi Servier Medical Art CC BY 4.0 dan mencatat bahwa gambar ditampilkan dalam versi crop.
+- Dua gambar pengguna lainnya belum dipasang ke website publik karena sumber/lisensinya belum terverifikasi; dicatat dalam `docs/MEDIA-SOURCES-AND-LICENSES.md` untuk tindak lanjut.
+- Tidak menambahkan galeri besar ke alur materi utama; gambar tetap berada di Visual Lab yang opsional.
+
 ## v10 — Product roadmap, developer guide & repository cleanup (3 December 2026)
 - Menggabungkan strategi produk dari audit tambahan: fokus pada materi yang mudah dipahami, kredibilitas sumber/review, pengalaman gratis tanpa kewajiban login, dan siklus belajar materi → quiz → recall → progres.
 - Menambahkan `docs/ROADMAP-PRODUK.md` dan `docs/DEVELOPMENT-GUIDE.md` yang disesuaikan dengan struktur serta fitur Documeds v9.

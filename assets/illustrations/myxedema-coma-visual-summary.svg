@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Ringkasan koma miksedema</title>
+<desc id="desc">Diagram edukasi berisi pencetus, tanda bahaya, dan prinsip penanganan awal koma miksedema di rumah sakit.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FFF9EF"/><stop offset="1" stop-color="#F3F7FC"/></linearGradient><style>.title{font:900 33px system-ui,sans-serif;fill:#7F3438}.head{font:800 22px system-ui,sans-serif;fill:#294F49}.txt{font:600 18px system-ui,sans-serif;fill:#425C60}.small{font:500 15px system-ui,sans-serif;fill:#617477}.foot{font:700 16px system-ui,sans-serif;fill:#704E22}</style></defs>
+<rect width="1200" height="700" rx="28" fill="url(#bg)"/>
+<text class="title" x="600" y="62" text-anchor="middle">KOMA MIKSEDEMA</text><text class="small" x="600" y="92" text-anchor="middle">Hipotiroid berat yang mengalami dekompensasi — keadaan gawat darurat</text>
+<rect x="38" y="128" width="350" height="405" rx="22" fill="#FFF1CC" stroke="#E8CF8D" stroke-width="2"/>
+<rect x="425" y="128" width="350" height="405" rx="22" fill="#FCE8E5" stroke="#E8BDB5" stroke-width="2"/>
+<rect x="812" y="128" width="350" height="405" rx="22" fill="#E8F4EB" stroke="#B7D9C4" stroke-width="2"/>
+<text class="head" x="213" y="171" text-anchor="middle">1 · PEMICU</text>
+<text class="txt" x="70" y="222">• Infeksi / sepsis</text><text class="txt" x="70" y="267">• Terpapar dingin</text><text class="txt" x="70" y="312">• Obat sedatif / opioid</text><text class="txt" x="70" y="357">• Stroke atau serangan jantung</text><text class="txt" x="70" y="402">• Operasi / stres akut</text>
+<text class="small" x="70" y="470">Biasanya terjadi pada hipotiroid</text><text class="small" x="70" y="494">berat yang belum tertangani.</text>
+<text class="head" x="600" y="171" text-anchor="middle">2 · TANDA BAHAYA</text>
+<text class="txt" x="458" y="222">• Kesadaran berubah</text><text class="txt" x="458" y="267">• Suhu tubuh turun</text><text class="txt" x="458" y="312">• Nadi lambat, tekanan turun</text><text class="txt" x="458" y="357">• Napas melambat / CO₂ naik</text><text class="txt" x="458" y="402">• Natrium / glukosa bisa turun</text>
+<text class="small" x="458" y="470">Tidak harus menunggu pasien</text><text class="small" x="458" y="494">benar-benar koma.</text>
+<text class="head" x="987" y="171" text-anchor="middle">3 · PRINSIP TINDAKAN AWAL</text>
+<text class="txt" x="845" y="222">• Rawat intensif, nilai ABC</text><text class="txt" x="845" y="267">• Hormon tiroid IV sesuai tim ahli</text><text class="txt" x="845" y="312">• Hidrokortison empiris</text><text class="txt" x="845" y="357">• Hangatkan secara pasif</text><text class="txt" x="845" y="402">• Cari dan tangani pencetus</text>
+<text class="small" x="845" y="470">Regimen dan dosis mengikuti</text><text class="small" x="845" y="494">protokol ICU / endokrin.</text>
+<path d="M391 330 L416 330 M403 320 L416 330 L403 340" fill="none" stroke="#8A9C98" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M778 330 L803 330 M790 320 L803 330 L790 340" fill="none" stroke="#8A9C98" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="38" y="560" width="1124" height="100" rx="18" fill="#FFFFFF" stroke="#E2E9E6" stroke-width="2"/>
+<text class="head" x="70" y="600">Pola lab yang perlu diingat</text><text class="txt" x="70" y="632">FT4 rendah · TSH biasanya tinggi pada primer, tetapi dapat rendah / tidak adekuat pada hipotiroid sentral.</text>
+<text class="small" x="600" y="684" text-anchor="middle">Ringkasan edukasi — bukan algoritma resep individual. Jangan tunda penanganan darurat untuk menunggu seluruh hasil pemeriksaan.</text>
+</svg>

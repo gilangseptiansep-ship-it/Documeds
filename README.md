@@ -167,3 +167,8 @@ Deep Learn sekarang dapat dibuka per subbab, sementara Quick Learn tetap menjadi
 
 ### Materi klinis Endokrin terbaru
 - Hipertiroidisme & Graves Disease: `materials/clinical/hipertiroidisme-graves.html` (pilot, perlu review klinis independen).
+
+
+## Hypothyroidism Visual Integration v16
+
+The hypothyroidism page now includes three optional, locally hosted Documeds SVG visuals: normal vs low thyroid hormone production, systemic effects, and myxedema coma overview. See `docs/HYPOTHYROIDISM-VISUAL-INTEGRATION-v16.md` for placement and source notes.

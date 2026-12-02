@@ -1,0 +1,23 @@
+{
+  "version": "v16",
+  "base": "Documeds-Endokrin-Hypothyroidism-v15",
+  "updated_pages": [
+    "materials/clinical/hipotiroidisme-koma-miksedema.html"
+  ],
+  "new_assets": [
+    "assets/illustrations/hypothyroidism-normal-vs-low-hormone.svg",
+    "assets/illustrations/hypothyroidism-body-effects.svg",
+    "assets/illustrations/myxedema-coma-visual-summary.svg"
+  ],
+  "checks": {
+    "svg_xml": "passed",
+    "html_parse": "passed",
+    "updated_page_local_references": "passed",
+    "visual_panels_collapsed_by_default": "passed",
+    "no_missing_local_references": true
+  },
+  "notes": [
+    "Supplied raster images were not redistributed because publication provenance/license was not established; original Documeds SVGs were made instead.",
+    "Desktop/mobile browser appearance and accordion interaction still need post-deployment checks."
+  ]
+}

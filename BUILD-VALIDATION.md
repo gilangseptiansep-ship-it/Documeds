@@ -30,3 +30,12 @@ Untuk pemeriksaan manual sebelum publikasi, ikuti `docs/ASSESSMENT-VALIDATION.md
 
 
 Automated static validation snapshot: see `docs/BUILD-VALIDATION-v15.json`.
+
+
+## v16 — Hypothyroidism visual integration
+
+- Three new local SVG illustrations parsed successfully as XML.
+- Updated hypothyroidism HTML parsed successfully.
+- Local `src` and `href` targets on the updated page exist.
+- Visuals are in collapsed panels to avoid interrupting the primary reading flow.
+- Still required: check actual desktop/mobile rendering and accordion behavior after GitHub Pages deployment.

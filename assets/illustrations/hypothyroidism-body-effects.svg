@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 760" role="img" aria-labelledby="title desc">
+<title id="title">Dampak hipotiroidisme pada berbagai bagian tubuh</title>
+<desc id="desc">Ilustrasi tubuh sederhana dengan callout gejala yang mungkin muncul: mudah lelah, lambat berpikir, tidak tahan dingin, denyut jantung melambat, konstipasi, kulit dan rambut kering, pegal otot, perubahan menstruasi, dan berat badan dapat naik.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#F7F9FF"/><stop offset="1" stop-color="#F4FBF7"/></linearGradient><style>.head{font-family:Arial,sans-serif;font-size:30px;font-weight:700;fill:#244A48}.label{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#315D55}.bodytxt{font-family:Arial,sans-serif;font-size:15px;font-weight:500;fill:#526B70}.connector{fill:none;stroke:#89AAA0;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+<rect width="1100" height="760" rx="26" fill="url(#bg)"/>
+<text class="head" x="550" y="55" text-anchor="middle">Saat tubuh melambat, efeknya terasa di banyak tempat</text>
+<!-- central simplified body -->
+<circle cx="548" cy="151" r="58" fill="#F2CBB7" stroke="#BD9B8D" stroke-width="3"/>
+<path d="M490 225 Q548 198 606 225 L645 350 Q625 410 615 486 L595 640 L555 640 L548 493 L535 640 L495 640 L480 486 Q470 410 451 350Z" fill="#D9E7F1" stroke="#9DB7C5" stroke-width="3"/>
+<path d="M478 246 Q427 270 410 365 L386 470" stroke="#D9E7F1" stroke-width="36" stroke-linecap="round" fill="none"/><path d="M618 246 Q669 270 686 365 L710 470" stroke="#D9E7F1" stroke-width="36" stroke-linecap="round" fill="none"/>
+<path d="M478 246 Q427 270 410 365 L386 470 M618 246 Q669 270 686 365 L710 470" stroke="#9DB7C5" stroke-width="3" stroke-linecap="round" fill="none"/>
+<!-- organs -->
+<path d="M535 115 Q548 92 560 115 Q572 130 548 143 Q524 130 535 115Z" fill="#E8A29C" stroke="#A96569" stroke-width="2"/>
+<path d="M526 275 C506 252 490 279 508 303 L548 329 L588 303 C606 279 590 252 570 275 L548 293Z" fill="#D96D70" stroke="#9E525A" stroke-width="2"/>
+<path d="M523 375 Q548 357 573 375 L568 423 Q548 443 528 423Z" fill="#E9BD8C" stroke="#B78D69" stroke-width="2"/>
+<path d="M516 443 Q548 426 580 443 Q570 477 548 483 Q526 477 516 443Z" fill="#D9AA86" stroke="#B78D69" stroke-width="2"/>
+<!-- thyroid -->
+<path d="M539 208 C526 193 514 206 514 224 C514 242 531 250 544 235 L548 229 L552 235 C565 250 582 242 582 224 C582 206 570 193 557 208 L548 215Z" fill="#DB8E95" stroke="#A65F6B" stroke-width="2"/>
+<!-- callout cards and connectors -->
+<path class="connector" d="M492 140 L362 140 L340 140"/><rect x="40" y="100" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="62" y="133">Otak</text><text class="bodytxt" x="62" y="159">Mudah lelah, berpikir terasa lambat</text>
+<path class="connector" d="M514 221 L365 221 L340 221"/><rect x="40" y="190" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="62" y="223">Suhu tubuh</text><text class="bodytxt" x="62" y="249">Tidak tahan dingin</text>
+<path class="connector" d="M516 290 L365 330 L340 330"/><rect x="40" y="290" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="62" y="323">Jantung</text><text class="bodytxt" x="62" y="349">Denyut dapat melambat</text>
+<path class="connector" d="M500 405 L365 440 L340 440"/><rect x="40" y="400" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="62" y="433">Otot &amp; sendi</text><text class="bodytxt" x="62" y="459">Pegal, kaku, atau lemah</text>
+<path class="connector" d="M580 151 L735 130 L760 130"/><rect x="760" y="90" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="782" y="123">Kulit &amp; rambut</text><text class="bodytxt" x="782" y="149">Kulit kering, rambut rontok</text>
+<path class="connector" d="M589 390 L735 240 L760 240"/><rect x="760" y="200" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="782" y="233">Usus</text><text class="bodytxt" x="782" y="259">BAB lebih jarang (konstipasi)</text>
+<path class="connector" d="M580 455 L735 350 L760 350"/><rect x="760" y="310" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="782" y="343">Berat badan</text><text class="bodytxt" x="782" y="369">Dapat naik, tidak selalu drastis</text>
+<path class="connector" d="M548 570 L735 470 L760 470"/><rect x="760" y="430" width="300" height="82" rx="14" fill="#FFFFFF" stroke="#DCE8E4"/><text class="label" x="782" y="463">Reproduksi</text><text class="bodytxt" x="782" y="489">Menstruasi dapat berubah</text>
+<rect x="40" y="560" width="1020" height="120" rx="18" fill="#EAF5EF" stroke="#CFE5D8"/><text class="label" x="70" y="600">Ingat:</text><text class="bodytxt" x="70" y="632">Gejala berbeda pada tiap orang. Tidak semua keluhan harus muncul, dan diagnosis tetap perlu dikonfirmasi dengan pemeriksaan fungsi tiroid.</text><text class="bodytxt" x="70" y="656">Mnemonic DOKI: LAMBAT — lelah, adem, melambat, berat naik, alur BAB lambat, tempo jantung lambat.</text>
+</svg>

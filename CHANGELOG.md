@@ -1,3 +1,23 @@
+# Changelog
+
+## v17 — Clinical page polish and content visibility
+- Fixed Deep Learn accordion headings across Clinical pages: removed inline “Buka/Baca” labels and applied a consistent plus/minus control with accessible spacing.
+- Removed duplicate open/close controls from the hyperthyroidism page.
+- Added visual overview cards to hyperthyroidism and hypothyroidism Deep Learn.
+- Placed hypothyroidism body-effects and myxedema-coma illustrations directly inside their relevant subtopics.
+- Replaced the generic hypothyroidism YouTube search link with two curated Indonesian videos using click-to-load embeds.
+- Added curated Indonesian video embeds to the hyperthyroidism page.
+- Fixed Quick Learn navigation targets on the hypothyroidism page and the dashboard brand home anchor.
+- Preserved the footer; the supplied third screenshot was only a footer crop and did not show a missing main content section.
+- Browser automation was blocked by the execution environment; manual desktop/mobile verification is still required after deployment.
+
+## v16 — Hypothyroidism Visual Learning
+
+- Added three original, local SVG visuals for normal-vs-low thyroid hormone production, systemic hypothyroid effects, and myxedema coma overview.
+- Placed visuals in collapsible sections so the main reading flow stays uncluttered.
+- Added captions and primary-source attribution; clarified that thyroid size alone does not diagnose hypothyroidism and that myxedema-coma treatment is ICU-led.
+- Did not redistribute the three supplied images verbatim because image provenance/license could not be verified; one contains a MedicalNewsToday mark. Original Documeds visuals were created instead.
+
 ## v15 — Hipotiroidisme & Koma Miksedema (3 December 2026)
 - Menambahkan modul Clinical Library hipotiroidisme dewasa dan koma miksedema dengan DOKI 6-Lapis, bahasa sederhana, analogi “mode hemat energi”, mnemonic LAMBAT, pola lab, pembeda primer/sentral/subklinis, terapi levotiroksin, pemantauan, dan tanda kegawatan.
 - Menambahkan tiga diagram SVG orisinal untuk perlambatan metabolisme, pola TSH/FT4, dan alur pengenalan/penanganan awal koma miksedema.
@@ -128,3 +148,5 @@
 - Tambah 2 video Bahasa Indonesia dari Endokrin Metabolik Indonesia.
 - Tambah 10 soal klinis dan 10 recall cards; seluruh item tetap draft-review-needed.
 - Integrasi rute ke Clinical Library, Exam Center, dan Recall Center.
+
+

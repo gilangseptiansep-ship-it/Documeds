@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="t d">
+<title id="t">Hipotiroidisme: mesin tubuh melambat</title><desc id="d">Diagram orisinal Documeds yang menunjukkan hormon tiroid rendah membuat metabolisme melambat dan memunculkan gejala di beberapa organ.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#eff8f3"/><stop offset="1" stop-color="#eef4fb"/></linearGradient><style>.h{font:700 24px Arial;fill:#23483f}.b{font:600 18px Arial;fill:#2c5148}.s{font:15px Arial;fill:#58716a}.node{fill:#fff;stroke:#cfe4d8;stroke-width:2}.arr{stroke:#4d927b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+<rect x="8" y="8" width="944" height="424" rx="28" fill="url(#bg)"/>
+<text x="44" y="55" class="h">Saat T3/T4 turun, banyak fungsi tubuh ikut melambat</text>
+<rect x="365" y="92" width="230" height="92" rx="20" fill="#dff1e7" stroke="#7cb99b" stroke-width="2"/>
+<text x="480" y="129" text-anchor="middle" class="h">T3 dan T4 rendah</text><text x="480" y="157" text-anchor="middle" class="s">“bahan bakar pengatur tempo” berkurang</text>
+<path d="M480 185 V228" class="arr"/><path d="M470 216 L480 230 L490 216" class="arr"/>
+<rect x="325" y="235" width="310" height="70" rx="18" fill="#fff3d8" stroke="#e4c36e" stroke-width="2"/>
+<text x="480" y="265" text-anchor="middle" class="h">Metabolisme melambat</text><text x="480" y="289" text-anchor="middle" class="s">tubuh seperti masuk mode hemat energi</text>
+<path d="M480 306 V330 M480 330 H170 V350 M480 330 V350 M480 330 H790 V350" class="arr"/>
+<rect x="45" y="350" width="250" height="60" rx="14" class="node"/><text x="170" y="375" text-anchor="middle" class="b">Jantung &amp; suhu</text><text x="170" y="397" text-anchor="middle" class="s">denyut melambat · mudah kedinginan</text>
+<rect x="355" y="350" width="250" height="60" rx="14" class="node"/><text x="480" y="375" text-anchor="middle" class="b">Otak &amp; otot</text><text x="480" y="397" text-anchor="middle" class="s">lesu · berpikir lambat · refleks lambat</text>
+<rect x="665" y="350" width="250" height="60" rx="14" class="node"/><text x="790" y="375" text-anchor="middle" class="b">Kulit &amp; usus</text><text x="790" y="397" text-anchor="middle" class="s">kulit kering · konstipasi</text>
+</svg>

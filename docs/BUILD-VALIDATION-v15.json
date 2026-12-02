@@ -1,0 +1,55 @@
+{
+  "release": "v15",
+  "date": "2026-12-03",
+  "json_files": 19,
+  "html_files": 16,
+  "svg_files": 42,
+  "javascript_files": 10,
+  "inline_script_blocks": 4,
+  "runtime_missing_local_links": [],
+  "runtime_missing_local_link_count": 0,
+  "intentional_template_placeholders": [
+    [
+      "materials/_template/material-template.html",
+      "../../assets/images/[NAMA-FILE].webp"
+    ]
+  ],
+  "duplicate_html_ids": [],
+  "javascript_syntax_errors": [],
+  "clinical_question_files": 9,
+  "clinical_questions_total": 63,
+  "new_hypothyroidism_questions": 10,
+  "new_question_statuses": [
+    "draft-review-needed"
+  ],
+  "recall_total": 168,
+  "new_hypothyroidism_recall_cards": 10,
+  "new_recall_statuses": [
+    "draft-review-needed"
+  ],
+  "meta_counts": {
+    "preclinicalEndocrine": 100,
+    "clinicalDM2": 10,
+    "total": 163,
+    "preclinicalRecall": 100,
+    "clinicalRecall": 68,
+    "totalRecall": 168,
+    "ukmppdTOPlanned": 10,
+    "ukmppdQuestionsPerTO": 150,
+    "ukmppdApprovedQuestions": 0,
+    "clinicalDKAHHS": 10,
+    "clinicalHypoglycemia": 6,
+    "clinicalDiabetesComplications": 8,
+    "clinicalTotal": 63,
+    "clinicalDM1": 3,
+    "clinicalMODYLADA": 3,
+    "clinicalGDM": 3,
+    "clinicalHyperthyroidism": 10,
+    "clinicalHypothyroidism": 10
+  },
+  "article_route_present": true,
+  "exam_center_hypothyroidism_route_present": true,
+  "nojekyll_present": true,
+  "interactive_browser_tested": false,
+  "independent_clinical_review_completed": false
+}

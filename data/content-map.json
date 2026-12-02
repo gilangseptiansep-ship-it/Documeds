@@ -95,6 +95,16 @@
       ],
       "status": "pilot",
       "scope": "Hipertiroidisme nyata/subklinis, penyebab, Graves, diagnosis banding, antitiroid, terapi definitif, thyroid eye disease, dan thyroid storm dewasa. Berbasis Endotext 2026, NICE NG145, dan konsensus thyroid storm 2026; perlu review independen."
+    },
+    {
+      "title": "Hipotiroidisme & Koma Miksedema",
+      "path": "materials/clinical/hipotiroidisme-koma-miksedema.html",
+      "topicIds": [
+        "hipotiroidisme",
+        "koma-miksedema"
+      ],
+      "status": "pilot",
+      "scope": "Hipotiroid primer, sentral, subklinis, interpretasi TSH-FT4, levotiroksin dan pemantauan, serta koma miksedema dewasa. Rujukan utama PNPK Kemenkes RI 2026 dan konsensus gabungan ETA/BTA/Society for Endocrinology 2026; perlu review independen."
     }
   ]
 }

@@ -1,26 +1,27 @@
 {
   "title": "DOCUMEDS Assessment Question Bank — pilot",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "lastUpdated": "2026-12-03",
   "notice": "Bank percontohan untuk pengembangan dan review. Belum merupakan soal resmi UKMPPD atau ujian universitas dan belum mendapat review independen semua item.",
   "counts": {
     "preclinicalEndocrine": 100,
     "clinicalDM2": 10,
-    "total": 153,
+    "total": 163,
     "preclinicalRecall": 100,
-    "clinicalRecall": 58,
-    "totalRecall": 158,
+    "clinicalRecall": 68,
+    "totalRecall": 168,
     "ukmppdTOPlanned": 10,
     "ukmppdQuestionsPerTO": 150,
     "ukmppdApprovedQuestions": 0,
     "clinicalDKAHHS": 10,
     "clinicalHypoglycemia": 6,
     "clinicalDiabetesComplications": 8,
-    "clinicalTotal": 53,
+    "clinicalTotal": 63,
     "clinicalDM1": 3,
     "clinicalMODYLADA": 3,
     "clinicalGDM": 3,
-    "clinicalHyperthyroidism": 10
+    "clinicalHyperthyroidism": 10,
+    "clinicalHypothyroidism": 10
   },
   "sources": [
     {
@@ -112,6 +113,21 @@
     {
       "title": "Endokrin Metabolik Indonesia — Pertimbangan Klinis dalam Tatalaksana Hipertiroid (video Bahasa Indonesia, 2023)",
       "url": "https://www.youtube.com/watch?v=MCC6liiDZSA"
+    },
+    {
+      "title": "Kementerian Kesehatan Republik Indonesia — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+      "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf",
+      "scope": "Definisi, klasifikasi, diagnosis, skrining, levotiroksin, pemantauan, kehamilan, dan koma miksedema dewasa."
+    },
+    {
+      "title": "Taylor P, Gibb F, Medici M, et al. Management of endocrine emergencies: joint consensus statement for management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044.",
+      "url": "https://doi.org/10.1530/ETJ-26-0044",
+      "scope": "Koma miksedema: pengenalan, resusitasi, terapi hormon tiroid, glukokortikoid empiris, penghangatan pasif, pemantauan."
+    },
+    {
+      "title": "European Thyroid Association — Guidelines for diagnosis and management of central hypothyroidism",
+      "url": "https://www.eurothyroid.com/guidelines/eta_guidelines.html",
+      "scope": "Pola dan pemantauan hipotiroid sentral."
     }
   ]
 }

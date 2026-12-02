@@ -1,3 +1,13 @@
+## v15 — Hipotiroidisme & Koma Miksedema (3 December 2026)
+- Menambahkan modul Clinical Library hipotiroidisme dewasa dan koma miksedema dengan DOKI 6-Lapis, bahasa sederhana, analogi “mode hemat energi”, mnemonic LAMBAT, pola lab, pembeda primer/sentral/subklinis, terapi levotiroksin, pemantauan, dan tanda kegawatan.
+- Menambahkan tiga diagram SVG orisinal untuk perlambatan metabolisme, pola TSH/FT4, dan alur pengenalan/penanganan awal koma miksedema.
+- Mengutamakan PNPK Kemenkes RI 2026 (KMK HK.01.07/MENKES/582/2026) serta konsensus bersama ETA/BTA/Society for Endocrinology 2026; menambahkan NICE NG145 dan pedoman ETA sentral sebagai sumber pendamping.
+- Menjelaskan secara transparan variasi regimen levotiroksin dan glukokortikoid pada koma miksedema antara PNPK nasional dan konsensus internasional; semua regimen ditandai sebagai tata laksana HCU/ICU oleh tim spesialis.
+- Menambahkan catatan bahwa Indeks Billewicz hanya untuk skrining, bukan diagnosis atau dasar tunggal terapi.
+- Menambahkan 10 soal klinis dan 10 recall cards ke Exam Center; seluruh item baru berstatus `draft-review-needed`.
+- Menghubungkan halaman baru ke Clinical Library, rute artikel, Exam Center, dan Recall Center; menambahkan tautan silang ke modul hipertiroidisme.
+- Memperbarui metadata bank soal menjadi 163 soal dan 168 recall cards.
+
 ## v13 — Integrasi gambar tiroid lokal (3 December 2026)
 - Menambahkan satu gambar anatomi tiroid normal yang diunggah pengguna ke `assets/images/thyroid/` dan menggunakannya secara lokal di galeri Visual Lab opsional.
 - Mengganti dua pemanggilan gambar normal tiroid eksternal pada Preclinical Endocrinology dengan file lokal agar gambar inti tetap tampil saat jaringan ke Servier bermasalah.

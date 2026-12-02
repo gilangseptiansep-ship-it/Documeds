@@ -1,0 +1,572 @@
+[
+  {
+    "id": "clinical-hypo-hypo-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Pola laboratorium primer",
+    "difficulty": "basic",
+    "stem": "Perempuan 46 tahun mengeluh mudah lelah, tidak tahan dingin, dan konstipasi. Hasil laboratorium menunjukkan TSH meningkat di atas rentang rujukan dan FT4 rendah. Interpretasi paling tepat adalah…",
+    "options": [
+      {
+        "text": "Hipotiroid primer nyata",
+        "correct": true,
+        "explanation": "TSH meningkat karena hipofisis berusaha mendorong kelenjar tiroid yang tidak mampu menghasilkan hormon cukup. FT4 rendah menandakan hipotiroid nyata."
+      },
+      {
+        "text": "Hipotiroid subklinis",
+        "correct": false,
+        "explanation": "Pada subklinis, FT4 masih normal."
+      },
+      {
+        "text": "Hipotiroid sentral",
+        "correct": false,
+        "explanation": "Pada sentral, TSH rendah atau tidak meningkat sesuai kebutuhan ketika FT4 rendah."
+      },
+      {
+        "text": "Hipertiroidisme subklinis",
+        "correct": false,
+        "explanation": "Hipertiroid subklinis memiliki TSH rendah dengan FT4/FT3 normal."
+      },
+      {
+        "text": "Eutiroid",
+        "correct": false,
+        "explanation": "Pola hormon tidak normal."
+      }
+    ],
+    "keyPoint": "TSH tinggi + FT4 rendah = hipotiroid primer nyata.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "TSH dan FT4"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Hipotiroid sentral",
+    "difficulty": "application",
+    "stem": "Laki-laki 54 tahun memiliki riwayat operasi tumor hipofisis. Ia mengeluh lelah dan tidak tahan dingin. FT4 rendah, sedangkan TSH berada dalam rentang rujukan laboratorium. Kesimpulan terbaik adalah…",
+    "options": [
+      {
+        "text": "Hipotiroid tersingkir karena TSH normal",
+        "correct": false,
+        "explanation": "Pada gangguan hipofisis, TSH dapat rendah atau tampak normal tetapi tidak cukup untuk merangsang tiroid. FT4 rendah dengan TSH yang tidak meningkat sesuai kebutuhan mengarah ke hipotiroid sentral."
+      },
+      {
+        "text": "Curiga hipotiroid sentral; TSH normal dapat tidak adekuat",
+        "correct": true,
+        "explanation": "TSH normal tidak menyingkirkan gangguan sentral."
+      },
+      {
+        "text": "Hipotiroid subklinis",
+        "correct": false,
+        "explanation": "Subklinis memiliki FT4 normal."
+      },
+      {
+        "text": "Hipertiroidisme primer",
+        "correct": false,
+        "explanation": "Pola bukan hipertiroid."
+      },
+      {
+        "text": "Hashimoto pasti",
+        "correct": false,
+        "explanation": "Riwayat dan pola lab belum membuktikan Hashimoto."
+      }
+    ],
+    "keyPoint": "Jika FT4 rendah tetapi TSH tidak naik sebagaimana mestinya, pikirkan gangguan sentral.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "TSH dan FT4"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Hipotiroid subklinis",
+    "difficulty": "application",
+    "stem": "Pasien 58 tahun tidak memiliki keluhan khas. Dua pemeriksaan menunjukkan TSH 6,5 mIU/L dan FT4 normal. Tidak ada rencana kehamilan, anti-TPO negatif, serta tidak ditemukan faktor risiko progresi yang menonjol. Pendekatan yang masuk akal adalah…",
+    "options": [
+      {
+        "text": "Langsung memberi levotiroksin dosis penuh kepada semua pasien",
+        "correct": false,
+        "explanation": "Hipotiroid subklinis tidak selalu perlu terapi. Pada TSH di bawah 10 dan pasien tanpa gejala/risiko khusus, observasi serta pemantauan dapat dipilih sesuai PNPK dan pedoman."
+      },
+      {
+        "text": "Observasi dan pemantauan berkala setelah menilai ulang konteks klinis",
+        "correct": true,
+        "explanation": "Terapi tidak otomatis untuk semua kasus ringan."
+      },
+      {
+        "text": "Memberikan liotironin",
+        "correct": false,
+        "explanation": "Liotironin bukan terapi rutin hipotiroid subklinis."
+      },
+      {
+        "text": "Memberikan yodium dosis tinggi tanpa pemeriksaan",
+        "correct": false,
+        "explanation": "Yodium tidak diberikan sembarangan."
+      },
+      {
+        "text": "Menganggap koma miksedema",
+        "correct": false,
+        "explanation": "Tidak ada gambaran kegawatan."
+      }
+    ],
+    "keyPoint": "TSH <10 + FT4 normal bukan otomatis harus diberi levotiroksin; nilai gejala, anti-TPO, kehamilan, usia, dan risiko.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "TSH dan FT4"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Hashimoto dan autoantibodi",
+    "difficulty": "basic",
+    "stem": "Perempuan 39 tahun dengan hipotiroid primer nyata memiliki anti-TPO positif. Pemeriksaan ini paling membantu untuk…",
+    "options": [
+      {
+        "text": "Menentukan kadar hormon yang harus diberikan setiap hari",
+        "correct": false,
+        "explanation": "Anti-TPO mendukung penyebab autoimun seperti tiroiditis Hashimoto pada konteks klinis yang sesuai."
+      },
+      {
+        "text": "Mendukung etiologi tiroiditis autoimun",
+        "correct": true,
+        "explanation": "Dosis levotiroksin tidak ditentukan dari anti-TPO."
+      },
+      {
+        "text": "Membedakan hipotiroid primer dan sentral sendirian",
+        "correct": false,
+        "explanation": "Pola primer/sentral dibedakan dengan TSH dan FT4."
+      },
+      {
+        "text": "Mendiagnosis kanker tiroid",
+        "correct": false,
+        "explanation": "Anti-TPO bukan penanda kanker."
+      },
+      {
+        "text": "Menentukan ukuran kelenjar tiroid",
+        "correct": false,
+        "explanation": "Ukuran tiroid dinilai dengan pemeriksaan fisik/USG bila ada indikasi."
+      }
+    ],
+    "keyPoint": "Anti-TPO membantu menelusuri penyebab autoimun; bukan pengganti TSH/FT4.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Cara minum levotiroksin",
+    "difficulty": "basic",
+    "stem": "Pasien baru mendapat levotiroksin tablet. Edukasi cara minum yang paling sesuai dengan PNPK Kemenkes 2026 adalah…",
+    "options": [
+      {
+        "text": "Diminum bersama sarapan besar agar tidak mual",
+        "correct": false,
+        "explanation": "Levotiroksin dianjurkan diminum saat perut kosong dan pada waktu yang konsisten untuk menjaga penyerapan."
+      },
+      {
+        "text": "Diminum saat perut kosong, idealnya ≥60 menit sebelum sarapan atau ≥3 jam setelah makan malam",
+        "correct": true,
+        "explanation": "Makanan dapat mengganggu penyerapan."
+      },
+      {
+        "text": "Diminum bersamaan dengan suplemen kalsium",
+        "correct": false,
+        "explanation": "Kalsium dan zat besi dapat mengganggu absorpsi; atur jaraknya sesuai petunjuk."
+      },
+      {
+        "text": "Diminum hanya bila terasa lelah",
+        "correct": false,
+        "explanation": "Terapi rumatan tidak diminum hanya berdasarkan gejala."
+      },
+      {
+        "text": "Waktu minum diganti-ganti setiap hari",
+        "correct": false,
+        "explanation": "Konsistensi jadwal penting."
+      }
+    ],
+    "keyPoint": "Levotiroksin: perut kosong, waktu konsisten, perhatikan interaksi obat/suplemen.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-06",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Dosis awal lansia dengan PJK",
+    "difficulty": "application",
+    "stem": "Laki-laki 72 tahun dengan penyakit jantung koroner stabil didiagnosis hipotiroid primer. Dokter akan memulai levotiroksin. Prinsip dosis awal yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Langsung 1,6 mcg/kgBB/hari pada semua lansia",
+        "correct": false,
+        "explanation": "PNPK Kemenkes 2026 menyarankan dosis awal lebih rendah pada lansia atau pasien dengan dugaan penyakit jantung koroner, misalnya 25 atau 50 mcg/hari, dengan titrasi bertahap."
+      },
+      {
+        "text": "Mulai lebih rendah, misalnya 25–50 mcg/hari, lalu titrasi bertahap dengan pemantauan",
+        "correct": true,
+        "explanation": "Dosis penuh dapat meningkatkan risiko gejala kardiak pada kelompok ini."
+      },
+      {
+        "text": "Mulai liotironin dosis tinggi",
+        "correct": false,
+        "explanation": "Liotironin bukan pilihan rutin untuk rumatan."
+      },
+      {
+        "text": "Tidak perlu memantau TSH",
+        "correct": false,
+        "explanation": "Pemantauan tetap diperlukan."
+      },
+      {
+        "text": "Berikan dosis loading 400 mcg oral",
+        "correct": false,
+        "explanation": "Dosis loading tinggi adalah konteks koma miksedema rumah sakit, bukan hipotiroid kronik stabil."
+      }
+    ],
+    "keyPoint": "Lansia/PJK: start low, go slow.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Indeks Billewicz",
+    "difficulty": "basic",
+    "stem": "Di fasilitas dengan keterbatasan laboratorium, skor Indeks Billewicz pasien berada di atas +25. Langkah yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Menegakkan diagnosis hipotiroid tanpa tes lain",
+        "correct": false,
+        "explanation": "PNPK menempatkan Indeks Billewicz sebagai alat penapisan. Skor >+25 meningkatkan kecurigaan dan menjadi alasan untuk pemeriksaan TSH; skor bukan diagnosis atau dasar tunggal memulai terapi."
+      },
+      {
+        "text": "Menganggap hipotiroid subklinis dan langsung memberi obat",
+        "correct": false,
+        "explanation": "Indeks tidak menggantikan tes fungsi tiroid."
+      },
+      {
+        "text": "Meningkatkan kecurigaan, lalu merujuk/menilai TSH untuk konfirmasi",
+        "correct": true,
+        "explanation": "Subklinis ditentukan dari TSH tinggi dengan FT4 normal, bukan dari skor."
+      },
+      {
+        "text": "Memberikan levotiroksin dosis tinggi berdasarkan skor",
+        "correct": false,
+        "explanation": "Dosis obat tidak ditentukan dari indeks."
+      },
+      {
+        "text": "Menganggap hipertiroidisme",
+        "correct": false,
+        "explanation": "Tidak mendukung hipertiroid."
+      }
+    ],
+    "keyPoint": "Billewicz = skrining, bukan diagnosis. Skor >+25 → lanjutkan pemeriksaan TSH.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-08",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Koma miksedema: pengenalan",
+    "difficulty": "application",
+    "stem": "Perempuan 76 tahun dengan riwayat hipotiroid tidak teratur minum obat dibawa karena bingung dan sangat mengantuk. Suhu 34°C, nadi 46/menit, tekanan darah rendah, dan napas dangkal setelah infeksi paru. Kondisi yang harus segera dicurigai adalah…",
+    "options": [
+      {
+        "text": "Thyroid storm",
+        "correct": false,
+        "explanation": "Hipotiroid berat yang mengalami dekompensasi dapat menimbulkan perubahan kesadaran, hipotermia, bradikardia, hipotensi, dan hipoventilasi. Sebagian pasien belum benar-benar koma saat datang."
+      },
+      {
+        "text": "Koma miksedema",
+        "correct": true,
+        "explanation": "Thyroid storm biasanya hipertermia dan takikardia."
+      },
+      {
+        "text": "Krisis adrenal saja tanpa kemungkinan lain",
+        "correct": false,
+        "explanation": "Krisis adrenal tetap dapat menjadi diagnosis banding/komorbid, tetapi pola ini sangat mendukung koma miksedema."
+      },
+      {
+        "text": "Hipertiroidisme subklinis",
+        "correct": false,
+        "explanation": "Tidak sesuai hipertiroid subklinis."
+      },
+      {
+        "text": "Serangan panik",
+        "correct": false,
+        "explanation": "Tanda vital menunjukkan kegawatan organik."
+      }
+    ],
+    "keyPoint": "Nama 'koma' menyesatkan: pasien sering datang dengan bingung/letargi, bukan selalu koma.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-09",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Penanganan awal koma miksedema",
+    "difficulty": "application",
+    "stem": "Pasien dengan kecurigaan kuat koma miksedema datang ke IGD. Hasil TSH dan FT4 belum keluar. Tindakan yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Menunggu hasil TSH sebelum memulai terapi",
+        "correct": false,
+        "explanation": "PNPK Kemenkes 2026 dan konsensus bersama 2026 menekankan terapi segera pada dugaan kuat, tanpa menunda untuk hasil lab. Stabilkan napas/sirkulasi, rawat HCU/ICU, berikan steroid empiris sampai insufisiensi adrenal disingkirkan, dan terapi hormon tiroid."
+      },
+      {
+        "text": "Stabilkan ABC, rawat intensif, ambil sampel bila tidak menunda, berikan glukokortikoid empiris sebelum/seiring LT4 dan cari pencetus",
+        "correct": true,
+        "explanation": "Jangan menunda terapi pada kecurigaan klinis kuat."
+      },
+      {
+        "text": "Memberikan levotiroksin oral saja dan memulangkan pasien",
+        "correct": false,
+        "explanation": "Koma miksedema memerlukan ICU/HCU."
+      },
+      {
+        "text": "Melakukan USG tiroid sebelum tindakan lain",
+        "correct": false,
+        "explanation": "USG bukan langkah resusitasi."
+      },
+      {
+        "text": "Menghangatkan tubuh secara aktif dengan heating pad perifer",
+        "correct": false,
+        "explanation": "Penghangatan aktif perifer tidak dianjurkan; lakukan penghangatan pasif."
+      }
+    ],
+    "keyPoint": "Kecurigaan kuat = stabilisasi + steroid empiris + LT4 + tangani pencetus; jangan tunggu hasil lab.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  },
+  {
+    "id": "clinical-hypo-hypo-10",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Levotiroksin IV dan steroid pada koma miksedema",
+    "difficulty": "application",
+    "stem": "Pada koma miksedema dewasa, pilihan regimen awal yang paling sesuai dengan PNPK Kemenkes 2026 adalah…",
+    "options": [
+      {
+        "text": "Levotiroksin oral dosis rumatan saja; steroid tidak diperlukan",
+        "correct": false,
+        "explanation": "PNPK Kemenkes 2026 mencantumkan loading LT4 IV 200–400 mcg dan dosis pemeliharaan 50–100 mcg IV/hari; loading lebih rendah dipertimbangkan pada usia lanjut/PJK/aritmia. Steroid dosis stres diberikan sampai insufisiensi adrenal tersingkir. Konsensus gabungan 2026 menggunakan pendekatan pemeliharaan berbasis berat badan dan menekankan individualisasi."
+      },
+      {
+        "text": "Levotiroksin IV loading 200–400 mcg lalu pemeliharaan 50–100 mcg IV/hari; berikan glukokortikoid dosis stres sebelum/seiring LT4 sambil menilai insufisiensi adrenal",
+        "correct": true,
+        "explanation": "Pemberian oral saja dapat tidak andal karena absorpsi gastrointestinal terganggu dan tidak cukup untuk kegawatan."
+      },
+      {
+        "text": "Levotiroksin 1 mcg IV sekali tanpa pemantauan",
+        "correct": false,
+        "explanation": "Dosis tidak sesuai."
+      },
+      {
+        "text": "Liotironin dosis tinggi sebagai satu-satunya terapi",
+        "correct": false,
+        "explanation": "T3 tidak rutin dan memiliki risiko kardiak."
+      },
+      {
+        "text": "Iodida dan metimazol",
+        "correct": false,
+        "explanation": "Antitiroid/iodida dipakai pada hipertiroidisme, bukan hipotiroid."
+      }
+    ],
+    "keyPoint": "Koma miksedema: LT4 IV + steroid empiris; dosis disesuaikan usia, berat badan, dan risiko jantung oleh tim ahli.",
+    "references": [
+      {
+        "title": "Kemenkes RI — PNPK Tata Laksana Hipotiroid pada Dewasa, KMK HK.01.07/MENKES/582/2026",
+        "url": "https://www.kemkes.go.id/app_asset/file_content_download/17871328596a857bbb51e438.03289917.pdf"
+      },
+      {
+        "title": "Taylor et al. Joint consensus statement on management of myxoedema coma. European Thyroid Journal. 2026;15(4):ETJ260044",
+        "url": "https://doi.org/10.1530/ETJ-26-0044"
+      },
+      {
+        "title": "NICE NG145 — Thyroid disease: assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng145/chapter/recommendations"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipotiroidisme",
+      "Diagnosis dan tatalaksana"
+    ]
+  }
+]

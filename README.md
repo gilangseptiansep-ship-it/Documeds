@@ -29,11 +29,17 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 - Dashboard dengan sapaan sesuai waktu, kartu “Lanjutkan belajar”, statistik belajar, dan pendamping DOKI.
 - Study Planner, Daily Dose, dan My Notes.
 - Preclinical Library dengan materi Endokrin.
-- Clinical Library dengan materi pilot Diabetes Melitus Tipe 2.
+- Clinical Library dengan modul pilot diabetes dan tiroid: DM tipe 1/2, DM gestasional, MODY/LADA, hipoglikemia, DKA/HHS, komplikasi kronis diabetes, hipertiroidisme/Graves, serta hipotiroidisme/koma miksedema.
 - Exam Center: Quiz Arena, Recall Center, latihan blok, dan kerangka Try Out.
 - Visual Learning Center untuk gambar, diagram, dan video tersemat.
 
 Kelengkapan materi dan bank soal berbeda untuk setiap topik. Status pilot atau pengembangan harus diperhatikan sebelum fitur digunakan sebagai sumber belajar utama.
+
+### Modul Clinical Endocrinology yang tersedia
+
+- Diabetes: tipe 1, tipe 2, gestasional, MODY/LADA, hipoglikemia, DKA/HHS, komplikasi kronis.
+- Tiroid: hipertiroidisme/Graves dan hipotiroidisme/koma miksedema.
+- Setiap materi berstatus pilot sampai melalui review klinis independen.
 
 ## Peta folder
 

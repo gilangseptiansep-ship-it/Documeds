@@ -2146,5 +2146,106 @@
     "sectionIndex": 0,
     "unitTitle": "Clinical Endocrinology",
     "sectionTitle": "Thyroid storm"
+  },
+  {
+    "id": "hipo-r01",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Konsep inti",
+    "front": "Apa analogi sederhana untuk hipotiroidisme?",
+    "back": "Mesin tubuh masuk mode hemat: hormon tiroid kurang, sehingga banyak proses tubuh melambat.",
+    "hint": "Bayangkan AC/mesin yang pengatur kecepatannya diturunkan.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r02",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Gejala klinis",
+    "front": "Mnemonic LAMBAT pada hipotiroid mengingatkan apa?",
+    "back": "Lelah; Anti dingin; Melambat berpikir/refleks; Berat badan naik; Alur BAB melambat (konstipasi); Takikardia tidak ada—denyut cenderung turun.",
+    "hint": "Tubuh bekerja lebih pelan.",
+    "reviewStatus": "draft-review-needed",
+    "answer": "Lelah; Adem terus (tak tahan dingin); Melambat berpikir/refleks; Berat badan cenderung naik; Alur BAB melambat (konstipasi); Tempo jantung melambat (bradikardia)."
+  },
+  {
+    "id": "hipo-r03",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Diagnosis",
+    "front": "Pola lab hipotiroid primer nyata adalah?",
+    "back": "TSH meningkat dan FT4 menurun.",
+    "hint": "Pabrik tiroid rusak → hipofisis menaikkan sinyal.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r04",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Diagnosis banding",
+    "front": "Bagaimana pola hipotiroid sentral?",
+    "back": "FT4 rendah dengan TSH rendah atau normal yang tidak adekuat; pertimbangkan gangguan hipofisis/hipotalamus.",
+    "hint": "Pengatur pusat tidak mengirim sinyal cukup.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r05",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Diagnosis",
+    "front": "Apa pola hipotiroid subklinis?",
+    "back": "TSH meningkat, tetapi FT4 masih normal.",
+    "hint": "Alarm naik, FT4 masih terjaga.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r06",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Skrining",
+    "front": "Apakah Indeks Billewicz dapat menegakkan diagnosis?",
+    "back": "Tidak. Indeks Billewicz hanya untuk skrining; skor >+25 meningkatkan kecurigaan dan perlu dilanjutkan pemeriksaan TSH.",
+    "hint": "Billewicz = screening, bukan diagnosis.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r07",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Farmakologi",
+    "front": "Bagaimana cara minum levotiroksin menurut PNPK Kemenkes 2026?",
+    "back": "Saat perut kosong, idealnya ≥60 menit sebelum sarapan atau ≥3 jam setelah makan malam; minum konsisten setiap hari.",
+    "hint": "Kosong dulu, baru sarapan.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r08",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Monitoring",
+    "front": "Kapan TSH dievaluasi setelah memulai atau mengubah dosis levotiroksin?",
+    "back": "Sekitar 4–8 minggu; setelah stabil, pemantauan dapat diperpanjang menjadi 6–12 bulan.",
+    "hint": "Tunggu efek stabil, jangan cek terlalu cepat.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r09",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Kegawatdaruratan",
+    "front": "Apa tanda inti koma miksedema?",
+    "back": "Perubahan status mental, hipotermia, bradikardia/hipotensi, hipoventilasi, serta dapat disertai hiponatremia dan hipoglikemia.",
+    "hint": "3M: Mental berubah, Makin dingin, Makin lambat.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hipo-r10",
+    "track": "clinical",
+    "topic": "Hipotiroidisme dan Koma Miksedema",
+    "subtopic": "Kegawatdaruratan",
+    "front": "Apa prinsip awal penanganan koma miksedema?",
+    "back": "HCU/ICU, stabilisasi ABC, ambil pemeriksaan tanpa menunda, glukokortikoid empiris sebelum/seiring LT4, terapi LT4 IV sesuai protokol, pasif warming, dan atasi pencetus.",
+    "hint": "Jangan menunggu lab bila kecurigaan kuat.",
+    "reviewStatus": "draft-review-needed"
   }
 ]

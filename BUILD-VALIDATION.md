@@ -22,3 +22,11 @@ Untuk pemeriksaan manual sebelum publikasi, ikuti `docs/ASSESSMENT-VALIDATION.md
 ## v14 content expansion
 - Added Hipertiroidisme & Graves Disease article, 10 clinical questions, 10 recall cards, 4 original SVGs, source/roadmap documentation, and Clinical Library/Exam Center integration.
 - See `docs/BUILD-VALIDATION-v14.md`.
+
+
+## v15 update (3 December 2026)
+- Hipotiroidisme & Koma Miksedema: HTML, JSON, JavaScript, dan SVG ditambahkan; detail hasil pemeriksaan disimpan di `docs/BUILD-VALIDATION-v15.md`.
+- Konten baru belum melalui review klinis independen dan belum diuji browser interaktif.
+
+
+Automated static validation snapshot: see `docs/BUILD-VALIDATION-v15.json`.

@@ -172,3 +172,6 @@ Deep Learn sekarang dapat dibuka per subbab, sementara Quick Learn tetap menjadi
 ## Hypothyroidism Visual Integration v16
 
 The hypothyroidism page now includes three optional, locally hosted Documeds SVG visuals: normal vs low thyroid hormone production, systemic effects, and myxedema coma overview. See `docs/HYPOTHYROIDISM-VISUAL-INTEGRATION-v16.md` for placement and source notes.
+
+## Audit kualitas klinis v18
+Lihat `docs/CLINICAL-CONTENT-AUDIT-v18.md` untuk ringkasan pemeriksaan sembilan halaman Clinical Endocrinology, pembaruan dosis dewasa/pediatrik, glosarium, navigasi kembali, dan pekerjaan lanjutan yang masih terbuka. Dosis di materi adalah contoh berbasis sumber yang dicantumkan dan memerlukan review klinisi independen sebelum digunakan sebagai acuan pelayanan.

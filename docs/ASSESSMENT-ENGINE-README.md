@@ -7,8 +7,8 @@ Exam Center menggabungkan latihan preclinical dan clinical, recall cards, serta 
 - `data/endocrine-curriculum.json`: kurikulum Preclinical Endocrine.
 - `data/endocrine-quiz.json`: 100 soal preclinical.
 - `data/endocrine-recall.json`: 100 kartu recall preclinical yang digunakan halaman belajar Endokrin.
-- `data/exams/clinical-*-questions.json`: 43 soal clinical Endocrine dalam tujuh berkas.
-- `data/exams/recall-bank.json`: 148 kartu recall kanonis untuk Exam Center (100 preclinical + 48 clinical).
+- `data/exams/clinical-*-questions.json`: 69 soal clinical Endocrine dalam sembilan berkas.
+- `data/exams/recall-bank.json`: 174 kartu recall kanonis untuk Exam Center (100 preclinical + 74 clinical).
 - `data/exams/ukmppd-to-series.json`: 10 slot TO, target 150 soal unik per paket.
 - `data/exams/question-bank-meta.json`: metadata jumlah, sumber, dan cakupan bank.
 - `data/exams/question-template.json`: format dasar penulisan soal.
@@ -39,10 +39,12 @@ Catatan: 100 ID preclinical yang ada di `endocrine-recall.json` juga muncul dala
 
 ## Kualitas dan status
 
-Per 3 Desember 2026: 143 soal dan 148 kartu recall tersedia. Seluruh 143 soal masih `draft-review-needed`, dan seluruh kartu harus dianggap sebagai materi latihan yang membutuhkan pemeriksaan sumber/akurasi. Belum ada review independen menyeluruh dari dosen/klinisi. Status tidak boleh diubah menjadi `approved` tanpa catatan reviewer dan tanggal yang nyata.
+Per 3 Desember 2026: 169 soal dan 174 kartu recall tersedia. Seluruh 169 soal masih `draft-review-needed`, dan seluruh kartu harus dianggap sebagai materi latihan yang membutuhkan pemeriksaan sumber/akurasi. Belum ada review independen menyeluruh dari dosen/klinisi. Status tidak boleh diubah menjadi `approved` tanpa catatan reviewer dan tanggal yang nyata.
 
 Nilai yang ditampilkan adalah performa pada bank latihan yang dikerjakan; bukan NBL resmi, prediksi kelulusan UKMPPD, atau bukti kesiapan klinis secara menyeluruh.
 
 ## Pengujian
 
 Jalankan aplikasi lewat GitHub Pages atau server lokal (bukan `file://`) agar `fetch` JSON berfungsi. Ikuti `docs/ASSESSMENT-VALIDATION.md` dan `docs/QUESTION-AUTHORING-AND-REVIEW.md`.
+
+Audit v18 menambahkan dua jalur pediatrik hipoglikemia (anak dengan diabetes vs anak tanpa diabetes) serta detail genotipe MODY/C-peptide LADA. Lihat `docs/CLINICAL-CONTENT-AUDIT-v18.md` untuk batasan populasi, dosis, dan gap yang masih terbuka.

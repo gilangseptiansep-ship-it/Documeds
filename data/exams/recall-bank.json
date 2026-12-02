@@ -2247,5 +2247,106 @@
     "back": "HCU/ICU, stabilisasi ABC, ambil pemeriksaan tanpa menunda, glukokortikoid empiris sebelum/seiring LT4, terapi LT4 IV sesuai protokol, pasif warming, dan atasi pencetus.",
     "hint": "Jangan menunggu lab bila kecurigaan kuat.",
     "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hypo-r07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "Hipoglikemia",
+    "front": "Berapa dosis D10 IV yang dicantumkan PERKENI 2024 untuk hipoglikemia berat dengan neuroglikopenia pada dewasa?",
+    "back": "D10 150 mL IV selama 10–15 menit. Periksa glukosa ulang tiap 10–15 menit; bila belum mencapai target, ulangi sesuai respons dan protokol. Setelah target tercapai tetapi belum dapat makan, PERKENI mencantumkan D10 100 mL/jam sampai mampu makan, dengan kehati-hatian pada gangguan jantung/ginjal.",
+    "hint": "D10 150 mL = 15 g glukosa. Ini rekomendasi pedoman untuk dewasa; bukan dosis anak.",
+    "references": [
+      {
+        "title": "PB PERKENI. Pedoman DMT2 Dewasa 2024, hlm. 92–93.",
+        "url": "https://pbperkeni.or.id/wp-content/uploads/2025/09/Pedoman-DMT2_Pengajuan-ISBN.pdf"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hypo-r08",
+    "track": "clinical",
+    "discipline": "Pediatri",
+    "topic": "Hipoglikemia",
+    "front": "Berapa dosis D10 IV awal menurut ISPAD untuk hipoglikemia berat pada anak dengan diabetes?",
+    "back": "D10 2 mL/kg IV selama beberapa menit (0,2 g/kg glukosa). ISPAD menyebut maksimum 0,5 g/kg (5 mL/kg). Bila berulang, infus D10 dapat dititrasi untuk GIR 2–5 mg/kg/menit (sekitar 1,2–3 mL/kg/jam).",
+    "hint": "Anak dihitung berdasarkan berat badan; neonatus memerlukan protokol tersendiri.",
+    "references": [
+      {
+        "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Hypoglycemia.",
+        "url": "https://doi.org/10.1111/pedi.13443"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hypo-r09",
+    "unit": "clinical-hypoglycemia",
+    "front": "Mengapa hipoglikemia akibat sulfonilurea dapat berulang setelah dekstrosa, dan apa terapi tambahan yang dapat dipertimbangkan?",
+    "back": "Sulfonilurea terus merangsang sekresi insulin; dekstrosa dapat menaikkan glukosa sementara tetapi hipoglikemia dapat kambuh. Pada toksisitas/keracunan terpilih, oktreotid dapat dipertimbangkan bersama koreksi glukosa dan observasi dengan konsultasi toksikologi.",
+    "hint": "Pikirkan obat yang menekan sekresi insulin dari sel beta.",
+    "track": "clinical",
+    "topic": "Hipoglikemia",
+    "subtopic": "Sulfonilurea dan kekambuhan",
+    "reviewStatus": "draft-review-needed",
+    "references": [
+      {
+        "title": "Royal Children’s Hospital Melbourne. Oral Hypoglycaemic Poisoning Guideline.",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Oral_Hypoglycaemic_Poisoning/"
+      }
+    ]
+  },
+  {
+    "id": "mody-r04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "MODY",
+    "front": "Mengapa GCK-MODY umumnya tidak membutuhkan obat penurun glukosa di luar kehamilan?",
+    "back": "Varian GCK menggeser set-point sensor glukosa sel beta. Hiperglikemia puasa cenderung ringan dan stabil; obat penurun glukosa biasanya tidak memberi manfaat bermakna. Kehamilan perlu penilaian khusus genotipe janin dan pertumbuhan janin.",
+    "hint": "Ingat: GCK = glucose set-point berubah, gula cenderung stabil.",
+    "references": [
+      {
+        "title": "Endotext. Diagnosis and Clinical Management of Monogenic Diabetes. Updated 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK563964/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "lada-r04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "topic": "LADA",
+    "front": "Bagaimana kerangka C-peptide acak pada LADA menurut konsensus panel ahli?",
+    "back": "<0,3 nmol/L: regimen insulin seperti DM1. 0,3–0,7 nmol/L: gray area, pertimbangkan insulin dan evaluasi ulang (setidaknya tiap 6 bulan). >0,7 nmol/L: algoritme DM2 yang dimodifikasi, tetapi pantau progresi. Interpretasikan bersama glukosa saat sampel dan fungsi ginjal.",
+    "hint": "Tiga zona: rendah—abu-abu—relatif terjaga.",
+    "references": [
+      {
+        "title": "Buzzetti et al. Management of Latent Autoimmune Diabetes in Adults. Diabetes. 2020",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809717/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "hypo-r10",
+    "track": "clinical",
+    "discipline": "Ilmu Kesehatan Anak",
+    "topic": "Hipoglikemia",
+    "front": "Apa perbedaan dosis bolus D10 untuk anak/remaja dengan diabetes dan anak tanpa diabetes pada contoh protokol yang dicantumkan Documeds?",
+    "back": "Anak/remaja dengan diabetes: ISPAD 2022, D10 2 mL/kg IV (0,2 g/kg) selama beberapa menit. Anak tanpa diabetes usia >1 bulan pada jalur akut UCSF: D10 5 mL/kg IV (0,5 g/kg), maksimum 250 mL. Jangan menukar protokol; neonatus dan etiologi khusus memerlukan jalur tersendiri.",
+    "hint": "Populasi berbeda → pedoman/dosis berbeda.",
+    "references": [
+      {
+        "title": "ISPAD 2022 hypoglycemia guideline",
+        "url": "https://doi.org/10.1111/pedi.13443"
+      },
+      {
+        "title": "UCSF pediatric acute hypoglycemia guideline, updated June 2025",
+        "url": "https://medconnection.ucsfbenioffchildrens.org/hypoglycemia-in-children"
+      }
+    ],
+    "reviewStatus": "draft-review-needed"
   }
 ]

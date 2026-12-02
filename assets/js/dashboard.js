@@ -246,10 +246,13 @@
   if (!activityDays.length && lastActivity) { activityDays=[lastActivity]; write("activityDays",activityDays); }
   write("tasks",tasks);
   let name = read("name", "Future Doctor");
-  let currentMode = "clinical";
-  let clinicalView = "discipline";
-  let currentCategory = "Penyakit Dalam";
-  let catalogSearch = "";
+  const sessionRead = (key, fallback) => { try { return sessionStorage.getItem(key) || fallback; } catch (_) { return fallback; } };
+  const initialMode = sessionRead("documeds.lastLibraryMode", "clinical");
+  let currentMode = initialMode === "preclinical" ? "preclinical" : "clinical";
+  const initialClinicalView = sessionRead("documeds.lastClinicalView", "discipline");
+  let clinicalView = initialClinicalView === "system" ? "system" : "discipline";
+  let currentCategory = sessionRead("documeds.lastLibraryCategory", currentMode === "preclinical" ? Object.keys(catalog.preclinical)[0] : "Penyakit Dalam");
+  let catalogSearch = sessionRead("documeds.lastLibrarySearch", "");
   function getActiveCatalogGroups(){
     if(currentMode === "preclinical") return catalog.preclinical;
     return clinicalView === "system" ? catalog.clinicalSystem : catalog.clinicalDiscipline;
@@ -409,7 +412,7 @@
       const done = topics.filter(topic => completed.includes(slug(topic))).length;
       return `<button class="category-btn ${category===currentCategory?"active":""}" data-category="${escapeHTML(category)}"><span class="category-name"><span>${icons[category]||"📚"}</span><span>${escapeHTML(category)}</span></span><span class="category-mini">${done}/${topics.length}</span></button>`;
     }).join("");
-    categoryList.querySelectorAll("[data-category]").forEach(button => button.addEventListener("click", () => { currentCategory=button.dataset.category; catalogSearch=""; document.getElementById("catalogSearch").value=""; renderLibrary(); }));
+    categoryList.querySelectorAll("[data-category]").forEach(button => button.addEventListener("click", () => { currentCategory=button.dataset.category; catalogSearch=""; try { sessionStorage.setItem("documeds.lastLibraryCategory", currentCategory); sessionStorage.setItem("documeds.lastLibrarySearch", ""); } catch (_) {} document.getElementById("catalogSearch").value=""; renderLibrary(); }));
 
     const topics = groups[currentCategory];
     const filteredTopics = topics.filter(topic => topic.toLocaleLowerCase("id-ID").includes(query));
@@ -454,9 +457,14 @@
       write("bookmarks",bookmarks); renderLibrary(); toast(bookmarks.includes(id)?"Disimpan ke bookmark ⭐":"Bookmark dihapus.");
     }));
   }
-  document.getElementById("catalogSearch").addEventListener("input", event => { catalogSearch=event.target.value; renderLibrary(); const input=document.getElementById("catalogSearch"); input.focus(); input.setSelectionRange(input.value.length,input.value.length); });
+  document.getElementById("catalogSearch").value = catalogSearch;
+  document.getElementById("catalogSearch").addEventListener("input", event => { catalogSearch=event.target.value; try { sessionStorage.setItem("documeds.lastLibrarySearch", catalogSearch); } catch (_) {} renderLibrary(); const input=document.getElementById("catalogSearch"); input.focus(); input.setSelectionRange(input.value.length,input.value.length); });
   function showPage(page, label) {
     document.querySelectorAll(".page").forEach(section=>section.classList.toggle("active",section.id==="page-"+page));
+    // Simpan halaman SPA di hash supaya browser Back dari artikel dapat memulihkan
+    // tab Library, bukan selalu kembali ke dashboard Home.
+    try { history.replaceState(history.state, "", location.pathname + location.search + "#page-" + page); } catch (_) {}
+    try { if (page === "library") { sessionStorage.setItem("documeds.lastLibraryMode", currentMode); sessionStorage.setItem("documeds.lastLibraryCategory", currentCategory); sessionStorage.setItem("documeds.lastLibrarySearch", catalogSearch); sessionStorage.setItem("documeds.lastClinicalView", clinicalView); } } catch (_) {}
     document.querySelectorAll(".nav-link").forEach(link=>link.classList.toggle("active",link.dataset.page===page && (!link.dataset.libraryMode || link.dataset.libraryMode===currentMode)));
     const libraryCrumb = currentMode === "preclinical" ? "Preclinical Library" : "Clinical Library";
     document.getElementById("crumbText").textContent=label||({home:"Beranda",planner:"Study Planner",library:libraryCrumb,ukmppd:"UKMPPD Prep",daily:"Daily Dose",recall:"Recall Cards",quiz:"Quiz Arena",mynotes:"My Notes"}[page]||"Documeds");
@@ -466,8 +474,10 @@
   document.querySelectorAll("[data-page]").forEach(button => button.addEventListener("click", () => {
     if (button.dataset.libraryMode) {
       currentMode=button.dataset.libraryMode;
+      try { sessionStorage.setItem("documeds.lastLibraryMode", currentMode); } catch (_) {}
       if(currentMode === "clinical") { clinicalView="discipline"; currentCategory=Object.keys(catalog.clinicalDiscipline)[0]; }
       else { currentCategory=Object.keys(catalog.preclinical)[0]; }
+      try { sessionStorage.setItem("documeds.lastLibraryCategory", currentCategory); sessionStorage.setItem("documeds.lastClinicalView", clinicalView); sessionStorage.setItem("documeds.lastLibrarySearch", ""); } catch (_) {}
       catalogSearch=""; document.getElementById("catalogSearch").value="";
       document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
       document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));
@@ -537,20 +547,24 @@
 
   document.querySelectorAll("[data-mode]").forEach(button=>button.addEventListener("click",()=>{
     currentMode=button.dataset.mode;
+    try { sessionStorage.setItem("documeds.lastLibraryMode", currentMode); } catch (_) {}
     if(currentMode === "clinical") currentCategory=Object.keys(getActiveCatalogGroups())[0];
     else currentCategory=Object.keys(catalog.preclinical)[0];
+    try { sessionStorage.setItem("documeds.lastLibraryCategory", currentCategory); sessionStorage.setItem("documeds.lastLibrarySearch", ""); sessionStorage.setItem("documeds.lastClinicalView", clinicalView); } catch (_) {}
     catalogSearch="";document.getElementById("catalogSearch").value="";
     document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t===button));
     renderLibrary();
   }));
   document.querySelectorAll("[data-clinical-view]").forEach(button=>button.addEventListener("click",()=>{
     clinicalView=button.dataset.clinicalView;currentMode="clinical";currentCategory=Object.keys(getActiveCatalogGroups())[0];
+    try { sessionStorage.setItem("documeds.lastLibraryMode", currentMode); sessionStorage.setItem("documeds.lastClinicalView", clinicalView); sessionStorage.setItem("documeds.lastLibraryCategory", currentCategory); sessionStorage.setItem("documeds.lastLibrarySearch", ""); } catch (_) {}
     document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t===button));
     document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode==="clinical"));
     catalogSearch="";document.getElementById("catalogSearch").value="";renderLibrary();
   }));
   document.querySelectorAll("[data-open-library]").forEach(button=>button.addEventListener("click",()=>{
     currentMode=button.dataset.openLibrary||"clinical";clinicalView="discipline";currentCategory=Object.keys(getActiveCatalogGroups())[0];
+    try { sessionStorage.setItem("documeds.lastLibraryMode", currentMode); sessionStorage.setItem("documeds.lastClinicalView", clinicalView); sessionStorage.setItem("documeds.lastLibraryCategory", currentCategory); sessionStorage.setItem("documeds.lastLibrarySearch", ""); } catch (_) {}
     document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
     document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));
     catalogSearch="";document.getElementById("catalogSearch").value="";renderLibrary();showPage("library");
@@ -579,6 +593,11 @@
   for (const [component, initialize] of bootSteps) {
     try { initialize(); }
     catch (error) { console.error("Documeds component failed:", component, error); }
+  }
+  const pageMatch = location.hash.match(/^#page-(home|planner|library|ukmppd|daily|recall|quiz|mynotes)$/);
+  if (pageMatch) {
+    // Tombol Kembali dari halaman materi akan membuka lagi halaman SPA asal.
+    showPage(pageMatch[1]);
   }
   setInterval(() => {
     try { renderClock(); } catch (error) { console.error("Clock update failed", error); }

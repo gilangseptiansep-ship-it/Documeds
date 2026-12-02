@@ -6,19 +6,19 @@
   "counts": {
     "preclinicalEndocrine": 100,
     "clinicalDM2": 10,
-    "total": 163,
+    "total": 169,
     "preclinicalRecall": 100,
-    "clinicalRecall": 68,
-    "totalRecall": 168,
+    "clinicalRecall": 74,
+    "totalRecall": 174,
     "ukmppdTOPlanned": 10,
     "ukmppdQuestionsPerTO": 150,
     "ukmppdApprovedQuestions": 0,
     "clinicalDKAHHS": 10,
-    "clinicalHypoglycemia": 6,
+    "clinicalHypoglycemia": 10,
     "clinicalDiabetesComplications": 8,
-    "clinicalTotal": 63,
+    "clinicalTotal": 69,
     "clinicalDM1": 3,
-    "clinicalMODYLADA": 3,
+    "clinicalMODYLADA": 5,
     "clinicalGDM": 3,
     "clinicalHyperthyroidism": 10,
     "clinicalHypothyroidism": 10
@@ -128,6 +128,41 @@
       "title": "European Thyroid Association — Guidelines for diagnosis and management of central hypothyroidism",
       "url": "https://www.eurothyroid.com/guidelines/eta_guidelines.html",
       "scope": "Pola dan pemantauan hipotiroid sentral."
+    },
+    {
+      "title": "PB PERKENI. Pedoman Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 Dewasa di Indonesia 2024 — pengobatan hipoglikemia (halaman cetak 92–93).",
+      "url": "https://pbperkeni.or.id/wp-content/uploads/2025/09/Pedoman-DMT2_Pengajuan-ISBN.pdf",
+      "scope": "Dosis glukosa oral, D10 IV 150 mL, evaluasi ulang, D10 infus, dan glukagon dewasa."
+    },
+    {
+      "title": "Abraham MB, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and management of hypoglycemia in children and adolescents with diabetes. Pediatr Diabetes. 2022;23(8):1322–1340.",
+      "url": "https://doi.org/10.1111/pedi.13443",
+      "scope": "Dosis glukosa oral 0,3 g/kg, D10 IV 2 mL/kg, GIR, dan glukagon pada anak/remaja dengan diabetes."
+    },
+    {
+      "title": "Royal Children’s Hospital Melbourne. Clinical Practice Guideline: Oral Hypoglycaemic Poisoning.",
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Oral_Hypoglycaemic_Poisoning/",
+      "scope": "Contoh protokol oktreotid dewasa/anak pada keracunan sulfonilurea dengan hipoglikemia berulang."
+    },
+    {
+      "title": "American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026.",
+      "url": "https://doi.org/10.2337/dc26-S009",
+      "scope": "Pemilihan obat DM2 berdasarkan ASCVD, HF, CKD dan pertimbangan terapi individual."
+    },
+    {
+      "title": "UCSF Northern California Pediatric Hospital Medicine Consortium. Consensus Clinical Practice Guidelines for Acute New-Onset Hypoglycemia in Children. Updated June 2025.",
+      "url": "https://medconnection.ucsfbenioffchildrens.org/hypoglycemia-in-children",
+      "scope": "Hipoglikemia akut pediatri tanpa diabetes; jalur IV D10, monitoring, GIR, critical sample dan indikasi rawat."
+    },
+    {
+      "title": "Buzzetti R, et al. Management of Latent Autoimmune Diabetes in Adults: A Consensus Statement From an International Expert Panel. Diabetes. 2020.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809717/",
+      "scope": "C-peptide strata dan kerangka terapi LADA."
+    },
+    {
+      "title": "Holt RIG, et al. The Management of Type 1 Diabetes in Adults: Updated ADA/EASD Consensus Report. 2026.",
+      "url": "https://doi.org/10.1007/s00125-026-06833-z",
+      "scope": "Pengelolaan DM1 dewasa, insulin, teknologi, edukasi dan pemantauan."
     }
   ]
 }

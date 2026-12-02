@@ -100,3 +100,27 @@ img, svg, video, iframe { max-width: 100%; }
 .visual-starter-details { margin:14px 0; border:1px solid #e0ece5; border-radius:14px; background:#fbfdfb; padding:10px 13px; }
 .visual-starter-details > summary { cursor:pointer; color:#356e61; font-weight:800; }
 @media(max-width:760px){ .deep-visual-intro { grid-template-columns:minmax(0,1fr); } .deep-visual-intro__figure img { max-height:210px; } .deep-accordion-actions { width:100%; } .deep-accordion-actions .action-btn { flex:1 1 0; } .deep-accordion > summary.deep-accordion-summary { padding:14px 13px; gap:10px; align-items:center; } .deep-accordion > summary.deep-accordion-summary::after { width:27px; height:27px; flex-basis:27px; } }
+
+/* v18 — clinical glossary: searchable, compact, closed by default */
+.clinical-glossary{margin:22px 0;border:1px solid #d9e9e0;background:linear-gradient(135deg,#fbfdfb,#f3f8f5);padding:0;overflow:hidden}
+.clinical-glossary>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;cursor:pointer}
+.clinical-glossary>summary::-webkit-details-marker{display:none}
+.clinical-glossary>summary strong{display:block;color:#315f55;font-size:1rem}
+.clinical-glossary>summary small{display:block;color:#6b817a;font-size:.78rem;margin-top:3px}
+.glossary-summary-action{flex:0 0 auto;border:1px solid #cfe1d6;border-radius:999px;padding:6px 10px;background:#fff;color:#356d5e;font-size:.76rem;font-weight:800}
+.clinical-glossary-body{padding:0 18px 18px;border-top:1px solid #e4eee7}
+.clinical-glossary-label{display:block;font-weight:800;font-size:.8rem;margin:14px 0 5px;color:#42675a}
+.clinical-glossary-search{width:100%;border:1px solid #cbded2;border-radius:11px;padding:11px 13px;font:inherit;background:#fff}
+.clinical-glossary-count{font-size:.76rem;color:#6b817a;margin:8px 0}
+.clinical-glossary-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.clinical-glossary-item{min-width:0;border:1px solid #e1ece5;border-radius:12px;background:#fff;padding:11px 13px}
+.clinical-glossary-term{font-weight:850;color:#285f50;margin-bottom:4px}
+.clinical-glossary-item p{font-size:.82rem;margin:4px 0;color:#425a55}
+.clinical-glossary-simple{font-size:.8rem;background:#f0f7f2;border-radius:8px;padding:8px 9px;color:#365f50;margin-top:7px}
+.clinical-glossary-empty{font-size:.84rem;color:#6b817a;padding:10px}
+.dose-reference{margin:18px 0;padding:17px;border:1px solid #d9e7df;border-radius:16px;background:#fbfdfb}
+.dose-reference h3{margin:14px 0 8px;color:#315f55}
+.dose-reference h3:first-child{margin-top:0}
+.dose-reference table{font-size:.84rem}
+.dose-reference td,.dose-reference th{vertical-align:top}
+@media(max-width:760px){.clinical-glossary-list{grid-template-columns:minmax(0,1fr)}.clinical-glossary>summary{align-items:flex-start;padding:14px}.glossary-summary-action{font-size:.7rem}.clinical-glossary-body{padding:0 13px 14px}.dose-reference{padding:13px}}

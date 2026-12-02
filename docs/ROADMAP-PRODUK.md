@@ -23,7 +23,7 @@ Documeds saat ini dibangun sebagai website statis di GitHub Pages. Fitur belajar
 | Dashboard | Pilot aktif | Sapaan sesuai waktu, kartu lanjutkan belajar, streak, planner; data lokal di browser |
 | Preclinical Endocrine | Materi dan latihan tersedia | 9 unit, ringkasan DOKI, quiz dan recall; perlu review konten berkelanjutan |
 | Clinical Endocrine | Ekspansi berjalan | 7 halaman Clinical Diabetes; status konten `pilot` |
-| Exam Center | Pilot aktif | 143 soal dan 148 recall cards; semua soal masih draft-review-needed |
+| Exam Center | Pilot aktif | 169 soal dan 174 recall cards; semua soal masih draft-review-needed |
 | Try Out UKMPPD | Belum aktif | 10 slot rencana; 0 paket disetujui/siap |
 | DOKI AI | Ditunda | Bukan prioritas sebelum fondasi konten matang |
 

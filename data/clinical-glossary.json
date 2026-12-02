@@ -1,0 +1,628 @@
+[
+  {
+    "term": "Autoantibodi",
+    "definition": "Antibodi yang diarahkan terhadap komponen tubuh sendiri; dapat menjadi petunjuk penyakit autoimun.",
+    "simple": "Antibodi yang keliru menyerang bagian tubuh sendiri.",
+    "topics": [
+      "diabetes-melitus-tipe-1",
+      "diabetes-monogenik-mody-lada",
+      "hipertiroidisme-graves",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "C-peptide",
+    "definition": "Peptida yang dilepas bersama insulin endogen saat proinsulin dipecah; membantu memperkirakan produksi insulin oleh sel beta.",
+    "simple": "Penanda bahwa pankreas masih membuat insulin sendiri.",
+    "topics": [
+      "diabetes-melitus-tipe-1",
+      "diabetes-monogenik-mody-lada",
+      "diabetes-melitus-tipe-2"
+    ]
+  },
+  {
+    "term": "GAD65",
+    "definition": "Glutamic acid decarboxylase 65; salah satu autoantigen yang sering diperiksa pada diabetes autoimun.",
+    "simple": "Salah satu target antibodi pada DM autoimun.",
+    "topics": [
+      "diabetes-melitus-tipe-1",
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "IA-2",
+    "definition": "Insulinoma-associated antigen 2; autoantigen yang dapat diperiksa pada diabetes tipe 1 autoimun.",
+    "simple": "Target antibodi lain untuk membantu mengenali DM tipe 1 autoimun.",
+    "topics": [
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "ZnT8",
+    "definition": "Zinc transporter 8; autoantigen sel beta yang antibodinya dapat mendukung diagnosis DM tipe 1.",
+    "simple": "Protein sel beta yang dapat menjadi target antibodi.",
+    "topics": [
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Honeymoon period",
+    "definition": "Fase remisi parsial sementara setelah diagnosis DM tipe 1 ketika kebutuhan insulin dapat turun karena sisa fungsi sel beta.",
+    "simple": "Masa ketika kebutuhan insulin sempat lebih sedikit; bukan berarti DM sembuh.",
+    "topics": [
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Total daily dose (TDD)",
+    "definition": "Jumlah seluruh insulin basal dan bolus yang digunakan dalam 24 jam.",
+    "simple": "Total insulin dalam satu hari.",
+    "topics": [
+      "diabetes-melitus-tipe-1",
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Basal insulin",
+    "definition": "Insulin latar belakang yang menutup kebutuhan insulin di antara waktu makan dan saat tidur.",
+    "simple": "Insulin dasar agar kebutuhan tubuh tetap tertutup saat tidak makan.",
+    "topics": [
+      "diabetes-melitus-tipe-1",
+      "diabetes-melitus-tipe-2",
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Bolus insulin",
+    "definition": "Dosis insulin prandial untuk menutup karbohidrat makan atau koreksi glukosa tinggi.",
+    "simple": "Insulin tambahan saat makan atau untuk koreksi.",
+    "topics": [
+      "diabetes-melitus-tipe-1",
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Rasio insulin-karbohidrat",
+    "definition": "Jumlah gram karbohidrat yang ditutup oleh 1 unit insulin prandial pada individu tertentu.",
+    "simple": "Cara menghitung insulin makan berdasarkan jumlah karbohidrat.",
+    "topics": [
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Faktor koreksi insulin",
+    "definition": "Perkiraan penurunan glukosa oleh 1 unit insulin cepat pada individu tertentu.",
+    "simple": "Perkiraan seberapa banyak 1 unit insulin menurunkan gula darah.",
+    "topics": [
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Glucose infusion rate (GIR)",
+    "definition": "Kecepatan pemberian glukosa dalam mg/kg berat badan/menit.",
+    "simple": "Ukuran seberapa cepat glukosa masuk ke tubuh berdasarkan berat badan.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Neuroglycopenia",
+    "definition": "Gangguan fungsi otak akibat pasokan glukosa yang tidak mencukupi.",
+    "simple": "Otak kekurangan bahan bakar sehingga pasien bingung, kejang, atau tidak sadar.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Adrenergic symptoms",
+    "definition": "Gejala akibat aktivasi simpatis/katekolamin saat glukosa turun, misalnya tremor, palpitasi, dan keringat.",
+    "simple": "Alarm tubuh saat gula turun: gemetar, berdebar, berkeringat.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Whipple triad",
+    "definition": "Gabungan gejala yang sesuai, glukosa plasma rendah saat gejala, dan perbaikan setelah glukosa dinaikkan.",
+    "simple": "Tiga hal yang menguatkan bahwa keluhan memang disebabkan gula darah rendah.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Glucagon",
+    "definition": "Hormon sel alfa pankreas yang menaikkan glukosa terutama dengan merangsang glikogenolisis dan glukoneogenesis hati.",
+    "simple": "Hormon penyelamat yang meminta hati melepas cadangan gula.",
+    "topics": [
+      "hypoglycemia",
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Dextrose",
+    "definition": "Larutan glukosa untuk pemberian oral atau parenteral; konsentrasi ditulis sebagai persen berat/volume.",
+    "simple": "Glukosa medis; D10 berarti 10 gram glukosa tiap 100 mL larutan.",
+    "topics": [
+      "hypoglycemia",
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Glucotoxicity",
+    "definition": "Efek merugikan hiperglikemia berkepanjangan terhadap fungsi sel beta dan sensitivitas insulin.",
+    "simple": "Gula yang lama tinggi dapat makin mengganggu kerja pankreas dan insulin.",
+    "topics": [
+      "diabetes-melitus-tipe-2",
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Lipotoxicity",
+    "definition": "Efek paparan asam lemak berlebih terhadap fungsi sel beta dan jaringan metabolik.",
+    "simple": "Lemak berlebih juga dapat mengganggu kerja sel dan metabolisme.",
+    "topics": [
+      "diabetes-melitus-tipe-2"
+    ]
+  },
+  {
+    "term": "Albuminuria",
+    "definition": "Adanya albumin dalam urine di atas nilai yang diharapkan; dinilai dengan UACR dan dikonfirmasi sesuai konteks.",
+    "simple": "Protein albumin mulai bocor ke urine.",
+    "topics": [
+      "chronic-diabetes-complications"
+    ]
+  },
+  {
+    "term": "UACR",
+    "definition": "Urine albumin-to-creatinine ratio; rasio albumin terhadap kreatinin urine untuk menilai albuminuria.",
+    "simple": "Tes urine yang mengoreksi albumin terhadap kreatinin agar kebocoran protein lebih mudah dinilai.",
+    "topics": [
+      "chronic-diabetes-complications"
+    ]
+  },
+  {
+    "term": "eGFR",
+    "definition": "Estimated glomerular filtration rate; perkiraan kemampuan ginjal menyaring darah.",
+    "simple": "Angka perkiraan kemampuan saring ginjal.",
+    "topics": [
+      "chronic-diabetes-complications"
+    ]
+  },
+  {
+    "term": "LOPS",
+    "definition": "Loss of protective sensation; hilangnya sensasi protektif pada kaki, meningkatkan risiko luka tidak disadari.",
+    "simple": "Kaki tidak bisa merasakan rangsang pelindung dengan baik.",
+    "topics": [
+      "chronic-diabetes-complications"
+    ]
+  },
+  {
+    "term": "Monofilamen 10 g",
+    "definition": "Alat untuk menilai sensasi protektif kaki dengan tekanan standar 10 gram.",
+    "simple": "Benang uji yang menilai apakah kaki masih merasakan sentuhan pelindung.",
+    "topics": [
+      "chronic-diabetes-complications"
+    ]
+  },
+  {
+    "term": "SGLT2",
+    "definition": "Sodium-glucose cotransporter 2 di tubulus proksimal ginjal yang menyerap kembali glukosa dan natrium.",
+    "simple": "Pintu penyerapan ulang gula di ginjal yang dihambat oleh obat SGLT2i.",
+    "topics": [
+      "diabetes-melitus-tipe-2",
+      "chronic-diabetes-complications"
+    ]
+  },
+  {
+    "term": "GLP-1 receptor agonist",
+    "definition": "Obat yang mengaktivasi reseptor GLP-1, meningkatkan sekresi insulin glucose-dependent, menekan glukagon, dan memperlambat pengosongan lambung.",
+    "simple": "Obat yang membantu insulin bekerja saat gula naik, menekan glukagon, dan meningkatkan rasa kenyang.",
+    "topics": [
+      "diabetes-melitus-tipe-2"
+    ]
+  },
+  {
+    "term": "MODY",
+    "definition": "Maturity-onset diabetes of the young; diabetes monogenik akibat varian patogen pada gen pengatur fungsi sel beta atau perkembangan pankreas.",
+    "simple": "Diabetes yang disebabkan perubahan pada satu gen tertentu.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "LADA",
+    "definition": "Latent autoimmune diabetes in adults; diabetes autoimun pada dewasa dengan progresi kehilangan fungsi sel beta yang umumnya lebih lambat daripada DM tipe 1 klasik.",
+    "simple": "Diabetes autoimun yang muncul saat dewasa dan sering awalnya tampak seperti DM tipe 2.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "Gestational diabetes mellitus (GDM)",
+    "definition": "Diabetes yang didiagnosis pada trimester kedua atau ketiga kehamilan dan tidak jelas merupakan diabetes overt sebelum kehamilan.",
+    "simple": "Diabetes yang pertama kali dikenali saat kehamilan, bukan otomatis berarti ibu sudah DM sebelum hamil.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Makrosomia",
+    "definition": "Ukuran/berat lahir janin atau bayi yang besar menurut batas obstetri yang digunakan.",
+    "simple": "Bayi tumbuh lebih besar dari yang diharapkan.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "TTGO 75 g",
+    "definition": "Tes toleransi glukosa oral dengan beban 75 gram untuk menilai respons glukosa.",
+    "simple": "Tes minum larutan glukosa 75 gram lalu gula darah diperiksa pada waktu tertentu.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "TSH",
+    "definition": "Thyroid-stimulating hormone dari hipofisis anterior yang mengatur sintesis dan pelepasan hormon tiroid.",
+    "simple": "Aba-aba dari hipofisis yang meminta tiroid bekerja.",
+    "topics": [
+      "hipertiroidisme-graves",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "FT4",
+    "definition": "Free thyroxine; fraksi tiroksin bebas yang tidak terikat protein dan tersedia untuk jaringan.",
+    "simple": "Bagian hormon T4 yang bebas di dalam darah.",
+    "topics": [
+      "hipertiroidisme-graves",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "FT3",
+    "definition": "Free triiodothyronine; fraksi T3 bebas yang aktif secara biologis.",
+    "simple": "Bagian hormon T3 yang bebas di dalam darah.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "TRAb",
+    "definition": "TSH receptor antibody; antibodi terhadap reseptor TSH, dapat menstimulasi atau menghambat reseptor.",
+    "simple": "Antibodi yang menempel pada reseptor TSH; pada Graves biasanya menstimulasi tiroid.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Thyrotoxicosis",
+    "definition": "Keadaan klinis akibat paparan jaringan terhadap hormon tiroid berlebih dari sebab apa pun.",
+    "simple": "Tubuh terkena efek hormon tiroid berlebihan, apa pun penyebabnya.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Thyroiditis",
+    "definition": "Peradangan kelenjar tiroid yang dapat menyebabkan pelepasan hormon tersimpan dan perubahan fungsi sementara atau menetap.",
+    "simple": "Radang tiroid; pada beberapa jenis hormon bocor dulu sehingga gejala seperti hiper dapat muncul sementara.",
+    "topics": [
+      "hipertiroidisme-graves",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Goiter/struma",
+    "definition": "Pembesaran kelenjar tiroid, dengan fungsi hormon bisa normal, meningkat, atau menurun.",
+    "simple": "Tiroid membesar; tidak otomatis berarti hormon terlalu tinggi.",
+    "topics": [
+      "hipertiroidisme-graves",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Thyroid eye disease",
+    "definition": "Penyakit autoimun jaringan orbita yang berkaitan dengan Graves, dapat menyebabkan retraksi kelopak, proptosis, diplopia, atau gangguan kornea.",
+    "simple": "Peradangan jaringan sekitar mata yang dapat membuat mata tampak menonjol pada sebagian pasien Graves.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Thyroid storm",
+    "definition": "Dekompensasi akut berat akibat tirotoksikosis dengan disfungsi multiorgan; diagnosis klinis dan membutuhkan perawatan intensif.",
+    "simple": "Kegawatan saat efek hormon tiroid berlebihan membuat beberapa organ gagal bekerja stabil.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Antithyroid drugs (OAT)",
+    "definition": "Obat seperti methimazole/carbimazole atau propylthiouracil yang menghambat sintesis hormon tiroid; PTU juga menghambat konversi perifer T4 ke T3.",
+    "simple": "Obat yang mengurangi pembuatan hormon tiroid.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Agranulositosis",
+    "definition": "Penurunan berat granulosit/neutrofil yang meningkatkan risiko infeksi berat.",
+    "simple": "Sel darah putih pelawan bakteri turun sangat rendah; demam dan sakit tenggorok saat memakai OAT perlu evaluasi segera.",
+    "topics": [
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Myxedema",
+    "definition": "Akumulasi glikosaminoglikan pada jaringan yang menyebabkan edema khas, terutama pada hipotiroid berat.",
+    "simple": "Penumpukan zat di jaringan yang membuat kulit/jaringan tampak bengkak dan menebal.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Myxedema coma",
+    "definition": "Dekompensasi hipotiroid berat dengan perubahan status mental dan gangguan fisiologis sistemik; tidak harus koma literal.",
+    "simple": "Hipotiroid sangat berat sampai suhu, napas, jantung, dan kesadaran terganggu.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Hipotiroid sentral",
+    "definition": "Hipotiroidisme akibat gangguan hipotalamus atau hipofisis sehingga TSH tidak memadai; FT4 rendah dengan TSH rendah/normal tidak sesuai.",
+    "simple": "Masalahnya di pusat pengatur, bukan di kelenjar tiroid itu sendiri.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Levothyroxine",
+    "definition": "Sediaan sintetis hormon tiroksin (T4) untuk terapi pengganti hipotiroidisme.",
+    "simple": "Obat pengganti hormon T4 yang kurang.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "ACTH",
+    "definition": "Adrenocorticotropic hormone dari hipofisis anterior yang merangsang korteks adrenal, terutama produksi kortisol.",
+    "simple": "Aba-aba dari hipofisis agar adrenal membuat kortisol.",
+    "topics": [
+      "hipotiroidisme",
+      "hipertiroidisme-graves"
+    ]
+  },
+  {
+    "term": "Cortisol",
+    "definition": "Glukokortikoid utama dari korteks adrenal yang berperan dalam respons stres, metabolisme, dan tekanan darah.",
+    "simple": "Hormon adrenal yang membantu tubuh menghadapi stres dan menjaga fungsi metabolik.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Synacthen test",
+    "definition": "Tes stimulasi ACTH sintetis (cosyntropin/tetracosactide) untuk menilai kemampuan korteks adrenal menghasilkan kortisol.",
+    "simple": "Tes yang memberi “aba-aba ACTH” lalu melihat apakah adrenal bisa menaikkan kortisol.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Hiponatremia",
+    "definition": "Konsentrasi natrium serum di bawah rentang normal, umumnya <135 mmol/L.",
+    "simple": "Kadar natrium darah rendah; perlu dinilai bersama status cairan dan gejala.",
+    "topics": [
+      "hypoglycemia",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Hiperkalemia",
+    "definition": "Konsentrasi kalium serum di atas rentang normal; dapat mengganggu konduksi jantung.",
+    "simple": "Kalium darah tinggi yang bisa memicu gangguan irama jantung.",
+    "topics": [
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Osmolalitas efektif",
+    "definition": "Ukuran konsentrasi partikel yang memengaruhi perpindahan air melintasi membran sel; sering disebut tonisitas.",
+    "simple": "Ukuran seberapa kuat cairan darah menarik air dari dalam sel.",
+    "topics": [
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Beta-hydroxybutyrate",
+    "definition": "Salah satu badan keton utama dalam darah dan penanda ketonemia pada DKA.",
+    "simple": "Jenis keton yang paling berguna diukur untuk menilai DKA.",
+    "topics": [
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Anion gap",
+    "definition": "Perbedaan kation dan anion terukur dalam serum, digunakan untuk membantu mengenali asidosis metabolik dengan anion tak terukur.",
+    "simple": "Angka bantu untuk melihat apakah ada asam yang menumpuk di darah.",
+    "topics": [
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Ketonemia",
+    "definition": "Peningkatan badan keton dalam darah.",
+    "simple": "Kadar keton dalam darah naik.",
+    "topics": [
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Ketoasidosis",
+    "definition": "Asidosis metabolik akibat akumulasi badan keton.",
+    "simple": "Darah menjadi terlalu asam karena keton menumpuk.",
+    "topics": [
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Kussmaul breathing",
+    "definition": "Pola napas dalam dan cepat sebagai kompensasi terhadap asidosis metabolik berat.",
+    "simple": "Napas dalam-cepat untuk membuang CO₂ ketika darah terlalu asam.",
+    "topics": [
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Dextrose 10% (D10)",
+    "definition": "Larutan dekstrosa 10% yang mengandung 10 g glukosa per 100 mL larutan (0,1 g/mL).",
+    "simple": "Setiap 10 mL D10 berisi 1 gram glukosa.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Bolus intravena",
+    "definition": "Pemberian satu dosis obat/cairan melalui vena dalam waktu relatif singkat sesuai konsentrasi dan protokol.",
+    "simple": "Satu pemberian dosis lewat infus/vena dalam waktu singkat, bukan tetesan pemeliharaan.",
+    "topics": [
+      "hypoglycemia",
+      "diabetic-ketoacidosis",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Infus kontinu",
+    "definition": "Pemberian cairan atau obat secara berkelanjutan dengan laju terukur selama periode tertentu.",
+    "simple": "Cairan/obat menetes terus dengan kecepatan yang diatur.",
+    "topics": [
+      "hypoglycemia",
+      "diabetic-ketoacidosis",
+      "hipotiroidisme"
+    ]
+  },
+  {
+    "term": "Sulfonilurea",
+    "definition": "Golongan obat antidiabetes yang menutup kanal KATP sel beta pankreas sehingga meningkatkan sekresi insulin; dapat menyebabkan hipoglikemia.",
+    "simple": "Obat yang memaksa pankreas melepas insulin; jika berlebih, gula bisa turun berulang.",
+    "topics": [
+      "hypoglycemia",
+      "diabetes-melitus-tipe-2"
+    ]
+  },
+  {
+    "term": "Oktreotid (octreotide)",
+    "definition": "Analog somatostatin yang menekan sekresi hormon, termasuk insulin; digunakan sebagai terapi tambahan pada toksisitas sulfonilurea terpilih.",
+    "simple": "Obat yang membantu menekan pankreas agar tidak terus melepas insulin pada keracunan sulfonilurea.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Glukagon",
+    "definition": "Hormon peptida sel alfa pankreas yang meningkatkan glukosa darah terutama dengan merangsang glikogenolisis dan glukoneogenesis hati; tersedia sebagai obat penyelamat hipoglikemia.",
+    "simple": "Hormon yang meminta hati melepas gula simpanan ke darah.",
+    "topics": [
+      "hypoglycemia",
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Euglycemia",
+    "definition": "Kondisi kadar glukosa darah berada dalam rentang yang diharapkan/normal untuk konteks klinis.",
+    "simple": "Gula darah berada di rentang target yang diharapkan.",
+    "topics": [
+      "hypoglycemia",
+      "diabetic-ketoacidosis"
+    ]
+  },
+  {
+    "term": "Critical sample",
+    "definition": "Kumpulan sampel darah/urin yang diambil saat hipoglikemia spontan untuk membantu menentukan penyebab, bila aman dilakukan tanpa menunda koreksi glukosa.",
+    "simple": "Paket pemeriksaan yang diambil saat gula sedang rendah untuk mencari penyebabnya.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Glucagon nasal",
+    "definition": "Glukagon intranasal untuk terapi hipoglikemia berat ketika pasien tidak mampu menelan; batas usia dan dosis mengikuti produk yang tersedia.",
+    "simple": "Semprotan hidung berisi glukagon untuk kondisi gula darah sangat rendah.",
+    "topics": [
+      "hypoglycemia",
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Glucose gel",
+    "definition": "Sediaan glukosa oral yang dapat digunakan pada pasien sadar dan mampu menelan dengan aman. Tidak diberikan ke pasien dengan kesadaran menurun karena risiko aspirasi.",
+    "simple": "Gel gula yang ditelan pasien sadar; bukan untuk pasien tidak sadar.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "GIR (glucose infusion rate)",
+    "definition": "Kecepatan pemberian glukosa intravena dalam mg/kg/menit; digunakan untuk mengatur infus glukosa, terutama pada pediatri.",
+    "simple": "Seberapa banyak glukosa yang masuk setiap menit untuk tiap kilogram berat badan.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "Sulfonylurea toxicity",
+    "definition": "Keracunan obat sulfonilurea yang dapat merangsang pelepasan insulin secara berkepanjangan dan menyebabkan hipoglikemia berulang.",
+    "simple": "Kelebihan obat pemicu insulin yang bisa membuat gula turun berulang.",
+    "topics": [
+      "hypoglycemia",
+      "diabetes-melitus-tipe-2"
+    ]
+  },
+  {
+    "term": "Oktreotid",
+    "definition": "Analog somatostatin yang menekan sekresi insulin; digunakan pada keracunan sulfonilurea dengan hipoglikemia berulang menurut protokol toksikologi.",
+    "simple": "Obat yang membantu menahan pankreas agar tidak terus melepas insulin pada keracunan sulfonilurea.",
+    "topics": [
+      "hypoglycemia"
+    ]
+  },
+  {
+    "term": "HNF1B-MODY",
+    "definition": "Diabetes monogenik terkait HNF1B yang dapat disertai kelainan ginjal, genital, magnesium, dan pankreas; banyak pasien memerlukan insulin.",
+    "simple": "Salah satu tipe diabetes genetik yang sering punya masalah ginjal atau organ lain.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "Glucokinase (GCK)",
+    "definition": "Enzim sensor glukosa pada sel beta; varian GCK menyebabkan perubahan ambang sekresi insulin dan fenotipe GCK-MODY.",
+    "simple": "Sensor gula di pankreas yang menentukan kapan insulin dilepas.",
+    "topics": [
+      "diabetes-monogenik-mody-lada",
+      "diabetes-melitus-tipe-1",
+      "diabetes-melitus-tipe-2"
+    ]
+  },
+  {
+    "term": "C-peptide acak",
+    "definition": "C-peptide yang diukur pada sampel sewaktu untuk memperkirakan cadangan insulin endogen; harus diinterpretasikan bersama glukosa saat pengambilan dan fungsi ginjal.",
+    "simple": "Tes darah untuk melihat apakah pankreas masih membuat insulin sendiri.",
+    "topics": [
+      "diabetes-monogenik-mody-lada",
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Ketoasidosis euglikemik",
+    "definition": "Ketoasidosis dengan glukosa darah tidak terlalu tinggi atau mendekati rentang normal; dapat terjadi pada defisiensi insulin dan penggunaan SGLT2 inhibitor.",
+    "simple": "Darah tetap asam karena keton meski angka gula tidak tampak sangat tinggi.",
+    "topics": [
+      "diabetes-melitus-tipe-2",
+      "diabetes-melitus-tipe-1",
+      "diabetic-ketoacidosis"
+    ]
+  }
+]

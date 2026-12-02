@@ -142,5 +142,101 @@
     "reviewStatus": "draft-review-needed",
     "reviewer": "",
     "reviewDate": ""
+  },
+  {
+    "id": "mody-lada-v6-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "MODY",
+    "subtopic": "Terapi berdasarkan genotipe",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Perempuan 22 tahun diketahui memiliki varian patogen GCK setelah evaluasi diabetes ringan yang stabil sejak remaja. Ia tidak sedang hamil, tidak memiliki gejala hiperglikemia bermakna, dan HbA1c relatif stabil. Prinsip tata laksana yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Umumnya tidak memerlukan obat penurun glukosa di luar kehamilan; lakukan edukasi dan pemantauan sesuai konteks",
+        "correct": true,
+        "explanation": "GCK-MODY menggeser set-point glukosa sehingga hiperglikemia ringan cenderung stabil; kebanyakan individu tidak mendapatkan manfaat bermakna dari terapi penurun glukosa di luar kehamilan."
+      },
+      {
+        "text": "Semua pasien wajib insulin basal–bolus",
+        "correct": false,
+        "explanation": "Regimen insulin intensif bukan terapi rutin GCK-MODY tanpa indikasi khusus."
+      },
+      {
+        "text": "Semua pasien harus mendapat sulfonilurea dosis tinggi",
+        "correct": false,
+        "explanation": "Respons sulfonilurea lebih relevan untuk beberapa subtipe seperti HNF1A/HNF4A, bukan semua MODY."
+      },
+      {
+        "text": "Diagnosis cukup ditegakkan dari satu kali glukosa sewaktu tanpa tes genetik",
+        "correct": false,
+        "explanation": "Klasifikasi monogenik memerlukan evaluasi klinis dan konfirmasi molekuler."
+      }
+    ],
+    "keyPoint": "GCK-MODY: hiperglikemia puasa ringan dan stabil; umumnya tidak memerlukan obat penurun glukosa di luar kehamilan.",
+    "reasoningSteps": [
+      "Kenali pola hiperglikemia ringan yang stabil sejak lama.",
+      "Perhatikan hasil genetik GCK yang sudah terkonfirmasi.",
+      "Hindari menyamaratakan terapi seluruh MODY."
+    ],
+    "references": [
+      {
+        "title": "Endotext. Diagnosis and Clinical Management of Monogenic Diabetes. Updated 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK563964/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "mody-lada-v6-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "LADA",
+    "subtopic": "C-peptide dan pilihan terapi",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Laki-laki 39 tahun didiagnosis diabetes, anti-GAD positif, dan C-peptide acak 0,22 nmol/L dengan glukosa saat pengambilan yang terdokumentasi. Ia mengalami penurunan berat badan dan hiperglikemia persisten. Berdasarkan kerangka konsensus panel ahli LADA, pendekatan yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Gunakan regimen insulin seperti DM tipe 1 dan lakukan edukasi/pemantauan intensif",
+        "correct": true,
+        "explanation": "C-peptide <0,3 nmol/L pada kerangka konsensus menandakan cadangan insulin rendah; regimen insulin seperti DM1 direkomendasikan. Keputusan tetap mempertimbangkan kondisi klinis lengkap."
+      },
+      {
+        "text": "Mulai sulfonilurea sebagai satu-satunya terapi karena pasien masih dewasa",
+        "correct": false,
+        "explanation": "LADA adalah diabetes autoimun; panel ahli menyarankan menghindari sulfonilurea rutin karena kekhawatiran penurunan fungsi sel beta."
+      },
+      {
+        "text": "Tunda insulin sampai C-peptide tidak terdeteksi",
+        "correct": false,
+        "explanation": "Tidak perlu menunggu hilangnya seluruh C-peptide bila cadangan sudah rendah dan pasien menunjukkan hiperglikemia/katabolisme."
+      },
+      {
+        "text": "Anggap sebagai DM tipe 2 biasa tanpa perlu memantau progresi",
+        "correct": false,
+        "explanation": "Autoantibodi positif dan C-peptide rendah mendukung diabetes autoimun progresif."
+      }
+    ],
+    "keyPoint": "LADA dengan C-peptide <0,3 nmol/L: pertimbangkan regimen insulin seperti DM1 menurut konsensus panel ahli.",
+    "reasoningSteps": [
+      "Gabungkan usia dewasa dan autoantibodi positif.",
+      "Interpretasikan C-peptide bersama glukosa saat sampel dan fungsi ginjal.",
+      "Pilih terapi berdasar cadangan sel beta dan kondisi klinis."
+    ],
+    "references": [
+      {
+        "title": "Buzzetti et al. Management of Latent Autoimmune Diabetes in Adults. Diabetes. 2020",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809717/"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
   }
 ]

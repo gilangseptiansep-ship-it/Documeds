@@ -150,3 +150,21 @@
 - Integrasi rute ke Clinical Library, Exam Center, dan Recall Center.
 
 
+
+## v18 — Clinical content and safety audit (3 Dec 2026)
+- Detailed adult and pediatric hypoglycemia treatment doses, routes, infusion rates, monitoring, and cautions added with PERKENI 2024 and ISPAD 2022 references.
+- Added pediatric T1D initial insulin dose context, adult T2D medication dose examples/renal adjustments, GDM pattern-based insulin discussion, and adult neuropathic pain medication dose examples.
+- Added pediatric-vs-adult scope warning to adult DKA/HHS module.
+- Added searchable Kamus DOKI to all active Clinical pages and expanded Preclinical Endocrine glossary.
+- Fixed SPA hash restoration so Smart Back returns to the previous Library page/mode instead of always showing Home.
+- Added two draft clinical questions and two recall cards for hypoglycemia dosing. See `docs/CLINICAL-CONTENT-AUDIT-v18.md`.
+
+- Audit follow-up: added D10 calculation examples, sulfonylurea poisoning/octreotide specialist note, updated clinical/preclinical glossary, exact Library state restoration, and assessment metadata counts.
+
+## v18 — Clinical Content Audit & Dose Detail
+- Hipoglikemia diperluas untuk dewasa, anak/remaja dengan diabetes, dan anak tanpa diabetes (jalur protokol pediatri terpisah); ditambah perhitungan D10, GIR, critical sample, dan toksisitas sulfonilurea/oktreotid.
+- MODY diperinci menurut GCK, HNF1A, HNF4A, HNF1B; LADA dilengkapi kerangka C-peptide konsensus ahli.
+- DM1 dewasa mendapat kisaran estimasi TDD dari ADA 2026; dosis tetap individual.
+- Glosarium Clinical 74 istilah dan Preclinical 188 istilah; topic IDs diperbaiki agar istilah muncul di halaman yang tepat.
+- Exam Center menjadi 169 soal dan 174 recall; semua item tetap draft-review-needed.
+- Audit report ditambahkan dengan daftar gap prioritas yang belum menjadi modul penuh.

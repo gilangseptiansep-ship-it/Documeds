@@ -286,5 +286,194 @@
       "Hipoglikemia",
       "Prevention"
     ]
+  },
+  {
+    "id": "hypo-07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Dosis dekstrosa dewasa",
+    "difficulty": "application",
+    "stem": "Pasien dewasa dengan DM tipe 2 datang bingung, berkeringat dingin, tidak aman menelan, dan glukosa kapiler 38 mg/dL. Menurut PNPK PERKENI DM2 Dewasa 2024, koreksi parenteral yang dicantumkan untuk neuroglikopenia adalah…",
+    "options": [
+      {
+        "text": "D10 150 mL IV selama 10–15 menit, kemudian periksa ulang glukosa 10–15 menit",
+        "correct": true,
+        "explanation": "PERKENI 2024 mencantumkan D10 150 mL selama 10–15 menit pada hipoglikemia berat dengan neuroglikopenia; ulangi menurut respons dan protokol."
+      },
+      {
+        "text": "D50 100 mL IV cepat pada semua pasien",
+        "correct": false,
+        "explanation": "D50 volume besar bukan terapi universal dan dapat meningkatkan risiko ekstravasasi/cedera jaringan."
+      },
+      {
+        "text": "Glukosa oral 15–20 g",
+        "correct": false,
+        "explanation": "Pasien tidak aman menelan; pemberian oral berisiko aspirasi."
+      },
+      {
+        "text": "Insulin regular 0,1 unit/kg/jam",
+        "correct": false,
+        "explanation": "Insulin akan memperburuk hipoglikemia."
+      }
+    ],
+    "keyPoint": "PERKENI 2024: D10 150 mL IV selama 10–15 menit untuk hipoglikemia berat dengan neuroglikopenia; cek ulang 10–15 menit.",
+    "references": [
+      {
+        "title": "PB PERKENI. Pedoman DMT2 Dewasa di Indonesia 2024, hlm. cetak 92–93.",
+        "url": "https://pbperkeni.or.id/wp-content/uploads/2025/09/Pedoman-DMT2_Pengajuan-ISBN.pdf"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Dextrose IV",
+      "Dosis dewasa"
+    ]
+  },
+  {
+    "id": "hypo-08",
+    "track": "clinical",
+    "discipline": "Pediatri",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Dosis dekstrosa anak",
+    "difficulty": "application",
+    "stem": "Anak 30 kg dengan DM tipe 1 mengalami kejang dan tidak sadar. Menurut ISPAD, dosis awal glukosa IV yang direkomendasikan untuk hipoglikemia berat di rumah sakit adalah…",
+    "options": [
+      {
+        "text": "D10 2 mL/kg IV (untuk 30 kg = 60 mL), diberikan selama beberapa menit oleh tenaga terlatih",
+        "correct": true,
+        "explanation": "ISPAD menyarankan 0,2 g/kg glukosa = 2 mL/kg D10; batas maksimum yang disebut adalah 0,5 g/kg = 5 mL/kg."
+      },
+      {
+        "text": "D10 150 mL untuk semua anak tanpa menghitung berat badan",
+        "correct": false,
+        "explanation": "Dosis pediatrik harus dihitung berdasarkan berat badan."
+      },
+      {
+        "text": "D50 50 mL IV cepat",
+        "correct": false,
+        "explanation": "D50 tidak dianjurkan sebagai pilihan rutin pada anak karena perubahan osmotik cepat dan risiko cedera otak hiperosmolar."
+      },
+      {
+        "text": "Madu oral 1 sendok makan",
+        "correct": false,
+        "explanation": "Pasien tidak sadar; jangan memberikan apapun lewat mulut karena risiko aspirasi."
+      }
+    ],
+    "keyPoint": "ISPAD pediatrik: D10 2 mL/kg IV (0,2 g/kg) selama beberapa menit; maksimum yang disebut dalam pedoman 0,5 g/kg (5 mL/kg).",
+    "references": [
+      {
+        "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Hypoglycemia in children and adolescents.",
+        "url": "https://doi.org/10.1111/pedi.13443"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Dextrose IV",
+      "Pediatri"
+    ]
+  },
+  {
+    "id": "hypo-09",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Sulfonilurea dan kekambuhan",
+    "difficulty": "application",
+    "stem": "Laki-laki 68 tahun pengguna glibenklamid datang dengan penurunan kesadaran dan glukosa 38 mg/dL. Setelah bolus D10, glukosa naik tetapi turun kembali dua jam kemudian. Setelah koreksi akut dan stabilisasi, pendekatan tambahan yang paling tepat pada dugaan toksisitas sulfonilurea adalah…",
+    "options": [
+      {
+        "text": "Konsultasi toksikologi dan pertimbangkan oktreotid untuk menekan sekresi insulin, disertai observasi glukosa berulang",
+        "correct": true,
+        "explanation": "Sulfonilurea menstimulasi pelepasan insulin sehingga hipoglikemia dapat berulang setelah dekstrosa. Oktreotid dapat digunakan sebagai terapi tambahan pada toksisitas sulfonilurea dengan panduan toksikologi; bukan untuk semua hipoglikemia."
+      },
+      {
+        "text": "Memberikan insulin regular IV agar glukosa lebih stabil",
+        "correct": false,
+        "explanation": "Insulin akan menurunkan glukosa lebih jauh dan tidak mengatasi mekanisme toksisitas sulfonilurea."
+      },
+      {
+        "text": "Menghentikan monitoring begitu satu kali glukosa mencapai >70 mg/dL",
+        "correct": false,
+        "explanation": "Sulfonilurea dapat menyebabkan hipoglikemia berulang dan berkepanjangan; observasi harus mengikuti protokol toksikologi."
+      },
+      {
+        "text": "Memberikan makanan tinggi lemak sebagai satu-satunya terapi",
+        "correct": false,
+        "explanation": "Asupan tidak menggantikan koreksi hipoglikemia berat dan tidak menekan sekresi insulin akibat sulfonilurea."
+      }
+    ],
+    "keyPoint": "Sulfonilurea dapat menimbulkan hipoglikemia berulang; oktreotid adalah terapi tambahan pada keracunan/toksisitas terpilih dengan konsultasi toksikologi.",
+    "references": [
+      {
+        "title": "Royal Children’s Hospital Melbourne. Oral Hypoglycaemic Poisoning Guideline.",
+        "url": "https://www.rch.org.au/clinicalguide/guideline_index/Oral_Hypoglycaemic_Poisoning/"
+      },
+      {
+        "title": "ISPAD 2022. Assessment and management of hypoglycemia in children and adolescents with diabetes.",
+        "url": "https://doi.org/10.1111/pedi.13443"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Sulfonilurea",
+      "Oktreotid",
+      "Toksikologi"
+    ]
+  },
+  {
+    "id": "hypo-10",
+    "track": "clinical",
+    "discipline": "Ilmu Kesehatan Anak",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Anak tanpa diabetes",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Anak 4 tahun, berat 18 kg, tanpa riwayat diabetes, datang dengan penurunan kesadaran dan glukosa sangat rendah. Ia tidak aman menelan. Mengacu pada contoh protokol UCSF untuk hipoglikemia akut anak tanpa diabetes berusia >1 bulan, berapa bolus D10 awal yang digunakan?",
+    "options": [
+      {
+        "text": "D10 90 mL IV (5 mL/kg), lalu cek ulang glukosa 15 menit",
+        "correct": true,
+        "explanation": "5 mL/kg × 18 kg = 90 mL D10. Ini merupakan contoh jalur akut UCSF untuk anak tanpa diabetes berusia >1 bulan; bukan dosis ISPAD untuk anak dengan diabetes."
+      },
+      {
+        "text": "D10 36 mL IV (2 mL/kg) sebagai dosis universal semua anak",
+        "correct": false,
+        "explanation": "2 mL/kg adalah dosis yang direkomendasikan ISPAD untuk anak/remaja dengan diabetes; populasi dan protokolnya berbeda."
+      },
+      {
+        "text": "D50 90 mL IV bolus cepat",
+        "correct": false,
+        "explanation": "Konsentrasi tinggi dan bolus cepat berisiko; bukan regimen ini."
+      },
+      {
+        "text": "Berikan minuman manis melalui mulut meski kesadaran menurun",
+        "correct": false,
+        "explanation": "Pasien tidak aman menelan; berisiko aspirasi. Gunakan jalur parenteral dan amankan ABC."
+      }
+    ],
+    "keyPoint": "Bedakan protokol anak dengan diabetes (ISPAD: D10 2 mL/kg) dan anak tanpa diabetes pada jalur akut UCSF (>1 bulan: D10 5 mL/kg, maks 250 mL).",
+    "reasoningSteps": [
+      "Pastikan pasien tidak aman menelan dan perlu terapi parenteral.",
+      "Pastikan apakah pasien memiliki diabetes atau tidak karena protokol berbeda.",
+      "Hitung volume D10 berdasarkan berat dan protokol yang sesuai.",
+      "Cek glukosa ulang 15 menit dan evaluasi infus/rawat bila berulang."
+    ],
+    "references": [
+      {
+        "title": "UCSF Northern California Pediatric Hospital Medicine Consortium. Acute New-Onset Hypoglycemia in Children, updated June 2025",
+        "url": "https://medconnection.ucsfbenioffchildrens.org/hypoglycemia-in-children"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
   }
 ]

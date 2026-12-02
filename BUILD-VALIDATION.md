@@ -39,3 +39,12 @@ Automated static validation snapshot: see `docs/BUILD-VALIDATION-v15.json`.
 - Local `src` and `href` targets on the updated page exist.
 - Visuals are in collapsed panels to avoid interrupting the primary reading flow.
 - Still required: check actual desktop/mobile rendering and accordion behavior after GitHub Pages deployment.
+
+## v18 — audit konten dan fitur
+- Pemeriksaan tambahan dilakukan pada halaman Clinical Endocrinology, JSON Exam Center, Recall Bank, navigasi SPA, dan glosarium.
+- Validasi statis lengkap (HTML/JSON/JS/CSS/SVG/tautan lokal) dijalankan ulang setelah paket final dibuat.
+- Pengujian browser interaktif dan review klinisi independen belum dilakukan.
+
+- Current assessment metadata after v18 final audit: 169 questions (100 preclinical + 69 clinical) and 174 Exam Center recall cards (100 preclinical + 74 clinical); all items remain draft-review-needed.
+
+- Audit konten v18 finalisasi: 169 soal (100 preclinical + 69 clinical) dan 174 kartu Recall Center (100 preclinical + 74 clinical); seluruh soal/kartu tetap memerlukan review akademik/klinis independen. Kamus klinis 74 istilah; kamus preclinical 188 istilah.

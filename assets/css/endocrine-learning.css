@@ -5,3 +5,8 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 .resource-type{display:inline-block;margin-bottom:6px;padding:3px 7px;border-radius:999px;background:#edf5f0;color:#4a7a68;font-size:.62rem;font-weight:850;letter-spacing:.03em}.resource{min-width:0}.resource a{display:inline-block;word-break:break-word}.term-link:hover{background:#dff2e7}.section-card .table-wrap{max-width:100%}.section-card .callout{line-height:1.55}
+
+/* Mnemonic DOKI untuk tiap unit preklinik */
+.memory-hook{border:1px solid #eadfb9;background:#fff8e6;border-left:4px solid #d7ad55;border-radius:0 14px 14px 0;padding:13px 15px;margin:14px 0;color:#6d5830;font-size:.82rem}
+.memory-hook strong{display:block;color:#8a692d;margin-bottom:5px}
+.memory-hook p{margin:0;color:#66583b}

@@ -28,3 +28,11 @@
 - Added 14 clinical draft questions and 16 clinical recall cards; all remain marked for independent clinical review.
 - Connected new topics to Clinical Library, Exam Center, recall article links, and recommendation links.
 - Updated question-bank metadata and content map.
+
+
+## 3 December 2026 — Learning Notes Upgrade
+- Added DOKI Memory Lab sections to DM2, DKA/HHS, hypoglycemia, and chronic diabetes complications.
+- Added Indonesian analogies and mnemonics to all nine preclinical Endocrine units, displayed in Quick Learn.
+- Prioritized verified Bahasa Indonesia videos and Indonesian Ministry of Health reading resources where suitable.
+- Added `docs/LEARNING-NOTES-STYLE-GUIDE.md` to standardize plain-language explanations, analogies, mnemonic quality, media curation, and copyright-safe adaptation.
+- Clinical content and newly curated educational mnemonics remain subject to independent clinical review before being treated as practice guidance.

@@ -102,3 +102,7 @@ Materi klinis Endokrin yang saat ini tersedia:
 - `materials/clinical/komplikasi-kronis-diabetes.html` — Retinopati, penyakit ginjal diabetik, neuropati, perawatan kaki, dan komplikasi makrovaskular.
 
 Bank klinis dan recall terhubung melalui `pages/exam-center.html`. Soal/kartu baru berstatus `draft-review-needed` dan perlu review klinis independen sebelum disetujui.
+
+
+## Gaya catatan belajar
+Panduan analogi sehari-hari, mnemonic Bahasa Indonesia, kurasi video, dan review materi ada di `docs/LEARNING-NOTES-STYLE-GUIDE.md`.

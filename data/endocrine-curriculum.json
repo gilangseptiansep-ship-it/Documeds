@@ -79,7 +79,9 @@
           "note": "Gambar lokasi organ endokrin di tubuh; buka pada sumber asli."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "Ingat pesan dan alamat",
+      "memory_hook": "Endokrin = pesan dikirim jauh lewat darah; parakrin = kirim ke tetangga; autokrin = mengirim pesan ke diri sendiri; sinaptik = pesan di celah antarneuron; neuroendokrin = neuron mengirim hormon ke darah. Pegangan reseptor: peptida/katekolamin umumnya di membran; steroid dan hormon tiroid umumnya bekerja lewat reseptor intraseluler."
     },
     {
       "id": "u02",
@@ -157,7 +159,9 @@
           "note": "Gambar anatomi dan hubungan hipotalamus-hipofisis."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "Hipofisis: siapa yang bikin, siapa yang menyimpan?",
+      "memory_hook": "Anterior = pabrik hormon utama (FSH, LH, ACTH, TSH, prolaktin, GH; pars intermedia dapat menghasilkan MSH). Posterior = gudang/terminal pengiriman ADH dan oksitosin yang dibuat di hipotalamus. Ingat sumbu: HPT–tiroid, HPA–adrenal, HPG–gonad."
     },
     {
       "id": "u03",
@@ -235,7 +239,9 @@
           "note": "Ilustrasi anatomi dan struktur folikel."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "Pembuatan hormon tiroid: naik–tempel–rangkai–simpan–lepas",
+      "memory_hook": "Iodium masuk lewat NIS (NAIK), TPO mengoksidasi dan menempelkan iodium ke tiroglobulin (TEMPEL), residu iodotirosin digabung (RANGKAI), hormon disimpan di koloid (SIMPAN), lalu diambil kembali dan dilepas ke darah (LEPAS). T3 lebih aktif; T4 menjadi sumber T3 perifer."
     },
     {
       "id": "u04",
@@ -313,7 +319,9 @@
           "note": "Gambar lokasi dan penjelasan kelenjar."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "PTH: tulang, ginjal, lalu usus",
+      "memory_hook": "Saat kalsium darah turun, PTH naik. PTH meningkatkan pelepasan kalsium dari tulang secara terkontrol, menghemat kalsium di ginjal, membuang fosfat lewat ginjal, dan mengaktifkan vitamin D. Kalsitriol kemudian membantu usus menyerap kalsium dan fosfat."
     },
     {
       "id": "u05",
@@ -391,7 +399,9 @@
           "note": "Ilustrasi kelenjar dan pembagian zona korteks."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "G-F-R dari luar ke dalam",
+      "memory_hook": "Glomerulosa = Garam (aldosteron); Fasciculata = Fuel/gula (kortisol); Reticularis = Reproduksi (androgen). Medula = alarm fight-or-flight (epinefrin dan norepinefrin). Ingat: aldosteron terutama diatur angiotensin II dan kalium; kortisol terutama oleh ACTH."
     },
     {
       "id": "u06",
@@ -475,7 +485,9 @@
           "note": "Gambar struktur pankreas dan pulau endokrin."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "Sel pulau pankreas: B-A-D",
+      "memory_hook": "Beta = Bikin insulin; Alfa = Angkat glukosa lewat glukagon; Delta = Diamkan/Rem sekresi lewat somatostatin. Urutan pelepasan insulin: glukosa naik → ATP naik → kanal KATP menutup → membran depolarisasi → Ca²⁺ masuk → insulin keluar."
     },
     {
       "id": "u07",
@@ -548,7 +560,9 @@
           "note": "Ilustrasi dan materi fisiologi reproduksi."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "FSH dan LH: pasangan yang jangan tertukar",
+      "memory_hook": "FSH = Folikel (granulosa) dan Sertoli; LH = Leydig pada testis dan Lonjakan ovulasi pada ovarium. GnRH harus berpola denyut (pulsatif) agar sumbu reproduksi bekerja normal."
     },
     {
       "id": "u08",
@@ -619,7 +633,9 @@
           "note": "Ringkasan organ lain yang memiliki fungsi endokrin."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "Ginjal punya tiga tugas hormon: R-E-K",
+      "memory_hook": "Renin membantu mengatur tekanan/volume melalui RAAS; EPO merangsang pembentukan eritrosit; ginjal mengaktifkan vitamin D menjadi kalsitriol untuk keseimbangan kalsium-fosfat. Organ lain juga ikut bicara: usus menghasilkan incretin, lemak menghasilkan leptin/adiponektin, jantung menghasilkan ANP/BNP."
     },
     {
       "id": "u09",
@@ -692,7 +708,9 @@
           "note": "Ringkasan asal embriologis organ endokrin."
         }
       ],
-      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis."
+      "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
+      "memory_title": "Asal kelenjar: mulut–otak, korteks–medula",
+      "memory_hook": "Adenohipofisis (anterior) berasal dari ektoderm oral/kantong Rathke; neurohipofisis (posterior) berasal dari neuroektoderm otak. Korteks adrenal berasal dari mesoderm; medula adrenal berasal dari krista neural. Hafalkan pasangan ini sebelum mengerjakan soal embriologi."
     }
   ]
 }

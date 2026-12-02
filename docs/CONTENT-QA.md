@@ -54,3 +54,12 @@ Gunakan checklist ini sebelum artikel dipublikasikan atau diperbarui.
 - Main sources: ADA Standards of Care in Diabetes—2026 Sections 6, 11, and 12; CDC hypoglycemia patient education; IWGDF diabetic foot guidelines.
 - New questions and recall remain `draft-review-needed`; they are not official UKMPPD items and need independent clinician review before approval.
 - Check both new article routes from Clinical Library and verify Exam Center loads all JSON banks successfully.
+
+
+## Quality check for learner-friendly notes
+- [ ] Konsep dijelaskan dengan kalimat sederhana tanpa menghilangkan istilah medis yang tepat.
+- [ ] Analogi sehari-hari membantu pemahaman dan mencantumkan batas analogi bila dapat disalahartikan.
+- [ ] Mnemonic Bahasa Indonesia akurat, mudah diucapkan, dan tidak memaksa singkatan yang menyesatkan.
+- [ ] Angka, red flags, dan langkah klinis tetap sesuai sumber pedoman yang dirujuk.
+- [ ] Video diberi label bahasa, pembuat, tahun/usia sumber, dan keterbatasan sebagai materi pendamping.
+- [ ] Jika video lokal yang sesuai belum ditemukan, gunakan bacaan/visual resmi yang tervalidasi daripada membuat tautan yang tidak pasti.

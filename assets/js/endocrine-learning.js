@@ -230,6 +230,7 @@
     const objectives=unit.objectives.map(x=>`<li>${escapeHTML(x)}</li>`).join("");
     const quick=unit.quick_points.map(x=>`<div class="quick-point"><span>✓</span><div>${escapeHTML(x)}</div></div>`).join("");
     const references=unit.references||[];
+    const memoryHook=unit.memory_hook?`<div class="memory-hook"><strong>🧠 Mnemonic DOKI · ${escapeHTML(unit.memory_title||'Ingat cepat')}</strong><p>${escapeHTML(unit.memory_hook)}</p></div>`:"";
     const referenceCards=references.map(r=>`<div class="resource"><span class="resource-type">${escapeHTML(r.type||'Sumber belajar')}</span><strong>${escapeHTML(r.title)}</strong><p>${escapeHTML(r.note||'')}</p><a href="${escapeHTML(r.url)}" target="_blank" rel="noopener noreferrer">Buka referensi ↗</a></div>`).join("");
     $("#unitContent").innerHTML=`
       <section class="panel">
@@ -238,7 +239,7 @@
       </section>
       <div class="tabs" role="tablist" aria-label="Lapisan pembelajaran"><button class="tab ${layer==="quick"?"active":""}" data-layer="quick" role="tab" aria-selected="${layer==="quick"}">⚡ Quick Learn</button><button class="tab ${layer==="deep"?"active":""}" data-layer="deep" role="tab" aria-selected="${layer==="deep"}">🔎 Deep Learn</button><button class="tab" data-layer="visual" role="tab" aria-selected="false">🖼️ Visual & preparat</button></div>
       <section class="layer" id="layer-quick" ${layer!=="quick"?"hidden":""}>
-        <article class="panel"><h2>✨ Inti yang perlu kamu pahami</h2><div class="quick-grid"><div class="quick-intro"><p>${escapeHTML(unit.quick_intro)}</p></div><div class="quick-list">${quick}</div></div><div class="analogy"><strong>Analogi DOKI 💚</strong>${escapeHTML(unit.analogy)}</div></article>
+        <article class="panel"><h2>✨ Inti yang perlu kamu pahami</h2><div class="quick-grid"><div class="quick-intro"><p>${escapeHTML(unit.quick_intro)}</p></div><div class="quick-list">${quick}</div></div><div class="analogy"><strong>Analogi DOKI 💚</strong>${escapeHTML(unit.analogy)}</div>${memoryHook}</article>
         <article class="panel"><h2>🎯 Learning objectives</h2><p>Setelah mempelajari unit ini, kamu diharapkan mampu:</p><ol>${objectives}</ol><div class="actions"><button class="btn primary" data-jump="deep">Lanjut ke Deep Learn →</button><button class="btn" data-jump="quiz">Coba Quiz Unit Ini</button></div></article>
       </section>
       <section class="layer" id="layer-deep" ${layer!=="deep"?"hidden":""}>

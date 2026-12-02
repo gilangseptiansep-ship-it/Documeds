@@ -45,3 +45,35 @@ Browser headless di lingkungan kerja ini memblokir akses ke alamat lokal `file:/
 - [ ] Filter Clinical recall menampilkan DM2 serta DKA/HHS.
 - [ ] Visual Learning dapat dibuka dan navigasi kembali berfungsi.
 - [ ] Tidak ada error baru di Console browser.
+
+---
+
+# Build Validation — Learner-Friendly Endocrine Notes v4
+
+Tanggal pemeriksaan: 3 Desember 2026
+
+## Pembaruan pembelajaran
+- Menambahkan DOKI Memory Lab pada empat materi Clinical Diabetes: DM tipe 2, DKA/HHS, hipoglikemia, dan komplikasi kronis.
+- Menambahkan analogi sehari-hari serta mnemonic Bahasa Indonesia untuk sembilan unit Preclinical Endokrin. Mnemonic ditampilkan otomatis pada bagian Quick Learn melalui renderer `endocrine-learning.js`.
+- Mengutamakan media Bahasa Indonesia yang dapat ditelusuri. Video diberi fungsi sebagai pengantar; pedoman dan bacaan resmi tetap menjadi rujukan klinis.
+- Untuk komplikasi kronis, belum dipasang video Indonesia yang tidak terverifikasi; halaman menggunakan bacaan Kemenkes dan visual guide ADA.
+- Menambahkan `docs/LEARNING-NOTES-STYLE-GUIDE.md` dan `docs/LEARNING-MEDIA-REFERENCES.md`.
+
+## Pemeriksaan statis
+- 13 berkas JSON berhasil diparse.
+- 25 aset SVG berhasil diparse sebagai XML. Atribut boolean pada `assets/illustrations/hpt-axis.svg` diperbaiki menjadi atribut dengan nilai agar valid sebagai XML.
+- 7 file JavaScript eksternal di `assets/js/` lolos `node --check`.
+- HTML pada halaman Clinical yang diperbarui berhasil ditokenisasi.
+- Seluruh tautan relatif dan aset pada empat halaman Clinical yang diperbarui ditemukan di folder proyek.
+- Keempat halaman Clinical memiliki DOKI Memory Lab; sembilan unit preklinik memiliki `memory_title` dan `memory_hook`.
+- Tautan video/rujukan Bahasa Indonesia yang ditambahkan hadir pada halaman yang sesuai.
+
+## Batas pengujian
+Browser headless di lingkungan kerja memblokir akses ke `localhost` dan `file://`, sehingga pemeriksaan visual dan klik interaktif langsung tidak dapat dilakukan dari lingkungan ini. Sebelum publikasi, lakukan smoke test di komputer developer menggunakan GitHub Pages atau VS Code Live Server.
+
+## Checklist smoke test tambahan
+- [ ] Buka Preclinical Endocrine dan pindah ke seluruh sembilan unit; pastikan mnemonic muncul di Quick Learn.
+- [ ] Buka empat materi Clinical Diabetes; pastikan DOKI Memory Lab tampil dan tidak menutupi isi materi.
+- [ ] Buka tautan video Indonesia dan bacaan Kemenkes; pastikan video/halaman sumber masih tersedia.
+- [ ] Periksa tampilan memory cards pada layar desktop dan ponsel.
+- [ ] Pastikan tautan latihan, recall, bookmark, dan progress masih berfungsi.

@@ -3,6 +3,8 @@
 **Status:** pilot / ongoing content expansion  
 **Updated:** 3 December 2026
 
+**Learning style:** setiap materi menggunakan analogi sehari-hari, mnemonic Bahasa Indonesia yang akurat, clinical anchor, dan video/visual terkurasi. Lihat `docs/LEARNING-NOTES-STYLE-GUIDE.md`.
+
 ## Materi klinis yang tersedia
 
 | Materi | Halaman | Latihan terhubung | Status konten |

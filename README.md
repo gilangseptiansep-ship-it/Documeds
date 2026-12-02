@@ -24,7 +24,7 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 
 ## Fitur yang tersedia
 
-- Dashboard dan pendamping belajar DOKI.
+- Dashboard dengan sapaan sesuai waktu, kartu “Lanjutkan belajar”, statistik belajar, dan pendamping DOKI.
 - Study Planner, Daily Dose, dan My Notes.
 - Preclinical Library dengan materi Endokrin.
 - Clinical Library dengan materi pilot Diabetes Melitus Tipe 2.
@@ -62,6 +62,8 @@ Documeds/
 | Kebutuhan | Lokasi |
 |---|---|
 | Mengubah dashboard dan navigasi utama | `index.html` dan `assets/js/dashboard.js` |
+| Menambah micro-interaction dashboard (sapaan, lanjutkan belajar, streak) | `assets/js/home-engage.js` |
+| Mengatur penyegaran visual dashboard | `assets/css/dashboard-v2.css` |
 | Mengatur tinggi Exam Center yang tertanam di dashboard | `assets/js/exam-embed-resize.js` |
 | Mengatur navigasi halaman materi | `assets/js/navigation.js` |
 | Data kurikulum Endokrin | `data/endocrine-curriculum.json` |
@@ -73,7 +75,9 @@ Documeds/
 
 ## Catatan teknis
 
-- Dashboard menyimpan sebagian progres belajar di `localStorage` browser dengan prefix `documeds.v1.`. Data tersebut tersimpan di browser/perangkat yang digunakan, bukan tersinkron otomatis ke akun atau perangkat lain.
+- Dashboard menyimpan sebagian progres belajar di `localStorage` browser dengan prefix `documeds.v1.`. Data tersebut tersimpan di browser/perangkat yang digunakan, bukan tersinkron otomatis ke akun atau perangkat lain. Data bisa hilang jika penyimpanan situs dihapus atau browser di-reset.
+- Fitur “Lanjutkan belajar” menyimpan tautan dan judul artikel terakhir yang dibuka di browser yang sama. Fitur ini tidak mengirim data ke server.
+- Sapaan berdasarkan waktu memakai jam lokal perangkat. Perayaan streak hanya efek visual kecil dan menghormati pengaturan `prefers-reduced-motion`.
 - Exam Center memuat data JSON dari folder `data/`. Pertahankan struktur folder dan nama berkas ketika mengunggah ke GitHub Pages.
 - JavaScript dashboard sekarang disimpan sebagai file eksternal di `assets/js/`, bukan disalin di dalam `index.html`. Edit file sumber tersebut agar tidak terjadi perbedaan antar-salinan.
 - Alamat materi DM2 lama `materials/endokrin/diabetes-melitus.html` tetap dipertahankan sebagai pengalihan ke halaman Clinical yang menjadi rujukan utama.
@@ -133,3 +137,7 @@ This iteration prioritizes easier Indonesian explanations and source-credited me
 
 ## Readability & visual placement (v8)
 Lihat `docs/READABILITY-AND-VISUAL-AUDIT-v8.md` untuk catatan penyederhanaan bahasa, penempatan galeri Visual Lab, serta pemeriksaan konsistensi gaya DOKI.
+
+
+## Dashboard Engagement (v9)
+Dashboard kini memiliki sapaan berdasarkan waktu lokal, kartu “Lanjutkan belajar terakhirmu”, penyegaran visual, dan perayaan streak ringan. Fitur materi terakhir disimpan lokal di browser yang sama. Lihat `docs/DASHBOARD-ENGAGEMENT-V2.md` dan `docs/BUILD-VALIDATION-v9.md` untuk rincian serta checklist uji.

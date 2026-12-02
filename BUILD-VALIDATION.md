@@ -41,3 +41,7 @@ Browser interaktif tidak dijalankan pada lingkungan ini. Lakukan smoke test sete
 
 ## v8 Readability and Visual Placement
 See `docs/BUILD-VALIDATION-v8.md` for the latest static validation results, including the Visual Lab gallery relocation and DOKI plain-language takeaways.
+
+
+## v9 Dashboard Engagement
+See `docs/BUILD-VALIDATION-v9.md` for static validation of the dashboard visual refresh, last-material card, time-based greeting, and streak animation. Manual browser testing is still required.

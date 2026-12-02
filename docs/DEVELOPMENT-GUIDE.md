@@ -15,11 +15,13 @@ Dokumen ini menjadi titik awal saat menambah fitur atau materi. Tujuannya menjag
 
 - `index.html`: kerangka dashboard, navigasi, panel, dan iframe Exam Center.
 - `assets/js/dashboard.js`: logika dashboard, katalog topik, rute artikel, planner, dan interaksi utama.
+- `assets/js/home-engage.js`: lapisan tambahan untuk sapaan berdasarkan waktu, penyimpanan materi terakhir, dan efek streak. File ini tidak mengambil alih navigasi utama atau handler hamburger.
+- `assets/css/dashboard-v2.css`: penyegaran visual yang hanya dipakai dashboard utama.
 - `assets/js/exam-embed-resize.js`: komunikasi tinggi iframe Exam Center ke dashboard.
 - `pages/exam-center.html`: antarmuka latihan soal dan recall.
 - `pages/visual-learning.html`: galeri visual.
 
-Jangan membuat salinan lain dari kode dashboard. Jika perlu menambah logika dashboard, edit `assets/js/dashboard.js`.
+Jangan membuat salinan lain dari kode dashboard. Logika inti dan navigasi tetap berada di `assets/js/dashboard.js`; efek pendukung dashboard yang terpisah boleh diletakkan di `assets/js/home-engage.js` selama tidak mendaftarkan ulang handler yang sudah dimiliki dashboard.
 
 ## 3. Menambahkan materi
 

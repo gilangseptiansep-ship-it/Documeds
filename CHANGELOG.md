@@ -1,3 +1,11 @@
+## v9 — Dashboard Engagement & Visual Refresh (3 December 2026)
+- Menggabungkan ide dashboard dari usulan AI lain: hero gradient, kartu DOKI dan statistik yang lebih hidup, hover state ringan, serta penyegaran warna yang tetap mengikuti identitas mint Documeds.
+- Menambahkan sapaan dashboard berdasarkan waktu lokal (pagi/siang/sore/malam).
+- Menambahkan kartu “Lanjutkan belajar terakhirmu” yang mengingat artikel Clinical/Preclinical terakhir dibuka pada browser yang sama.
+- Menambahkan perayaan confetti kecil saat study streak benar-benar bertambah; otomatis dinonaktifkan bila pengguna memilih reduced motion.
+- Mempertahankan handler navigasi dan hamburger sidebar yang sudah ada di `dashboard.js`; tidak menambahkan event listener duplikat.
+- Menambahkan catatan teknis bahwa progres dan materi terakhir disimpan secara lokal di browser, bukan tersinkron ke akun/perangkat lain.
+
 
 ## v8 — Readability & Visual Placement Pass (3 December 2026)
 - Memindahkan galeri anatomi umum dari tab Materi ke Visual Lab sebagai accordion opsional.

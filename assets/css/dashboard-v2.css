@@ -1,0 +1,245 @@
+/* =========================================================
+   Documeds Dashboard v2 — visual polish layer
+   Dipakai hanya pada dashboard utama; tidak mengubah halaman materi.
+   ========================================================= */
+:root {
+  --dm2-ink: #243e45;
+  --dm2-muted: #71858a;
+  --dm2-line: #e1ece6;
+  --dm2-mint: #e6f5ed;
+  --dm2-teal: #328f83;
+  --dm2-deep: #246f65;
+  --dm2-shadow: 0 10px 28px rgba(43, 76, 73, .075);
+  --dm2-shadow-hover: 0 15px 34px rgba(43, 76, 73, .12);
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background:
+    radial-gradient(850px 360px at 88% -90px, rgba(210, 241, 224, .72), transparent 62%),
+    radial-gradient(650px 340px at -120px 24%, rgba(235, 229, 250, .56), transparent 58%),
+    var(--paper, #fbfcfa);
+  color: var(--dm2-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sidebar: giữ nguyên xử lý buka/tutup dari dashboard.js */
+.sidebar {
+  background: rgba(255, 255, 255, .91);
+  border-right-color: var(--dm2-line);
+  backdrop-filter: blur(12px);
+}
+.brand-mark {
+  background: linear-gradient(135deg, #e1f4e9, #cdeede);
+  box-shadow: inset 0 0 0 1px #c5e7d4;
+}
+.nav-link { position: relative; border-radius: 14px; }
+.nav-link.active {
+  background: linear-gradient(115deg, #e4f6ec, #eaf4fb);
+  color: var(--dm2-deep);
+  font-weight: 850;
+}
+.nav-link.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 22%;
+  bottom: 22%;
+  width: 3px;
+  border-radius: 4px;
+  background: var(--dm2-teal);
+}
+.sidebar-note {
+  background: linear-gradient(145deg, #f0eafd, #e4f5ed);
+  border: 1px solid #e2e9e3;
+}
+
+/* Topbar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 10px 0;
+  background: rgba(251, 252, 250, .84);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(225, 236, 230, .78);
+}
+.pill {
+  background: rgba(255,255,255,.92);
+  border-color: var(--dm2-line);
+  box-shadow: 0 2px 8px rgba(31, 74, 70, .045);
+}
+
+/* Welcome hero */
+.welcome {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 28px;
+  border: 1px solid #dcece3;
+  border-radius: 26px;
+  background: linear-gradient(118deg, #e7f6ee 0%, #edf5fc 58%, #f2edfb 100%);
+  box-shadow: var(--dm2-shadow);
+}
+.welcome::after {
+  content: "";
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  right: -76px;
+  top: -100px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(155, 217, 189, .38), transparent 70%);
+  pointer-events: none;
+}
+.welcome > div { position: relative; z-index: 1; }
+.welcome h1 { letter-spacing: -.9px; }
+.welcome p { max-width: 660px; font-weight: 600; }
+.welcome-actions { position: relative; z-index: 1; }
+
+/* DOKI card and home statistics */
+.hero-grid { gap: 18px; }
+.doki-card {
+  border: 1px solid #dcefe4;
+  background: linear-gradient(128deg, #e2f5eb 0%, #edf5ff 100%);
+  box-shadow: var(--dm2-shadow);
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.doki-card:hover { transform: translateY(-2px); box-shadow: var(--dm2-shadow-hover); }
+.doki-card::before {
+  content: "";
+  position: absolute;
+  right: -45px;
+  bottom: -62px;
+  width: 185px;
+  height: 185px;
+  border-radius: 46% 54% 60% 40% / 50% 45% 55% 50%;
+  background: linear-gradient(135deg, rgba(155,217,189,.42), rgba(185,167,232,.26));
+  animation: dm2-blob 10s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+@keyframes dm2-blob { to { transform: rotate(13deg) scale(1.08); } }
+.doki-card > * { position: relative; z-index: 1; }
+.doki-status {
+  background: rgba(255,255,255,.8);
+  border-color: rgba(255,255,255,.95);
+}
+.stat {
+  border-color: var(--dm2-line);
+  box-shadow: 0 5px 18px rgba(36, 73, 74, .045);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.stat:hover { transform: translateY(-3px); box-shadow: var(--dm2-shadow-hover); }
+.stat-value {
+  color: var(--dm2-deep);
+  background: linear-gradient(115deg, #246f65, #3c9e8e);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Cards, controls and progress */
+.card {
+  border-color: var(--dm2-line);
+  box-shadow: 0 5px 19px rgba(36, 73, 74, .045);
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover { box-shadow: var(--dm2-shadow); }
+.btn { border-radius: 13px; transition: transform .18s ease, box-shadow .18s ease, background .18s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn-primary {
+  background: linear-gradient(135deg, #32988a, #246f65);
+  box-shadow: 0 7px 18px rgba(43, 138, 131, .2);
+}
+.btn-primary:hover { box-shadow: 0 10px 22px rgba(43, 138, 131, .27); }
+.btn-soft { background: rgba(255,255,255,.9); }
+.quick, .task, .topic, .ukmppd-module {
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+}
+.quick:hover, .topic:hover, .ukmppd-module:hover {
+  border-color: #cde7d9;
+  box-shadow: var(--dm2-shadow);
+}
+.countdown-unit {
+  background: linear-gradient(155deg, #f0faf4, #eef4fc);
+  border-color: var(--dm2-line);
+}
+.countdown-unit strong { color: var(--dm2-deep); }
+.bar > span { background: linear-gradient(90deg, #9bd9bd, #328f83); }
+
+/* Kartu Lanjutkan Belajar: dibuat oleh home-engage.js */
+.dm-continue {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: -2px 0 18px;
+  padding: 17px 20px;
+  border: 1px solid rgba(36, 111, 101, .25);
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(115deg, #243e45, #2b625a);
+  box-shadow: 0 12px 26px rgba(31, 74, 70, .13);
+  animation: dm2-fade-up .35s ease both;
+}
+.dm-continue-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.14);
+  font-size: 1.2rem;
+}
+.dm-continue-copy { flex: 1 1 180px; min-width: 0; }
+.dm-continue-copy small { display: block; color: #cfe6dd; font-size: .72rem; font-weight: 750; }
+.dm-continue-copy strong { display: block; margin-top: 2px; color: #fff; font-size: .96rem; overflow-wrap: anywhere; }
+.dm-continue-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  padding: 9px 14px;
+  border-radius: 12px;
+  color: #246f65;
+  background: #fff;
+  font-size: .8rem;
+  font-weight: 850;
+  text-decoration: none;
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.dm-continue-link:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,.15); }
+@keyframes dm2-fade-up { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: none; } }
+
+/* Confetti ringan saat streak benar-benar bertambah */
+.dm-confetti {
+  position: fixed;
+  top: -14px;
+  z-index: 999;
+  width: 8px;
+  height: 12px;
+  border-radius: 2px;
+  pointer-events: none;
+  animation: dm2-confetti-fall 2.5s linear forwards;
+}
+@keyframes dm2-confetti-fall {
+  to { transform: translate3d(0, 105vh, 0) rotate(600deg); opacity: .85; }
+}
+
+@media (max-width: 1050px) {
+  .hero-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .welcome { padding: 20px; }
+  .welcome-actions { flex-wrap: wrap; }
+  .dm-continue { align-items: flex-start; }
+  .dm-continue-link { margin-left: 58px; }
+}
+@media (max-width: 480px) {
+  .welcome { border-radius: 20px; }
+  .dm-continue { padding: 14px; gap: 10px; }
+  .dm-continue-link { margin-left: 54px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}

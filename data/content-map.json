@@ -2,7 +2,7 @@
   "preclinical": [
     {
       "title": "Endokrinologi Dasar: Insulin, Glukagon & Homeostasis Glukosa",
-      "path": "materials/preclinical/endokrin-homeostasis.html",
+      "path": "materials/preclinical/endokrinologi.html",
       "topicIds": [
         "homeostasis-glukosa-dan-metabolisme-karbohidrat",
         "regulasi-insulin-dan-glukagon",
@@ -12,7 +12,9 @@
         "mekanisme-feedback-positif-dan-negatif",
         "korelasi-klinis-dasar-resistensi-insulin"
       ],
-      "status": "pilot"
+      "status": "pilot",
+      "aliasPath": "materials/preclinical/endokrin-homeostasis.html",
+      "note": "Rute kanonik modul lengkap; alias lama tetap dipertahankan untuk tautan historis."
     }
   ],
   "clinical": [

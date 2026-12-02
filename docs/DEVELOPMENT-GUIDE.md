@@ -86,3 +86,11 @@ Lihat `docs/BUILD-VALIDATION.md`, `docs/ASSESSMENT-VALIDATION.md`, dan `docs/END
 - Hapus file hanya setelah memeriksa tidak ada rujukan aktif; snapshot lama sebaiknya tetap bisa dipulihkan dari Git history.
 - Update `README.md`, `CHANGELOG.md`, dan dokumen validasi bila perubahan memengaruhi pengguna atau alur pengembangan.
 - Hindari dependency/library baru bila fitur dapat dibuat dengan HTML/CSS/JS yang sudah digunakan.
+
+
+## 8. Identitas dan watermark pengembang
+
+- Setiap halaman HTML publik wajib mempertahankan footer identitas Documeds: **Developed by dr. Gilang Septian, MMRS**, tautan Instagram `@angah_gilang`, TikTok `@gilang__septian`, dan copyright `© 2026 DOCUMEDS`.
+- Gunakan stylesheet bersama `assets/css/documeds-signature.css` dan markup footer pada `materials/_template/material-template.html`.
+- Jangan menambah watermark besar yang menutupi materi; identitas ditampilkan rapi di bagian bawah halaman.
+- Jika nama, gelar, atau akun sosial pengembang berubah, ubah di seluruh halaman dan template dalam satu commit, lalu jalankan pemeriksaan footer.

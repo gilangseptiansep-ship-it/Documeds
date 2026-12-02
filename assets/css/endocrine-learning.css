@@ -42,3 +42,18 @@ img, svg, video, iframe { max-width:100%; }
 
 /* v12: local fallback attribution */
 .local-fallback-note { display:block; margin-top:7px; padding:7px 9px; border-radius:9px; background:#f0f6f2; color:#526f62; font-size:.72rem; line-height:1.45; }
+
+/* DOKI preclinical deepening panels — optional detail without cluttering the main lesson */
+.doki-deepening{margin-top:12px;border:1px solid #dcebe3;border-radius:14px;background:#f8fcf9;overflow:hidden}
+.doki-deepening>summary{list-style:none;cursor:pointer;padding:11px 13px;font-size:.82rem;font-weight:850;color:#286e60;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.doki-deepening>summary::-webkit-details-marker{display:none}
+.doki-deepening>summary::after{content:"＋";font-size:1rem;line-height:1;color:#398878;flex:0 0 auto}
+.doki-deepening[open]>summary::after{content:"−"}
+.doki-deepening[open]>summary{border-bottom:1px solid #e1eee7;background:#eff8f3}
+.doki-deepening-body{padding:13px 15px 15px;color:#405c5a;font-size:.84rem;line-height:1.68}
+.doki-deepening-body h4{margin:0 0 7px;color:#294f49;font-size:.95rem}
+.doki-deepening-body p{margin:7px 0}
+.doki-deepening-body ul{padding-left:20px;margin:7px 0}
+.doki-deepening-body li{margin:5px 0}
+.doki-check{margin-top:11px;padding:10px 12px;background:#fff5df;border-left:3px solid #d7ad52;border-radius:8px}
+.doki-check p{margin:4px 0 0}

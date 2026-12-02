@@ -175,3 +175,11 @@ The hypothyroidism page now includes three optional, locally hosted Documeds SVG
 
 ## Audit kualitas klinis v18
 Lihat `docs/CLINICAL-CONTENT-AUDIT-v18.md` untuk ringkasan pemeriksaan sembilan halaman Clinical Endocrinology, pembaruan dosis dewasa/pediatrik, glosarium, navigasi kembali, dan pekerjaan lanjutan yang masih terbuka. Dosis di materi adalah contoh berbasis sumber yang dicantumkan dan memerlukan review klinisi independen sebelum digunakan sebagai acuan pelayanan.
+
+
+## Quality status — v19
+
+- Preclinical Endocrine: 9 units, 37 subsections, each with an additional medical-student deepening panel.
+- Current sample banks: 100 Preclinical questions, 100 Preclinical recall cards, 69 Clinical questions, and 74 Clinical recall cards (review status remains documented in the data).
+- All public HTML pages carry the developer identity footer.
+- See `docs/MASTER-CONTENT-AUDIT-v19.md` for content coverage and remaining gaps.

@@ -168,3 +168,12 @@
 - Glosarium Clinical 74 istilah dan Preclinical 188 istilah; topic IDs diperbaiki agar istilah muncul di halaman yang tepat.
 - Exam Center menjadi 169 soal dan 174 recall; semua item tetap draft-review-needed.
 - Audit report ditambahkan dengan daftar gap prioritas yang belum menjadi modul penuh.
+
+## v19 — Comprehensive content audit, Preclinical deepening, and creator watermark (2026-12-03)
+
+- Added a focused medical-student-level deepening panel to all 37 Preclinical Endocrine subsections (mechanism, must-know points, and knowledge check).
+- Standardized creator identity footer and author metadata across all active HTML pages, redirect aliases, and the material template.
+- Corrected Preclinical quiz/recall badges from 82 to the verified 100 questions and 100 cards.
+- Added `docs/MASTER-CONTENT-AUDIT-v19.md` with page-by-page Clinical coverage, 9-unit/37-subsection Preclinical inventory, and transparent remaining gaps.
+- Existing content, quiz banks, illustrations, and navigation were retained.
+- No module is marked clinically final; independent faculty/clinician review and browser QA remain required.

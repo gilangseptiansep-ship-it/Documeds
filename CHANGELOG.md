@@ -89,3 +89,17 @@
 - Rewrote DOKI 6-Lapis cards in more conversational Indonesian while retaining the formal medical terms.
 - Added a “Kamus DOKI” to clinical diabetes pages to translate key medical terms into everyday language.
 - Added a media source ledger and copyright notes.
+
+## v11 — 2026-12-03 — Perbaikan tampilan ponsel
+- Memperbaiki halaman yang melebar ke kanan di layar ponsel (teks kartu terpotong) pada 7 halaman Clinical dan modul Preclinical Endokrin.
+- Header tidak lagi menempel di ponsel supaya area baca lebih luas.
+- Catatan pembersihan: lima salinan lama tersebut sudah tidak ada pada paket dasar v10; v11 tidak menghapus file tambahan dibanding v10.
+- Diuji pada lebar 390 px: 11 halaman utama tidak lagi memiliki scroll horizontal.
+
+## v12 — 2026-12-03 — Mobile UX, subbab lipat, dan fallback visual
+- Mempertahankan perbaikan responsif v11 dan memperjelas aturan lebar minimum untuk grid, kartu, gambar, tombol, dan tabel pada layar kecil.
+- Header materi menjadi non-sticky di ponsel; tabel tetap bisa digeser secara horizontal di dalam wadahnya.
+- Menyeragamkan bagian DOKI 6-Lapis sebagai Memory Lab pada seluruh tujuh halaman Clinical Diabetes tanpa menambah pengulangan isi.
+- Mengubah kartu subbab Deep Learn menjadi disclosure/accordion yang dapat dibuka satu per satu, dengan tombol Buka Semua/Tutup Semua dan dukungan tautan daftar isi. Quick Learn tetap terbuka.
+- Menambahkan lima ilustrasi pengganti lokal orisinal untuk gambar eksternal yang gagal dimuat; kredit dan tautan sumber/licence pihak ketiga tetap dipertahankan. Gambar sumber aslinya masih di-embed dari situs pemilik dan memerlukan internet.
+- Menambahkan panduan QA UX dan fallback media.

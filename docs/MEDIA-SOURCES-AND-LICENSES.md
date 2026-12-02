@@ -102,3 +102,9 @@ Note: these images load from Servier's website, so an internet connection is req
 ## Source material provided by the project owner
 
 The two Endocrinology PDFs supplied in this project were used to map topic coverage and identify concepts students want explained. Their protected slide layouts, illustrations, tables, question wording, and branded materials were not copied into Documeds. All new prose, study mnemonics, diagrams, and practice questions are written or drawn for Documeds and should be checked against current clinical guidance before publication.
+
+
+## v12 — fallback visual lokal
+Gambar pihak ketiga yang ditampilkan inline tetap dimuat dari sumber pemilik sesuai lisensinya; proyek ini tidak mengunduh atau menyimpan salinan gambar pihak ketiga. Untuk menghindari area gambar kosong saat host eksternal tidak dapat diakses, Documeds menyediakan ilustrasi pengganti orisinal di `assets/illustrations/` melalui `assets/js/media-fallback.js`. Saat fallback dipakai, halaman menampilkan keterangan bahwa gambar yang terlihat adalah ilustrasi pengganti Documeds, sementara tautan dan atribusi sumber asli tetap tersedia.
+
+Fallback yang tersedia meliputi skema anatomi tiroid, skema folikel tiroid, glucometer, kaki diabetes, perbandingan fungsi tiroid, serta diagram lokal pankreas/adrenal yang sudah ada. Ilustrasi pengganti tidak diklaim sebagai gambar Servier atau Wikimedia dan tidak menggantikan mikrograf/foto asli untuk identifikasi histologi.

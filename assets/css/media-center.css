@@ -102,3 +102,6 @@
 .dm-inline-learning-media{scroll-margin-top:88px}
 .section-card[id^="section-"]{scroll-margin-top:86px}
 @media(max-width:760px){.dm-visual-index-grid{grid-template-columns:1fr}.dm-visual-index-thumb{height:180px}}
+
+/* v12: local image fallback note */
+.local-fallback-note { display:block; margin-top:7px; padding:7px 9px; border-radius:9px; background:#f0f6f2; color:#526f62; font-size:.72rem; line-height:1.45; }

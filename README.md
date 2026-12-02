@@ -150,3 +150,7 @@ Dashboard kini memiliki sapaan berdasarkan waktu lokal, kartu “Lanjutkan belaj
 - `docs/ASSESSMENT-VALIDATION.md`: hitungan bank dan batas validasi terbaru.
 
 Documeds saat ini adalah website statis. Fitur inti tidak memakai API AI berbayar atau server aplikasi. Progres belajar tertentu disimpan di browser pengguna dan belum tersinkron lintas perangkat.
+
+
+## v12 — pengalaman belajar di ponsel
+Deep Learn sekarang dapat dibuka per subbab, sementara Quick Learn tetap menjadi ringkasan yang langsung terlihat. Bagian DOKI 6-Lapis distandardisasi sebagai Memory Lab. Gambar eksternal memiliki fallback ilustrasi lokal jika host sumber tidak tersedia; atribusi dan tautan lisensi sumber tetap dipertahankan. Lihat `docs/MOBILE-AND-DEEP-LEARN-UX-v12.md`.

@@ -5,6 +5,7 @@
 <meta name="author" content="dr. Gilang Septian, MMRS"><meta name="description" content="Materi pembelajaran Documeds dengan gambar, video embed, diagram interaktif, dan sumber yang jelas.">
 <title>[JUDUL MATERI] · Documeds</title>
 <link rel="stylesheet" href="../../assets/css/media-center.css">
+<link rel="stylesheet" href="../../assets/css/doki-learning-notes.css">
 <style>
 body{margin:0;background:#f7fbf8;color:#29434a;font-family:Inter,system-ui,sans-serif;line-height:1.65}.dm-material-wrap{width:min(1040px,calc(100% - 32px));margin:30px auto}.dm-material-card{background:#fff;border:1px solid #e1ebe6;border-radius:22px;padding:clamp(18px,3vw,30px);margin:16px 0;box-shadow:0 10px 28px rgba(40,80,67,.06)}.dm-material-card h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15}.dm-material-card h2{font-size:1.35rem}.dm-muted{color:#71868a}.dm-credit{text-align:center;padding:24px 12px;color:#70858a;font-size:13px;border-top:1px solid #e4ece7}.dm-credit a{color:#287568}
 </style>
@@ -14,6 +15,20 @@ body{margin:0;background:#f7fbf8;color:#29434a;font-family:Inter,system-ui,sans-
 <main class="dm-material-wrap">
   <header class="dm-material-card"><p><a href="../../pages/visual-learning.html">🖼️ Visual Learning Center</a></p><p class="dm-eyebrow">[BIDANG] · MEDICAL NOTES</p><h1>[JUDUL MATERI]</h1><p>[PENGANTAR RAMAH MAHASISWA]</p><p class="dm-muted">[LEVEL] · [ESTIMASI WAKTU] · Diperbarui: [TANGGAL]</p></header>
   <article class="dm-material-card" id="overview"><h2>Quick Learn</h2><p>[DEFINISI MEDIS DENGAN ISTILAH YANG BENAR]</p><div class="dm-note">[ANALOGI SEDERHANA — analogi membantu memahami, tetapi tidak menggantikan penjelasan ilmiah.]</div></article>
+  <!-- DOKI 6-Lapis: isi hanya lapisan yang relevan. Panduan: docs/DOKI-6-LAPIS-NOTE-SYSTEM.md -->
+  <section class="doki-six-layer" id="doki-six-layer" aria-labelledby="doki-six-layer-title">
+    <header class="doki-six-layer__header"><span class="doki-six-layer__eyebrow">DOCUMEDS LEARNING METHOD</span><h2 id="doki-six-layer-title">🧠 DOKI 6-Lapis</h2><p>Belajar dari paham dulu, baru mengingat dan menerapkan.</p></header>
+    <div class="doki-six-layer__grid">
+      <article class="doki-layer doki-layer--core"><span class="doki-layer__number">01 · INTI</span><h3>Apa yang sedang terjadi?</h3><p>[Jelaskan konsep utama dalam 1–2 kalimat.]</p></article>
+      <article class="doki-layer doki-layer--analogy"><span class="doki-layer__number">02 · BAYANGKAN</span><h3>Analogi sehari-hari</h3><p>[Gunakan analogi yang membantu.]</p><small><strong>Batas analogi:</strong> [Jelaskan bagian yang tidak sama dengan mekanisme biologis.]</small></article>
+      <article class="doki-layer doki-layer--path"><span class="doki-layer__number">03 · ALUR CERITA</span><h3>Dari sebab ke gejala</h3><ol><li>[Pemicu]</li><li>[Perubahan fisiologis]</li><li>[Manifestasi / hasil pemeriksaan]</li></ol></article>
+      <article class="doki-layer doki-layer--compare"><span class="doki-layer__number">04 · JANGAN KETUKER</span><h3>Apa pembeda terpenting?</h3><p>[Masukkan tabel ringkas diagnosis banding atau pola lab.]</p></article>
+      <article class="doki-layer doki-layer--case"><span class="doki-layer__number">05 · CLUE KASUS</span><h3>Kalau ketemu clue ini…</h3><p><strong>Clue:</strong> [Temuan yang relevan.]</p><p><strong>Pikirkan:</strong> [Hipotesis.]</p><p><strong>Buktikan:</strong> [Pemeriksaan/temuan konfirmasi.]</p></article>
+      <article class="doki-layer doki-layer--recall"><span class="doki-layer__number">06 · INGAT 10 DETIK</span><h3>Coba jawab tanpa melihat</h3><p>[Tulis mnemonic orisinal dan 1 pertanyaan recall.]</p><details><summary>Lihat jawaban</summary><p>[Jawaban singkat + pengecualian penting.]</p></details></article>
+    </div>
+  </section>
+  <aside class="doki-number-anchor"><strong>🔢 DOKI Angka Jangkar</strong><p>[Nilai + satuan + konteks/populasi + makna + sumber.]</p></aside>
+  <aside class="doki-red-flag"><strong>🚨 Lampu Merah — jangan sampai terlewat</strong><p>[Red flags dan langkah keselamatan untuk topik ini. Hapus blok ini bila tidak relevan.]</p></aside>
   <article class="dm-material-card" id="visuals"><h2>Visual Learning</h2><p class="dm-muted">Gambar tampil langsung. Klik gambar untuk memperbesar. Selalu cantumkan sumber dan lisensinya.</p>
     <figure class="dm-media-figure"><button class="dm-image-trigger" type="button" data-dm-image-open data-title="[JUDUL GAMBAR]"><img src="../../assets/images/[NAMA-FILE].webp" alt="[DESKRIPSI AKURAT GAMBAR]" loading="lazy" decoding="async"><span class="dm-zoom-hint">Klik untuk perbesar ⤢</span></button><figcaption>[KETERANGAN GAMBAR DAN HUBUNGANNYA DENGAN TEKS]</figcaption><details class="dm-source-note"><summary>Sumber & lisensi</summary><p>Pembuat: [NAMA] · Sumber: [TAUTAN] · Lisensi: [LISENSI] · Perubahan: [TIDAK ADA / JELASKAN].</p></details></figure>
   </article>

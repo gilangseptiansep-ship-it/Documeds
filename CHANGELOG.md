@@ -36,3 +36,11 @@
 - Prioritized verified Bahasa Indonesia videos and Indonesian Ministry of Health reading resources where suitable.
 - Added `docs/LEARNING-NOTES-STYLE-GUIDE.md` to standardize plain-language explanations, analogies, mnemonic quality, media curation, and copyright-safe adaptation.
 - Clinical content and newly curated educational mnemonics remain subject to independent clinical review before being treated as practice guidance.
+
+## 2026-12-03 — Endocrine reference map & DOKI 6-Lapis
+- Menganalisis dua PDF referensi Endokrin yang diberikan pengguna untuk memperluas peta cakupan topik, termasuk DM1/MODY/LADA/DM gestasional, hipoglikemia, DKA/HHS, dislipidemia, sindrom metabolik, gangguan tiroid/paratiroid/adrenal, DI/SIADH/CSWS, gangguan pubertas, prolaktinoma, porfiria, dan CAH.
+- Menambahkan `docs/ENDOCRINE-REFERENCE-MAP.md` dengan peta topik dan batas penggunaan sumber.
+- Menetapkan sistem catatan orisinal Documeds: DOKI 6-Lapis (INTI, BAYANGKAN, ALUR CERITA, JANGAN KETUKER, CLUE KASUS, INGAT 10 DETIK).
+- Menambahkan stylesheet reusable `assets/css/doki-learning-notes.css` dan contoh komponen 6-Lapis pada `materials/_template/material-template.html`.
+- Memperbarui roadmap, style guide, template unit, README, dan checklist editorial/clinical QA.
+- PDF sumber tidak dimasukkan ke repository/ZIP. Narasi, diagram, mnemonic, dan soal Documeds harus ditulis/dirancang secara mandiri; data dosis dan rekomendasi perlu verifikasi guideline terbaru.

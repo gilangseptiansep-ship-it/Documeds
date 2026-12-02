@@ -1,0 +1,29 @@
+/* DOKI 6-Lapis — reusable learning-note system for new Documeds materials */
+.doki-six-layer{margin:18px 0;padding:clamp(16px,3vw,24px);border:1px solid #dcebe4;border-radius:22px;background:linear-gradient(145deg,#f8fcf9 0%,#f1f7fb 100%);box-shadow:0 8px 24px rgba(31,83,67,.055)}
+.doki-six-layer__header{margin-bottom:16px}
+.doki-six-layer__eyebrow{display:inline-block;color:#2b8270;font-size:.68rem;font-weight:900;letter-spacing:.12em}
+.doki-six-layer__header h2{margin:5px 0;font-size:1.45rem;color:#1b4650}
+.doki-six-layer__header p{margin:0;color:#6b8185;font-size:.9rem}
+.doki-six-layer__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.doki-layer{min-width:0;padding:15px;border:1px solid #e1ebe6;border-radius:16px;background:#fff}
+.doki-layer__number{display:inline-block;margin-bottom:7px;color:#2d8070;font-size:.69rem;font-weight:900;letter-spacing:.06em}
+.doki-layer h3{margin:0 0 7px;color:#244b52;font-size:1rem;line-height:1.35}
+.doki-layer p,.doki-layer li{color:#48636a;font-size:.88rem;line-height:1.55}
+.doki-layer p{margin:6px 0}
+.doki-layer ol{margin:7px 0 0;padding-left:20px}
+.doki-layer small{display:block;margin-top:9px;padding:8px 10px;border-radius:10px;background:#f4f7f5;color:#687d7b;font-size:.75rem;line-height:1.45}
+.doki-layer details{margin-top:10px;padding-top:9px;border-top:1px solid #e7efeb}
+.doki-layer summary{color:#26786c;font-size:.82rem;font-weight:800;cursor:pointer}
+.doki-layer--core{border-top:4px solid #4a9c87}
+.doki-layer--analogy{border-top:4px solid #e3b85f}
+.doki-layer--path{border-top:4px solid #7e9bc6}
+.doki-layer--compare{border-top:4px solid #83aeb7}
+.doki-layer--case{border-top:4px solid #d99578}
+.doki-layer--recall{border-top:4px solid #9c8dc4}
+.doki-number-anchor,.doki-red-flag{margin:14px 0;padding:13px 15px;border-radius:14px}
+.doki-number-anchor{border:1px solid #e6d9b8;background:#fff9e9;color:#69572c}
+.doki-red-flag{border:1px solid #f0d2cc;background:#fff3f0;color:#874c43}
+.doki-number-anchor strong,.doki-red-flag strong{display:block;margin-bottom:4px}
+.doki-number-anchor p,.doki-red-flag p{margin:0;font-size:.87rem;line-height:1.55}
+@media(max-width:640px){.doki-six-layer__grid{grid-template-columns:1fr}.doki-layer{padding:13px}}
+@media(prefers-reduced-motion:no-preference){.doki-layer{transition:transform .18s ease,box-shadow .18s ease}.doki-layer:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,83,67,.07)}}

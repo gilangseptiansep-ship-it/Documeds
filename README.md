@@ -105,4 +105,12 @@ Bank klinis dan recall terhubung melalui `pages/exam-center.html`. Soal/kartu ba
 
 
 ## Gaya catatan belajar
-Panduan analogi sehari-hari, mnemonic Bahasa Indonesia, kurasi video, dan review materi ada di `docs/LEARNING-NOTES-STYLE-GUIDE.md`.
+Documeds menggunakan standar **DOKI 6-Lapis** untuk membantu mahasiswa memahami lalu mengingat materi:
+1. INTI — konsep satu kalimat.
+2. BAYANGKAN — analogi sehari-hari beserta batasnya.
+3. ALUR CERITA — mekanisme sebab-akibat.
+4. JANGAN KETUKER — tabel pembeda.
+5. CLUE KASUS — clue, hipotesis, konfirmasi, langkah berikut.
+6. INGAT 10 DETIK — mnemonic orisinal dan retrieval practice.
+
+Lihat `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md`, `docs/LEARNING-NOTES-STYLE-GUIDE.md`, `docs/ENDOCRINE-REFERENCE-MAP.md`, dan `docs/ENDOKRIN-EDITORIAL-QA.md` untuk penerapan dan quality assurance.

@@ -3,26 +3,50 @@
 Updated: 3 December 2026
 
 ## Tujuan
-Materi harus membantu mahasiswa memahami konsep, mengingat poin penting, lalu menerapkannya pada kasus klinis. Bahasa dibuat hangat dan sederhana tanpa mengubah istilah medis yang benar.
+Materi harus membantu mahasiswa memahami konsep, membayangkan mekanisme, membedakan diagnosis, mengenali petunjuk klinis, lalu mengingat kembali tanpa melihat catatan. Bahasa dibuat hangat dan sederhana tanpa mengubah istilah medis yang benar.
+
+## Standar utama: DOKI 6-Lapis
+
+Gunakan `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md` sebagai pola utama:
+
+1. **INTI:** konsep dalam satu kalimat;
+2. **BAYANGKAN:** analogi sehari-hari beserta batas analoginya;
+3. **ALUR CERITA:** mekanisme sebab-akibat dalam diagram/flow;
+4. **JANGAN KETUKER:** tabel pembeda yang relevan;
+5. **CLUE KASUS:** petunjuk, hipotesis, konfirmasi, dan langkah berikut;
+6. **INGAT 10 DETIK:** mnemonic orisinal dan retrieval practice.
+
+## Komponen tambahan
+- **DOKI Angka Jangkar:** nilai + satuan + konteks + makna klinis + sumber.
+- **Lampu Merah:** red flags dan prioritas keselamatan pada kegawatdaruratan.
+- **Obat 4 Kotak:** cara kerja, kapan dipilih, hati-hati, dan apa yang dipantau.
+- **DOKI Satu Layar:** ringkasan visual orisinal untuk mengulang satu topik.
 
 ## Pola penyajian
-1. **Konsep inti:** satu paragraf untuk menjawab apa dan mengapa.
-2. **Analogi sehari-hari:** gunakan rumah, kunci, baterai, pipa, gudang, alarm, atau contoh familiar lain. Tulis batas analogi agar tidak dianggap mekanisme literal.
-3. **Mnemonic Indonesia:** singkat, mudah diucapkan, dan setiap huruf harus cocok dengan fakta yang benar. Jangan memaksa singkatan yang menyesatkan.
-4. **Tabel pembeda:** tampilkan fitur yang mengubah diagnosis atau tindakan.
-5. **Clinical anchor:** angka, red flags, dan urutan keputusan yang sering diuji.
-6. **Latihan aktif:** vignette dan pembahasan alasan setiap opsi.
-7. **Media:** prioritaskan Bahasa Indonesia bila tersedia dan relevan; catat pembuat, tahun, dan cakupan. Video pengantar tidak boleh menggantikan pedoman terbaru.
+- Satu subbagian membahas satu pertanyaan belajar.
+- Uraikan istilah baru saat pertama kali muncul.
+- Pecah proses kompleks menjadi langkah-langkah pendek.
+- Utamakan tabel pembeda daripada daftar panjang yang tidak terstruktur.
+- Gunakan contoh kasus setelah konsep dasar diperkenalkan.
+- Jawaban latihan dan penjelasan opsi diberikan setelah mahasiswa mencoba.
+
+## Analogi dan mnemonic
+- Analogi harus dekat dengan kehidupan sehari-hari (rumah, kunci, pintu, pipa, pompa, termostat, gudang, baterai, dan lain-lain).
+- Selalu nyatakan batas analogi.
+- Mnemonic harus akurat, mudah diucapkan, dan tidak memaksa fakta agar cocok dengan singkatan.
+- Ciptakan mnemonic khas Documeds; jangan mengadopsi mnemonic ekspresif dari sumber bimbel.
+
+## Media
+- Prioritaskan video Bahasa Indonesia dari institusi pendidikan, organisasi profesi, rumah sakit pendidikan, atau tenaga ahli yang dapat diidentifikasi.
+- Catat pembuat, tahun, tautan, topik yang dibahas, dan label pengantar/pendalaman/demonstrasi.
+- Jika tidak ada video lokal yang layak, gunakan diagram orisinal dan bacaan resmi, bukan tautan yang tidak relevan.
+- Cantumkan sumber dan lisensi untuk setiap gambar yang bukan buatan Documeds.
 
 ## Batas keselamatan dan akurasi
-- Analogi adalah alat bantu, bukan pengganti penjelasan fisiologi.
-- Mnemonic tidak boleh menghilangkan pengecualian klinis yang penting.
-- Dosis/protokol harus sesuai populasi, kondisi, dan pedoman terbaru.
-- Konten klinis dan soal tetap berstatus draft sampai melalui review klinis independen.
-- Sumber bimbel atau catatan pribadi boleh menjadi bahan belajar yang diberikan pengguna, tetapi Documeds harus menyusun penjelasan, urutan, ilustrasi, dan mnemonic secara orisinal; jangan menyalin teks/visual berhak cipta secara substansial.
-
-## Status media Bahasa Indonesia
-- DM dasar: AMSW FK UNAIR, video CERMAT (pengantar, 2021).
-- Hipoglikemia: AMSW FK UNAIR, video GERCEP/15-15 dan pencegahan (pengantar, 2021).
-- DKA: Pro Emergency, materi penanganan KAD oleh Prof. Dr. dr. Abd Halim (2024), untuk pengantar; periksa angka dengan pedoman terbaru.
-- Komplikasi kronis: belum ditemukan satu video berbahasa Indonesia yang tervalidasi dan mencakup seluruh subtopik dengan kedalaman memadai; gunakan bacaan Kemenkes dan visual guide ADA sementara.
+- Analogi adalah alat bantu, bukan pengganti fisiologi.
+- Mnemonic tidak boleh menghilangkan pengecualian klinis penting.
+- Dosis/protokol harus sesuai populasi, kondisi, fungsi organ, dan pedoman terbaru.
+- Pisahkan konteks dewasa, anak, kehamilan, dan kegawatdaruratan.
+- Angka yang berasal dari catatan lama atau hasil ekstraksi PDF harus diverifikasi ulang sebelum diterbitkan.
+- Konten klinis dan soal berstatus draft sampai melalui review klinis independen.
+- Catatan pribadi/bimbel dapat membantu pemetaan topik, tetapi Documeds harus menulis narasi, struktur, soal, diagram, dan mnemonic secara orisinal.

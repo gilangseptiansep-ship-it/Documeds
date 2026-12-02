@@ -1,27 +1,62 @@
 # DOCUMEDS Assessment Engine — Validation Report
 
-Tanggal: 1 Desember 2026
+Tanggal audit statis: 3 Desember 2026  
+Basis: berkas pada paket Documeds Dashboard Engagement v9 sebelum penambahan dokumentasi v10.
 
-## Pemeriksaan data
-- Preclinical Endocrine quiz: 100 item.
-- Clinical DM2 quiz: 10 item.
-- Total bank soal pilot: 110 item.
-- Preclinical recall: 100 kartu.
-- Clinical DM2 recall: 12 kartu.
-- Total recall: 112 kartu.
-- Semua item soal memiliki tepat satu opsi benar, minimal empat opsi, rasional untuk tiap opsi, key point, dan sumber yang tercantum.
-- ID recall unik.
-- TO: 10 slot × target 150 soal unik; 0 paket aktif (seluruhnya terkunci). Durasi dan distribusi blueprint belum dikunci.
+## 1. Hitungan bank saat audit
 
-## Pemeriksaan teknis
-- JSON: lulus parse.
-- JavaScript inline (homepage dan Exam Center): lulus `node --check`.
-- HTML: diperiksa dengan parser.
-- Path aset lokal: diperiksa; template tidak lagi memuat path gambar placeholder yang rusak.
-- Uji browser simulasi dengan data lokal: lulus untuk memuat bank; filter unit/subbab preklinik; filter subtopik klinis; memulai Quiz Arena; feedback instan; menyelesaikan ujian; analisis per topik; menampilkan 10 slot TO terkunci; filter recall klinis; membalik kartu; menyimpan penilaian recall; dan Ujian Blok per unit/subbab dengan pembahasan setelah semua soal.
+| Bank | Jumlah |
+|---|---:|
+| Soal Preclinical Endocrine | 100 |
+| Soal Clinical Endocrine | 43 |
+| **Total soal** | **143** |
+| Recall Preclinical (kanonis di Exam Center) | 100 |
+| Recall Clinical | 48 |
+| **Total recall di Exam Center** | **148** |
+| Slot TO yang direncanakan | 10 |
+| Paket TO yang disetujui/aktif | 0 |
 
-## Batas validasi
-- Uji browser lokal bukan pengganti uji langsung pada GitHub Pages di perangkat pengguna.
-- Kunci dan rasional bank soal masih berstatus `draft-review-needed`; belum ada review independen menyeluruh oleh dosen/klinisi.
-- Label `analysis` atau `application` adalah klasifikasi editorial awal, bukan bukti bahwa item sudah lolos validasi psikometrik atau HOTS.
-- Nilai adalah persentase dari bank yang dikerjakan, bukan NBL resmi atau prediksi kelulusan UKMPPD.
+Rincian 43 soal klinis: DM2 10, DKA/HHS 10, hipoglikemia 6, komplikasi kronis 8, DM1 3, MODY/LADA 3, dan DM gestasional 3.
+
+`data/exams/recall-bank.json` adalah sumber recall yang dipakai Exam Center (148 kartu: 100 preclinical + 48 clinical). `data/endocrine-recall.json` berisi 100 kartu preclinical yang juga dipakai halaman belajar Endokrin; ID-nya merupakan salinan dari 100 kartu preclinical pada recall-bank, jadi tidak dihitung dua kali dalam total produk.
+
+## 2. Pemeriksaan data
+
+- Semua 143 soal memiliki ID unik secara global pada bank yang dimuat.
+- Semua 143 soal memiliki tepat satu opsi bertanda benar.
+- Semua soal memiliki minimal empat opsi.
+- Semua opsi pada setiap soal memiliki penjelasan.
+- Semua soal memiliki daftar referensi.
+- Seluruh 143 soal berstatus `draft-review-needed`; tidak ada klaim bahwa bank ini sudah direview independen.
+- 148 kartu pada `recall-bank.json` memiliki ID unik. Dua belas kartu recall klinis DM2 yang lebih lama sebelumnya belum memiliki `reviewStatus`; pada paket v10 statusnya dinormalisasi menjadi `draft-review-needed`.
+- Metadata `question-bank-meta.json` diperiksa agar sesuai dengan jumlah bank saat audit.
+
+## 3. Uji teknis statis v10
+
+Hasil pemeriksaan setelah perubahan dokumentasi dan pembersihan snapshot lama:
+
+- JSON: seluruh berkas dapat diparse.
+- JavaScript: seluruh berkas eksternal lolos `node --check`.
+- SVG: seluruh ilustrasi dapat diparse sebagai XML.
+- HTML: seluruh halaman aktif dapat diparse.
+- Rute dan aset lokal: diperiksa; tidak ada rujukan ke tiga file snapshot dashboard yang dihapus.
+- `.nojekyll` tetap tersedia pada root repository.
+
+## 4. Batas validasi dan review
+
+- Validasi statis bukan pengganti smoke test di browser pada GitHub Pages.
+- Kunci, rasional, dosis, dan rekomendasi klinis belum melewati review independen menyeluruh oleh dokter/dosen.
+- Status `draft-review-needed` harus dipertahankan sampai reviewer, tanggal, dan ruang lingkup review benar-benar tercatat.
+- Label difficulty/analysis/application adalah klasifikasi editorial; bukan bukti validitas psikometrik atau bahwa soal sudah teruji sebagai HOTS.
+- Hasil latihan hanya menggambarkan performa pada bank yang tersedia, bukan NBL resmi atau prediksi kelulusan UKMPPD.
+- Sepuluh slot TO tetap terkunci sampai setiap paket memenuhi target 150 soal unik, seluruh rasional dan referensi lengkap, serta review akademik/klinis selesai.
+
+## 5. Smoke test setelah deploy
+
+1. Buka dashboard dan coba sapaan waktu serta kartu “Lanjutkan belajar”.
+2. Buka satu halaman Preclinical dan satu halaman Clinical.
+3. Mulai Quiz Arena dengan 5 soal preclinical dan 5 soal clinical.
+4. Selesaikan satu sesi dan cek pembahasan semua opsi.
+5. Buka Recall Center; coba Again/Hard/Good/Easy dan pastikan jadwal tersimpan.
+6. Buka Visual Learning dan beberapa tautan sumber.
+7. Uji pada desktop dan ponsel, lalu periksa Console browser.

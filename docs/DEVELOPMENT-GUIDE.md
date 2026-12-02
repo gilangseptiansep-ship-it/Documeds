@@ -1,63 +1,88 @@
 # Panduan Pengembangan Documeds
 
-Dokumen ini menjadi titik awal saat menambah fitur atau materi. Tujuannya menjaga struktur tetap mudah dipahami dan mengurangi risiko merusak fitur yang sudah berjalan.
+Dokumen ini adalah titik awal sebelum mengubah kode atau menambah materi. Tujuannya mempercepat pengembangan tanpa merusak fitur yang sudah berjalan.
 
-## 1. Prinsip kerja
+## 1. Alur kerja aman dengan GitHub Desktop
 
-1. Ubah satu bagian dalam satu waktu.
-2. Hindari mengganti nama folder atau berkas data tanpa memperbarui seluruh rujukannya.
-3. Pertahankan tampilan dan pola komponen yang sudah ada kecuali ada alasan UX yang jelas.
-4. Pisahkan konten medis dari kode aplikasi bila struktur data saat ini sudah mendukungnya.
-5. Catat perubahan besar di dokumentasi terkait.
-6. Periksa tampilan desktop dan layar kecil setelah perubahan.
+1. Buka repository `Documeds`.
+2. Klik **Fetch origin**, lalu **Pull origin** sebelum mengganti atau menambah file.
+3. Simpan backup ZIP lokal sebelum pembaruan besar.
+4. Edit pada salinan repository lokal, bukan langsung pada folder ZIP.
+5. Jalankan pemeriksaan pada bagian 6.
+6. Isi Commit Summary yang menjelaskan perubahan; Description boleh merangkum detail.
+7. Commit, Push origin, lalu periksa GitHub Actions dan GitHub Pages.
+8. Setelah deploy, buka website dan uji fitur yang berubah.
+
+**Jangan pernah menghapus folder `.git` atau file `.nojekyll`.** Jangan menimpa perubahan remote yang belum di-Pull. Jika GitHub Desktop memberi pesan `Newer commits on remote`, pilih Fetch, kemudian Pull dan selesaikan konflik sebelum Push.
 
 ## 2. Titik masuk aplikasi
 
-- `index.html`: kerangka dashboard, navigasi, panel, dan iframe Exam Center.
-- `assets/js/dashboard.js`: logika dashboard, katalog topik, rute artikel, planner, dan interaksi utama.
-- `assets/js/home-engage.js`: lapisan tambahan untuk sapaan berdasarkan waktu, penyimpanan materi terakhir, dan efek streak. File ini tidak mengambil alih navigasi utama atau handler hamburger.
-- `assets/css/dashboard-v2.css`: penyegaran visual yang hanya dipakai dashboard utama.
-- `assets/js/exam-embed-resize.js`: komunikasi tinggi iframe Exam Center ke dashboard.
-- `pages/exam-center.html`: antarmuka latihan soal dan recall.
-- `pages/visual-learning.html`: galeri visual.
+| Kebutuhan | File utama |
+|---|---|
+| Struktur dashboard, navigasi dan panel | `index.html` |
+| Logika dashboard, katalog, Study Planner, streak, progres | `assets/js/dashboard.js` |
+| Sapaan waktu, kartu lanjutkan belajar, efek streak | `assets/js/home-engage.js` |
+| Lapisan visual dashboard | `assets/css/dashboard-v2.css` |
+| Navigasi halaman materi | `assets/js/navigation.js` |
+| Logika komponen materi | `assets/js/materials.js` |
+| Tinggi iframe Exam Center | `assets/js/exam-embed-resize.js` |
+| Quiz, recall, dan TO | `pages/exam-center.html` |
+| Galeri visual | `pages/visual-learning.html` |
+| Peta rute artikel | `data/content-map.json` dan `articleRoutes` di `assets/js/dashboard.js` |
+| Template halaman materi | `materials/_template/material-template.html` |
 
-Jangan membuat salinan lain dari kode dashboard. Logika inti dan navigasi tetap berada di `assets/js/dashboard.js`; efek pendukung dashboard yang terpisah boleh diletakkan di `assets/js/home-engage.js` selama tidak mendaftarkan ulang handler yang sudah dimiliki dashboard.
+Jangan menambahkan salinan dashboard baru di root. `index.html` adalah halaman utama aktif. Snapshot dashboard lama yang tidak dirujuk tidak diperlukan di root; riwayat commit Git tetap menyimpan versi sebelumnya.
 
-## 3. Menambahkan materi
+## 3. Menambah atau mengubah materi
 
 Sebelum membuat halaman baru:
 
-1. Tentukan jalur materi: `preclinical` atau `clinical`.
-2. Buat halaman dari pola yang paling sesuai di `materials/_template/` dan halaman sejenis yang sudah ada.
-3. Tambahkan rute ke `articleRoutes` di `assets/js/dashboard.js` agar topik dari katalog dapat dibuka.
-4. Perbarui `data/content-map.json` jika topik tersebut menjadi bagian dari peta konten yang digunakan proyek.
-5. Periksa semua tautan relatif gambar, stylesheet, JavaScript, dan tautan antarhalaman.
-6. Beri label status yang jujur, misalnya `pilot`, `draft`, atau `reviewed`, sesuai standar proyek.
+1. Tentukan jalur `preclinical` atau `clinical`.
+2. Baca `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md`, `docs/LEARNING-NOTES-STYLE-GUIDE.md`, dan `docs/ENDOKRIN-EDITORIAL-QA.md`.
+3. Gunakan `materials/_template/material-template.html` sebagai titik awal, lalu sesuaikan—jangan biarkan placeholder gambar/teks tertinggal.
+4. Tulis dengan bahasa yang mudah dipahami; jelaskan istilah medis saat pertama muncul.
+5. Pakai analogi hanya bila membantu dan sebutkan batas analogi.
+6. Letakkan gambar dekat bagian yang dijelaskan; galeri anatomi umum tetap opsional di Visual Lab.
+7. Tambahkan rute ke `articleRoutes` dan `data/content-map.json` bila topik perlu muncul di katalog.
+8. Catat status `draft`, `pilot`, atau `reviewed` secara jujur serta sumber/tanggalnya.
 
-Jangan menandai konten sebagai lengkap atau tervalidasi hanya karena halaman sudah tampil.
+Tidak semua topik memerlukan semua enam lapis, diagram, atau video. Jangan mengisi bagian hanya demi memenuhi template.
 
-## 4. Menambahkan soal atau recall cards
+## 4. Menambah soal dan recall
 
-- Ikuti struktur data yang ada di `data/endocrine-quiz.json`, `data/endocrine-recall.json`, dan template di `data/exams/`.
-- Gunakan ID yang unik dan stabil.
-- Pastikan kunci jawaban, alasan tiap opsi, topik, dan rujukan sesuai.
-- Soal klinis harus ditinjau oleh manusia yang kompeten sebelum diberi status siap digunakan.
-- Hindari menyalin soal berhak cipta dari bank soal atau lembaga bimbingan belajar. Buat soal orisinal berdasarkan capaian pembelajaran dan sumber yang sah.
+- Ikuti format `data/exams/question-template.json` dan struktur yang digunakan `pages/exam-center.html`.
+- ID harus unik dan stabil.
+- Setiap soal harus memiliki satu jawaban terbaik, minimal empat opsi yang homogen, rasional untuk jawaban benar dan setiap distraktor, key point, topik, tingkat kesulitan, serta sumber yang benar-benar mendukung.
+- Tambahkan butir ke file bank yang sesuai dan perbarui `data/exams/question-bank-meta.json`.
+- Semua soal/recall baru tetap `draft-review-needed` sampai review independen dilakukan dan tercatat.
+- Jangan menyalin atau merekonstruksi soal bimbel, tryout berbayar, atau soal berhak cipta.
 
-## 5. Pengujian sebelum mengunggah
+## 5. Penyimpanan progres dan privasi
 
-Minimal lakukan pemeriksaan berikut:
+- Beberapa fitur menggunakan `localStorage` dengan prefix `documeds.v1.`.
+- Data tersimpan di browser/perangkat yang digunakan; tidak otomatis tersinkron ke akun/perangkat lain.
+- Mengubah nama key atau bentuk data dapat membuat progres lama tidak terbaca. Jika struktur berubah, buat migrasi dan uji dengan data yang sudah tersimpan.
+- `home-engage.js` menyimpan artikel terakhir di `documeds.v1.lastMaterial`.
+- Jangan pernah menaruh API key, token, password, atau rahasia di file JavaScript/HTML publik.
 
-- Buka dashboard dan navigasikan semua menu utama.
-- Buka Clinical Library dan Preclinical Library.
-- Jalankan satu sesi quiz dan satu sesi recall.
-- Uji halaman di layar desktop dan ponsel.
-- Pastikan file JSON valid dan tidak ada rute lokal yang putus.
-- Periksa console browser untuk error JavaScript.
-- Jalankan pemeriksaan sintaks JavaScript dengan `node --check` untuk setiap berkas JavaScript yang diubah.
+## 6. Pengujian minimal sebelum commit
 
-Jalankan aplikasi melalui server lokal, bukan `file://`, karena Exam Center menggunakan `fetch` untuk memuat JSON.
+- Parse seluruh JSON.
+- Periksa ID soal dan recall unik.
+- Periksa setiap soal memiliki tepat satu jawaban benar dan rasional untuk semua opsi.
+- Jalankan `node --check` pada JavaScript yang diubah.
+- Parse SVG dan pastikan path yang dirujuk tersedia.
+- Jalankan website melalui server lokal, bukan `file://`, karena Exam Center memakai `fetch` untuk membaca JSON.
+- Buka dashboard, Clinical Library, Preclinical Library, Quiz Arena, Recall Center, dan Visual Learning.
+- Uji desktop dan ponsel; cek console browser.
+- Pastikan progress lama tidak hilang.
 
-## 6. Penyimpanan progres
+Lihat `docs/BUILD-VALIDATION.md`, `docs/ASSESSMENT-VALIDATION.md`, dan `docs/ENDOKRIN-EDITORIAL-QA.md` untuk checklist lebih rinci.
 
-Progres dashboard dan beberapa fitur latihan disimpan di `localStorage`. Perubahan nama key atau struktur data dapat menyebabkan progres lama tidak terbaca. Jika format penyimpanan perlu diubah, buat strategi migrasi dan uji dengan data browser yang sudah tersimpan.
+## 7. Aturan pemeliharaan repository
+
+- Pertahankan `.nojekyll` di root untuk GitHub Pages.
+- Jangan mengganti `index.html` dengan backup lama.
+- Hapus file hanya setelah memeriksa tidak ada rujukan aktif; snapshot lama sebaiknya tetap bisa dipulihkan dari Git history.
+- Update `README.md`, `CHANGELOG.md`, dan dokumen validasi bila perubahan memengaruhi pengguna atau alur pengembangan.
+- Hindari dependency/library baru bila fitur dapat dibuat dengan HTML/CSS/JS yang sudah digunakan.

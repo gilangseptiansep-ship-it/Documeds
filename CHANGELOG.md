@@ -1,3 +1,11 @@
+## v10 — Product roadmap, developer guide & repository cleanup (3 December 2026)
+- Menggabungkan strategi produk dari audit tambahan: fokus pada materi yang mudah dipahami, kredibilitas sumber/review, pengalaman gratis tanpa kewajiban login, dan siklus belajar materi → quiz → recall → progres.
+- Menambahkan `docs/ROADMAP-PRODUK.md` dan `docs/DEVELOPMENT-GUIDE.md` yang disesuaikan dengan struktur serta fitur Documeds v9.
+- Memperbarui dokumentasi Assessment Engine dan laporan validasi agar sesuai dengan bank aktual: 143 soal, 148 recall kanonis, 10 slot TO direncanakan, dan 0 paket TO approved.
+- Menormalkan status 12 kartu recall clinical DM2 lama menjadi `draft-review-needed`; tidak mengubah konten jawaban.
+- Menghapus tiga snapshot HTML dashboard lama yang tidak dirujuk dari root: `index-backup-sebelum-watermark.html`, `index-dashboard-v1.html`, dan `index-lama.html` (sekitar 1,36 MiB). `index.html` aktif tetap dipertahankan. Snapshot lama tetap bisa ditelusuri dari riwayat commit Git.
+- Mempertahankan fitur dashboard v9, semua halaman materi, bank soal, recall, ilustrasi, `.nojekyll`, serta penyimpanan progres.
+
 ## v9 — Dashboard Engagement & Visual Refresh (3 December 2026)
 - Menggabungkan ide dashboard dari usulan AI lain: hero gradient, kartu DOKI dan statistik yang lebih hidup, hover state ringan, serta penyegaran warna yang tetap mengikuti identitas mint Documeds.
 - Menambahkan sapaan dashboard berdasarkan waktu lokal (pagi/siang/sore/malam).

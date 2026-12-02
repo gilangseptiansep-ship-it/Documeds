@@ -141,3 +141,12 @@ Lihat `docs/READABILITY-AND-VISUAL-AUDIT-v8.md` untuk catatan penyederhanaan bah
 
 ## Dashboard Engagement (v9)
 Dashboard kini memiliki sapaan berdasarkan waktu lokal, kartu “Lanjutkan belajar terakhirmu”, penyegaran visual, dan perayaan streak ringan. Fitur materi terakhir disimpan lokal di browser yang sama. Lihat `docs/DASHBOARD-ENGAGEMENT-V2.md` dan `docs/BUILD-VALIDATION-v9.md` untuk rincian serta checklist uji.
+
+
+## Arah produk dan panduan developer
+
+- `docs/ROADMAP-PRODUK.md`: prinsip produk, fase pengembangan, standar satu topik, status review, dan arah menjaga akses inti tanpa kewajiban login/berlangganan.
+- `docs/DEVELOPMENT-GUIDE.md`: alur aman GitHub Desktop, file sumber utama, cara menambah materi/soal, dan pengujian sebelum commit.
+- `docs/ASSESSMENT-VALIDATION.md`: hitungan bank dan batas validasi terbaru.
+
+Documeds saat ini adalah website statis. Fitur inti tidak memakai API AI berbayar atau server aplikasi. Progres belajar tertentu disimpan di browser pengguna dan belum tersinkron lintas perangkat.

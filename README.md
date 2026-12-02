@@ -96,7 +96,10 @@ Lihat folder [`docs/`](docs/) untuk panduan komponen media, standar penulisan ma
 
 ## Clinical Endocrinology (pilot)
 Materi klinis Endokrin yang saat ini tersedia:
+- `materials/clinical/diabetes-melitus-tipe-1.html` — Diabetes Melitus Tipe 1.
 - `materials/clinical/diabetes-melitus-tipe-2.html` — Diabetes Melitus Tipe 2.
+- `materials/clinical/diabetes-monogenik-mody-lada.html` — MODY & LADA.
+- `materials/clinical/diabetes-melitus-gestasional.html` — Diabetes Melitus Gestasional.
 - `materials/clinical/kegawatdaruratan-hiperglikemik.html` — DKA & HHS.
 - `materials/clinical/hipoglikemia.html` — Hipoglikemia.
 - `materials/clinical/komplikasi-kronis-diabetes.html` — Retinopati, penyakit ginjal diabetik, neuropati, perawatan kaki, dan komplikasi makrovaskular.
@@ -114,3 +117,11 @@ Documeds menggunakan standar **DOKI 6-Lapis** untuk membantu mahasiswa memahami 
 6. INGAT 10 DETIK — mnemonic orisinal dan retrieval practice.
 
 Lihat `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md`, `docs/LEARNING-NOTES-STYLE-GUIDE.md`, `docs/ENDOCRINE-REFERENCE-MAP.md`, dan `docs/ENDOKRIN-EDITORIAL-QA.md` untuk penerapan dan quality assurance.
+
+
+## Pembaruan pembelajaran Endokrin v6
+
+- Halaman Clinical kini memakai penjelasan yang lebih percakapan, analogi sehari-hari, alur sebab-akibat, tabel pembeda, clue kasus, dan mnemonic Bahasa Indonesia.
+- Materi tambahan: DM tipe 1, MODY/LADA, dan DM gestasional.
+- Diagram SVG baru adalah ilustrasi orisinal Documeds; setiap gambar memiliki caption dan rujukan konsep.
+- Soal baru pada Exam Center masih berstatus draft dan perlu review klinis independen.

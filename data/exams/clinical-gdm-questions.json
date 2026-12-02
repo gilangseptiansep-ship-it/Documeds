@@ -1,0 +1,150 @@
+[
+  {
+    "id": "gdm-v6-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Gestasional",
+    "subtopic": "Diagnosis",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Ibu hamil 27 minggu menjalani TTGO 75 g satu tahap. Hasil puasa 89 mg/dL, 1 jam 181 mg/dL, dan 2 jam 145 mg/dL. Interpretasi yang tepat adalah…",
+    "options": [
+      {
+        "text": "Memenuhi kriteria DM gestasional karena nilai 1 jam ≥180 mg/dL",
+        "correct": true,
+        "explanation": "Pada strategi satu tahap 75 g, satu nilai yang mencapai ambang (puasa 92, 1 jam 180, 2 jam 153 mg/dL) sudah memenuhi kriteria."
+      },
+      {
+        "text": "Normal karena nilai puasa normal",
+        "correct": false,
+        "explanation": "Satu nilai abnormal sudah cukup pada strategi satu tahap."
+      },
+      {
+        "text": "DM tipe 1",
+        "correct": false,
+        "explanation": "Data ini tidak mengklasifikasikan autoimunitas atau defisiensi insulin absolut."
+      },
+      {
+        "text": "Prediabetes nonhamil",
+        "correct": false,
+        "explanation": "Gunakan kriteria khusus kehamilan dan strategi TTGO yang sesuai."
+      }
+    ],
+    "keyPoint": "TTGO 75 g satu tahap: 92–180–153 mg/dL; satu nilai abnormal memenuhi kriteria.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 2",
+        "url": "https://doi.org/10.2337/dc26-S002"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "gdm-v6-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Gestasional",
+    "subtopic": "Skrining",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Ibu hamil 10 minggu memiliki riwayat DM gestasional pada kehamilan sebelumnya. Saat ini belum ada diagnosis diabetes. Langkah yang tepat adalah…",
+    "options": [
+      {
+        "text": "Nilai diabetes yang mungkin sudah ada pada kunjungan awal; bila belum terdiagnosis, skrining DMG tetap dilakukan 24–28 minggu",
+        "correct": true,
+        "explanation": "ADA 2026 menganjurkan pemeriksaan awal sebelum 15 minggu pada kelompok berisiko, kemudian skrining DMG 24–28 minggu bila belum ditemukan diabetes."
+      },
+      {
+        "text": "Menunggu sampai muncul poliuria",
+        "correct": false,
+        "explanation": "DMG sering tidak bergejala; jangan menunggu keluhan."
+      },
+      {
+        "text": "Skrining hanya setelah persalinan",
+        "correct": false,
+        "explanation": "Skrining antepartum tetap penting."
+      },
+      {
+        "text": "Tidak perlu skrining karena pernah DMG",
+        "correct": false,
+        "explanation": "Riwayat DMG justru meningkatkan risiko berulang dan diabetes di masa depan."
+      }
+    ],
+    "keyPoint": "Kelompok risiko diperiksa lebih awal; skrining DMG umumnya 24–28 minggu.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 2",
+        "url": "https://doi.org/10.2337/dc26-S002"
+      },
+      {
+        "title": "Kemenkes RI, 20 November 2026",
+        "url": "https://keslan.kemkes.go.id/view_artikel/4496/mengenal-diabetes-melitus-pada-kehamilan-dan-diabetes-melitus-gestasional"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "gdm-v6-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Gestasional",
+    "subtopic": "Tatalaksana",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Ibu dengan DM gestasional sudah mendapat edukasi nutrisi, aktivitas aman, dan pemantauan glukosa, tetapi target masih tidak tercapai. Prinsip farmakoterapi yang direkomendasikan ADA 2026 adalah…",
+    "options": [
+      {
+        "text": "Insulin merupakan pilihan yang diprioritaskan; terapi ditentukan bersama tim kehamilan",
+        "correct": true,
+        "explanation": "ADA 2026 menyebut insulin sebagai agen pilihan untuk DMG bila intervensi gaya hidup belum cukup."
+      },
+      {
+        "text": "Metformin selalu menjadi pilihan pertama karena tidak melewati plasenta",
+        "correct": false,
+        "explanation": "Metformin dapat melewati plasenta dan tidak direkomendasikan sebagai first-line oleh ADA 2026."
+      },
+      {
+        "text": "Glyburide adalah pilihan pertama untuk semua pasien",
+        "correct": false,
+        "explanation": "Glyburide juga melewati plasenta dan bukan first-line."
+      },
+      {
+        "text": "Hentikan semua pemantauan karena ibu tidak bergejala",
+        "correct": false,
+        "explanation": "DMG dapat asimtomatik; pemantauan dibutuhkan."
+      }
+    ],
+    "keyPoint": "Bila perubahan gaya hidup belum mencapai target, insulin adalah obat pilihan ADA 2026 untuk DMG.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 15",
+        "url": "https://doi.org/10.2337/dc26-S015"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  }
+]

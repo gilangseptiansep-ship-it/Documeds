@@ -55,6 +55,34 @@
       ],
       "status": "pilot",
       "scope": "Retinopati, penyakit ginjal, neuropati, perawatan kaki, dan komplikasi makrovaskular; berbasis ADA Standards of Care 2026."
+    },
+    {
+      "title": "Diabetes Melitus Tipe 1",
+      "path": "materials/clinical/diabetes-melitus-tipe-1.html",
+      "topicIds": [
+        "diabetes-melitus-tipe-1"
+      ],
+      "status": "pilot",
+      "scope": "Autoimunitas sel beta, klasifikasi, autoantibodi, C-peptide, insulin basal-bolus, edukasi dan DKA; perlu review klinis independen."
+    },
+    {
+      "title": "Diabetes Monogenik: MODY & LADA",
+      "path": "materials/clinical/diabetes-monogenik-mody-lada.html",
+      "topicIds": [
+        "mody",
+        "lada"
+      ],
+      "status": "pilot",
+      "scope": "Pola klinis, pembeda, peran autoantibodi/C-peptide dan konfirmasi genetik pada MODY; perlu review klinis independen."
+    },
+    {
+      "title": "Diabetes Melitus Gestasional",
+      "path": "materials/clinical/diabetes-melitus-gestasional.html",
+      "topicIds": [
+        "diabetes-melitus-gestasional"
+      ],
+      "status": "pilot",
+      "scope": "Skrining, kriteria satu tahap TTGO 75 g, target glukosa, prinsip terapi, dan follow-up postpartum; perlu review klinis independen."
     }
   ]
 }

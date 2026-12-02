@@ -1,0 +1,150 @@
+[
+  {
+    "id": "dm1-v6-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 1",
+    "subtopic": "Klasifikasi",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Remaja 15 tahun datang dengan poliuria, polidipsia, penurunan berat badan, glukosa sangat tinggi, dan keton positif. Mekanisme dasar yang paling sesuai adalah…",
+    "options": [
+      {
+        "text": "Resistensi insulin dominan akibat obesitas",
+        "correct": false,
+        "explanation": "Resistensi insulin dominan lebih mendukung DM tipe 2, walau tidak semua pasien mengikuti pola klasik."
+      },
+      {
+        "text": "Destruksi autoimun sel beta pankreas sehingga insulin sangat kurang",
+        "correct": true,
+        "explanation": "DM tipe 1 umumnya terjadi akibat autoimunitas yang merusak sel beta, sehingga defisiensi insulin berat dan ketosis dapat muncul."
+      },
+      {
+        "text": "Mutasi GCK yang membuat ambang glukosa sedikit meningkat",
+        "correct": false,
+        "explanation": "GCK-MODY biasanya menyebabkan hiperglikemia puasa ringan dan stabil, bukan presentasi katabolik dengan keton."
+      },
+      {
+        "text": "Hormon plasenta meningkatkan resistensi insulin",
+        "correct": false,
+        "explanation": "Ini mekanisme yang berperan pada DM gestasional."
+      }
+    ],
+    "keyPoint": "DM tipe 1: defisiensi insulin berat akibat kerusakan sel beta; evaluasi DKA bila keton dan gejala gawat.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 2",
+        "url": "https://doi.org/10.2337/dc26-S002"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "dm1-v6-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 1",
+    "subtopic": "Pemeriksaan",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Pria 32 tahun baru didiagnosis diabetes. Berat badan menurun cepat dan kebutuhan insulin meningkat dalam beberapa bulan. Klasifikasi tipe diabetes masih meragukan. Pemeriksaan yang dapat membantu membedakan DM autoimun adalah…",
+    "options": [
+      {
+        "text": "Antibodi pulau pankreas dan C-peptide sesuai konteks",
+        "correct": true,
+        "explanation": "Autoantibodi (misalnya GAD, lalu IA-2/ZnT8 bila sesuai) dan C-peptide dapat membantu klasifikasi. Tidak ada satu tes yang berdiri sendiri."
+      },
+      {
+        "text": "Kadar natrium saja",
+        "correct": false,
+        "explanation": "Natrium penting untuk menilai keadaan cairan/osmolalitas, tetapi tidak mengklasifikasikan tipe diabetes."
+      },
+      {
+        "text": "Urine Benedict",
+        "correct": false,
+        "explanation": "Glukosuria tidak membedakan tipe diabetes."
+      },
+      {
+        "text": "Kadar amilase saja",
+        "correct": false,
+        "explanation": "Amilase tidak digunakan untuk klasifikasi rutin diabetes autoimun."
+      }
+    ],
+    "keyPoint": "Gunakan gabungan gambaran klinis, antibodi, C-peptide, serta perjalanan penyakit.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA/EASD Consensus Report 2026",
+        "url": "https://doi.org/10.2337/dci26-0122"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "dm1-v6-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Diabetes Melitus Tipe 1",
+    "subtopic": "Terapi",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Pasien dewasa dengan DM tipe 1 stabil rawat jalan bertanya mengapa perlu insulin basal dan insulin saat makan. Penjelasan terbaik adalah…",
+    "options": [
+      {
+        "text": "Basal menggantikan kebutuhan latar belakang; bolus menutup glukosa dari makanan dan koreksi",
+        "correct": true,
+        "explanation": "Regimen basal-bolus meniru kebutuhan insulin sepanjang hari dan lonjakan kebutuhan terkait makan/koreksi."
+      },
+      {
+        "text": "Basal hanya diberikan saat gula tinggi",
+        "correct": false,
+        "explanation": "Basal bukan sekadar koreksi sesaat; ia memenuhi kebutuhan insulin dasar."
+      },
+      {
+        "text": "Bolus menggantikan fungsi basal selama 24 jam",
+        "correct": false,
+        "explanation": "Bolus kerja cepat tidak menggantikan kebutuhan basal sepanjang hari."
+      },
+      {
+        "text": "Insulin dapat dihentikan bila pasien sedang sakit dan tidak makan",
+        "correct": false,
+        "explanation": "Penghentian insulin basal pada DM tipe 1 dapat memicu ketosis/DKA; sick-day plan perlu arahan klinisi."
+      }
+    ],
+    "keyPoint": "DM tipe 1 membutuhkan penggantian insulin yang terstruktur dan edukasi pemantauan.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 9",
+        "url": "https://doi.org/10.2337/dc26-S009"
+      },
+      {
+        "title": "ADA/EASD Consensus Report 2026",
+        "url": "https://doi.org/10.2337/dci26-0122"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  }
+]

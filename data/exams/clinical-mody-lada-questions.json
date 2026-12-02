@@ -1,0 +1,146 @@
+[
+  {
+    "id": "mody-lada-v6-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "MODY",
+    "subtopic": "Klasifikasi",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Perempuan 18 tahun mengalami hiperglikemia ringan yang stabil sejak remaja. BMI normal, autoantibodi negatif, C-peptide masih terukur. Ibu, nenek, dan paman memiliki riwayat diabetes usia muda. Diagnosis yang perlu dipikirkan adalah…",
+    "options": [
+      {
+        "text": "MODY",
+        "correct": true,
+        "explanation": "Onset muda, fenotipe tidak khas DM1/DM2, dan pola diabetes pada beberapa generasi mendukung kecurigaan MODY; konfirmasi dengan pemeriksaan genetik."
+      },
+      {
+        "text": "HHS",
+        "correct": false,
+        "explanation": "Tidak ada gambaran krisis hiperosmolar."
+      },
+      {
+        "text": "DM gestasional",
+        "correct": false,
+        "explanation": "Pasien tidak sedang hamil."
+      },
+      {
+        "text": "LADA",
+        "correct": false,
+        "explanation": "LADA merupakan diabetes autoimun pada dewasa dan tidak menjelaskan pola keluarga monogenik yang kuat."
+      }
+    ],
+    "keyPoint": "MODY: curigai bila diabetes usia muda dengan pola keluarga lintas generasi; konfirmasi genetik.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 2",
+        "url": "https://doi.org/10.2337/dc26-S002"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "mody-lada-v6-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "MODY",
+    "subtopic": "Subtipe",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Pasien terkonfirmasi GCK-MODY. Glukosa puasa sedikit meningkat sejak lama dan relatif stabil, tanpa komplikasi khas. Pernyataan umum yang paling tepat adalah…",
+    "options": [
+      {
+        "text": "Semua pasien GCK-MODY wajib insulin basal-bolus",
+        "correct": false,
+        "explanation": "Tidak benar; GCK-MODY sering tidak memerlukan obat pada individu tidak hamil."
+      },
+      {
+        "text": "GCK-MODY sering memiliki ambang sekresi insulin yang bergeser dan hiperglikemia puasa stabil",
+        "correct": true,
+        "explanation": "GCK mengubah set point respons glukosa sel beta; hiperglikemia cenderung ringan, stabil, dan nonprogresif."
+      },
+      {
+        "text": "GCK-MODY selalu autoimun",
+        "correct": false,
+        "explanation": "MODY adalah diabetes monogenik, bukan proses autoimun."
+      },
+      {
+        "text": "Diagnosis GCK-MODY cukup dari satu kali glukosa sewaktu",
+        "correct": false,
+        "explanation": "Perlu evaluasi klinis dan konfirmasi genetik."
+      }
+    ],
+    "keyPoint": "GCK-MODY sering stabil; jangan samakan semua MODY sebagai satu penyakit dengan terapi seragam.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA Standards of Care 2026, Section 2",
+        "url": "https://doi.org/10.2337/dc26-S002"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  {
+    "id": "mody-lada-v6-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "LADA",
+    "subtopic": "Klasifikasi",
+    "difficulty": "application",
+    "format": "single-best-answer-vignette",
+    "stem": "Pria 46 tahun didiagnosis diabetes dan awalnya dianggap DM tipe 2. Beberapa tahun kemudian kontrol memburuk, autoantibodi GAD positif, dan C-peptide menurun. Interpretasi yang paling sesuai adalah…",
+    "options": [
+      {
+        "text": "LADA / diabetes autoimun onset dewasa dengan progresi lebih lambat",
+        "correct": true,
+        "explanation": "LADA adalah istilah klinis untuk spektrum DM tipe 1 yang berkembang lebih lambat pada orang dewasa; kriteria universal tidak tersedia."
+      },
+      {
+        "text": "GCK-MODY",
+        "correct": false,
+        "explanation": "GCK-MODY adalah bentuk monogenik yang biasanya tidak autoimun."
+      },
+      {
+        "text": "Diabetes gestasional",
+        "correct": false,
+        "explanation": "Tidak berkaitan dengan kehamilan."
+      },
+      {
+        "text": "Diabetes insipidus",
+        "correct": false,
+        "explanation": "DI adalah gangguan keseimbangan air terkait ADH."
+      }
+    ],
+    "keyPoint": "LADA adalah istilah klinis pada spektrum DM tipe 1; jangan menunda insulin bila defisiensi berkembang.",
+    "reasoningSteps": [
+      "Tentukan masalah utama dari gejala dan data kasus.",
+      "Pilih petunjuk yang membedakan tipe diabetes.",
+      "Tentukan pemeriksaan atau langkah berikut yang paling tepat."
+    ],
+    "references": [
+      {
+        "title": "ADA/EASD Consensus Report 2026",
+        "url": "https://doi.org/10.2337/dci26-0122"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "reviewer": "",
+    "reviewDate": ""
+  }
+]

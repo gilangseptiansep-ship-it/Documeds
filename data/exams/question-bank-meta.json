@@ -1,22 +1,25 @@
 {
   "title": "DOCUMEDS Assessment Question Bank — pilot",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "lastUpdated": "2026-12-03",
   "notice": "Bank percontohan untuk pengembangan dan review. Belum merupakan soal resmi UKMPPD atau ujian universitas dan belum mendapat review independen semua item.",
   "counts": {
     "preclinicalEndocrine": 100,
     "clinicalDM2": 10,
-    "total": 134,
+    "total": 143,
     "preclinicalRecall": 100,
-    "clinicalRecall": 39,
-    "totalRecall": 139,
+    "clinicalRecall": 48,
+    "totalRecall": 148,
     "ukmppdTOPlanned": 10,
     "ukmppdQuestionsPerTO": 150,
     "ukmppdApprovedQuestions": 0,
     "clinicalDKAHHS": 10,
     "clinicalHypoglycemia": 6,
     "clinicalDiabetesComplications": 8,
-    "clinicalTotal": 34
+    "clinicalTotal": 43,
+    "clinicalDM1": 3,
+    "clinicalMODYLADA": 3,
+    "clinicalGDM": 3
   },
   "sources": [
     {
@@ -63,6 +66,31 @@
       "title": "ADA Standards of Care in Diabetes—2026, Section 12: Retinopathy, Neuropathy, and Foot Care",
       "url": "https://doi.org/10.2337/dc26-S012",
       "scope": "Skrining retinopati, neuropati, evaluasi kaki, stratifikasi risiko dan pencegahan."
+    },
+    {
+      "title": "ADA/EASD Consensus Report 2026 — The Management of Type 1 Diabetes in Adults",
+      "url": "https://doi.org/10.2337/dci26-0122",
+      "scope": "Diagnosis DM1 pada dewasa, autoantibodi, C-peptide, insulin replacement, edukasi dan pemantauan."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 2: Diagnosis and Classification",
+      "url": "https://doi.org/10.2337/dc26-S002",
+      "scope": "MODY, klasifikasi diabetes, autoantibodi, dan kriteria DM gestasional."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy",
+      "url": "https://doi.org/10.2337/dc26-S015",
+      "scope": "Target glukosa kehamilan dan terapi diabetes gestasional."
+    },
+    {
+      "title": "Direktorat Jenderal Kesehatan Lanjutan Kemenkes RI — Diabetes pada Kehamilan dan DM Gestasional (20 November 2026)",
+      "url": "https://keslan.kemkes.go.id/view_artikel/4496/mengenal-diabetes-melitus-pada-kehamilan-dan-diabetes-melitus-gestasional",
+      "scope": "Penjelasan Bahasa Indonesia tentang mekanisme, skrining, diagnosis, risiko dan tindak lanjut DMG."
+    },
+    {
+      "title": "Gandolfi A, Philipson LH, Naylor RN. Diagnosis and Clinical Management of Monogenic Diabetes. NCBI Bookshelf. Updated 12 August 2026.",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK563964/",
+      "scope": "MODY dan diabetes monogenik: pola klinis, tes genetik, dan prinsip tata laksana menurut subtipe."
     }
   ]
 }

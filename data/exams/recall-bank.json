@@ -1914,5 +1914,95 @@
     "sectionTitle": "Komplikasi Kronis Diabetes",
     "topic": "Komplikasi Kronis Diabetes",
     "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dm1-r01",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "Diabetes Melitus Tipe 1",
+    "front": "Apa masalah utama pada DM tipe 1?",
+    "back": "Destruksi sel beta (umumnya autoimun) menyebabkan defisiensi insulin berat/absolut.",
+    "hint": "Pabrik insulin rusak.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dm1-r02",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "Diabetes Melitus Tipe 1",
+    "front": "Apa fungsi autoantibodi dan C-peptide pada klasifikasi DM?",
+    "back": "Autoantibodi membantu mendeteksi autoimunitas; C-peptide memberi gambaran produksi insulin endogen. Keduanya ditafsirkan bersama konteks klinis.",
+    "hint": "GAD dulu pada evaluasi dewasa yang dicurigai DM1; C-peptide perlu konteks.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "dm1-r03",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "Diabetes Melitus Tipe 1",
+    "front": "Apa beda tugas insulin basal dan bolus?",
+    "back": "Basal memenuhi kebutuhan insulin latar belakang; bolus menutup kebutuhan saat makan dan koreksi glukosa.",
+    "hint": "Basal = dasar; bolus = makan/koreksi.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "mody-r01",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "MODY",
+    "front": "Apa tiga petunjuk yang membuat kita curiga MODY?",
+    "back": "Onset usia muda, fenotipe tidak khas DM1/DM2, dan riwayat diabetes pada beberapa generasi. Konfirmasi membutuhkan tes genetik.",
+    "hint": "Gen–Generasi–Genetik.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "mody-r02",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "MODY",
+    "front": "Apa pola umum GCK-MODY?",
+    "back": "Hiperglikemia puasa ringan dan stabil; pada kondisi nonhamil sering tidak memerlukan obat.",
+    "hint": "GCK = gula kecil, stabil, tidak progresif.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "lada-r01",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "LADA",
+    "front": "LADA itu apa?",
+    "back": "Diabetes autoimun pada dewasa dengan kehilangan fungsi sel beta yang berjalan lebih lambat; istilahnya berada dalam spektrum DM tipe 1.",
+    "hint": "Dewasa + autoimun + insulin turun perlahan.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "gdm-r01",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "Diabetes Melitus Gestasional",
+    "front": "Kapan skrining DM gestasional dilakukan?",
+    "back": "Umumnya pada usia kehamilan 24–28 minggu bila diabetes belum ditemukan sebelumnya; kelompok berisiko dapat diperiksa lebih awal.",
+    "hint": "24–28 minggu.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "gdm-r02",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "Diabetes Melitus Gestasional",
+    "front": "Apa ambang TTGO 75 g satu tahap untuk DMG?",
+    "back": "Puasa ≥92 mg/dL, 1 jam ≥180 mg/dL, atau 2 jam ≥153 mg/dL; satu nilai memenuhi ambang sudah cukup pada strategi ini.",
+    "hint": "PU–SA–DU: 92–180–153.",
+    "reviewStatus": "draft-review-needed"
+  },
+  {
+    "id": "gdm-r03",
+    "track": "clinical",
+    "discipline": "Endokrin",
+    "topic": "Diabetes Melitus Gestasional",
+    "front": "Apa target glukosa umum pada DM gestasional?",
+    "back": "Puasa <95 mg/dL; 1 jam setelah makan <140 mg/dL; atau 2 jam setelah makan <120 mg/dL.",
+    "hint": "95–140–120, ingat satuan mg/dL dan waktu cek.",
+    "reviewStatus": "draft-review-needed"
   }
 ]

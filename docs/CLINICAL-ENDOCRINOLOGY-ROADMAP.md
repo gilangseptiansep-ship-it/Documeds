@@ -84,3 +84,15 @@ Tidak semua topik memerlukan seluruh subbagian dengan kedalaman sama. Hindari me
 - Link video diperiksa; video adalah sumber pendamping, bukan pengganti pedoman.
 - Periksa ulang rute artikel, JSON, ID soal/recall, dan pemuatan Exam Center sebelum commit.
 - Catat versi dan tanggal referensi.
+
+
+## Diabetes mellitus — expansion v6 (3 December 2026)
+
+- [x] DM tipe 1: autoimunitas sel beta, autoantibodi, C-peptide, insulin replacement, honeymoon period, red flags DKA.
+- [x] MODY & LADA: pembeda konseptual, peran tes genetik, autoantibodi, C-peptide, batas istilah LADA.
+- [x] Diabetes gestasional: mekanisme plasenta, skrining awal/24–28 minggu, strategi TTGO 75 g satu tahap, target glukosa, terapi dan postpartum follow-up.
+- [x] Tambahkan ilustrasi SVG orisinal dan caption sumber konsep ke halaman.
+- [x] Tambahkan 9 soal klinis draft dan 9 kartu recall draft ke Exam Center.
+- [ ] Review independen klinisi/endokrinolog dan validasi tampilan interaktif di browser.
+
+Semua diagram baru dibuat untuk Documeds. Referensi yang tercantum di bawah gambar adalah sumber dasar konsep, bukan klaim bahwa diagram guideline/buku direproduksi.

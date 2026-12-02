@@ -27,3 +27,30 @@
 .doki-number-anchor p,.doki-red-flag p{margin:0;font-size:.87rem;line-height:1.55}
 @media(max-width:640px){.doki-six-layer__grid{grid-template-columns:1fr}.doki-layer{padding:13px}}
 @media(prefers-reduced-motion:no-preference){.doki-layer{transition:transform .18s ease,box-shadow .18s ease}.doki-layer:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,83,67,.07)}}
+
+
+/* DOKI v6 — bahasa sehari-hari, visual yang menempel, dan sumber yang transparan */
+.doki-friendly{margin:18px 0;padding:clamp(16px,3vw,24px);border:1px solid #d8e9e0;border-radius:22px;background:linear-gradient(145deg,#f5fbf7 0%,#f5f8ff 100%)}
+.doki-friendly__top{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.doki-friendly__top img{width:62px;height:68px;object-fit:contain;flex:0 0 auto}
+.doki-friendly__top h2{margin:0;color:#214e49;font-size:1.22rem}
+.doki-friendly__top p{margin:3px 0 0;color:#607b79;font-size:.86rem}
+.doki-friendly__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.doki-friendly__item{background:#fff;border:1px solid #e0ebe6;border-radius:15px;padding:14px;min-width:0}
+.doki-friendly__item .tag{display:inline-block;font-size:.68rem;font-weight:900;letter-spacing:.08em;color:#347e6a;margin-bottom:5px}
+.doki-friendly__item h3{margin:0 0 6px;color:#244d4b;font-size:1rem}
+.doki-friendly__item p,.doki-friendly__item li{margin:5px 0;color:#465f65;font-size:.88rem;line-height:1.58}
+.doki-friendly__item ul,.doki-friendly__item ol{padding-left:19px;margin:6px 0}
+.doki-friendly__item--wide{grid-column:1/-1}
+.doki-friendly__memory{margin-top:11px;padding:12px 14px;border-radius:13px;background:#e7f4ec;color:#2b6654;font-size:.9rem}
+.doki-friendly__limit{font-size:.77rem!important;color:#748888!important;border-top:1px dashed #dce8e2;padding-top:7px;margin-top:8px!important}
+.doki-source{font-size:.74rem;color:#71838a;margin:7px 3px 1px;line-height:1.45}
+.doki-diagram{display:block;width:100%;height:auto;border-radius:15px;background:#fbfdfb}
+.figure--doki{padding:12px;background:#fff}
+.figure--doki figcaption{font-size:.82rem;line-height:1.55}
+.figure--doki .doki-source{display:block;margin-top:7px}
+@media(max-width:640px){.doki-friendly__grid{grid-template-columns:1fr}.doki-friendly__item--wide{grid-column:auto}.doki-friendly__top img{width:50px;height:56px}}
+
+/* Source links under original Documeds illustrations */
+.doki-source a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;font-weight:700}
+.doki-source a:hover{text-decoration-style:solid}

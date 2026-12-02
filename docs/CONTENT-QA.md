@@ -63,3 +63,12 @@ Gunakan checklist ini sebelum artikel dipublikasikan atau diperbarui.
 - [ ] Angka, red flags, dan langkah klinis tetap sesuai sumber pedoman yang dirujuk.
 - [ ] Video diberi label bahasa, pembuat, tahun/usia sumber, dan keterbatasan sebagai materi pendamping.
 - [ ] Jika video lokal yang sesuai belum ditemukan, gunakan bacaan/visual resmi yang tervalidasi daripada membuat tautan yang tidak pasti.
+
+
+## Clinical diabetes v6
+- DM tipe 1: gunakan ADA/EASD Consensus 2026 untuk klasifikasi dewasa, autoantibodi, C-peptide, insulin replacement; gunakan panduan pediatrik khusus untuk dosis/anak.
+- MODY: tes genetik diperlukan untuk konfirmasi; GCK, HNF1A, dan HNF4A tidak boleh disederhanakan menjadi satu terapi.
+- LADA: istilah klinis tanpa kriteria universal; rujukan ADA/EASD 2026 memandangnya sebagai spektrum DM tipe 1.
+- DM gestasional: jelaskan strategi satu tahap 75 g dan jangan mencampur ambang strategi dua tahap; cantumkan protokol lokal.
+- Semua SVG baru merupakan ilustrasi orisinal dan menyertakan alt text serta sumber dasar konsep pada caption.
+- 9 soal baru dan 9 recall baru tetap draft-review-needed.

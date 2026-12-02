@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">Mekanisme sederhana diabetes melitus gestasional</title><desc id="desc">Diagram edukasi orisinal Documeds dengan teks berbahasa Indonesia.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbf7"/><stop offset="1" stop-color="#f1f5ff"/></linearGradient>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4b8e80"/></marker>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#214653}.title{font-size:28px;font-weight:700}.h{font-size:20px;font-weight:700}.t{font-size:17px}.small{font-size:14px;fill:#5b747a}.card{fill:#fff;stroke:#d9e9e2;stroke-width:2}.green{fill:#e2f3e9;stroke:#85bda2;stroke-width:2}.blue{fill:#e9f0fd;stroke:#9cb4df;stroke-width:2}.yellow{fill:#fff5d9;stroke:#e2c36c;stroke-width:2}.red{fill:#fff0ed;stroke:#e2a69a;stroke-width:2}.arrow{stroke:#4b8e80;stroke-width:4;fill:none;marker-end:url(#arrow)}.muted{stroke:#8ba4a8;stroke-width:3;fill:none}</style>
+</defs>
+<rect x="8" y="8" width="984" height="444" rx="28" fill="url(#bg)" stroke="#deebe5" stroke-width="2"/>
+
+<text x="40" y="52" class="title">Kenapa gula darah bisa naik saat hamil?</text>
+<rect x="40" y="92" width="270" height="220" rx="22" class="blue"/>
+<text x="175" y="130" text-anchor="middle" class="h">Plasenta</text>
+<path d="M175 155 C120 155 116 220 175 260 C234 220 230 155 175 155Z" fill="#e7a4a1" stroke="#c77b7b" stroke-width="3"/>
+<path d="M150 188 C165 168 187 168 202 188 M151 211 C169 196 182 196 200 211 M160 233 C175 221 184 221 193 233" fill="none" stroke="#fff" stroke-width="4"/>
+<text x="175" y="286" text-anchor="middle" class="small">Hormon kehamilan meningkat</text>
+<path d="M312 203 L372 203" class="arrow"/>
+<rect x="380" y="92" width="260" height="220" rx="22" class="yellow"/>
+<text x="510" y="130" text-anchor="middle" class="h">Tubuh ibu</text>
+<circle cx="510" cy="190" r="40" fill="#f1c58d" stroke="#d49c5a" stroke-width="3"/><path d="M475 194 Q510 145 545 194" fill="none" stroke="#fff" stroke-width="7"/>
+<text x="510" y="253" text-anchor="middle" class="t">Insulin kurang efektif</text><text x="510" y="278" text-anchor="middle" class="small">Pankreas harus bekerja ekstra</text>
+<path d="M642 203 L702 203" class="arrow"/>
+<rect x="710" y="92" width="250" height="220" rx="22" class="red"/>
+<text x="835" y="130" text-anchor="middle" class="h">Bila tak terimbangi</text>
+<circle cx="835" cy="190" r="43" fill="#f5b0a5" stroke="#ce8176" stroke-width="3"/><text x="835" y="198" text-anchor="middle" class="h">↑ Gula</text>
+<text x="835" y="253" text-anchor="middle" class="t">Gula ibu meningkat</text><text x="835" y="278" text-anchor="middle" class="small">Glukosa dapat menuju janin</text>
+<path d="M835 313 L835 350" class="arrow"/>
+<rect x="260" y="357" width="480" height="68" rx="18" class="green"/>
+<text x="500" y="386" text-anchor="middle" class="h">Janin menerima lebih banyak glukosa</text><text x="500" y="410" text-anchor="middle" class="small">Janin merespons dengan membuat insulin sendiri.</text>
+
+</svg>

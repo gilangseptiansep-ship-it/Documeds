@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">DM tipe 1: kerusakan sel beta oleh autoimunitas dan kekurangan insulin</title><desc id="desc">Diagram edukasi orisinal Documeds dengan teks berbahasa Indonesia.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbf7"/><stop offset="1" stop-color="#f1f5ff"/></linearGradient>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4b8e80"/></marker>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#214653}.title{font-size:28px;font-weight:700}.h{font-size:20px;font-weight:700}.t{font-size:17px}.small{font-size:14px;fill:#5b747a}.card{fill:#fff;stroke:#d9e9e2;stroke-width:2}.green{fill:#e2f3e9;stroke:#85bda2;stroke-width:2}.blue{fill:#e9f0fd;stroke:#9cb4df;stroke-width:2}.yellow{fill:#fff5d9;stroke:#e2c36c;stroke-width:2}.red{fill:#fff0ed;stroke:#e2a69a;stroke-width:2}.arrow{stroke:#4b8e80;stroke-width:4;fill:none;marker-end:url(#arrow)}.muted{stroke:#8ba4a8;stroke-width:3;fill:none}</style>
+</defs>
+<rect x="8" y="8" width="984" height="444" rx="28" fill="url(#bg)" stroke="#deebe5" stroke-width="2"/>
+
+<text x="40" y="52" class="title">DM tipe 1: pabrik insulin diserang keliru</text>
+<rect x="38" y="86" width="430" height="270" rx="22" class="green"/>
+<text x="65" y="122" class="h">Pankreas bekerja normal</text>
+<path d="M92 200 C125 160 220 164 265 190 C300 211 276 250 220 258 C158 268 98 245 92 200Z" fill="#efb26f" stroke="#c88b52" stroke-width="3"/>
+<circle cx="165" cy="212" r="20" fill="#8cc7a7" stroke="#4b9677" stroke-width="3"/><circle cx="216" cy="220" r="16" fill="#8cc7a7" stroke="#4b9677" stroke-width="3"/>
+<text x="118" y="292" class="t">Sel beta membuat insulin</text>
+<path d="M284 213 C345 213 354 213 390 213" class="arrow"/>
+<rect x="355" y="174" width="82" height="78" rx="16" class="blue"/>
+<circle cx="386" cy="204" r="12" fill="none" stroke="#d7a73c" stroke-width="6"/><path d="M398 204 H424 V211 H416 V219 H407 V211 H398 Z" fill="#d7a73c"/><text x="366" y="235" class="small">Insulin</text>
+<text x="67" y="332" class="small">Insulin membantu glukosa masuk ke otot dan lemak.</text>
+<rect x="532" y="86" width="430" height="270" rx="22" class="red"/>
+<text x="558" y="122" class="h">Pada DM tipe 1</text>
+<path d="M592 205 C625 165 720 169 765 195 C800 216 776 255 720 263 C658 273 598 250 592 205Z" fill="#efb26f" stroke="#c88b52" stroke-width="3"/>
+<circle cx="665" cy="216" r="18" fill="#f3c1b8" stroke="#c96761" stroke-width="3"/><circle cx="719" cy="220" r="15" fill="#f3c1b8" stroke="#c96761" stroke-width="3"/>
+<circle cx="622" cy="158" r="16" fill="#dc7770"/><circle cx="700" cy="151" r="13" fill="#dc7770"/><circle cx="771" cy="163" r="15" fill="#dc7770"/>
+<path d="M622 174 L650 197 M700 165 L691 197 M771 178 L749 201" stroke="#c45d58" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="564" y="292" class="t">Sistem imun merusak sel beta</text>
+<text x="564" y="318" class="small">Insulin jadi sangat sedikit / tidak cukup.</text>
+<path d="M466 215 L520 215" class="arrow"/>
+<rect x="245" y="382" width="510" height="48" rx="18" class="yellow"/>
+<text x="500" y="412" text-anchor="middle" class="h">Akibat: glukosa menumpuk, tubuh berisiko membentuk keton</text>
+
+</svg>

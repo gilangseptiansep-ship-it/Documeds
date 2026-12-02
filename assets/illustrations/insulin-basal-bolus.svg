@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">Konsep insulin basal dan bolus pada DM tipe 1</title><desc id="desc">Diagram edukasi orisinal Documeds dengan teks berbahasa Indonesia.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbf7"/><stop offset="1" stop-color="#f1f5ff"/></linearGradient>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4b8e80"/></marker>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#214653}.title{font-size:28px;font-weight:700}.h{font-size:20px;font-weight:700}.t{font-size:17px}.small{font-size:14px;fill:#5b747a}.card{fill:#fff;stroke:#d9e9e2;stroke-width:2}.green{fill:#e2f3e9;stroke:#85bda2;stroke-width:2}.blue{fill:#e9f0fd;stroke:#9cb4df;stroke-width:2}.yellow{fill:#fff5d9;stroke:#e2c36c;stroke-width:2}.red{fill:#fff0ed;stroke:#e2a69a;stroke-width:2}.arrow{stroke:#4b8e80;stroke-width:4;fill:none;marker-end:url(#arrow)}.muted{stroke:#8ba4a8;stroke-width:3;fill:none}</style>
+</defs>
+<rect x="8" y="8" width="984" height="444" rx="28" fill="url(#bg)" stroke="#deebe5" stroke-width="2"/>
+
+<text x="40" y="52" class="title">Dua tugas insulin: jaga dasar + bantu waktu makan</text>
+<rect x="42" y="90" width="916" height="300" rx="22" class="card"/>
+<line x1="100" y1="330" x2="910" y2="330" stroke="#9cb0b5" stroke-width="3"/><line x1="100" y1="330" x2="100" y2="140" stroke="#9cb0b5" stroke-width="3"/>
+<text x="110" y="125" class="small">Gambaran kebutuhan insulin sepanjang hari (skema, bukan dosis)</text>
+<path d="M100 270 C180 265 235 270 290 268 S400 267 480 268 S600 267 690 268 S820 267 910 267" stroke="#348c79" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M100 268 C150 268 165 150 200 150 C236 150 250 268 330 268 C375 268 390 150 425 150 C460 150 478 268 560 268 C610 268 625 150 660 150 C695 150 715 268 910 268" stroke="#df9a46" stroke-width="8" fill="none" stroke-linecap="round"/>
+<text x="140" y="302" class="small">Basal: latar belakang</text><text x="166" y="176" class="small">Bolus</text><text x="390" y="176" class="small">Bolus</text><text x="625" y="176" class="small">Bolus</text>
+<text x="200" y="360" text-anchor="middle" class="t">Pagi</text><text x="425" y="360" text-anchor="middle" class="t">Siang</text><text x="660" y="360" text-anchor="middle" class="t">Malam</text>
+<text x="500" y="420" text-anchor="middle" class="small">Basal menjaga kebutuhan saat tidak makan; bolus menutup kebutuhan makan/koreksi.</text>
+
+</svg>

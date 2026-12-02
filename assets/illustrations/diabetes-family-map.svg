@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">Peta jenis diabetes melitus untuk membantu klasifikasi</title><desc id="desc">Diagram edukasi orisinal Documeds dengan teks berbahasa Indonesia.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbf7"/><stop offset="1" stop-color="#f1f5ff"/></linearGradient>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4b8e80"/></marker>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#214653}.title{font-size:28px;font-weight:700}.h{font-size:20px;font-weight:700}.t{font-size:17px}.small{font-size:14px;fill:#5b747a}.card{fill:#fff;stroke:#d9e9e2;stroke-width:2}.green{fill:#e2f3e9;stroke:#85bda2;stroke-width:2}.blue{fill:#e9f0fd;stroke:#9cb4df;stroke-width:2}.yellow{fill:#fff5d9;stroke:#e2c36c;stroke-width:2}.red{fill:#fff0ed;stroke:#e2a69a;stroke-width:2}.arrow{stroke:#4b8e80;stroke-width:4;fill:none;marker-end:url(#arrow)}.muted{stroke:#8ba4a8;stroke-width:3;fill:none}</style>
+</defs>
+<rect x="8" y="8" width="984" height="444" rx="28" fill="url(#bg)" stroke="#deebe5" stroke-width="2"/>
+
+<text x="40" y="52" class="title">Diabetes itu bukan satu jenis saja</text>
+<rect x="35" y="92" width="286" height="128" rx="20" class="blue"/><text x="62" y="128" class="h">DM tipe 1</text><text x="62" y="160" class="t">Sel beta rusak karena</text><text x="62" y="185" class="t">autoimun → insulin kurang berat</text>
+<rect x="357" y="92" width="286" height="128" rx="20" class="green"/><text x="384" y="128" class="h">DM tipe 2</text><text x="384" y="160" class="t">Insulin kurang efektif</text><text x="384" y="185" class="t">+ sel beta kewalahan bertahap</text>
+<rect x="679" y="92" width="286" height="128" rx="20" class="yellow"/><text x="706" y="128" class="h">MODY</text><text x="706" y="160" class="t">Perubahan satu gen</text><text x="706" y="185" class="t">yang mengatur kerja sel beta</text>
+<rect x="194" y="263" width="286" height="128" rx="20" class="red"/><text x="221" y="299" class="h">LADA</text><text x="221" y="331" class="t">Autoimun pada usia dewasa,</text><text x="221" y="356" class="t">perjalanan biasanya lebih lambat</text>
+<rect x="520" y="263" width="286" height="128" rx="20" class="blue"/><text x="547" y="299" class="h">DM gestasional</text><text x="547" y="331" class="t">Hiperglikemia yang dikenali</text><text x="547" y="356" class="t">saat kehamilan</text>
+<text x="500" y="428" text-anchor="middle" class="small">Ada juga diabetes spesifik akibat penyakit pankreas, obat, atau kondisi genetik lain.</text>
+
+</svg>

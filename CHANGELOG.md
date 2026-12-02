@@ -44,3 +44,13 @@
 - Menambahkan stylesheet reusable `assets/css/doki-learning-notes.css` dan contoh komponen 6-Lapis pada `materials/_template/material-template.html`.
 - Memperbarui roadmap, style guide, template unit, README, dan checklist editorial/clinical QA.
 - PDF sumber tidak dimasukkan ke repository/ZIP. Narasi, diagram, mnemonic, dan soal Documeds harus ditulis/dirancang secara mandiri; data dosis dan rekomendasi perlu verifikasi guideline terbaru.
+
+
+## 2026-12-03 — Clinical Diabetes Learning Upgrade v6
+- Applied the DOKI 6-Lapis plain-language learning format directly to the existing DM2, DKA/HHS, hypoglycemia, and chronic-complication learning pages.
+- Added three new Clinical Library articles: Type 1 diabetes, monogenic diabetes (MODY & LADA), and gestational diabetes.
+- Added original Documeds SVG diagrams for type 1 autoimmunity, diabetes classification, MODY/LADA comparison, gestational diabetes physiology, and basal-bolus insulin concepts. Each diagram includes a caption and source-of-concept note.
+- Rewrote quick explanations in simpler Indonesian, added analogy limits, diagnostic traps, memory lines, and case clues.
+- Added 9 draft clinical MCQs and 9 draft recall cards, connected them to Exam Center, dashboard routes, and content map.
+- Updated sources using ADA Standards of Care 2026, the ADA/EASD 2026 Type 1 Diabetes Consensus Report (published December 2026), and Kemenkes RI's 20 November 2026 GDM explainer.
+- All new clinical questions and content remain draft pending independent clinician review.

@@ -50,3 +50,13 @@ Gunakan `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md` sebagai pola utama:
 - Angka yang berasal dari catatan lama atau hasil ekstraksi PDF harus diverifikasi ulang sebelum diterbitkan.
 - Konten klinis dan soal berstatus draft sampai melalui review klinis independen.
 - Catatan pribadi/bimbel dapat membantu pemetaan topik, tetapi Documeds harus menulis narasi, struktur, soal, diagram, dan mnemonic secara orisinal.
+
+## Pembaruan v8 — keterbacaan dan penempatan visual
+- Mulai dari bahasa sehari-hari, lalu letakkan istilah medis yang benar di dekat penjelasannya: contoh `darah terlalu asam (asidosis)`.
+- Hindari satu paragraf yang memuat banyak gagasan. Pecah menjadi kalimat atau langkah pendek.
+- Untuk setiap subbab Preclinical, tampilkan satu kalimat **DOKI ringkas** sebelum pembahasan rinci.
+- Quick Learn harus bisa dipahami mahasiswa yang baru pertama kali belajar topik tersebut. Deep Learn boleh lebih teknis, tetapi istilah baru harus dijelaskan atau tersedia di Kamus DOKI.
+- Jangan memaksakan analogi. Gunakan satu analogi yang konsisten, jelaskan batas analoginya, dan jangan biarkan analogi menggantikan mekanisme medis.
+- Gambar tidak wajib ada pada setiap materi. Masukkan gambar hanya bila membantu mengenali anatomi, memahami mekanisme, membandingkan kondisi, atau mengingat langkah penting.
+- Galeri anatomi umum berada di Visual Lab dan bersifat opsional. Gambar khusus topik ditempatkan dekat bagian yang menjelaskannya.
+- Setiap gambar eksternal harus memiliki sumber, pembuat, dan lisensi/izin yang sesuai. Tautan sumber saja tidak otomatis memberi izin untuk menyalin gambar.

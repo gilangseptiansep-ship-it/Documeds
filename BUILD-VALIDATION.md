@@ -37,3 +37,7 @@ Tanggal pemeriksaan: 3 Desember 2026
 
 ## Batas pemeriksaan
 Browser interaktif tidak dijalankan pada lingkungan ini. Lakukan smoke test setelah Push ke GitHub Pages: buka tiga halaman baru, klik gambar/tautan, jalankan satu set quiz klinis, cek kartu recall, dan periksa Console browser. Seluruh soal klinis baru tetap `draft-review-needed`; materi perlu review independen dokter/pendidik klinis sebelum dianggap siap untuk praktik atau ujian resmi.
+
+
+## v8 Readability and Visual Placement
+See `docs/BUILD-VALIDATION-v8.md` for the latest static validation results, including the Visual Lab gallery relocation and DOKI plain-language takeaways.

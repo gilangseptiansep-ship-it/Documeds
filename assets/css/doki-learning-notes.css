@@ -91,3 +91,18 @@
 .doki-gampangnya{margin:13px 0 0;padding:12px 14px;border-radius:14px;background:#edf7f0;border:1px solid #d4e9db;color:#315c4a}
 .doki-gampangnya strong{display:block;font-size:.8rem;margin-bottom:4px;color:#277653}
 .doki-gampangnya p{margin:0;font-size:.91rem;line-height:1.55;color:#3f6254}
+
+
+/* v8: optional visual atlas stays out of the main reading flow */
+.visual-starter-details{margin:14px 0 18px;border:1px solid #dce9e2;border-radius:16px;background:#fbfdfb;overflow:hidden}
+.visual-starter-details>summary{cursor:pointer;list-style:none;padding:13px 16px;color:#285c50;font-weight:800;font-size:.92rem;display:flex;align-items:center;gap:8px}
+.visual-starter-details>summary::-webkit-details-marker{display:none}
+.visual-starter-details>summary:after{content:'＋';margin-left:auto;color:#4a8c78;font-size:1.05rem}
+.visual-starter-details[open]>summary:after{content:'−'}
+.visual-starter-details .endocrine-source-gallery{margin:0;border:0;border-top:1px solid #e4eee8;border-radius:0;box-shadow:none}
+.doki-reading-guide{margin:0 0 16px;padding:12px 15px;border-left:4px solid #6aaa91;border-radius:0 12px 12px 0;background:#f2f8f4;color:#45635a}
+.doki-reading-guide strong{display:block;margin-bottom:4px;color:#285c50}
+.doki-reading-guide p{margin:0;font-size:.86rem;line-height:1.55}
+.section-takeaway{margin:10px 0 14px;padding:11px 13px;border-left:4px solid #6aaa91;border-radius:0 12px 12px 0;background:#f2f8f4}
+.section-takeaway strong{display:block;margin-bottom:3px;color:#286253;font-size:.78rem}
+.section-takeaway p{margin:0;color:#3f5d55;font-size:.88rem;line-height:1.55}

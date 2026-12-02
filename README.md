@@ -129,3 +129,7 @@ Lihat `docs/DOKI-6-LAPIS-NOTE-SYSTEM.md`, `docs/LEARNING-NOTES-STYLE-GUIDE.md`, 
 
 ### Endocrine Learning v7
 This iteration prioritizes easier Indonesian explanations and source-credited medical visuals. Sourced Servier Medical Art images are embedded from the publisher's site under CC BY 4.0, with attribution on each figure. See `docs/MEDIA-SOURCES-AND-LICENSES.md` for the complete image ledger.
+
+
+## Readability & visual placement (v8)
+Lihat `docs/READABILITY-AND-VISUAL-AUDIT-v8.md` untuk catatan penyederhanaan bahasa, penempatan galeri Visual Lab, serta pemeriksaan konsistensi gaya DOKI.

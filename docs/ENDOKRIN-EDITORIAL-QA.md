@@ -33,3 +33,12 @@ Gunakan daftar ini sebelum status materi diubah dari draft menjadi siap belajar.
 - [ ] Tautan lokal dan tombol kembali berfungsi.
 - [ ] Layout responsif dan diagram dapat dibaca di ponsel.
 - [ ] Versi, changelog, dan status review diperbarui.
+
+## Tambahan pemeriksaan keterbacaan v8
+- [ ] Pembuka topik menjelaskan masalah dengan bahasa sederhana.
+- [ ] Istilah medis utama langsung diberi arti singkat pada penyebutan awal.
+- [ ] Tiap subbab memiliki satu ringkasan DOKI yang mudah diucapkan kembali.
+- [ ] Analogi konsisten dan batas analoginya disebutkan bila berpotensi disalahpahami.
+- [ ] Gambar hanya ditempatkan bila membantu; tidak menutup atau mendahului alur materi utama.
+- [ ] Galeri umum berada di Visual Lab, bukan di atas materi yang sedang dibaca.
+- [ ] Deep Learn tetap mempertahankan istilah ilmiah, angka, dan detail penting; bahasa sederhana tidak boleh menghilangkan ketepatan medis.

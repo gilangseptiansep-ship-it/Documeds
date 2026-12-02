@@ -6,7 +6,7 @@
       "id": "u01",
       "title": "Fondasi Sistem Endokrin",
       "eyebrow": "UNIT 01 · GENERAL ENDOCRINOLOGY",
-      "subtitle": "Kenali cara tubuh mengirim pesan melalui hormon.",
+      "subtitle": "Kenali cara tubuh saling mengirim pesan memakai hormon.",
       "level": "Fondasi",
       "icon": "📨",
       "objectives": [
@@ -15,40 +15,45 @@
         "Menjelaskan hubungan hormon, reseptor, dan sel target.",
         "Menerangkan stimulus sekresi hormon dan prinsip umpan balik."
       ],
-      "quick_intro": "Sistem endokrin adalah jaringan komunikasi kimia tubuh. Kelenjar atau sel tertentu melepas hormon; hormon kemudian berikatan dengan reseptor pada sel target untuk mengubah aktivitasnya.",
+      "quick_intro": "Tubuh punya sistem pesan. Kelenjar melepas hormon ke darah; hormon lalu bertemu penerima pesan (reseptor) di sel sasaran. Setelah pesan diterima, kerja sel bisa berubah.",
       "quick_points": [
-        "Hormon adalah pembawa pesan kimia, bukan “energi” atau enzim.",
-        "Sel target merespons karena memiliki reseptor yang sesuai.",
-        "Hormon peptida/protein umumnya berikatan dengan reseptor membran.",
-        "Hormon steroid dan hormon tiroid umumnya bekerja melalui reseptor intraseluler/nuklir.",
-        "Umpan balik negatif merupakan pola regulasi yang paling umum."
+        "Endokrin: pesan hormon dibawa darah ke bagian tubuh yang jauh.",
+        "Parakrin: pesan diberikan ke sel yang berada di dekat pengirim.",
+        "Autokrin: sel mengirim pesan yang memengaruhi dirinya sendiri.",
+        "Sel hanya merespons hormon jika memiliki reseptor yang cocok.",
+        "Umpan balik negatif bekerja seperti termostat: saat hasil sudah cukup, rangsangan dikurangi."
       ],
-      "analogy": "Bayangkan sistem endokrin seperti layanan pesan. Kelenjar adalah pengirim, hormon adalah pesannya, darah adalah jalur pengiriman, dan reseptor adalah alamat penerima. Pesan hanya efektif bila sampai ke sel yang memiliki “alamat” yang sesuai.",
+      "analogy": "Bayangkan layanan pesan: kelenjar adalah pengirim, hormon adalah isi pesan, darah adalah jalan pengiriman, dan reseptor adalah alamat penerima. Pesan hanya dibaca oleh sel yang punya alamat yang cocok.",
       "sections": [
         {
           "title": "1. Apa yang dimaksud komunikasi endokrin?",
           "html": "<p>Komunikasi <strong>endokrin</strong> terjadi ketika sel melepas hormon ke cairan ekstraseluler dan, umumnya, ke sirkulasi darah untuk mencapai sel target yang relatif jauh. Sistem ini membantu mengatur metabolisme, pertumbuhan, reproduksi, respons stres, serta keseimbangan cairan dan elektrolit.</p><div class=\"table-wrap\"><table><thead><tr><th>Jenis sinyal</th><th>Arah kerja</th><th>Contoh</th></tr></thead><tbody><tr><td>Endokrin</td><td>Menuju target yang jauh melalui darah.</td><td>Insulin pankreas memengaruhi hati, otot, dan jaringan adiposa.</td></tr><tr><td>Parakrin</td><td>Menuju sel di sekitar sumber sinyal.</td><td>Somatostatin lokal memodulasi sel lain di pulau pankreas.</td></tr><tr><td>Autokrin</td><td>Memengaruhi sel yang mengeluarkan sinyal itu sendiri.</td><td>Beberapa faktor pertumbuhan dan sitokin.</td></tr><tr><td>Sinaptik</td><td>Neuron melepas neurotransmiter ke celah sinaps.</td><td>Asetilkolin pada sinaps neuromuskular.</td></tr><tr><td>Neuroendokrin</td><td>Neuron melepas neurohormon ke darah.</td><td>Neuron hipotalamus menghasilkan ADH dan oksitosin.</td></tr></tbody></table></div><p><strong>Istilah:</strong> <button class=\"term-link\" data-term=\"sel-target\">sel target</button> adalah sel yang mempunyai reseptor untuk suatu sinyal. <button class=\"term-link\" data-term=\"homeostasis\">Homeostasis</button> berarti kemampuan tubuh menjaga lingkungan internal tetap berada dalam rentang yang sesuai.</p>",
-          "diagram": "endocrine-map.svg"
+          "diagram": "endocrine-map.svg",
+          "takeaway": "Endokrin berarti pesan hormon dikirim lewat darah ke bagian tubuh yang jauh. Parakrin bekerja ke sel tetangga, sedangkan autokrin memengaruhi sel pengirim sendiri."
         },
         {
           "title": "2. Klasifikasi hormon",
           "html": "<p>Hormon dapat dikelompokkan berdasarkan struktur kimianya. Pengelompokan ini membantu memprediksi cara hormon disimpan, dilepas, dibawa dalam darah, dan berikatan dengan reseptor.</p><div class=\"table-wrap\"><table><thead><tr><th>Kelas</th><th>Sifat umum</th><th>Contoh</th><th>Reseptor yang lazim</th></tr></thead><tbody><tr><td>Peptida/protein</td><td>Larut air; umumnya disimpan dalam vesikel sekretorik.</td><td>Insulin, glukagon, ACTH, TSH, ADH.</td><td>Membran sel.</td></tr><tr><td>Steroid</td><td>Turunan kolesterol; lipofilik; umumnya disintesis sesuai kebutuhan.</td><td>Kortisol, aldosteron, estrogen, testosteron.</td><td>Intraseluler/nuklir.</td></tr><tr><td>Amina</td><td>Turunan asam amino tirosin atau triptofan; perilakunya bervariasi.</td><td>Katekolamin, T3, T4, melatonin.</td><td>Katekolamin: membran; hormon tiroid: terutama nuklir.</td></tr><tr><td>Eikosanoid</td><td>Turunan asam lemak; banyak bekerja lokal.</td><td>Prostaglandin, leukotrien.</td><td>Beragam reseptor membran.</td></tr></tbody></table></div><div class=\"callout warning\"><strong>Jangan hafal aturan yang terlalu kaku.</strong> Hormon tiroid berasal dari tirosin tetapi bersifat lipofilik dan bekerja terutama melalui reseptor nuklir. Jadi, kelas kimia dan lokasi reseptor perlu dipahami sebagai pola umum, bukan tanpa pengecualian.</div>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Bentuk kimia hormon membantu kita menebak bagaimana hormon disimpan, dibawa dalam darah, dan diterima sel."
         },
         {
           "title": "3. Reseptor dan jalur sinyal",
           "html": "<p>Hormon tidak “memaksa” semua sel memberikan respons yang sama. Respons bergantung pada jenis reseptor, jumlah reseptor, jalur sinyal di dalam sel, serta kondisi sel target.</p><ul><li><strong>Reseptor membran:</strong> lazim untuk hormon peptida dan katekolamin. Sinyal dapat diteruskan melalui protein G, kanal ion, atau reseptor dengan aktivitas enzim kinase.</li><li><strong>Reseptor intraseluler:</strong> lazim untuk hormon steroid dan hormon tiroid. Kompleks hormon–reseptor dapat mengatur transkripsi gen.</li><li><strong>Second messenger:</strong> molekul di dalam sel yang meneruskan pesan dari reseptor, misalnya cAMP, IP3, DAG, dan Ca²⁺.</li></ul><div class=\"analogy\"><strong>Analogi sederhana</strong>Hormon adalah bel pintu, reseptor adalah tombol bel, sedangkan jalur sinyal adalah kabel menuju ruangan. Bel yang berbunyi belum tentu menghasilkan respons yang sama jika rangkaian kabel di dalam rumah berbeda.</div>",
-          "diagram": "hormone-signaling.svg"
+          "diagram": "hormone-signaling.svg",
+          "takeaway": "Hormon adalah pesan; reseptor adalah penerimanya. Tanpa reseptor yang cocok, sel tidak akan memberi respons yang diharapkan."
         },
         {
           "title": "4. Stimulus sekresi dan umpan balik",
           "html": "<p>Secara umum, sekresi hormon dapat dipicu oleh tiga jenis stimulus:</p><ol><li><strong>Humoral:</strong> perubahan zat dalam darah, seperti kadar glukosa, kalsium, atau kalium.</li><li><strong>Hormonal:</strong> satu hormon merangsang kelenjar lain; misalnya TSH merangsang tiroid.</li><li><strong>Neural:</strong> impuls saraf memicu pelepasan hormon; misalnya aktivasi simpatis merangsang medula adrenal.</li></ol><p><strong>Umpan balik negatif</strong> mengurangi rangsangan ketika respons atau hormon akhir sudah cukup. Contohnya, T3/T4 yang meningkat menekan TRH dan TSH. <strong>Umpan balik positif</strong> memperkuat rangsangan untuk proses tertentu; contohnya oksitosin saat persalinan, ketika regangan serviks memicu pelepasan oksitosin lebih lanjut hingga bayi lahir.</p><p>Umpan balik positif bukan berarti “baik”, dan umpan balik negatif bukan berarti “buruk”. Keduanya adalah pola regulasi.</p>",
-          "diagram": "endocrine-feedback.svg"
+          "diagram": "endocrine-feedback.svg",
+          "takeaway": "Tubuh mengatur hormon seperti termostat: saat hasil sudah cukup, rangsangan dikurangi; saat kurang, rangsangan ditambah."
         },
         {
           "title": "5. Transport, durasi kerja, dan metabolisme hormon",
           "html": "<p>Hormon larut air umumnya beredar bebas dalam plasma dan memiliki waktu paruh relatif singkat. Hormon lipofilik, seperti steroid dan hormon tiroid, banyak beredar terikat protein pembawa. Ikatan ini membantu transportasi dan menjadi semacam cadangan sirkulasi; fraksi bebas adalah bagian yang dapat berdifusi dan berinteraksi dengan reseptor.</p><p><strong>Waktu paruh</strong> adalah waktu yang diperlukan agar kadar suatu zat di dalam plasma turun menjadi setengahnya. Hormon dimetabolisme terutama di hati, ginjal, jaringan target, atau melalui enzim spesifik; produk metabolisme kemudian dikeluarkan melalui urin atau empedu sesuai jenisnya.</p><p>Respons hormon dipengaruhi oleh konsentrasi hormon, jumlah dan sensitivitas reseptor, protein pembawa, metabolisme, serta interaksi dengan hormon lain.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Ada hormon yang beredar bebas dan cepat hilang; ada yang menumpang protein pembawa sehingga bertahan lebih lama."
         }
       ],
       "topics": [
@@ -80,14 +85,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "Ingat pesan dan alamat",
-      "memory_hook": "Endokrin = pesan dikirim jauh lewat darah; parakrin = kirim ke tetangga; autokrin = mengirim pesan ke diri sendiri; sinaptik = pesan di celah antarneuron; neuroendokrin = neuron mengirim hormon ke darah. Pegangan reseptor: peptida/katekolamin umumnya di membran; steroid dan hormon tiroid umumnya bekerja lewat reseptor intraseluler."
+      "memory_title": "Pesan, tetangga, diri sendiri",
+      "memory_hook": "Endokrin = pesan dikirim jauh lewat darah. Parakrin = ke tetangga. Autokrin = ke diri sendiri. Sinaptik = pesan antarsel saraf. Neuroendokrin = sel saraf melepas hormon ke darah. Pegangan reseptor: peptida/katekolamin biasanya memakai reseptor membran; steroid dan hormon tiroid biasanya memakai reseptor di dalam sel."
     },
     {
       "id": "u02",
       "title": "Hipotalamus & Hipofisis",
       "eyebrow": "UNIT 02 · HYPOTHALAMUS & PITUITARY",
-      "subtitle": "Pusat koordinasi antara sistem saraf dan sistem hormon.",
+      "subtitle": "Pusat kendali otak mengatur kerja banyak kelenjar hormon.",
       "level": "Organ & sumbu",
       "icon": "🧠",
       "objectives": [
@@ -96,35 +101,39 @@
         "Mengidentifikasi hormon hipofisis anterior dan posterior.",
         "Menguraikan sumbu HPT, HPA, HPG, dan GH–IGF-1."
       ],
-      "quick_intro": "Hipotalamus menghubungkan sistem saraf dengan sistem endokrin. Hipofisis menerima kendali dari hipotalamus dan mengatur sejumlah kelenjar target.",
+      "quick_intro": "Hipotalamus memantau keadaan tubuh dan memberi instruksi ke hipofisis. Hipofisis lalu mengatur kelenjar lain, seperti tiroid dan adrenal. Kelenjar-kelenjar ini juga mengirim kabar balik ke otak.",
       "quick_points": [
-        "Hipofisis anterior membuat dan mensekresikan hormon tropik serta hormon lain.",
-        "Hipofisis posterior menyimpan dan melepaskan ADH serta oksitosin yang dibuat di hipotalamus.",
-        "TRH–TSH–T3/T4 adalah sumbu tiroid (HPT).",
-        "CRH–ACTH–kortisol adalah sumbu adrenal (HPA).",
-        "GnRH mengatur FSH dan LH; pola pulsatif penting untuk fungsi reproduksi."
+        "Hipotalamus menghubungkan kerja otak dengan sistem hormon.",
+        "Hipofisis anterior membuat beberapa hormon pengatur.",
+        "Hipofisis posterior menyimpan dan melepas ADH serta oksitosin yang dibuat di hipotalamus.",
+        "Hormon dari kelenjar target memberi umpan balik ke hipotalamus dan hipofisis.",
+        "Ingat tiga sumbu utama: HPT (tiroid), HPA (adrenal), dan HPG (reproduksi)."
       ],
-      "analogy": "Hipotalamus seperti pusat kendali, hipofisis seperti koordinator lapangan, dan kelenjar perifer seperti unit pelaksana. Namun, komunikasi ini dua arah: hormon dari kelenjar perifer juga memberi umpan balik ke pusat kendali.",
+      "analogy": "Bayangkan hipotalamus sebagai pusat koordinasi dan hipofisis sebagai koordinator lapangan. Hipofisis membagikan instruksi ke kelenjar lain, lalu menerima laporan balik agar perintah tidak berlebihan atau kurang.",
       "sections": [
         {
           "title": "1. Anatomi dan hubungan vaskular",
           "html": "<p>Hipotalamus berada di diensefalon, di bawah talamus, dan terhubung dengan hipofisis melalui <button class=\"term-link\" data-term=\"infundibulum\">infundibulum</button> (tangkai hipofisis). Hipofisis berada dalam fossa hipofisis pada tulang sfenoid.</p><p><strong>Adenohipofisis (lobus anterior)</strong> merupakan jaringan kelenjar. Hormon pengatur dari hipotalamus mencapai lobus anterior terutama melalui sistem portal hipotalamo-hipofisis. <strong>Neurohipofisis (lobus posterior)</strong> merupakan perpanjangan jaringan saraf; akson neuron hipotalamus berakhir di sana untuk menyimpan dan melepaskan ADH serta oksitosin.</p><div class=\"callout warning\"><strong>Jebakan konsep:</strong> hipofisis posterior tidak mensintesis ADH dan oksitosin. Kedua hormon dibuat di neuron hipotalamus, kemudian diangkut sepanjang akson menuju neurohipofisis untuk disimpan dan dilepas.</div>",
-          "diagram": "pituitary-axis.svg"
+          "diagram": "pituitary-axis.svg",
+          "takeaway": "Hipotalamus dan hipofisis terhubung lewat pembuluh darah serta tangkai hipofisis. Jalur ini membuat pesan dari otak sampai ke kelenjar dengan cepat dan terarah."
         },
         {
           "title": "2. Hormon hipofisis anterior dan posterior",
           "html": "<div class=\"table-wrap\"><table><thead><tr><th>Hormon</th><th>Sumber/pelepasan</th><th>Fungsi utama</th></tr></thead><tbody><tr><td>GH</td><td>Hipofisis anterior</td><td>Pertumbuhan dan metabolisme; sebagian efek pertumbuhan dimediasi IGF-1.</td></tr><tr><td>Prolaktin (PRL)</td><td>Hipofisis anterior</td><td>Produksi ASI; secara fisiologis dihambat tonik oleh dopamin.</td></tr><tr><td>TSH</td><td>Hipofisis anterior</td><td>Merangsang sintesis dan pelepasan hormon tiroid.</td></tr><tr><td>ACTH</td><td>Hipofisis anterior</td><td>Merangsang korteks adrenal, terutama produksi kortisol.</td></tr><tr><td>FSH</td><td>Hipofisis anterior</td><td>Fungsi granulosa pada ovarium dan Sertoli pada testis.</td></tr><tr><td>LH</td><td>Hipofisis anterior</td><td>Ovulasi/produksi progesteron di ovarium; produksi testosteron oleh sel Leydig.</td></tr><tr><td>ADH/vasopresin</td><td>Dibuat hipotalamus, dilepas posterior</td><td>Meningkatkan reabsorpsi air di ginjal melalui reseptor V2.</td></tr><tr><td>Oksitosin</td><td>Dibuat hipotalamus, dilepas posterior</td><td>Kontraksi uterus dan ejeksi ASI.</td></tr></tbody></table></div><p><strong>Catatan prolaktin:</strong> dopamin dari hipotalamus menekan sekresi prolaktin. Karena itu, penghentian pengaruh dopamin dapat meningkatkan prolaktin.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Hipofisis depan membuat hormon sendiri. Hipofisis belakang terutama menyimpan dan melepas ADH serta oksitosin yang dibuat di hipotalamus."
         },
         {
           "title": "3. Empat sumbu hormon utama",
           "html": "<div class=\"table-wrap\"><table><thead><tr><th>Sumbu</th><th>Urutan ringkas</th><th>Hormon akhir/target</th></tr></thead><tbody><tr><td>HPT</td><td>TRH → TSH → tiroid</td><td>T4/T3; mengatur metabolisme dan perkembangan.</td></tr><tr><td>HPA</td><td>CRH → ACTH → korteks adrenal</td><td>Kortisol; respons stres dan metabolisme.</td></tr><tr><td>HPG</td><td>GnRH pulsatif → LH/FSH → gonad</td><td>Hormon seks, gametogenesis, dan fungsi reproduksi.</td></tr><tr><td>GH–IGF-1</td><td>GHRH/somatostatin → GH → hati/jaringan</td><td>IGF-1 dan efek pertumbuhan/metabolik.</td></tr></tbody></table></div><p>Hormon perifer umumnya memberi umpan balik ke hipofisis dan hipotalamus. Pola ini membantu menafsirkan pemeriksaan: gangguan primer pada kelenjar perifer sering menghasilkan perubahan hormon perifer disertai respons hormon tropik yang berlawanan arah, sedangkan gangguan sentral dapat menghasilkan hormon tropik rendah atau tidak sesuai.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Sumbu hormon adalah jalur berantai: otak memberi perintah, kelenjar membuat hormon, lalu hormon akhir memberi kabar balik."
         },
         {
           "title": "4. Pola sekresi dan konsep klinis dasar",
           "html": "<p>Beberapa hormon dilepas secara pulsatif (berdenyut), bukan konstan. GnRH harus berdenyut untuk menjaga respons hipofisis normal; paparan kontinu agonis GnRH pada akhirnya dapat menurunkan respons reseptor setelah fase stimulasi awal. Kortisol mempunyai ritme harian dan pola sekresi yang dipengaruhi tidur, stres, dan penyakit akut. GH juga dilepas secara pulsatif, dengan lonjakan yang berkaitan dengan tidur.</p><div class=\"analogy\"><strong>Analogi jam dan ketukan</strong>Bayangkan sumbu hormon seperti orkestra. Bukan hanya jenis instrumennya yang penting, tetapi juga kapan dan seberapa sering “ketukan” diberikan.</div><p>Jangan menafsirkan satu hasil hormon tanpa mempertimbangkan waktu pengambilan sampel, obat, kehamilan, penyakit akut, protein pembawa, serta konteks klinis.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Hormon tidak selalu dilepas dengan pola yang sama. Ada yang mengikuti irama harian dan ada yang keluar dalam denyut; waktu pemeriksaan dapat memengaruhi hasil lab."
         }
       ],
       "topics": [
@@ -160,14 +169,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "Hipofisis: siapa yang bikin, siapa yang menyimpan?",
-      "memory_hook": "Anterior = pabrik hormon utama (FSH, LH, ACTH, TSH, prolaktin, GH; pars intermedia dapat menghasilkan MSH). Posterior = gudang/terminal pengiriman ADH dan oksitosin yang dibuat di hipotalamus. Ingat sumbu: HPT–tiroid, HPA–adrenal, HPG–gonad."
+      "memory_title": "Pusat kendali dan koordinator",
+      "memory_hook": "Hipotalamus = pusat kendali. Hipofisis anterior = pabrik hormon. Hipofisis posterior = tempat penyimpanan dan pengiriman ADH/oksitosin. Sumbu yang sering ditanya: HPT–tiroid, HPA–adrenal, HPG–gonad."
     },
     {
       "id": "u03",
       "title": "Kelenjar Tiroid",
       "eyebrow": "UNIT 03 · THYROID GLAND",
-      "subtitle": "Dari folikel tiroid hingga T3 dan T4.",
+      "subtitle": "Pelajari bagaimana tiroid membuat hormon T3 dan T4.",
       "level": "Organ & sintesis hormon",
       "icon": "🦋",
       "objectives": [
@@ -176,35 +185,39 @@
         "Membedakan fungsi T3, T4, dan kalsitonin.",
         "Menjelaskan pengaturan sumbu TRH–TSH–tiroid."
       ],
-      "quick_intro": "Tiroid menghasilkan T4 dan T3 yang berperan pada metabolisme, pertumbuhan, dan perkembangan. Sintesis hormon ini memerlukan iodium dan berlangsung di dalam folikel tiroid.",
+      "quick_intro": "Tiroid membuat T4 dan T3. Hormon ini membantu mengatur seberapa cepat tubuh memakai energi, serta berperan dalam pertumbuhan dan perkembangan. Untuk membuatnya, tiroid membutuhkan iodium.",
       "quick_points": [
-        "Folikel tiroid berisi koloid yang kaya tiroglobulin.",
-        "Sel folikular menyintesis T3 dan T4; sel parafolikular/C menghasilkan kalsitonin.",
-        "Iodium masuk ke sel melalui NIS, lalu dioksidasi dan diorganifikasi oleh TPO.",
-        "T3 lebih aktif pada reseptor; T4 berperan sebagai prohormon/sumber T3 perifer.",
-        "T3/T4 memberi umpan balik negatif terhadap TRH dan TSH."
+        "Tiroid berada di bagian depan leher dan bentuknya mirip kupu-kupu.",
+        "Sel folikel membuat T3 dan T4; sel C membuat kalsitonin.",
+        "Iodium dibutuhkan untuk menyusun T3 dan T4.",
+        "T4 lebih banyak beredar; sebagian diubah menjadi T3 yang lebih aktif di jaringan.",
+        "TSH dari hipofisis mengatur kerja tiroid; T3/T4 memberi umpan balik ke otak."
       ],
-      "analogy": "Folikel tiroid seperti gudang produksi. Koloid adalah tempat penyimpanan bahan setengah jadi; tiroglobulin menjadi rangka tempat iodium ditempelkan sebelum hormon dilepas.",
+      "analogy": "Bayangkan folikel tiroid seperti dapur produksi. Iodium adalah bahan baku, tiroglobulin adalah rakitan tempat bahan ditempelkan, dan koloid adalah gudang penyimpanan sebelum hormon siap dilepas ke darah.",
       "sections": [
         {
           "title": "1. Anatomi dan histologi tiroid",
           "html": "<p>Kelenjar tiroid terletak di leher anterior, di depan dan sisi trakea, dengan dua lobus yang dihubungkan ismus. Unit histologis utamanya adalah <strong>folikel tiroid</strong>: lapisan sel folikular mengelilingi lumen berisi koloid. Tinggi sel folikular dapat berubah sesuai aktivitas kelenjar.</p><p><strong>Sel folikular</strong> membuat tiroglobulin dan memprosesnya menjadi T3/T4. <strong>Sel parafolikular (C)</strong> menghasilkan kalsitonin. Kalsitonin dapat memodulasi metabolisme tulang, tetapi pada orang dewasa perannya dalam homeostasis kalsium harian relatif lebih kecil dibanding PTH dan vitamin D.</p>",
-          "diagram": "thyroid-follicle.svg"
+          "diagram": "thyroid-follicle.svg",
+          "takeaway": "Tiroid tersusun dari folikel seperti kantong-kantong kecil. Sel folikel membuat T3/T4, sedangkan sel C membuat kalsitonin."
         },
         {
           "title": "2. Sintesis hormon T3 dan T4",
           "html": "<ol><li><strong>Pengambilan iodida:</strong> iodida dari darah masuk ke sel folikular melalui sodium–iodide symporter (NIS) di membran basolateral.</li><li><strong>Transport ke lumen:</strong> iodida bergerak menuju sisi apikal dan masuk ke koloid, antara lain melalui pendrin.</li><li><strong>Oksidasi dan organifikasi:</strong> thyroid peroxidase (TPO), dengan bantuan H₂O₂, mengoksidasi iodida dan menempelkan iodium pada residu tirosin tiroglobulin. Terbentuk MIT dan DIT.</li><li><strong>Coupling:</strong> MIT + DIT membentuk T3; DIT + DIT membentuk T4.</li><li><strong>Penyimpanan:</strong> hormon tetap terikat pada tiroglobulin di koloid.</li><li><strong>Pelepasan:</strong> tiroglobulin diambil kembali ke sel, dipecah di lisosom, lalu T3 dan T4 dilepas ke darah.</li></ol><p><strong>Istilah:</strong> organifikasi berarti pengikatan iodium ke residu tirosin pada tiroglobulin. MIT adalah monoiodotirosin; DIT adalah diiodotirosin.</p>",
-          "diagram": "thyroid-synthesis.svg"
+          "diagram": "thyroid-synthesis.svg",
+          "takeaway": "Untuk membuat T3 dan T4, tiroid mengambil iodium, menempelkannya pada tiroglobulin, menggabungkan bagian-bagiannya, menyimpan, lalu melepas hormon."
         },
         {
           "title": "3. Transport, konversi, dan kerja T3/T4",
           "html": "<p>Sebagian besar T4 dan T3 di sirkulasi terikat protein, terutama thyroxine-binding globulin (TBG), transtiretin, dan albumin. Fraksi bebas adalah bagian yang dapat masuk ke jaringan dan berinteraksi dengan reseptor. T4 banyak dikonversi menjadi T3 melalui enzim deiodinase di jaringan perifer. T3 memiliki afinitas lebih tinggi terhadap reseptor hormon tiroid dan merupakan bentuk yang lebih aktif pada tingkat reseptor.</p><p>Hormon tiroid memengaruhi laju metabolisme basal, konsumsi oksigen, termogenesis, metabolisme karbohidrat dan lipid, fungsi jantung, serta pertumbuhan dan maturasi sistem saraf. Efeknya luas, sehingga gangguan tiroid dapat menimbulkan gejala multiorgan.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "T4 lebih banyak beredar di darah dan dapat diubah menjadi T3. T3 bekerja lebih kuat pada banyak jaringan."
         },
         {
           "title": "4. Regulasi sumbu HPT",
           "html": "<p>Hipotalamus melepaskan TRH → hipofisis anterior melepaskan TSH → TSH merangsang sel folikular untuk menangkap iodida, mensintesis, dan melepaskan T4/T3. Kenaikan T3/T4 menekan sekresi TRH dan TSH melalui umpan balik negatif.</p><div class=\"callout warning\"><strong>High-yield interpretasi:</strong> pada hipotiroidisme primer, T4 bebas cenderung rendah dan TSH meningkat; pada hipertiroidisme primer, T4 bebas dan/atau T3 meningkat sedangkan TSH biasanya tertekan. Interpretasi tetap perlu mempertimbangkan penyakit non-tiroid, obat, kehamilan, dan gangguan hipofisis.</div>",
-          "diagram": "hpt-axis.svg"
+          "diagram": "hpt-axis.svg",
+          "takeaway": "TRH dari hipotalamus merangsang TSH dari hipofisis. TSH merangsang tiroid; T3/T4 kemudian memberi sinyal balik agar produksi tidak berlebihan."
         }
       ],
       "topics": [
@@ -240,14 +253,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "Pembuatan hormon tiroid: naik–tempel–rangkai–simpan–lepas",
-      "memory_hook": "Iodium masuk lewat NIS (NAIK), TPO mengoksidasi dan menempelkan iodium ke tiroglobulin (TEMPEL), residu iodotirosin digabung (RANGKAI), hormon disimpan di koloid (SIMPAN), lalu diambil kembali dan dilepas ke darah (LEPAS). T3 lebih aktif; T4 menjadi sumber T3 perifer."
+      "memory_title": "NAIK–TEMPEL–RANGKAI–SIMPAN–LEPAS",
+      "memory_hook": "NAIK: iodium masuk ke sel. TEMPEL: iodium ditempelkan ke tiroglobulin oleh TPO. RANGKAI: bagian-bagian iodotirosin digabung. SIMPAN: hormon berada di koloid. LEPAS: T3/T4 dilepas ke darah. T3 lebih aktif; T4 menjadi cadangan yang dapat diubah menjadi T3."
     },
     {
       "id": "u04",
       "title": "Paratiroid & Homeostasis Kalsium",
       "eyebrow": "UNIT 04 · PARATHYROID & CALCIUM",
-      "subtitle": "PTH, vitamin D, fosfat, tulang, dan ginjal bekerja bersama.",
+      "subtitle": "Pahami cara tubuh menjaga kalsium darah tetap stabil.",
       "level": "Organ & homeostasis mineral",
       "icon": "🦴",
       "objectives": [
@@ -256,35 +269,39 @@
         "Menjelaskan aktivasi vitamin D menjadi kalsitriol.",
         "Membandingkan peran PTH, kalsitriol, kalsitonin, dan FGF23."
       ],
-      "quick_intro": "Kadar kalsium terionisasi perlu dijaga karena berperan dalam kontraksi otot, transmisi saraf, pembekuan darah, dan fungsi sel. PTH serta vitamin D merupakan pengatur utama.",
+      "quick_intro": "Kalsium dibutuhkan untuk gerak otot, kerja saraf, pembekuan darah, dan fungsi sel. PTH dan vitamin D membantu menjaga kadar kalsium agar tidak terlalu rendah atau terlalu tinggi.",
       "quick_points": [
-        "Sel chief paratiroid menghasilkan PTH.",
-        "Kalsium darah rendah merangsang PTH melalui calcium-sensing receptor.",
-        "PTH meningkatkan reabsorpsi kalsium di ginjal tetapi menurunkan reabsorpsi fosfat di tubulus proksimal.",
-        "PTH merangsang pembentukan kalsitriol di ginjal.",
-        "Kalsitriol meningkatkan absorpsi kalsium dan fosfat di usus."
+        "PTH dibuat oleh kelenjar paratiroid, biasanya ada empat kelenjar kecil di belakang tiroid.",
+        "Saat kalsium darah turun, PTH meningkat.",
+        "PTH membantu melepas kalsium dari tulang secara terkontrol dan menghemat kalsium di ginjal.",
+        "PTH membantu ginjal mengaktifkan vitamin D agar usus menyerap lebih banyak kalsium.",
+        "PTH juga meningkatkan pembuangan fosfat melalui urine."
       ],
-      "analogy": "PTH seperti petugas yang menaikkan ketersediaan kalsium: mengambil sebagian dari cadangan tulang secara terkontrol, menghemat kalsium di ginjal, dan meminta ginjal mengaktifkan vitamin D agar usus menyerap lebih banyak kalsium.",
+      "analogy": "Bayangkan tulang sebagai gudang kalsium, ginjal sebagai penjaga agar kalsium tidak banyak terbuang, dan usus sebagai pintu masuk kalsium dari makanan. PTH mengatur ketiganya ketika kalsium darah turun.",
       "sections": [
         {
           "title": "1. Anatomi dan sel paratiroid",
           "html": "<p>Umumnya terdapat empat kelenjar paratiroid kecil di permukaan posterior tiroid, walaupun jumlah dan lokasinya dapat bervariasi. Sel utama yang perlu dikenal adalah <strong>chief cells</strong> (sel utama) penghasil PTH. Sel oksifil juga dapat ditemukan, tetapi fungsi fisiologisnya belum sejelas chief cells.</p><p>Sekresi PTH dipengaruhi oleh <button class=\"term-link\" data-term=\"calcium-sensing-receptor\">calcium-sensing receptor (CaSR)</button> pada chief cells. Kalsium ekstraseluler yang meningkat mengaktifkan CaSR dan menekan sekresi PTH; penurunan kalsium melepas rem tersebut sehingga PTH meningkat.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Kelenjar paratiroid adalah kelenjar kecil di belakang tiroid. Sel utamanya membuat PTH untuk membantu mengatur kalsium dan fosfat."
         },
         {
           "title": "2. Aksi PTH pada tulang dan ginjal",
           "html": "<p><strong>Tulang:</strong> PTH bekerja pada osteoblas dan osteosit, bukan secara langsung mengaktifkan osteoklas melalui reseptor PTH pada osteoklas. Sinyal dari osteoblas/osteosit, termasuk peningkatan RANKL, meningkatkan diferensiasi dan aktivitas osteoklas sehingga resorpsi tulang dapat melepaskan kalsium dan fosfat ke sirkulasi. Efek PTH bergantung pada pola paparan; paparan intermiten dan kronik dapat memiliki dampak tulang yang berbeda.</p><p><strong>Ginjal:</strong> PTH meningkatkan reabsorpsi kalsium terutama di tubulus distal, menurunkan reabsorpsi fosfat di tubulus proksimal (meningkatkan fosfaturia), dan merangsang enzim 1α-hidroksilase untuk membentuk kalsitriol.</p>",
-          "diagram": "calcium-homeostasis.svg"
+          "diagram": "calcium-homeostasis.svg",
+          "takeaway": "Saat kalsium darah turun, PTH membantu menaikkan kalsium: mengambil sebagian dari cadangan tulang, menghematnya di ginjal, dan membuang fosfat lewat urine."
         },
         {
           "title": "3. Vitamin D dan kalsitriol",
           "html": "<ol><li>Di kulit, sinar UVB membantu mengubah 7-dehidrokolesterol menjadi previtamin D3, kemudian menjadi vitamin D3 (kolekalsiferol).</li><li>Di hati, vitamin D mengalami hidroksilasi menjadi 25-hidroksivitamin D [25(OH)D], bentuk utama yang diukur untuk menilai status vitamin D.</li><li>Di ginjal, enzim 1α-hidroksilase mengubah 25(OH)D menjadi 1,25-dihidroksivitamin D (kalsitriol), bentuk aktifnya.</li></ol><p>Kalsitriol meningkatkan absorpsi kalsium dan fosfat di usus, serta berinteraksi dengan PTH dan FGF23 dalam menjaga homeostasis mineral. Definisi “vitamin D aktif” merujuk pada kalsitriol, bukan sekadar kolekalsiferol dari kulit atau suplemen.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Vitamin D perlu diubah dulu di hati dan ginjal agar aktif. Bentuk aktifnya membantu usus menyerap kalsium dan fosfat dari makanan."
         },
         {
           "title": "4. PTH, kalsitonin, dan FGF23",
           "html": "<div class=\"table-wrap\"><table><thead><tr><th>Hormon</th><th>Sumber</th><th>Ringkasan aksi</th></tr></thead><tbody><tr><td>PTH</td><td>Paratiroid</td><td>Menaikkan kalsium plasma; meningkatkan ekskresi fosfat ginjal; meningkatkan produksi kalsitriol.</td></tr><tr><td>Kalsitriol</td><td>Aktivasi akhir di ginjal</td><td>Meningkatkan absorpsi kalsium dan fosfat di usus.</td></tr><tr><td>Kalsitonin</td><td>Sel C tiroid</td><td>Dapat menghambat osteoklas; kontribusi homeostasis kalsium pada dewasa relatif terbatas.</td></tr><tr><td>FGF23</td><td>Terutama osteosit/osteoblas</td><td>Meningkatkan ekskresi fosfat ginjal dan menekan produksi kalsitriol.</td></tr></tbody></table></div><p><strong>Konsep integrasi:</strong> PTH dan kalsitriol cenderung mempertahankan ketersediaan kalsium. FGF23 membantu mencegah kelebihan fosfat dan menyeimbangkan metabolisme vitamin D.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "PTH, kalsitonin, dan FGF23 bekerja pada bagian yang berbeda untuk menjaga keseimbangan kalsium dan fosfat."
         }
       ],
       "topics": [
@@ -320,14 +337,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "PTH: tulang, ginjal, lalu usus",
-      "memory_hook": "Saat kalsium darah turun, PTH naik. PTH meningkatkan pelepasan kalsium dari tulang secara terkontrol, menghemat kalsium di ginjal, membuang fosfat lewat ginjal, dan mengaktifkan vitamin D. Kalsitriol kemudian membantu usus menyerap kalsium dan fosfat."
+      "memory_title": "Tulang–Ginjal–Usus",
+      "memory_hook": "Saat kalsium darah turun, PTH naik. PTH: ambil kalsium dari gudang tulang, simpan kembali kalsium di ginjal, buang fosfat lewat ginjal, lalu aktifkan vitamin D agar usus menyerap kalsium."
     },
     {
       "id": "u05",
       "title": "Kelenjar Adrenal",
       "eyebrow": "UNIT 05 · ADRENAL GLAND",
-      "subtitle": "Korteks dan medula: dua jaringan, dua pola respons.",
+      "subtitle": "Bedakan tugas korteks dan medula adrenal dengan mudah.",
       "level": "Organ & steroidogenesis",
       "icon": "⚡",
       "objectives": [
@@ -336,35 +353,39 @@
         "Memahami regulasi aldosteron, kortisol, dan androgen adrenal.",
         "Menjelaskan respons simpatis pada medula adrenal."
       ],
-      "quick_intro": "Kelenjar adrenal berada di atas ginjal. Bagian korteks membuat hormon steroid, sedangkan medula melepaskan katekolamin sebagai bagian dari respons simpatis.",
+      "quick_intro": "Kelenjar adrenal berada di atas ginjal. Bagian luarnya disebut korteks dan membuat hormon steroid. Bagian dalamnya disebut medula dan melepas adrenalin serta noradrenalin saat tubuh perlu bereaksi cepat.",
       "quick_points": [
-        "Korteks dari luar ke dalam: glomerulosa, fasciculata, reticularis.",
-        "Glomerulosa menghasilkan aldosteron; regulasi utama oleh angiotensin II dan kalium.",
-        "Fasciculata menghasilkan kortisol; regulasi utama oleh ACTH.",
-        "Reticularis menghasilkan androgen adrenal seperti DHEA.",
-        "Medula menghasilkan epinefrin dan norepinefrin."
+        "Korteks adrenal punya tiga lapisan: glomerulosa, fasciculata, dan reticularis.",
+        "Glomerulosa membuat aldosteron untuk mengatur natrium dan kalium.",
+        "Fasciculata membuat kortisol untuk membantu tubuh menghadapi stres dan mengatur gula.",
+        "Reticularis membuat androgen adrenal.",
+        "Medula melepas epinefrin dan norepinefrin saat sistem saraf simpatis aktif."
       ],
-      "analogy": "Ingat “G-F-R”: garam, gula, seks. Glomerulosa mengatur mineral/garam (aldosteron), fasciculata menghasilkan glukokortikoid (kortisol), reticularis menghasilkan androgen. Ini mnemonic untuk mengingat zona, bukan pengganti regulasi rinci.",
+      "analogy": "Bayangkan adrenal seperti gedung dua lantai. Lantai luar (korteks) mengatur garam, gula, dan hormon seks. Bagian dalam (medula) seperti tombol alarm yang membuat tubuh siap menghadapi keadaan darurat.",
       "sections": [
         {
           "title": "1. Anatomi dan histologi adrenal",
           "html": "<p>Adrenal memiliki kapsul, korteks di bagian luar, dan medula di bagian tengah. Korteks terdiri atas tiga zona: <strong>zona glomerulosa</strong> (terluar), <strong>zona fasciculata</strong> (tengah), dan <strong>zona reticularis</strong> (terdalam). Medula tersusun atas sel kromafin, yaitu sel neuroendokrin yang berhubungan erat dengan sistem saraf simpatis.</p><figure class=\"figure\"><img src=\"../../assets/illustrations/endocrine/adrenal-zones.svg\" alt=\"Skema zona korteks dan medula adrenal berlabel bahasa Indonesia\"><figcaption>Skema konsep orisinal Documeds, bukan foto histologi.</figcaption></figure>",
-          "diagram": "adrenal-zones.svg"
+          "diagram": "adrenal-zones.svg",
+          "takeaway": "Adrenal berada di atas ginjal. Bagian luarnya (korteks) punya tiga lapisan; bagian dalamnya disebut medula."
         },
         {
           "title": "2. Steroidogenesis dan hormon korteks",
           "html": "<p>Hormon steroid berasal dari kolesterol. Proses pembentukan disebut <button class=\"term-link\" data-term=\"steroidogenesis\">steroidogenesis</button>. Tiap zona memiliki enzim yang berbeda, sehingga produk akhirnya berbeda.</p><ul><li><strong>Zona glomerulosa → aldosteron:</strong> terutama diatur oleh angiotensin II dan kadar kalium plasma. Aldosteron meningkatkan reabsorpsi natrium serta sekresi kalium dan ion hidrogen di nefron distal.</li><li><strong>Zona fasciculata → kortisol:</strong> diatur terutama oleh ACTH. Kortisol membantu respons stres, mempertahankan ketersediaan energi, dan memodulasi inflamasi serta respons imun.</li><li><strong>Zona reticularis → androgen adrenal:</strong> terutama DHEA dan DHEA-S, dengan kontribusi terhadap androgen perifer; regulasinya melibatkan ACTH.</li></ul><p>ACTH dapat mendukung steroidogenesis di beberapa zona, tetapi kontrol aldosteron terutama oleh sistem renin–angiotensin dan kalium. Jangan menyamakan regulasi semua hormon korteks.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Korteks membuat hormon dari bahan dasar kolesterol. Jenis hormon yang dihasilkan bergantung pada lapisan dan enzim yang bekerja di sana."
         },
         {
           "title": "3. Sistem renin–angiotensin–aldosteron (RAAS)",
           "html": "<p>Penurunan perfusi ginjal, penurunan natrium klorida yang terdeteksi di macula densa, atau stimulasi simpatis β1 dapat meningkatkan pelepasan renin. Renin memotong angiotensinogen menjadi angiotensin I; ACE mengubahnya menjadi angiotensin II. Angiotensin II menstimulasi sekresi aldosteron, vasokonstriksi, rasa haus, dan pelepasan ADH.</p><div class=\"callout warning\"><strong>Catatan:</strong> aldosteron terutama mempertahankan natrium dan meningkatkan ekskresi kalium. Retensi air terjadi terutama secara tidak langsung karena air mengikuti natrium dan karena ADH ikut mengatur permeabilitas air.</div>",
-          "diagram": "raas.svg"
+          "diagram": "raas.svg",
+          "takeaway": "RAAS adalah sistem tubuh untuk mempertahankan tekanan darah dan volume cairan. Ujung jalurnya, aldosteron, membuat ginjal menahan natrium dan membuang kalium."
         },
         {
           "title": "4. Medula adrenal dan respons stres akut",
           "html": "<p>Medula adrenal menerima stimulasi dari serabut simpatis preganglionik yang melepaskan asetilkolin ke sel kromafin. Sel kromafin kemudian melepas epinefrin dan norepinefrin ke darah. Respons ini membantu meningkatkan denyut dan kontraktilitas jantung, mengalihkan aliran darah, serta memobilisasi bahan bakar untuk situasi darurat.</p><p>Bedakan respons cepat medula adrenal (katekolamin) dari respons lebih lambat/berkelanjutan melalui sumbu HPA (CRH → ACTH → kortisol). Keduanya saling melengkapi dalam respons stres.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Medula adrenal seperti tombol alarm. Saat saraf simpatis aktif, medula melepas epinefrin dan norepinefrin agar tubuh siap bereaksi cepat."
         }
       ],
       "topics": [
@@ -400,14 +421,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "G-F-R dari luar ke dalam",
-      "memory_hook": "Glomerulosa = Garam (aldosteron); Fasciculata = Fuel/gula (kortisol); Reticularis = Reproduksi (androgen). Medula = alarm fight-or-flight (epinefrin dan norepinefrin). Ingat: aldosteron terutama diatur angiotensin II dan kalium; kortisol terutama oleh ACTH."
+      "memory_title": "G-F-R: Garam–Fuel–Reproduksi",
+      "memory_hook": "Dari luar ke dalam korteks: Glomerulosa = Garam (aldosteron); Fasciculata = Fuel/gula (kortisol); Reticularis = Reproduksi (androgen). Medula = alarm cepat (epinefrin dan norepinefrin)."
     },
     {
       "id": "u06",
       "title": "Pankreas Endokrin & Homeostasis Glukosa",
       "eyebrow": "UNIT 06 · ENDOCRINE PANCREAS",
-      "subtitle": "Satu unit penting—tetapi hanya satu bagian dari seluruh sistem endokrin.",
+      "subtitle": "Kenali dua pekerjaan pankreas dan cara tubuh mengatur gula darah.",
       "level": "Organ & metabolisme",
       "icon": "🍬",
       "objectives": [
@@ -416,40 +437,45 @@
         "Menjelaskan sekresi insulin yang dipicu glukosa.",
         "Membandingkan efek insulin dan glukagon pada keadaan setelah makan dan puasa."
       ],
-      "quick_intro": "Pankreas adalah organ dengan fungsi ganda. Asinus dan duktus berperan dalam pencernaan, sedangkan pulau Langerhans menghasilkan hormon yang mengatur metabolisme dan glukosa darah.",
+      "quick_intro": "Pankreas punya dua pekerjaan. Bagian eksokrin membantu mencerna makanan. Bagian endokrin (pulau Langerhans) melepas hormon seperti insulin dan glukagon untuk mengatur gula darah.",
       "quick_points": [
-        "Sel β menghasilkan insulin dan C-peptide.",
-        "Sel α menghasilkan glukagon; sel δ menghasilkan somatostatin; sel PP menghasilkan polipeptida pankreas.",
-        "Glukosa meningkatkan ATP di sel β → kanal KATP menutup → depolarisasi → Ca²⁺ masuk → insulin dilepas.",
-        "Insulin meningkatkan translokasi GLUT4 terutama pada otot rangka dan jaringan adiposa.",
-        "Glukagon bekerja terutama pada hati untuk mendorong glikogenolisis dan glukoneogenesis."
+        "Eksokrin: asinus dan duktus mengirim enzim pencernaan ke saluran cerna.",
+        "Endokrin: pulau Langerhans melepas hormon langsung ke darah.",
+        "Sel beta membuat insulin untuk membantu menurunkan gula darah.",
+        "Sel alfa membuat glukagon untuk menaikkan gula darah saat puasa.",
+        "Sel delta membuat somatostatin yang membantu meredam pelepasan beberapa hormon."
       ],
-      "analogy": "Sel β seperti sensor energi. Saat glukosa masuk dan dimetabolisme, ATP meningkat. Perubahan energi ini menutup kanal KATP, mengubah tegangan membran, membuka kanal kalsium, dan memicu granula insulin untuk keluar.",
+      "analogy": "Bayangkan pankreas seperti gedung dengan dua bagian: dapur pencernaan yang mengirim enzim ke usus, dan ruang kontrol gula yang mengirim hormon ke darah. Sel beta membuat insulin, sel alfa membuat glukagon, dan sel delta membuat somatostatin.",
       "sections": [
         {
           "title": "1. Anatomi dan histologi pankreas",
           "html": "<p>Pankreas terletak di abdomen bagian atas, di belakang lambung. Sebagian besar jaringan pankreas bersifat eksokrin: asinus menghasilkan enzim pencernaan yang dialirkan melalui duktus. Pulau Langerhans adalah kumpulan sel endokrin yang kaya kapiler dan melepas hormon langsung ke sirkulasi.</p><div class=\"table-wrap\"><table><thead><tr><th>Sel pulau</th><th>Produk utama</th><th>Konsep fungsi</th></tr></thead><tbody><tr><td>α (alfa)</td><td>Glukagon</td><td>Meningkatkan produksi glukosa hati saat dibutuhkan.</td></tr><tr><td>β (beta)</td><td>Insulin dan C-peptide</td><td>Mendukung penggunaan dan penyimpanan nutrien setelah makan.</td></tr><tr><td>δ (delta)</td><td>Somatostatin</td><td>Memodulasi sekresi insulin dan glukagon.</td></tr><tr><td>PP/F</td><td>Pancreatic polypeptide</td><td>Memodulasi fungsi gastrointestinal dan eksokrin pankreas.</td></tr></tbody></table></div>",
-          "diagram": "pancreatic-islet.svg"
+          "diagram": "pancreatic-islet.svg",
+          "takeaway": "Pankreas punya dua bagian: bagian eksokrin mengirim enzim pencernaan; pulau Langerhans melepas hormon ke darah."
         },
         {
           "title": "2. Sekresi insulin: dari glukosa ke eksositosis",
           "html": "<ol><li>Glukosa masuk ke sel β dan dimetabolisme; glukokinase membantu bertindak sebagai sensor metabolik.</li><li>Rasio ATP/ADP meningkat.</li><li>Kanal kalium sensitif ATP (K<sub>ATP</sub>) menutup.</li><li>Membran sel mengalami depolarisasi.</li><li>Kanal kalsium bergantung tegangan terbuka sehingga Ca²⁺ masuk.</li><li>Peningkatan Ca²⁺ intrasel memicu eksositosis granula insulin.</li></ol><p><button class=\"term-link\" data-term=\"depolarisasi\">Depolarisasi</button> berarti potensial membran menjadi kurang negatif. <button class=\"term-link\" data-term=\"eksositosis\">Eksositosis</button> adalah proses vesikel menyatu dengan membran sel dan mengeluarkan isinya.</p><div class=\"callout warning\"><strong>Jebakan konsep:</strong> ATP meningkat menutup kanal KATP, bukan membukanya. Setelah kanal KATP menutup, keluarnya K⁺ berkurang dan membran mengalami depolarisasi.</div>",
-          "diagram": "insulin-secretion.svg"
+          "diagram": "insulin-secretion.svg",
+          "takeaway": "Saat gula darah naik, sel beta memproses glukosa, sinyal listrik berubah, kalsium masuk, lalu insulin dilepas."
         },
         {
           "title": "3. Kerja insulin pada jaringan",
           "html": "<p>Reseptor insulin memiliki aktivitas tirosin kinase. Ikatan insulin memicu fosforilasi protein adaptor seperti IRS dan mengaktifkan jalur PI3K–Akt serta jalur lain.</p><ul><li><strong>Otot rangka dan jaringan adiposa:</strong> insulin meningkatkan translokasi vesikel GLUT4 ke membran sehingga pengambilan glukosa meningkat.</li><li><strong>Hati:</strong> pengambilan glukosa hepatosit tidak bergantung pada translokasi GLUT4. Insulin tetap mengubah aktivitas enzim sehingga mendorong glikogenesis dan glikolisis serta menekan glukoneogenesis dan glikogenolisis.</li><li><strong>Metabolisme lain:</strong> insulin mendukung sintesis lipid dan protein serta menghambat lipolisis.</li></ul><p>Ingat: jangan menulis bahwa semua sel tubuh memerlukan insulin untuk mengambil glukosa. Beberapa jaringan, seperti eritrosit dan otak, memiliki mekanisme transport glukosa yang tidak bergantung pada insulin untuk pengambilan dasarnya.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Insulin membantu otot dan jaringan lemak mengambil glukosa. Di hati, insulin membantu menyimpan energi dan mengurangi produksi gula."
         },
         {
           "title": "4. Glukagon dan keadaan puasa",
           "html": "<p>Ketika glukosa darah turun, sel α meningkatkan sekresi glukagon. Glukagon berikatan dengan reseptor GPCR pada hepatosit, mengaktifkan Gs–adenilat siklase–cAMP–PKA, lalu mengarahkan metabolisme hati untuk mempertahankan glukosa darah.</p><ul><li><strong>Glikogenolisis:</strong> pemecahan glikogen.</li><li><strong>Glukoneogenesis:</strong> pembentukan glukosa baru dari prekursor nonkarbohidrat, seperti laktat, gliserol, dan asam amino glukogenik.</li><li><strong>Ketogenesis:</strong> produksi badan keton di hati meningkat pada kondisi insulin rendah dan ketersediaan asam lemak meningkat, terutama saat puasa lebih lama.</li></ul><p>Glukagon terutama mengatur hati. Otot rangka tidak mengekspor glukosa bebas ke darah seperti hati karena tidak memiliki glukosa-6-fosfatase dalam jumlah yang memungkinkan pelepasan glukosa bebas bermakna.</p>",
-          "diagram": "glucose-homeostasis.svg"
+          "diagram": "glucose-homeostasis.svg",
+          "takeaway": "Saat puasa dan gula darah turun, sel alfa melepas glukagon. Hati lalu memecah cadangan gula dan membuat gula baru."
         },
         {
           "title": "5. Incretin dan integrasi makan–puasa",
           "html": "<p>Setelah makanan masuk, sel enteroendokrin usus melepas incretin, terutama GIP dan GLP-1. Hormon ini memperkuat sekresi insulin secara bergantung-glukosa. GLP-1 juga menekan sekresi glukagon secara bergantung-konteks, memperlambat pengosongan lambung, dan meningkatkan rasa kenyang.</p><p><strong>Keadaan setelah makan (fed):</strong> glukosa dan incretin meningkat → insulin naik → pengambilan dan penyimpanan nutrien meningkat.</p><p><strong>Keadaan puasa (fasting):</strong> insulin turun, glukagon relatif naik → hati mempertahankan pasokan glukosa melalui glikogenolisis dan glukoneogenesis.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Setelah makan, usus melepas incretin (GLP-1 dan GIP) yang membantu pankreas melepas insulin sesuai kadar gula. Enzim DPP-4 memecah incretin."
         }
       ],
       "topics": [
@@ -486,14 +512,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "Sel pulau pankreas: B-A-D",
-      "memory_hook": "Beta = Bikin insulin; Alfa = Angkat glukosa lewat glukagon; Delta = Diamkan/Rem sekresi lewat somatostatin. Urutan pelepasan insulin: glukosa naik → ATP naik → kanal KATP menutup → membran depolarisasi → Ca²⁺ masuk → insulin keluar."
+      "memory_title": "B-A-D: Beta–Alfa–Delta",
+      "memory_hook": "Beta = Bikin insulin. Alfa = Angkat gula lewat glukagon. Delta = Diamkan/Rem pelepasan hormon lewat somatostatin. Saat gula naik: ATP naik → kanal KATP menutup → kalsium masuk → insulin dilepas."
     },
     {
       "id": "u07",
       "title": "Endokrinologi Reproduksi",
       "eyebrow": "UNIT 07 · REPRODUCTIVE ENDOCRINOLOGY",
-      "subtitle": "Sumbu HPG, siklus ovarium, testis, kehamilan, dan laktasi.",
+      "subtitle": "Ikuti pesan hormon dari otak ke ovarium atau testis.",
       "level": "Sistem reproduksi",
       "icon": "🌱",
       "objectives": [
@@ -502,35 +528,39 @@
         "Menjelaskan perubahan hormon selama siklus ovarium.",
         "Memahami hormon utama plasenta dan laktasi."
       ],
-      "quick_intro": "Fungsi reproduksi diatur melalui komunikasi hipotalamus, hipofisis, dan gonad (sumbu HPG). Pola sekresi GnRH serta interaksi LH, FSH, hormon seks, dan inhibin sangat penting.",
+      "quick_intro": "Fungsi reproduksi diatur oleh kerja sama hipotalamus, hipofisis, dan ovarium/testis. Hipotalamus mengirim GnRH, hipofisis mengirim FSH dan LH, lalu gonad menghasilkan hormon seks dan sel reproduksi.",
       "quick_points": [
-        "GnRH dilepas secara pulsatif untuk mengatur LH dan FSH.",
-        "LH merangsang sel Leydig menghasilkan testosteron; FSH bekerja pada sel Sertoli.",
-        "FSH bekerja pada sel granulosa; LH bekerja pada sel teka dan memicu ovulasi melalui lonjakan LH.",
-        "Estrogen dapat memberi umpan balik negatif, tetapi kadar tinggi yang menetap menjelang ovulasi memberi umpan balik positif.",
-        "Prolaktin mendukung produksi ASI; oksitosin mendukung ejeksi ASI."
+        "GnRH dari hipotalamus merangsang hipofisis melepas FSH dan LH.",
+        "Pada pria, LH merangsang sel Leydig membuat testosteron; FSH membantu sel Sertoli mendukung pembentukan sperma.",
+        "Pada wanita, FSH membantu pertumbuhan folikel; lonjakan LH memicu ovulasi.",
+        "Estrogen dan progesteron mengatur siklus menstruasi serta memengaruhi endometrium.",
+        "Inhibin dan hormon seks memberi umpan balik ke hipotalamus/hipofisis."
       ],
-      "analogy": "Sumbu HPG seperti konduktor dan orkestra: GnRH memberi ritme, LH/FSH menjadi aba-aba, sedangkan ovarium atau testis menjalankan respons dan mengirim umpan balik.",
+      "analogy": "Bayangkan seperti orkestra: GnRH adalah ketukan metronom, FSH dan LH adalah aba-aba, sedangkan ovarium/testis adalah pemain yang menjalankan tugas. Irama GnRH harus tepat agar sistem berjalan baik.",
       "sections": [
         {
           "title": "1. Sumbu hipotalamus–hipofisis–gonad",
           "html": "<p>Neuron hipotalamus melepas GnRH dalam pola pulsatif. GnRH merangsang hipofisis anterior melepas LH dan FSH. Hormon ini bekerja pada gonad untuk mengatur produksi hormon seks dan gametogenesis.</p><p>GnRH yang pulsatif penting. Frekuensi dan amplitudo pulsa memengaruhi respons LH dan FSH. Paparan GnRH kontinu dalam jangka waktu tertentu dapat menekan respons gonadotropin setelah fase stimulasi awal.</p>",
-          "diagram": "hpg-axis.svg"
+          "diagram": "hpg-axis.svg",
+          "takeaway": "GnRH dari hipotalamus mengatur pelepasan FSH dan LH dari hipofisis. Kedua hormon ini mengatur ovarium atau testis."
         },
         {
           "title": "2. Fisiologi testis",
           "html": "<p><strong>Sel Leydig</strong> berada di jaringan interstisial testis dan dirangsang LH untuk menghasilkan testosteron. <strong>Sel Sertoli</strong> berada di tubulus seminiferus dan dirangsang FSH; sel ini mendukung perkembangan sel germinal, membentuk blood-testis barrier, menghasilkan inhibin B, dan membuat androgen-binding protein.</p><p>Testosteron mendukung karakteristik seksual sekunder dan spermatogenesis. Inhibin B terutama memberi umpan balik negatif terhadap FSH. Testosteron dan estradiol hasil aromatisasi memberi umpan balik ke hipotalamus dan hipofisis.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Di testis, LH bekerja pada sel Leydig untuk membuat testosteron. FSH bekerja pada sel Sertoli untuk mendukung pembentukan sperma."
         },
         {
           "title": "3. Fisiologi ovarium dan siklus menstruasi",
           "html": "<p>Model dua sel–dua gonadotropin membantu memahami steroidogenesis ovarium. LH merangsang sel teka menghasilkan androgen; FSH merangsang sel granulosa meningkatkan aromatase untuk mengubah androgen menjadi estrogen.</p><ul><li><strong>Fase folikular:</strong> FSH membantu pertumbuhan folikel; estradiol meningkat dan umumnya memberi umpan balik negatif.</li><li><strong>Menjelang ovulasi:</strong> kadar estradiol tinggi yang menetap pada kondisi fisiologis tertentu memberi umpan balik positif dan memicu lonjakan LH.</li><li><strong>Ovulasi:</strong> lonjakan LH memicu pelepasan oosit.</li><li><strong>Fase luteal:</strong> korpus luteum menghasilkan progesteron dan estradiol; bila tidak terjadi kehamilan, korpus luteum mengalami regresi sehingga hormon turun dan menstruasi terjadi.</li></ul>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Di ovarium, FSH membantu folikel tumbuh; lonjakan LH memicu ovulasi. Setelah ovulasi, korpus luteum membuat progesteron."
         },
         {
           "title": "4. Plasenta, kehamilan, dan laktasi",
           "html": "<p>Plasenta merupakan organ endokrin sementara. hCG mempertahankan korpus luteum pada awal kehamilan. Plasenta kemudian menjadi sumber utama progesteron dan estrogen selama kehamilan. Human placental lactogen (hPL) berkontribusi pada adaptasi metabolik maternal; peran dan kadarnya berubah sepanjang kehamilan.</p><p>Untuk laktasi, prolaktin dari hipofisis anterior mendukung produksi ASI. Oksitosin dari hipofisis posterior memicu kontraksi sel mioepitel sehingga ASI terdorong keluar (milk let-down/ejection). Produksi ASI dan ejeksi ASI adalah dua proses yang berbeda.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Plasenta membuat hormon untuk mempertahankan kehamilan. Setelah persalinan, prolaktin membantu produksi ASI dan oksitosin membantu pengeluarannya."
         }
       ],
       "topics": [
@@ -561,14 +591,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "FSH dan LH: pasangan yang jangan tertukar",
-      "memory_hook": "FSH = Folikel (granulosa) dan Sertoli; LH = Leydig pada testis dan Lonjakan ovulasi pada ovarium. GnRH harus berpola denyut (pulsatif) agar sumbu reproduksi bekerja normal."
+      "memory_title": "FSH–LH dan irama GnRH",
+      "memory_hook": "FSH = Folikel pada ovarium dan Sertoli pada testis. LH = Lonjakan ovulasi pada ovarium dan Leydig membuat testosteron pada testis. GnRH harus keluar berdenyut; bukan terus-menerus."
     },
     {
       "id": "u08",
       "title": "Kelenjar Pineal & Organ Endokrin Lain",
       "eyebrow": "UNIT 08 · OTHER ENDOCRINE ORGANS",
-      "subtitle": "Tidak semua hormon berasal dari kelenjar endokrin klasik.",
+      "subtitle": "Banyak organ ikut mengirim pesan hormon, bukan hanya kelenjar klasik.",
       "level": "Organ endokrin tambahan",
       "icon": "🌙",
       "objectives": [
@@ -576,30 +606,33 @@
         "Mengidentifikasi hormon yang dihasilkan ginjal, jantung, saluran cerna, hati, tulang, kulit, dan jaringan adiposa.",
         "Menghubungkan hormon organ lain dengan homeostasis."
       ],
-      "quick_intro": "Selain kelenjar klasik, banyak organ memiliki fungsi endokrin tambahan. Hormon dari organ-organ ini menghubungkan sistem kardiovaskular, ginjal, pencernaan, tulang, energi, dan imunitas.",
+      "quick_intro": "Ginjal, jantung, usus, tulang, dan jaringan lemak juga membuat hormon. Pesan dari organ-organ ini membantu mengatur tekanan darah, darah merah, rasa lapar, pencernaan, dan keseimbangan mineral.",
       "quick_points": [
-        "Pineal menghasilkan melatonin yang membantu mengatur ritme sirkadian.",
-        "Ginjal menghasilkan renin, eritropoietin, dan mengaktifkan vitamin D menjadi kalsitriol.",
-        "Jantung menghasilkan ANP/BNP yang membantu mengatur volume dan tekanan darah.",
-        "Saluran cerna menghasilkan gastrin, sekretin, CCK, GIP, dan GLP-1.",
-        "Jaringan adiposa menghasilkan leptin dan adiponektin; tulang menghasilkan FGF23."
+        "Pineal membuat melatonin yang membantu memberi tanda waktu malam pada tubuh.",
+        "Ginjal membuat renin, eritropoietin (EPO), dan mengaktifkan vitamin D.",
+        "Jantung melepas ANP/BNP saat dinding jantung teregang karena volume.",
+        "Usus melepas hormon incretin setelah makan.",
+        "Jaringan lemak melepas leptin dan adiponektin yang ikut mengatur energi dan respons insulin."
       ],
-      "analogy": "Tubuh bukan hanya punya satu kantor pusat hormon. Banyak “departemen” seperti ginjal, jantung, usus, tulang, dan jaringan lemak ikut mengirim pesan untuk menjaga sistem tetap seimbang.",
+      "analogy": "Tubuh bukan hanya punya satu kantor hormon. Ada banyak “departemen”: ginjal mengatur cairan dan sel darah merah, jantung memberi sinyal saat volume berlebih, usus memberi kabar setelah makan, dan jaringan lemak ikut mengatur rasa lapar serta energi.",
       "sections": [
         {
           "title": "1. Pineal dan ritme sirkadian",
           "html": "<p>Kelenjar pineal menghasilkan melatonin. Informasi terang–gelap dari retina diteruskan melalui jalur saraf ke nukleus suprachiasmaticus (SCN), pusat pengatur ritme sirkadian di hipotalamus, lalu memengaruhi sekresi melatonin oleh pineal. Melatonin meningkat pada kondisi gelap dan membantu menyelaraskan waktu tidur-bangun.</p><p><button class=\"term-link\" data-term=\"ritme-sirkadian\">Ritme sirkadian</button> adalah pola biologis kira-kira 24 jam. Melatonin bukan “obat tidur alami” yang membuat semua orang pasti tertidur; ia adalah sinyal waktu biologis yang berperan dalam pengaturan ritme.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Pineal membuat melatonin. Kadar melatonin naik pada malam hari dan membantu tubuh mengenali waktu untuk beristirahat."
         },
         {
           "title": "2. Ginjal dan jantung sebagai organ endokrin",
           "html": "<div class=\"table-wrap\"><table><thead><tr><th>Organ</th><th>Sinyal/hormon</th><th>Fungsi ringkas</th></tr></thead><tbody><tr><td>Ginjal</td><td>Renin</td><td>Memulai RAAS saat perfusi ginjal/NaCl distal turun atau aktivasi simpatis meningkat.</td></tr><tr><td>Ginjal</td><td>Eritropoietin (EPO)</td><td>Merangsang eritropoiesis di sumsum tulang sebagai respons terhadap hipoksia jaringan ginjal.</td></tr><tr><td>Ginjal</td><td>Kalsitriol</td><td>Bentuk aktif vitamin D; meningkatkan absorpsi kalsium dan fosfat di usus.</td></tr><tr><td>Jantung</td><td>ANP/BNP</td><td>Mendorong natriuresis/diuresis dan membantu menekan sistem retensi cairan.</td></tr></tbody></table></div><p>Renin secara biokimia adalah enzim protease yang memulai RAAS; secara fisiologis, ia merupakan komponen penting sistem hormonal pengatur tekanan darah.</p>",
-          "diagram": "secondary-organs.svg"
+          "diagram": "secondary-organs.svg",
+          "takeaway": "Ginjal membantu mengatur tekanan darah, pembentukan sel darah merah, dan vitamin D aktif. Jantung melepas ANP/BNP saat ruang jantung teregang karena volume meningkat."
         },
         {
           "title": "3. Saluran cerna dan jaringan metabolik",
           "html": "<ul><li><strong>Gastrin:</strong> merangsang sekresi asam lambung dan pertumbuhan mukosa lambung.</li><li><strong>Sekretin:</strong> merangsang sekresi bikarbonat pankreas sebagai respons terhadap asam di duodenum.</li><li><strong>CCK:</strong> merangsang sekresi enzim pankreas dan kontraksi kandung empedu.</li><li><strong>GIP dan GLP-1:</strong> incretin yang meningkatkan sekresi insulin secara bergantung-glukosa.</li><li><strong>Leptin:</strong> memberi sinyal kecukupan cadangan energi ke hipotalamus; resistensi leptin dapat terjadi pada obesitas.</li><li><strong>Adiponektin:</strong> berhubungan dengan sensitivitas insulin dan fungsi metabolik jaringan.</li></ul><p>Hati menghasilkan IGF-1 sebagai respons GH, angiotensinogen, trombopoietin, dan hepcidin. Tulang menghasilkan FGF23 yang berperan pada keseimbangan fosfat dan vitamin D. Kulit memulai sintesis vitamin D melalui paparan UVB; timus menghasilkan faktor yang mendukung perkembangan limfosit T.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Usus memberi sinyal setelah makan; jaringan lemak memberi sinyal tentang cadangan energi. Keduanya ikut mengatur rasa lapar dan metabolisme."
         }
       ],
       "topics": [
@@ -634,14 +667,14 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "Ginjal punya tiga tugas hormon: R-E-K",
-      "memory_hook": "Renin membantu mengatur tekanan/volume melalui RAAS; EPO merangsang pembentukan eritrosit; ginjal mengaktifkan vitamin D menjadi kalsitriol untuk keseimbangan kalsium-fosfat. Organ lain juga ikut bicara: usus menghasilkan incretin, lemak menghasilkan leptin/adiponektin, jantung menghasilkan ANP/BNP."
+      "memory_title": "Organ lain juga ikut bicara",
+      "memory_hook": "Ginjal: renin, EPO, dan vitamin D aktif. Jantung: ANP/BNP. Usus: incretin. Lemak: leptin/adiponektin. Pineal: melatonin untuk memberi sinyal waktu malam."
     },
     {
       "id": "u09",
       "title": "Embriologi & Integrasi Endokrin",
       "eyebrow": "UNIT 09 · DEVELOPMENT & INTEGRATION",
-      "subtitle": "Satukan anatomi, fisiologi, feedback, dan homeostasis.",
+      "subtitle": "Gabungkan semua konsep agar bisa membaca pola hormon.",
       "level": "Integrasi",
       "icon": "🧩",
       "objectives": [
@@ -650,35 +683,39 @@
         "Menjelaskan pola dasar interpretasi hormon primer versus sentral.",
         "Menghubungkan konsep fisiologi dengan korelasi klinis tanpa menghafal penyakit secara terpisah."
       ],
-      "quick_intro": "Unit ini menyatukan konsep dari seluruh sistem endokrin. Tujuannya bukan menambah daftar hormon, tetapi memahami bagaimana beberapa sumbu bekerja bersama menjaga homeostasis.",
+      "quick_intro": "Unit ini menghubungkan anatomi, fisiologi, dan hasil pemeriksaan hormon. Tujuannya bukan menambah hafalan, tetapi memahami bagaimana beberapa organ bekerja sama menjaga kondisi tubuh tetap seimbang.",
       "quick_points": [
-        "Hipofisis anterior berkembang dari ektoderm oral; hipofisis posterior dari neuroektoderm.",
-        "Korteks adrenal berasal dari mesoderm; medula adrenal dari sel krista neural.",
-        "T3/T4, kortisol, hormon seks, ADH, dan PTH diatur dengan pola feedback yang berbeda.",
-        "Waktu pengambilan sampel penting karena sebagian hormon memiliki ritme harian atau sekresi pulsatif.",
-        "Nilai hormon harus dibaca bersama hormon pengendalinya, bukan sendirian."
+        "Asal embrio membantu menjelaskan mengapa jaringan endokrin memiliki struktur dan fungsi berbeda.",
+        "Hormon saling memengaruhi; jangan menilai satu hormon tanpa melihat sumbunya.",
+        "Hasil lab perlu dibaca bersama gejala, waktu pengambilan, obat, dan kondisi pasien.",
+        "Umpan balik negatif membantu menjaga kadar hormon tetap dalam rentang yang sesuai.",
+        "Mulailah dari pola: hormon pemicu, hormon target, lalu arah perubahan hasil pemeriksaan."
       ],
-      "analogy": "Sistem endokrin seperti orkestra besar. Setiap kelenjar memiliki alat musik sendiri, tetapi hasil akhirnya bergantung pada koordinasi, waktu, intensitas, dan umpan balik antarbagian.",
+      "analogy": "Bayangkan sistem endokrin seperti termostat di rumah. Sensor membaca keadaan, pusat kendali mengirim perintah, organ target menjalankan tugas, lalu hasilnya memberi kabar balik. Tubuh melakukan hal serupa untuk menjaga gula, suhu, cairan, kalsium, dan hormon.",
       "sections": [
         {
           "title": "1. Asal embriologis struktur endokrin",
           "html": "<div class=\"table-wrap\"><table><thead><tr><th>Struktur</th><th>Asal utama</th><th>Catatan</th></tr></thead><tbody><tr><td>Hipofisis anterior</td><td>Ektoderm oral (kantong Rathke)</td><td>Jaringan kelenjar.</td></tr><tr><td>Hipofisis posterior</td><td>Neuroektoderm diensefalon</td><td>Perpanjangan jaringan saraf hipotalamus.</td></tr><tr><td>Medula adrenal</td><td>Krista neural</td><td>Sel kromafin berhubungan dengan sistem simpatis.</td></tr><tr><td>Korteks adrenal</td><td>Mesoderm</td><td>Membentuk zona korteks.</td></tr><tr><td>Sel folikular tiroid</td><td>Endoderm dasar faring</td><td>Migrasi ke leher; C-cell memiliki asal perkembangan berbeda dan perlu dipelajari terpisah.</td></tr><tr><td>Paratiroid</td><td>Endoderm kantong faring ke-3 dan ke-4</td><td>Posisi akhir dipengaruhi migrasi embrional.</td></tr><tr><td>Pankreas</td><td>Endoderm usus depan</td><td>Komponen endokrin dan eksokrin berkembang dari tunas pankreas.</td></tr><tr><td>Gonad</td><td>Mesoderm intermediat/epitel coelomic dan sel germinal primordial</td><td>Perkembangan diferensiasi seksual melibatkan beberapa populasi sel.</td></tr></tbody></table></div><div class=\"callout warning\"><strong>Catatan belajar:</strong> asal embriologi struktur adalah ringkasan. Detail migrasi, kantong faring, dan asal sel tertentu perlu dipelajari melalui sumber embriologi khusus. Jangan menggeneralisasi asal semua sel tiroid dari satu lapisan germinal.</div>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Asal embrio menjelaskan dari jaringan mana organ terbentuk. Ini membantu memahami mengapa hipofisis depan/belakang dan korteks/medula adrenal berbeda."
         },
         {
           "title": "2. Integrasi hormon dalam kondisi sehari-hari",
           "html": "<div class=\"table-wrap\"><table><thead><tr><th>Kondisi</th><th>Sistem yang menonjol</th><th>Tujuan fisiologis</th></tr></thead><tbody><tr><td>Setelah makan</td><td>Insulin dan incretin meningkat.</td><td>Menggunakan dan menyimpan nutrien.</td></tr><tr><td>Puasa</td><td>Insulin turun; glukagon relatif meningkat.</td><td>Mempertahankan glukosa untuk jaringan yang membutuhkannya.</td></tr><tr><td>Stres akut</td><td>Simpatis–medula adrenal.</td><td>Respons cepat fight-or-flight.</td></tr><tr><td>Stres berkepanjangan</td><td>Sumbu HPA dan kortisol.</td><td>Memobilisasi energi dan memodulasi respons tubuh.</td></tr><tr><td>Malam/gelap</td><td>Melatonin meningkat.</td><td>Menyesuaikan ritme sirkadian.</td></tr><tr><td>Kalsium turun</td><td>PTH meningkat.</td><td>Memulihkan kalsium plasma.</td></tr></tbody></table></div>",
-          "diagram": "endocrine-integration.svg"
+          "diagram": "endocrine-integration.svg",
+          "takeaway": "Dalam keadaan sehari-hari, insulin, glukagon, kortisol, hormon tiroid, dan hormon lain bekerja bersama—bukan sendiri-sendiri."
         },
         {
           "title": "3. Cara berpikir saat membaca hasil hormon",
           "html": "<p>Mulai dengan tiga pertanyaan:</p><ol><li>Apakah hormon perifer rendah, normal, atau tinggi dibanding rentang rujukan yang sesuai konteks?</li><li>Apakah hormon pengendalinya merespons dengan arah yang masuk akal?</li><li>Apakah pola ini lebih sesuai dengan gangguan primer pada kelenjar target atau gangguan sentral pada hipotalamus/hipofisis?</li></ol><p>Contoh konsep pada sumbu tiroid: FT4 rendah dengan TSH tinggi lebih sesuai dengan hipotiroidisme primer; FT4 rendah dengan TSH rendah atau “normal” yang tidak sesuai dapat mengarah ke gangguan sentral. Contoh ini adalah kerangka fisiologi, bukan alat diagnosis tunggal. Kehamilan, penyakit akut, obat, dan gangguan protein pengikat dapat mengubah interpretasi.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Jangan membaca hasil hormon hanya dari satu angka. Cocokkan dengan gejala, waktu pengambilan darah, obat yang dipakai, serta hormon pemicu dan hormon target."
         },
         {
           "title": "4. Peta korelasi klinis",
           "html": "<p>Konsep dasar menghubungkan gejala dan hasil pemeriksaan. Misalnya:</p><ul><li>Poliuria dan polidipsia dapat berkaitan dengan gangguan regulasi glukosa atau ADH, tetapi mekanismenya berbeda.</li><li>Perubahan berat badan, suhu tubuh, denyut jantung, dan pola buang air besar dapat memberi petunjuk gangguan tiroid, namun tidak spesifik.</li><li>Hipotensi, gangguan natrium/kalium, dan perubahan pigmentasi dapat menjadi petunjuk gangguan adrenal dalam konteks yang tepat.</li><li>Hipokalsemia dapat menimbulkan parestesia atau tetani melalui peningkatan eksitabilitas neuromuskular.</li></ul><p>Selalu hubungkan gejala, pemeriksaan fisik, dan laboratorium. Jangan menyimpulkan diagnosis dari satu gejala atau satu hasil hormon saja.</p>",
-          "diagram": null
+          "diagram": null,
+          "takeaway": "Saat membaca kasus, hubungkan keluhan pasien → jalur hormon yang mungkin terganggu → pemeriksaan yang cocok → langkah berikutnya."
         }
       ],
       "topics": [
@@ -709,8 +746,8 @@
         }
       ],
       "review_note": "Materi disusun untuk pembelajaran awal. Konsep penting perlu dicocokkan dengan buku ajar dan pedoman yang dirujuk; bukan pengganti keputusan klinis.",
-      "memory_title": "Asal kelenjar: mulut–otak, korteks–medula",
-      "memory_hook": "Adenohipofisis (anterior) berasal dari ektoderm oral/kantong Rathke; neurohipofisis (posterior) berasal dari neuroektoderm otak. Korteks adrenal berasal dari mesoderm; medula adrenal berasal dari krista neural. Hafalkan pasangan ini sebelum mengerjakan soal embriologi."
+      "memory_title": "Pemicu → Target → Umpan balik",
+      "memory_hook": "Saat membaca hasil hormon, tanyakan tiga hal: apa pemicunya, organ mana yang menjadi target, dan apakah hasilnya memberi umpan balik yang sesuai? Untuk embriologi: hipofisis anterior berasal dari kantong Rathke; posterior dari jaringan saraf. Korteks adrenal berasal dari mesoderm; medula dari krista neural."
     }
   ]
 }

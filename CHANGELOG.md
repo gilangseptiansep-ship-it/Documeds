@@ -1,3 +1,13 @@
+
+## v8 — Readability & Visual Placement Pass (3 December 2026)
+- Memindahkan galeri anatomi umum dari tab Materi ke Visual Lab sebagai accordion opsional.
+- Memastikan gambar utama tetap muncul dekat subbab yang memang membutuhkannya.
+- Menyederhanakan bahasa pengantar dan DOKI 6-Lapis pada seluruh 7 halaman Clinical Diabetes.
+- Menambahkan panduan membaca Deep Learn dan penjelasan istilah medis dengan bahasa yang lebih sederhana.
+- Menyederhanakan Quick Learn, analogi, mnemonic, dan 37 ringkasan subbab di 9 unit Preclinical Endokrin.
+- Memperbaiki pemuatan stylesheet DOKI pada 4 halaman Clinical yang sebelumnya belum memuatnya.
+- Menambahkan audit keterbacaan dan penempatan visual.
+
 # Changelog
 
 ## 2026-12-02 — Project cleanup

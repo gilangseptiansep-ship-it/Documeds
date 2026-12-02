@@ -225,7 +225,8 @@
     const sections=unit.sections.map((s,i)=>{
       const img=s.diagram?`<figure class="figure endocrine-schematic"><img loading="lazy" src="../../assets/illustrations/endocrine/${escapeHTML(s.diagram)}" alt="Skema konsep: ${escapeHTML(s.title)}"><figcaption>Skema konsep orisinal Documeds — bukan foto anatomi atau preparat histologi asli.</figcaption></figure>`:"";
       const inlineMedia=renderInlineMedia(unit.id,i);
-      return `<article class="section-card" id="section-${unit.id}-${i}"><h3>${escapeHTML(s.title)}</h3>${s.html}${img}${inlineMedia}</article>`;
+      const takeaway=s.takeaway?`<div class="section-takeaway"><strong>💚 DOKI ringkas</strong><p>${escapeHTML(s.takeaway)}</p></div>`:"";
+      return `<article class="section-card" id="section-${unit.id}-${i}"><h3>${escapeHTML(s.title)}</h3>${takeaway}${s.html}${img}${inlineMedia}</article>`;
     }).join("");
     const objectives=unit.objectives.map(x=>`<li>${escapeHTML(x)}</li>`).join("");
     const quick=unit.quick_points.map(x=>`<div class="quick-point"><span>✓</span><div>${escapeHTML(x)}</div></div>`).join("");

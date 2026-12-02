@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">Alur pertolongan awal hipoglikemia</title>
+<desc id="desc">Mulai dari glukosa di bawah 70 miligram per desiliter, nilai kesadaran dan kemampuan menelan. Pasien sadar diberi karbohidrat cepat dan diperiksa ulang setelah 15 menit. Pasien tidak sadar tidak boleh diberi oral dan memerlukan bantuan emergensi serta terapi parenteral sesuai protokol.</desc>
+<defs>
+<style>
+.t{font:700 24px Arial,sans-serif;fill:#193b35}.s{font:500 18px Arial,sans-serif;fill:#345b53}.small{font:600 16px Arial,sans-serif;fill:#45645d}.white{fill:#fff}.line{stroke:#688c80;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.card{stroke:#d7e7df;stroke-width:2}
+</style>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#688c80"/></marker>
+</defs>
+<rect x="350" y="18" width="300" height="72" rx="18" fill="#e7f3ed" class="card"/><text x="500" y="47" text-anchor="middle" class="t">Glukosa &lt;70 mg/dL</text><text x="500" y="72" text-anchor="middle" class="small">Tanda hipoglikemia</text>
+<path d="M500 90 V132" class="line" marker-end="url(#arrow)"/>
+<path d="M500 135 L660 195 L500 255 L340 195 Z" fill="#fff6dc" stroke="#e8cf8c" stroke-width="2"/><text x="500" y="188" text-anchor="middle" class="t">Sadar dan aman</text><text x="500" y="216" text-anchor="middle" class="t">menelan?</text>
+<path d="M340 195 H190 V254" class="line" marker-end="url(#arrow)"/><path d="M660 195 H810 V254" class="line" marker-end="url(#arrow)"/>
+<text x="250" y="180" text-anchor="middle" class="small">YA</text><text x="750" y="180" text-anchor="middle" class="small">TIDAK</text>
+<rect x="35" y="258" width="390" height="170" rx="18" fill="#e7f5ec" class="card"/><text x="230" y="293" text-anchor="middle" class="t">Pasien sadar</text><text x="230" y="328" text-anchor="middle" class="s">Sekitar 15 g glukosa cepat</text><text x="230" y="357" text-anchor="middle" class="s">Cek ulang setelah 15 menit</text><text x="230" y="386" text-anchor="middle" class="small">Masih &lt;70? Ulangi dan cek lagi</text>
+<rect x="575" y="258" width="390" height="170" rx="18" fill="#fff0ed" stroke="#e9c6bd" stroke-width="2"/><text x="770" y="293" text-anchor="middle" class="t">Kesadaran terganggu</text><text x="770" y="328" text-anchor="middle" class="s">Jangan beri apa pun lewat mulut</text><text x="770" y="357" text-anchor="middle" class="s">Panggil bantuan, amankan ABC</text><text x="770" y="386" text-anchor="middle" class="small">Dextrose IV / glucagon sesuai protokol</text>
+</svg>

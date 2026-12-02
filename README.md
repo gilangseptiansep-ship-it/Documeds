@@ -92,3 +92,13 @@ Setelah perubahan dikirim ke branch `main`, GitHub Pages akan memperbarui situs 
 ## Dokumentasi lanjutan
 
 Lihat folder [`docs/`](docs/) untuk panduan komponen media, standar penulisan materi dan soal, sumber/lisensi, serta validasi konten dan aplikasi.
+
+
+## Clinical Endocrinology (pilot)
+Materi klinis Endokrin yang saat ini tersedia:
+- `materials/clinical/diabetes-melitus-tipe-2.html` — Diabetes Melitus Tipe 2.
+- `materials/clinical/kegawatdaruratan-hiperglikemik.html` — DKA & HHS.
+- `materials/clinical/hipoglikemia.html` — Hipoglikemia.
+- `materials/clinical/komplikasi-kronis-diabetes.html` — Retinopati, penyakit ginjal diabetik, neuropati, perawatan kaki, dan komplikasi makrovaskular.
+
+Bank klinis dan recall terhubung melalui `pages/exam-center.html`. Soal/kartu baru berstatus `draft-review-needed` dan perlu review klinis independen sebelum disetujui.

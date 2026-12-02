@@ -1,0 +1,387 @@
+[
+  {
+    "id": "comp-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Skrining retinopati",
+    "difficulty": "understanding",
+    "stem": "Pasien baru didiagnosis DM tipe 2, tanpa keluhan mata. Kapan skrining retinopati dimulai?",
+    "options": [
+      {
+        "text": "Saat diagnosis DM tipe 2",
+        "correct": true,
+        "explanation": "Pada DM tipe 2, skrining mata dimulai saat diagnosis."
+      },
+      {
+        "text": "Lima tahun setelah diagnosis",
+        "correct": false,
+        "explanation": "Lima tahun setelah onset adalah waktu awal skrining DM tipe 1."
+      },
+      {
+        "text": "Hanya bila penglihatan kabur",
+        "correct": false,
+        "explanation": "Retinopati dapat asimtomatik pada tahap awal."
+      },
+      {
+        "text": "Setelah muncul nefropati",
+        "correct": false,
+        "explanation": "Skrining mata tidak menunggu komplikasi lain."
+      }
+    ],
+    "keyPoint": "DM tipe 2: skrining retinopati saat diagnosis.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Retinopati",
+      "Skrining"
+    ]
+  },
+  {
+    "id": "comp-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Skrining penyakit ginjal",
+    "difficulty": "application",
+    "stem": "Pria 52 tahun dengan DM tipe 2 memiliki eGFR 86 mL/min/1,73 m². Pemeriksaan skrining ginjal yang tetap perlu dilakukan setidaknya tahunan adalah…",
+    "options": [
+      {
+        "text": "UACR urine dan eGFR",
+        "correct": true,
+        "explanation": "ADA menganjurkan keduanya minimal tahunan pada semua DM tipe 2."
+      },
+      {
+        "text": "Kreatinin serum saja",
+        "correct": false,
+        "explanation": "eGFR saja tidak menangkap albuminuria dini."
+      },
+      {
+        "text": "USG ginjal rutin sebagai satu-satunya tes",
+        "correct": false,
+        "explanation": "USG bukan pemeriksaan skrining rutin utama nefropati diabetik."
+      },
+      {
+        "text": "Biopsi ginjal",
+        "correct": false,
+        "explanation": "Biopsi bukan skrining rutin."
+      }
+    ],
+    "keyPoint": "Skrining CKD diabetes menggunakan UACR dan eGFR.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Nefropati",
+      "UACR",
+      "eGFR"
+    ]
+  },
+  {
+    "id": "comp-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Interpretasi UACR",
+    "difficulty": "analysis",
+    "stem": "Pasien DM memiliki UACR 52 mg/g setelah olahraga berat sehari sebelumnya. Interpretasi dan langkah paling tepat…",
+    "options": [
+      {
+        "text": "Satu hasil langsung memastikan albuminuria kronis",
+        "correct": false,
+        "explanation": "UACR dapat meningkat sementara dan memiliki variasi biologis."
+      },
+      {
+        "text": "Ulangi pemeriksaan; umumnya 2 dari 3 sampel dalam 3–6 bulan perlu abnormal untuk mengonfirmasi albuminuria persisten",
+        "correct": true,
+        "explanation": "Olahraga berat dapat meningkatkan UACR sementara; konfirmasi dengan pemeriksaan ulang."
+      },
+      {
+        "text": "Abaikan UACR karena tidak berguna",
+        "correct": false,
+        "explanation": "UACR merupakan pemeriksaan penting untuk deteksi dini CKD."
+      },
+      {
+        "text": "Langsung mulai dialisis",
+        "correct": false,
+        "explanation": "Tidak ada indikasi dialisis hanya dari satu hasil UACR."
+      }
+    ],
+    "keyPoint": "UACR perlu dikonfirmasi karena variasi biologis dan faktor transien.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Nefropati",
+      "UACR"
+    ]
+  },
+  {
+    "id": "comp-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Skrining neuropati",
+    "difficulty": "understanding",
+    "stem": "Kapan skrining neuropati perifer dimulai pada DM tipe 2 menurut ADA 2026?",
+    "options": [
+      {
+        "text": "Saat diagnosis dan minimal setiap tahun",
+        "correct": true,
+        "explanation": "Skrining DM tipe 2 dimulai saat diagnosis."
+      },
+      {
+        "text": "Lima tahun setelah diagnosis",
+        "correct": false,
+        "explanation": "Lima tahun adalah waktu awal yang digunakan untuk DM tipe 1."
+      },
+      {
+        "text": "Hanya saat nyeri muncul",
+        "correct": false,
+        "explanation": "Neuropati dapat asimtomatik."
+      },
+      {
+        "text": "Setelah eGFR <30",
+        "correct": false,
+        "explanation": "Tidak perlu menunggu CKD lanjut."
+      }
+    ],
+    "keyPoint": "DM tipe 2: neuropati dinilai sejak diagnosis; lanjutkan minimal tahunan.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Neuropati",
+      "Skrining"
+    ]
+  },
+  {
+    "id": "comp-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Pemeriksaan kaki",
+    "difficulty": "application",
+    "stem": "Pada pemeriksaan kaki diabetik, monofilamen 10 g sebaiknya disertai…",
+    "options": [
+      {
+        "text": "Minimal satu uji neurologis lain seperti pinprick, suhu, atau vibrasi 128 Hz",
+        "correct": true,
+        "explanation": "Monofilamen sendiri tidak cukup untuk seluruh spektrum neuropati; tambahkan tes lain."
+      },
+      {
+        "text": "Pengukuran HbA1c sebagai pengganti pemeriksaan sensorik",
+        "correct": false,
+        "explanation": "HbA1c tidak menggantikan pemeriksaan sensorik kaki."
+      },
+      {
+        "text": "Rontgen kaki pada semua pasien tanpa indikasi",
+        "correct": false,
+        "explanation": "Rontgen bukan pemeriksaan sensorik rutin."
+      },
+      {
+        "text": "Pemeriksaan refleks pupil",
+        "correct": false,
+        "explanation": "Refleks pupil tidak menilai sensasi protektif kaki."
+      }
+    ],
+    "keyPoint": "Monofilamen 10 g + setidaknya satu tes neurologis lain.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diabetic Foot",
+      "Monofilament"
+    ]
+  },
+  {
+    "id": "comp-06",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Stratifikasi risiko kaki",
+    "difficulty": "application",
+    "stem": "Pasien DM memiliki kehilangan sensasi protektif dan deformitas kaki, tanpa riwayat ulkus atau gagal ginjal. Frekuensi penilaian yang sesuai untuk risiko kategori 2 adalah…",
+    "options": [
+      {
+        "text": "Setiap 3–6 bulan",
+        "correct": true,
+        "explanation": "LOPS ditambah deformitas masuk kategori risiko sedang/kategori 2."
+      },
+      {
+        "text": "Tahunan saja",
+        "correct": false,
+        "explanation": "Kategori 0 yang diperiksa tahunan tidak berlaku."
+      },
+      {
+        "text": "Setiap 6–12 bulan",
+        "correct": false,
+        "explanation": "Kategori 1 adalah LOPS atau PAD saja."
+      },
+      {
+        "text": "Setiap 1–3 bulan",
+        "correct": false,
+        "explanation": "Kategori 3 membutuhkan faktor risiko tambahan seperti riwayat ulkus/amputasi atau gagal ginjal."
+      }
+    ],
+    "keyPoint": "LOPS + deformitas = kategori risiko 2; evaluasi setiap 3–6 bulan.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diabetic Foot",
+      "Risk stratification"
+    ]
+  },
+  {
+    "id": "comp-07",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "PAD",
+    "difficulty": "application",
+    "stem": "Pasien DM mengeluh nyeri betis saat berjalan yang membaik saat istirahat. Nadi dorsalis pedis melemah. Komplikasi paling mungkin adalah…",
+    "options": [
+      {
+        "text": "Peripheral artery disease",
+        "correct": true,
+        "explanation": "Klaudikasio dan penurunan nadi perifer mendukung PAD."
+      },
+      {
+        "text": "Neuropati otonom",
+        "correct": false,
+        "explanation": "Neuropati otonom tidak menjelaskan pola klaudikasio dengan nadi melemah."
+      },
+      {
+        "text": "Retinopati diabetik",
+        "correct": false,
+        "explanation": "Retinopati tidak menyebabkan gejala tungkai."
+      },
+      {
+        "text": "Nefropati diabetik",
+        "correct": false,
+        "explanation": "Nefropati tidak menyebabkan klaudikasio."
+      }
+    ],
+    "keyPoint": "Klaudikasio + nadi perifer melemah → pikirkan PAD.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "PAD",
+      "Makrovaskular"
+    ]
+  },
+  {
+    "id": "comp-08",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Komplikasi Kronis Diabetes",
+    "subtopic": "Red flags kaki diabetik",
+    "difficulty": "analysis",
+    "stem": "Pasien DM datang dengan ulkus kaki, kemerahan, pembengkakan, dan peningkatan suhu lokal. Tindakan paling tepat…",
+    "options": [
+      {
+        "text": "Evaluasi segera; nilai infeksi dan perfusi serta rujuk sesuai urgensi ke tim terkait",
+        "correct": true,
+        "explanation": "Ulkus terbuka dengan tanda inflamasi/panas memerlukan penilaian segera dan pendekatan multidisiplin."
+      },
+      {
+        "text": "Observasi 4 minggu tanpa pemeriksaan",
+        "correct": false,
+        "explanation": "Dapat menunda penanganan infeksi/iskemia."
+      },
+      {
+        "text": "Menganjurkan berjalan tanpa alas kaki",
+        "correct": false,
+        "explanation": "Meningkatkan risiko trauma."
+      },
+      {
+        "text": "Mengikis kalus dan jaringan sendiri di rumah",
+        "correct": false,
+        "explanation": "Perawatan luka berisiko harus dilakukan tenaga yang kompeten."
+      }
+    ],
+    "keyPoint": "Ulkus atau kaki merah/panas/bengkak memerlukan evaluasi segera.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 11",
+        "url": "https://doi.org/10.2337/dc26-S011"
+      },
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 12",
+        "url": "https://doi.org/10.2337/dc26-S012"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Diabetic Foot",
+      "Referral"
+    ]
+  }
+]

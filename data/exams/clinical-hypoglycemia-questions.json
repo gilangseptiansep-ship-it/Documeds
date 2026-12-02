@@ -1,0 +1,290 @@
+[
+  {
+    "id": "hypo-01",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Klasifikasi",
+    "difficulty": "understanding",
+    "stem": "Pasien DM pengguna insulin memiliki glukosa 63 mg/dL, sadar dan dapat berkomunikasi. Berdasarkan klasifikasi ADA, kejadian ini termasuk…",
+    "options": [
+      {
+        "text": "Hipoglikemia level 1",
+        "correct": true,
+        "explanation": "Level 1 adalah glukosa <70 tetapi ≥54 mg/dL."
+      },
+      {
+        "text": "Hipoglikemia level 2",
+        "correct": false,
+        "explanation": "Level 2 adalah glukosa <54 mg/dL."
+      },
+      {
+        "text": "Hipoglikemia level 3",
+        "correct": false,
+        "explanation": "Level 3 ditentukan oleh gangguan berat yang membutuhkan bantuan orang lain."
+      },
+      {
+        "text": "Hiperglikemia",
+        "correct": false,
+        "explanation": "Glukosa 63 mg/dL berada di bawah ambang peringatan hipoglikemia."
+      }
+    ],
+    "keyPoint": "Level 1: <70 dan ≥54 mg/dL.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 6",
+        "url": "https://doi.org/10.2337/dc26-S006"
+      },
+      {
+        "title": "CDC. Treatment of Low Blood Sugar (Hypoglycemia), 2024",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Klasifikasi"
+    ]
+  },
+  {
+    "id": "hypo-02",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Tindakan awal",
+    "difficulty": "application",
+    "stem": "Pasien DM tipe 2 sadar penuh, berkeringat dingin, glukosa 58 mg/dL, dan mampu menelan. Tindakan awal paling tepat…",
+    "options": [
+      {
+        "text": "Berikan sekitar 15 g glukosa/karbohidrat cepat, cek ulang 15 menit",
+        "correct": true,
+        "explanation": "Pasien sadar dan aman menelan; gunakan karbohidrat kerja cepat dan periksa ulang setelah 15 menit."
+      },
+      {
+        "text": "Berikan insulin kerja cepat",
+        "correct": false,
+        "explanation": "Insulin akan menurunkan glukosa lebih lanjut."
+      },
+      {
+        "text": "Berikan cokelat tinggi lemak sebagai terapi pertama",
+        "correct": false,
+        "explanation": "Lemak dapat memperlambat penyerapan; pilih glukosa/karbohidrat cepat."
+      },
+      {
+        "text": "Tunggu sampai glukosa turun <54 mg/dL",
+        "correct": false,
+        "explanation": "Nilai <70 mg/dL sudah merupakan ambang peringatan untuk koreksi."
+      }
+    ],
+    "keyPoint": "Sadar dan bisa menelan: sekitar 15 g karbohidrat cepat, cek ulang 15 menit.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 6",
+        "url": "https://doi.org/10.2337/dc26-S006"
+      },
+      {
+        "title": "CDC. Treatment of Low Blood Sugar (Hypoglycemia), 2024",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "15-15 rule"
+    ]
+  },
+  {
+    "id": "hypo-03",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Kegawatdaruratan",
+    "difficulty": "application",
+    "stem": "Pria 68 tahun ditemukan tidak sadar, glukosa 34 mg/dL. Tindakan paling aman…",
+    "options": [
+      {
+        "text": "Masukkan gel glukosa ke mulut",
+        "correct": false,
+        "explanation": "Pasien tidak sadar dan berisiko aspirasi; jangan berikan apa pun secara oral."
+      },
+      {
+        "text": "Amankan ABC, panggil bantuan, koreksi dengan dextrose IV atau glukagon sesuai akses/protokol",
+        "correct": true,
+        "explanation": "Hipoglikemia level 3 memerlukan bantuan emergensi; jangan berikan oral."
+      },
+      {
+        "text": "Beri makan setelah pasien diposisikan duduk",
+        "correct": false,
+        "explanation": "Pasien belum sadar dan tidak aman menelan."
+      },
+      {
+        "text": "Tunggu pemeriksaan laboratorium sebelum bertindak",
+        "correct": false,
+        "explanation": "Koreksi tidak boleh ditunda pada pasien tidak sadar dengan glukosa rendah."
+      }
+    ],
+    "keyPoint": "Penurunan kesadaran: jangan oral; amankan ABC dan gunakan terapi parenteral sesuai protokol.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 6",
+        "url": "https://doi.org/10.2337/dc26-S006"
+      },
+      {
+        "title": "CDC. Treatment of Low Blood Sugar (Hypoglycemia), 2024",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Emergency"
+    ]
+  },
+  {
+    "id": "hypo-04",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Klasifikasi level 3",
+    "difficulty": "understanding",
+    "stem": "Pernyataan yang paling tepat mengenai hipoglikemia level 3 adalah…",
+    "options": [
+      {
+        "text": "Harus selalu didahului nilai glukosa <54 mg/dL",
+        "correct": false,
+        "explanation": "Level 3 tidak bergantung pada satu ambang glukosa tertentu."
+      },
+      {
+        "text": "Gangguan mental/fisik yang membutuhkan bantuan orang lain, terlepas dari nilai glukosa yang tercatat",
+        "correct": true,
+        "explanation": "Definisi level 3 bersifat klinis dan berdasar kebutuhan bantuan."
+      },
+      {
+        "text": "Glukosa 54–69 mg/dL tanpa gejala",
+        "correct": false,
+        "explanation": "Ini termasuk level 1."
+      },
+      {
+        "text": "Setiap gejala lapar sebelum makan",
+        "correct": false,
+        "explanation": "Rasa lapar saja tidak mendefinisikan level 3."
+      }
+    ],
+    "keyPoint": "Level 3 = kejadian berat yang membutuhkan bantuan orang lain.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 6",
+        "url": "https://doi.org/10.2337/dc26-S006"
+      },
+      {
+        "title": "CDC. Treatment of Low Blood Sugar (Hypoglycemia), 2024",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Classification"
+    ]
+  },
+  {
+    "id": "hypo-05",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Hipoglikemia berulang",
+    "difficulty": "analysis",
+    "stem": "Pasien mendapat sulfonilurea, glukosa rendah telah terkoreksi tetapi kembali turun beberapa jam kemudian. Penjelasan yang paling mungkin…",
+    "options": [
+      {
+        "text": "Efek insulin sekretagog masih berlangsung sehingga hipoglikemia dapat berulang",
+        "correct": true,
+        "explanation": "Sulfonilurea dapat terus merangsang sekresi insulin; evaluasi dan pemantauan lanjutan diperlukan."
+      },
+      {
+        "text": "Glukagon endogen selalu meningkat dan menyebabkan hipoglikemia",
+        "correct": false,
+        "explanation": "Glukagon tidak menyebabkan hipoglikemia dalam mekanisme ini."
+      },
+      {
+        "text": "Hipoglikemia telah pasti selesai setelah satu koreksi",
+        "correct": false,
+        "explanation": "Obat dengan efek panjang dapat menimbulkan kekambuhan."
+      },
+      {
+        "text": "Kondisi ini menandakan diabetes insipidus",
+        "correct": false,
+        "explanation": "Diabetes insipidus adalah gangguan keseimbangan air, bukan penyebab langsung kejadian ini."
+      }
+    ],
+    "keyPoint": "Hipoglikemia dapat berulang selama efek obat penyebab masih berlangsung.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 6",
+        "url": "https://doi.org/10.2337/dc26-S006"
+      },
+      {
+        "title": "CDC. Treatment of Low Blood Sugar (Hypoglycemia), 2024",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Sulfonilurea"
+    ]
+  },
+  {
+    "id": "hypo-06",
+    "track": "clinical",
+    "discipline": "Penyakit Dalam",
+    "system": "Endokrin & Metabolik",
+    "topic": "Hipoglikemia",
+    "subtopic": "Pencegahan",
+    "difficulty": "application",
+    "stem": "Pasien mengalami hipoglikemia level 2 berulang. Pendekatan tindak lanjut terbaik adalah…",
+    "options": [
+      {
+        "text": "Evaluasi pencetus, pola makan, aktivitas, fungsi ginjal, dan regimen; pertimbangkan deintensifikasi/pergantian obat bila sesuai",
+        "correct": true,
+        "explanation": "Episode level 2/3 perlu mendorong evaluasi ulang rencana terapi dan edukasi terstruktur."
+      },
+      {
+        "text": "Tingkatkan dosis insulin agar fluktuasi berkurang",
+        "correct": false,
+        "explanation": "Peningkatan insulin dapat memperburuk hipoglikemia."
+      },
+      {
+        "text": "Abaikan karena merupakan bagian normal dari terapi",
+        "correct": false,
+        "explanation": "Hipoglikemia berulang harus dievaluasi."
+      },
+      {
+        "text": "Hentikan seluruh obat diabetes secara permanen tanpa penilaian",
+        "correct": false,
+        "explanation": "Perubahan regimen harus individual dan dilakukan bersama klinisi."
+      }
+    ],
+    "keyPoint": "Episode level 2/3 memicu evaluasi regimen dan strategi pencegahan.",
+    "references": [
+      {
+        "title": "ADA Standards of Care in Diabetes—2026, Section 6",
+        "url": "https://doi.org/10.2337/dc26-S006"
+      },
+      {
+        "title": "CDC. Treatment of Low Blood Sugar (Hypoglycemia), 2024",
+        "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+      }
+    ],
+    "reviewStatus": "draft-review-needed",
+    "examTags": [
+      "Hipoglikemia",
+      "Prevention"
+    ]
+  }
+]

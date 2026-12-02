@@ -47,3 +47,10 @@ Gunakan checklist ini sebelum artikel dipublikasikan atau diperbarui.
 - Scope: adult educational overview. Pediatric, pregnancy, heart failure, and advanced kidney disease pathways are not covered as treatment protocols.
 - Status: `pilot` — content is source-linked and code-checked, but it has not yet received independent clinical review.
 - Video links are supplementary; learners must use the 2026 standard and local protocols for current thresholds and treatment decisions.
+
+
+## Clinical Endocrinology Expansion (2026-12-03)
+- New clinical pages: `materials/clinical/hipoglikemia.html` and `materials/clinical/komplikasi-kronis-diabetes.html`.
+- Main sources: ADA Standards of Care in Diabetes—2026 Sections 6, 11, and 12; CDC hypoglycemia patient education; IWGDF diabetic foot guidelines.
+- New questions and recall remain `draft-review-needed`; they are not official UKMPPD items and need independent clinician review before approval.
+- Check both new article routes from Clinical Library and verify Exam Center loads all JSON banks successfully.

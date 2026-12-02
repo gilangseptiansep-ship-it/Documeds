@@ -1,19 +1,22 @@
 {
   "title": "DOCUMEDS Assessment Question Bank — pilot",
-  "version": "1.0.0",
-  "lastUpdated": "2026-12-02",
+  "version": "1.1.0",
+  "lastUpdated": "2026-12-03",
   "notice": "Bank percontohan untuk pengembangan dan review. Belum merupakan soal resmi UKMPPD atau ujian universitas dan belum mendapat review independen semua item.",
   "counts": {
     "preclinicalEndocrine": 100,
     "clinicalDM2": 10,
-    "total": 120,
+    "total": 134,
     "preclinicalRecall": 100,
-    "clinicalRecall": 23,
-    "totalRecall": 123,
+    "clinicalRecall": 39,
+    "totalRecall": 139,
     "ukmppdTOPlanned": 10,
     "ukmppdQuestionsPerTO": 150,
     "ukmppdApprovedQuestions": 0,
-    "clinicalDKAHHS": 10
+    "clinicalDKAHHS": 10,
+    "clinicalHypoglycemia": 6,
+    "clinicalDiabetesComplications": 8,
+    "clinicalTotal": 34
   },
   "sources": [
     {
@@ -45,6 +48,21 @@
       "title": "Rodriguez Alvarez et al. Hyperglycemic crises in adults: A look at the 2024 consensus report. Cleveland Clinic Journal of Medicine. 2025;92(3):152–160",
       "url": "https://www.ccjm.org/content/ccjom/92/3/152.full",
       "scope": "Klasifikasi derajat DKA, monitoring, batas laju koreksi HHS, dan kriteria resolusi."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 6: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises",
+      "url": "https://doi.org/10.2337/dc26-S006",
+      "scope": "Klasifikasi, penanganan, pencegahan hipoglikemia."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 11: Chronic Kidney Disease and Risk Management",
+      "url": "https://doi.org/10.2337/dc26-S011",
+      "scope": "Skrining UACR/eGFR dan tata kelola penyakit ginjal diabetik."
+    },
+    {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 12: Retinopathy, Neuropathy, and Foot Care",
+      "url": "https://doi.org/10.2337/dc26-S012",
+      "scope": "Skrining retinopati, neuropati, evaluasi kaki, stratifikasi risiko dan pencegahan."
     }
   ]
 }

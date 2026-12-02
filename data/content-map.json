@@ -33,6 +33,28 @@
       ],
       "status": "pilot",
       "scope": "Materi dewasa berbasis ADA Standards of Care 2026 dan konsensus krisis hiperglikemik 2024; perlu review klinis independen."
+    },
+    {
+      "title": "Hipoglikemia",
+      "path": "materials/clinical/hipoglikemia.html",
+      "topicIds": [
+        "hipoglikemia"
+      ],
+      "status": "pilot",
+      "scope": "Klasifikasi ADA, gejala, penanganan berdasar kesadaran, pencegahan; materi dewasa."
+    },
+    {
+      "title": "Komplikasi Kronis Diabetes",
+      "path": "materials/clinical/komplikasi-kronis-diabetes.html",
+      "topicIds": [
+        "komplikasi-kronis-diabetes",
+        "retinopati-diabetik",
+        "nefropati-diabetik",
+        "neuropati-diabetik",
+        "diabetic-foot"
+      ],
+      "status": "pilot",
+      "scope": "Retinopati, penyakit ginjal, neuropati, perawatan kaki, dan komplikasi makrovaskular; berbasis ADA Standards of Care 2026."
     }
   ]
 }

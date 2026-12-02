@@ -20,3 +20,11 @@
 - Added 10 pilot clinical DKA/HHS questions and 11 recall cards to Exam Center.
 - Connected clinical question and recall items to the DKA/HHS learning page.
 - Updated question-bank metadata and review documentation; all new items remain `draft-review-needed`.
+
+
+## 2026-12-03 — Clinical Endocrinology Expansion
+- Added the adult hypoglycemia learning module (ADA 2026 classification, safe initial response by consciousness/swallowing status, prevention, and clinical challenge).
+- Added the chronic diabetes complications module (retinopathy, diabetic kidney disease, neuropathy, foot risk assessment, and macrovascular disease).
+- Added 14 clinical draft questions and 16 clinical recall cards; all remain marked for independent clinical review.
+- Connected new topics to Clinical Library, Exam Center, recall article links, and recommendation links.
+- Updated question-bank metadata and content map.

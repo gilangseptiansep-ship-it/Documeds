@@ -1,5 +1,15 @@
 # Changelog
 
+## v20 — DOKI Drug & Dose Lab
+- Added dedicated Endocrine Drug & Dose Lab with searchable drug profiles.
+- Added weight-based dose, GIR, and dextrose concentration calculators; calculators compute only from user-entered prescribed/protocol doses.
+- Added separate pregnancy, lactation, pediatric, renal and hepatic safety notes. Explained legacy FDA A/B/C/D/X letters and current PLLR narrative labeling.
+- Embedded topic-specific medication summaries into all 9 active Clinical Endocrine pages and added Preclinical pharmacology link.
+- Reviewed endocrine-related entries in List Obat.xlsx; flagged incorrect/ambiguous units and non-universal dosing instructions instead of copying them.
+- Added source audit and references in docs/DRUG-LIST-REVIEW-v20.md.
+
+# Changelog
+
 ## v17 — Clinical page polish and content visibility
 - Fixed Deep Learn accordion headings across Clinical pages: removed inline “Buka/Baca” labels and applied a consistent plus/minus control with accessible spacing.
 - Removed duplicate open/close controls from the hyperthyroidism page.

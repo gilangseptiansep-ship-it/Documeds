@@ -1,0 +1,1061 @@
+{
+  "schemaVersion": "1.0",
+  "updated": "2026-12-03",
+  "scope": "Tahap 1: obat yang terkait langsung dengan sembilan halaman Clinical Endocrinology aktif. Daftar obat lintas sistem lain dari List Obat.xlsx dipetakan untuk tahap berikutnya dan belum dianggap tervalidasi.",
+  "sourceWorkbook": "List Obat.xlsx (sheet INTERNA: baris 77–112, 89–95; sheet ANAK: baris 47–51; dipakai sebagai daftar awal, bukan sumber tunggal dosis).",
+  "pregnancyCategoryNotice": "Kategori FDA A/B/C/D/X adalah klasifikasi historis. FDA menghapusnya melalui PLLR sejak 30 Juni 2015 dan menggantinya dengan informasi naratif Pregnancy, Lactation, dan Females/Males of Reproductive Potential. Kategori huruf tidak berlaku untuk menyusui atau anak. Jangan tetapkan huruf bila label historis produk tidak jelas.",
+  "drugs": [
+    {
+      "id": "metformin",
+      "name": "Metformin",
+      "generic": "Metformin hydrochloride",
+      "class": "Biguanid",
+      "systems": [
+        "Diabetes",
+        "Farmakologi dasar"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2",
+        "diabetes-melitus-gestasional",
+        "diabetes-monogenik-mody-lada",
+        "preclinical"
+      ],
+      "route": "PO",
+      "mechanism": "Menurunkan produksi glukosa hati dan meningkatkan sensitivitas insulin; tidak merangsang sekresi insulin secara langsung.",
+      "adultDose": "Contoh sediaan ER: mulai 500 mg PO sekali sehari bersama makan malam; naikkan 500 mg tiap 1–2 minggu sesuai toleransi/kontrol, maksimum label ER 2.000 mg sekali sehari. Sediaan immediate-release memiliki jadwal dan batas berbeda—cek label produk.",
+      "pediatricDose": "Penggunaan pada DM tipe 2 anak hanya pada usia/indikasi yang disetujui dan mengikuti label/pedoman pediatrik; jangan otomatis memakai dosis dewasa. Perlu titrasi dan pemantauan tim anak.",
+      "contra": "eGFR <30 mL/menit/1,73 m²; hipersensitivitas; asidosis metabolik termasuk DKA.",
+      "cautions": "Risiko asidosis laktat meningkat pada hipoksia, sepsis/instabilitas hemodinamik, dehidrasi berat, gangguan hati/alkohol berlebih. Evaluasi penghentian sementara pada kondisi akut tertentu dan pemeriksaan kontras iodin sesuai label/protokol.",
+      "renal": "Jangan mulai pada eGFR 30–45 menurut label ER; nilai ulang manfaat-risiko bila eGFR turun <45; hentikan bila <30.",
+      "hepatic": "Hindari atau gunakan sangat hati-hati pada gangguan hati bermakna karena risiko asidosis laktat.",
+      "pregnancy": {
+        "status": "Bukan pilihan farmakologis lini pertama untuk hiperglikemia kehamilan menurut ADA 2026; insulin adalah pilihan yang diutamakan.",
+        "note": "Metformin melintasi plasenta. Penggunaan pada kondisi tertentu harus diputuskan bersama tim obstetri/diabetes; jangan menyamakan data GDM dengan keamanan universal."
+      },
+      "lactation": {
+        "status": "Paparan ASI rendah; LactMed memperkirakan bayi menerima <0,5% dosis maternal tersesuaikan berat.",
+        "note": "Tetap hati-hati pada bayi baru lahir, prematur, atau bayi dengan gangguan ginjal."
+      },
+      "pediatric": {
+        "status": "Ada penggunaan pada DM tipe 2 pediatrik untuk usia tertentu; bukan terapi DM tipe 1 atau DKA.",
+        "note": "Pilih dosis dari label/PNPK pediatrik yang sesuai sediaan dan usia."
+      },
+      "monitor": "Glukosa/HbA1c, eGFR sebelum dan berkala, toleransi GI, vitamin B12 pada penggunaan jangka panjang/risiko defisiensi.",
+      "excelRef": "INTERNA!79",
+      "sources": [
+        {
+          "title": "DailyMed. Metformin Hydrochloride Extended-Release: Prescribing Information (2026).",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ef9de1a-b786-4b6c-a250-3f5ac532b16a"
+        },
+        {
+          "title": "PB PERKENI. Pedoman Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 Dewasa di Indonesia (2024).",
+          "url": "https://pbperkeni.or.id/wp-content/uploads/2025/09/Pedoman-DMT2_Pengajuan-ISBN.pdf"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        },
+        {
+          "title": "NIH LactMed. Metformin (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501020/"
+        }
+      ]
+    },
+    {
+      "id": "glimepiride",
+      "name": "Glimepiride",
+      "generic": "Glimepiride",
+      "class": "Sulfonilurea",
+      "systems": [
+        "Diabetes"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "PO",
+      "mechanism": "Menutup kanal KATP pada sel beta pankreas melalui SUR1 sehingga memicu depolarisasi, masuknya Ca²⁺, dan pelepasan insulin.",
+      "adultDose": "Mulai 1–2 mg PO sekali sehari bersama sarapan/makan utama. Titrasi 1–2 mg tidak lebih sering dari tiap 1–2 minggu; maksimum label 8 mg/hari. Mulai 1 mg dan titrasi lambat pada lansia atau gangguan ginjal.",
+      "pediatricDose": "Tidak ditujukan untuk DM tipe 1 atau DKA; keamanan dan efektivitas pediatrik tidak ditetapkan pada label dewasa. Jangan menyalin dosis dewasa ke anak.",
+      "contra": "Hipersensitivitas terhadap glimepiride/komponen produk; bukan untuk DM tipe 1 atau DKA.",
+      "cautions": "Hipoglikemia dapat berat atau berkepanjangan, terutama pada lansia, asupan makan tidak teratur, gangguan ginjal/hati, dan interaksi obat.",
+      "renal": "Mulai 1 mg/hari dan titrasi perlahan pada gangguan ginjal; pemilihan alternatif perlu pertimbangan risiko hipoglikemia.",
+      "hepatic": "Gangguan hati dapat meningkatkan risiko hipoglikemia; dosis individual dan pemantauan ketat.",
+      "pregnancy": {
+        "status": "Bukan pilihan lini pertama untuk diabetes dalam kehamilan; insulin diutamakan.",
+        "note": "Data sulfonilurea berbeda antar obat; jangan menggeneralisasi data glibenclamide/glyburide ke glimepiride."
+      },
+      "lactation": {
+        "status": "Data khusus glimepiride terbatas pada katalog ini.",
+        "note": "Pertimbangkan agen dengan data laktasi lebih kuat; bila digunakan, perlu penilaian klinis dan pemantauan bayi terhadap gejala hipoglikemia."
+      },
+      "pediatric": {
+        "status": "Tidak ada dosis pediatrik yang dicantumkan untuk penggunaan rutin di katalog ini.",
+        "note": "Jangan digunakan sebagai substitusi insulin pada DM tipe 1."
+      },
+      "monitor": "Glukosa/HbA1c, episode hipoglikemia, asupan makan, fungsi ginjal/hati.",
+      "excelRef": "INTERNA!77",
+      "sources": [
+        {
+          "title": "DailyMed. Glimepiride: Prescribing Information (2026).",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa533cde-4b32-450e-b080-127351524678"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        }
+      ]
+    },
+    {
+      "id": "sitagliptin",
+      "name": "Sitagliptin",
+      "generic": "Sitagliptin phosphate",
+      "class": "DPP-4 inhibitor",
+      "systems": [
+        "Diabetes"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "PO",
+      "mechanism": "Menghambat DPP-4 sehingga inkretin endogen (GLP-1/GIP) bertahan lebih lama; meningkatkan sekresi insulin bergantung glukosa dan menekan glukagon.",
+      "adultDose": "100 mg PO sekali sehari. Sesuaikan dengan eGFR: 50 mg sekali sehari bila eGFR 30–<45; 25 mg sekali sehari bila eGFR <30 atau ESRD/dialisis.",
+      "pediatricDose": "Label yang dirujuk membahas dewasa; dosis pediatrik tidak dimasukkan.",
+      "contra": "Riwayat hipersensitivitas serius terhadap sitagliptin. Tidak digunakan untuk DM tipe 1 atau DKA.",
+      "cautions": "Waspadai pankreatitis, reaksi hipersensitivitas, nyeri sendi berat, bullous pemphigoid, dan gagal jantung pada pasien berisiko sesuai label.",
+      "renal": "Penyesuaian wajib berdasarkan eGFR; periksa fungsi ginjal sebelum dan berkala.",
+      "hepatic": "Tidak ada penyesuaian rutin untuk gangguan hati ringan-sedang pada label; kasus berat perlu kehati-hatian.",
+      "pregnancy": {
+        "status": "Data kehamilan terbatas; bukan pilihan standar untuk terapi diabetes pada kehamilan.",
+        "note": "Insulin diutamakan untuk diabetes dalam kehamilan."
+      },
+      "lactation": {
+        "status": "Data klinis laktasi belum memadai di katalog ini.",
+        "note": "Jangan menyatakan aman berdasarkan kategori huruf lama; pilih terapi dengan data lebih kuat bila diperlukan."
+      },
+      "pediatric": {
+        "status": "Label dewasa yang ditinjau tidak menetapkan dosis pediatrik."
+      },
+      "monitor": "Glukosa/HbA1c, eGFR, gejala pankreatitis atau gagal jantung pada pasien berisiko.",
+      "excelRef": "INTERNA!84",
+      "sources": [
+        {
+          "title": "DailyMed. Sitagliptin: Prescribing Information (2026).",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fcc6005-bf54-4212-859c-8358c23e9358"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        }
+      ]
+    },
+    {
+      "id": "dapagliflozin",
+      "name": "Dapagliflozin",
+      "generic": "Dapagliflozin",
+      "class": "SGLT2 inhibitor",
+      "systems": [
+        "Diabetes",
+        "Kardiometabolik"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2",
+        "diabetes-melitus-gestasional",
+        "diabetes-melitus-tipe-1",
+        "komplikasi-kronis-diabetes"
+      ],
+      "route": "PO",
+      "mechanism": "Menghambat SGLT2 di tubulus proksimal ginjal sehingga reabsorpsi glukosa berkurang dan glukosa dikeluarkan melalui urin.",
+      "adultDose": "Untuk kontrol glikemik DM tipe 2: mulai 5 mg PO sekali sehari; dapat dinaikkan menjadi 10 mg/hari bila perlu. Untuk indikasi gagal jantung/penyakit ginjal kronik, label menggunakan 10 mg/hari; persyaratan eGFR berbeda menurut indikasi.",
+      "pediatricDose": "Indikasi dan batas usia anak bergantung pada label lokal dan indikasi spesifik. Jangan gunakan dosis dewasa tanpa verifikasi label pediatrik setempat.",
+      "contra": "Hipersensitivitas serius terhadap dapagliflozin/eksipien. Bukan untuk mengobati DKA atau DM tipe 1 sebagai pengganti insulin.",
+      "cautions": "DKA dapat terjadi dengan glukosa tidak terlalu tinggi (euglycemic DKA); risiko deplesi volume, hipotensi, infeksi genital, dan gangguan ginjal akut. Tahan ≥3 hari sebelum operasi besar/prolonged fasting bila memungkinkan; mulai kembali setelah stabil dan makan-minum.",
+      "renal": "Nilai eGFR dan status volume sebelum mulai. Untuk indikasi non-glikemik, inisiasi label pada eGFR ≥25; efek penurunan glukosa berkurang pada eGFR rendah. Gunakan ambang sesuai indikasi/label lokal.",
+      "hepatic": "Tidak selalu perlu penyesuaian, tetapi kondisi hati berat dan volume harus dinilai sesuai label produk.",
+      "pregnancy": {
+        "status": "Tidak direkomendasikan selama kehamilan; khususnya paparan trimester 2–3 berisiko terhadap perkembangan ginjal janin berdasarkan data nonklinis.",
+        "note": "Hentikan dan evaluasi bila kehamilan terjadi; insulin merupakan pilihan terapi yang lebih mapan."
+      },
+      "lactation": {
+        "status": "Produsen tidak merekomendasikan saat menyusui.",
+        "note": "Ada kekhawatiran teoritis terhadap perkembangan ginjal bayi; terutama hindari pada bayi baru lahir/prematur dan pertimbangkan alternatif."
+      },
+      "pediatric": {
+        "status": "Tidak memasukkan dosis anak di katalog ini; verifikasi usia/indikasi yang disetujui produk lokal."
+      },
+      "monitor": "eGFR, status volume/tekanan darah, gejala DKA/keton saat sakit atau puasa, infeksi genital, fungsi ginjal.",
+      "excelRef": "INTERNA!82 (Excel menyebut canagliflozin; entri ini diperluas ke dapagliflozin sebagai contoh kelas yang memiliki label terkini)",
+      "sources": [
+        {
+          "title": "DailyMed. Dapagliflozin: Prescribing Information (2026).",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8019c87e-752c-4b06-8485-e21ed4391231"
+        },
+        {
+          "title": "NIH LactMed. Dapagliflozin (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500971/"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        }
+      ]
+    },
+    {
+      "id": "pioglitazone",
+      "name": "Pioglitazone",
+      "generic": "Pioglitazone",
+      "class": "Thiazolidinedione (TZD)",
+      "systems": [
+        "Diabetes"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "PO",
+      "mechanism": "Agonis PPAR-γ yang meningkatkan sensitivitas insulin di jaringan perifer dan hati. Efeknya berkembang bertahap, bukan obat penyelamat hiperglikemia akut.",
+      "adultDose": "Mulai 15 mg atau 30 mg PO sekali sehari. Pada NYHA I–II, mulai 15 mg/hari. Bila perlu naikkan 15 mg bertahap; maksimum 45 mg/hari.",
+      "pediatricDose": "Tidak dimasukkan sebagai terapi pediatrik rutin; label yang dirujuk untuk dewasa.",
+      "contra": "Inisiasi pada gagal jantung NYHA III–IV merupakan kontraindikasi. Tidak untuk DM tipe 1 atau DKA.",
+      "cautions": "Retensi cairan/edema, kenaikan berat badan, dapat memicu atau memperberat gagal jantung; pertimbangkan risiko fraktur dan kanker kandung kemih sesuai riwayat/label.",
+      "renal": "Tidak perlu penyesuaian awal berbasis eGFR pada label, tetapi edema dan status cairan harus dinilai.",
+      "hepatic": "Periksa enzim hati sebelum terapi; gunakan hati-hati bila ada penyakit hati atau gejala hepatotoksisitas.",
+      "pregnancy": {
+        "status": "Data kehamilan terbatas; bukan terapi pilihan untuk hiperglikemia kehamilan."
+      },
+      "lactation": {
+        "status": "Data ASI tidak cukup untuk menetapkan keamanan; pertimbangkan alternatif yang lebih mapan."
+      },
+      "pediatric": {
+        "status": "Tidak ada dosis pediatrik yang dicantumkan."
+      },
+      "monitor": "Berat badan, edema/dyspnea, tanda gagal jantung, fungsi hati bila diindikasikan, fraktur.",
+      "excelRef": "INTERNA!80",
+      "sources": [
+        {
+          "title": "DailyMed. Pioglitazone: Prescribing Information.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e64b46e5-3c94-4635-908e-cdc2263bd3d4"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        }
+      ]
+    },
+    {
+      "id": "liraglutide",
+      "name": "Liraglutide",
+      "generic": "Liraglutide",
+      "class": "GLP-1 receptor agonist",
+      "systems": [
+        "Diabetes",
+        "Obesitas"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2",
+        "komplikasi-kronis-diabetes"
+      ],
+      "route": "SC",
+      "mechanism": "Agonis reseptor GLP-1: meningkatkan insulin bergantung glukosa, menekan glukagon, memperlambat pengosongan lambung, dan meningkatkan rasa kenyang.",
+      "adultDose": "DM tipe 2: 0,6 mg SC sekali sehari selama 1 minggu (dosis awal untuk toleransi, belum dosis kontrol glikemik); naikkan menjadi 1,2 mg/hari; bila perlu 1,8 mg/hari setelah ≥1 minggu pada 1,2 mg.",
+      "pediatricDose": "Label diabetes yang dirujuk mencakup usia ≥10 tahun: mulai 0,6 mg SC/hari; naikkan bertahap 0,6 mg setelah ≥1 minggu; maksimum 1,8 mg/hari. Ikuti indikasi/label produk lokal.",
+      "contra": "Riwayat pribadi/keluarga medullary thyroid carcinoma (MTC), MEN2, atau hipersensitivitas serius. Bukan untuk DM tipe 1 atau DKA.",
+      "cautions": "Mual/muntah/diare, dehidrasi/AKI, pankreatitis (evaluasi bila nyeri perut persisten), penyakit kandung empedu, hipoglikemia terutama bila bersama insulin/sulfonilurea.",
+      "renal": "Tidak ada penyesuaian rutin pada label, tetapi pantau fungsi ginjal bila muntah/diare menyebabkan dehidrasi.",
+      "hepatic": "Data terbatas pada gangguan hati berat; individualisasi.",
+      "pregnancy": {
+        "status": "Tidak digunakan untuk kontrol glikemik selama kehamilan; bila kehamilan terjadi, evaluasi penghentian dan rencana terapi alternatif."
+      },
+      "lactation": {
+        "status": "Data manusia sangat terbatas; gunakan hati-hati terutama pada bayi baru lahir/prematur. Pantau pertumbuhan bayi dan status nutrisi ibu bila diputuskan digunakan."
+      },
+      "pediatric": {
+        "status": "Label diabetes: usia ≥10 tahun dengan titrasi 0,6 → 1,2 → 1,8 mg SC/hari."
+      },
+      "monitor": "Glukosa/HbA1c, berat badan, gejala GI/dehidrasi, tanda pankreatitis/penyakit kandung empedu; evaluasi insulin/sulfonilurea bersamaan.",
+      "excelRef": "INTERNA!83",
+      "sources": [
+        {
+          "title": "DailyMed. Liraglutide: Prescribing Information (2026).",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2100ec49-57b2-4330-ab5f-057ce9b7e4d0"
+        },
+        {
+          "title": "NIH LactMed. Liraglutide (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500977/"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        }
+      ]
+    },
+    {
+      "id": "semaglutide",
+      "name": "Semaglutide (injeksi)",
+      "generic": "Semaglutide",
+      "class": "GLP-1 receptor agonist",
+      "systems": [
+        "Diabetes",
+        "Obesitas"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-2",
+        "komplikasi-kronis-diabetes"
+      ],
+      "route": "SC",
+      "mechanism": "Agonis GLP-1 kerja panjang; meningkatkan sekresi insulin bergantung glukosa, menekan glukagon, memperlambat pengosongan lambung, dan menurunkan berat badan.",
+      "adultDose": "Contoh sediaan semaglutide injeksi untuk DM tipe 2: 0,25 mg SC sekali seminggu selama 4 minggu, kemudian 0,5 mg/minggu; peningkatan ke dosis 1 mg atau 2 mg mengikuti produk, indikasi, toleransi, dan kebutuhan. Dosis obesitas berbeda—jangan campur dengan dosis Ozempic.",
+      "pediatricDose": "Produk semaglutide untuk DM tipe 2 dan produk semaglutide untuk obesitas mempunyai label/usia berbeda. Jangan mengekstrapolasi dosis dewasa Ozempic ke anak; periksa label produk dan indikasi pediatrik spesifik.",
+      "contra": "Riwayat pribadi/keluarga MTC, MEN2, hipersensitivitas serius.",
+      "cautions": "GI, dehidrasi/AKI, pankreatitis/penyakit kandung empedu, retinopati diabetik yang dapat memburuk cepat saat glikemia turun pesat; evaluasi obat insulin/sulfonilurea bersamaan.",
+      "renal": "Tidak perlu penyesuaian rutin pada label, tetapi awasi fungsi ginjal pada dehidrasi akibat GI.",
+      "hepatic": "Tidak ada penyesuaian rutin pada label; individualisasi kondisi berat.",
+      "pregnancy": {
+        "status": "Tidak digunakan selama kehamilan. Hentikan semaglutide sekurang-kurangnya 2 bulan sebelum kehamilan yang direncanakan karena waktu washout panjang."
+      },
+      "lactation": {
+        "status": "Data baru untuk semaglutide injeksi masih terbatas: sampel ASI pada 8 ibu tidak menunjukkan kadar terukur, tetapi ukuran studi kecil.",
+        "note": "Jangan menyamakan semaglutide injeksi dengan sediaan oral yang mengandung absorption enhancer SNAC. Keputusan harus individual dan pertimbangkan usia bayi serta status nutrisi ibu."
+      },
+      "pediatric": {
+        "status": "Tidak mencantumkan dosis pediatrik untuk sediaan diabetes ini; periksa produk/indikasi obesitas yang berbeda."
+      },
+      "monitor": "Glukosa/HbA1c, berat badan, toleransi GI/hidrasi, tanda pankreatitis/kandung empedu, retinopati pada pasien berisiko.",
+      "excelRef": "Nama kelas/agen contoh disediakan pada materi tambahan; entri disusun ulang dari label produk dan LactMed.",
+      "sources": [
+        {
+          "title": "DailyMed. Ozempic (semaglutide) injection: Prescribing Information.",
+          "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+        },
+        {
+          "title": "NIH LactMed. Semaglutide (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500980/"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        }
+      ]
+    },
+    {
+      "id": "insulin",
+      "name": "Insulin (kelas)",
+      "generic": "Human insulin dan analog insulin",
+      "class": "Hormon / antidiabetik injeksi",
+      "systems": [
+        "Diabetes",
+        "Kehamilan"
+      ],
+      "topics": [
+        "diabetes-melitus-tipe-1",
+        "diabetes-melitus-tipe-2",
+        "diabetes-melitus-gestasional",
+        "diabetes-monogenik-mody-lada",
+        "diabetic-ketoacidosis",
+        "hypoglycemia"
+      ],
+      "route": "SC; IV untuk protokol tertentu (regular insulin)",
+      "mechanism": "Mengaktifkan reseptor insulin tirosin kinase, meningkatkan uptake glukosa (mis. GLUT4), menekan produksi glukosa hati, lipolisis, dan ketogenesis.",
+      "adultDose": "Dosis total harian (TDD) harus diindividualisasi menurut tipe DM, berat badan, fase penyakit, pola makan, kehamilan, fungsi ginjal, dan glukosa. Pada DM1 dewasa, angka awal sering berkisar 0,4–1,0 unit/kg/hari; jangan dipakai sebagai dosis baku. Basal-bolus dan penyesuaian prandial/correction mengikuti tim diabetes. Pada DM2, basal awal mengikuti algoritme/indikasi spesifik.",
+      "pediatricDose": "ISPAD 2024: TDD awal anak/remaja baru terdiagnosis DM1 umumnya 0,3–0,7 U/kg/hari pada prepubertal dan 0,7–1,0 U/kg/hari pada pubertal; basal sekitar 30–45% TDD dan bolus 55–70%. Titrasi harian/sering oleh tim diabetes anak. Fase honeymoon, usia kecil, pubertas, penyakit akut, dan aktivitas mengubah kebutuhan.",
+      "contra": "Hipersensitivitas terhadap produk. Risiko utama adalah hipoglikemia; insulin tetap wajib pada DM1 dan DKA sesuai protokol.",
+      "cautions": "Salah jenis/konsentrasi, salah waktu, lipodistrofi, hipokalemia saat insulin IV, hipoglikemia. Pastikan jenis insulin, satuan unit, konsentrasi (U-100/U-200/U-300/U-500), alat, dan rute sesuai produk.",
+      "renal": "Kebutuhan insulin sering menurun pada gangguan ginjal lanjut; pantau glukosa lebih sering dan titrasi individual.",
+      "hepatic": "Gangguan hati dapat menurunkan kebutuhan insulin dan meningkatkan risiko hipoglikemia; individualisasi.",
+      "pregnancy": {
+        "status": "Insulin digunakan untuk DM tipe 1 pada kehamilan dan merupakan obat pilihan untuk DM tipe 2 serta DM gestasional bila farmakoterapi diperlukan.",
+        "note": "Kebutuhan insulin berubah sepanjang kehamilan dan turun cepat setelah persalinan; butuh monitoring/titrasi multidisiplin."
+      },
+      "lactation": {
+        "status": "Insulin kompatibel dengan menyusui. Insulin merupakan komponen normal ASI dan tidak menjadi alasan menghentikan menyusui."
+      },
+      "pediatric": {
+        "status": "Insulin adalah terapi inti DM1 pediatrik; gunakan regimen dan TDD berbasis umur/pubertas, karbohidrat, aktivitas, CGM/pump, dan tim pediatrik."
+      },
+      "monitor": "SMBG/CGM, HbA1c, hipoglikemia, kalium pada infus IV, lokasi injeksi, kebutuhan saat sakit/olahraga/kehamilan.",
+      "excelRef": "INTERNA!85-88; ANAK!17-20 (worksheet mencatat regimen controller asma di baris 17-20, bukan insulin; insulin anak merujuk ISPAD)",
+      "sources": [
+        {
+          "title": "ISPAD Clinical Practice Consensus Guidelines 2024: Insulin and Adjunctive Treatments in Children and Adolescents with Diabetes.",
+          "url": "https://www.ispad.org/static/3b8e00b2-9f33-43a5-a84f-9eda1accef64/ICPCG-Chapter-9-2024.pdf"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+        },
+        {
+          "title": "NIH LactMed. Insulin (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500991/"
+        },
+        {
+          "title": "Umpierrez et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (2024).",
+          "url": "https://doi.org/10.2337/dci24-0032"
+        }
+      ]
+    },
+    {
+      "id": "dextrose-hypoglycemia",
+      "name": "Dextrose IV untuk hipoglikemia",
+      "generic": "Glucose / Dextrose 10%",
+      "class": "Terapi emergensi",
+      "systems": [
+        "Hipoglikemia",
+        "Pediatri"
+      ],
+      "topics": [
+        "hypoglycemia",
+        "diabetes-melitus-tipe-1",
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "IV; oral glucose bila sadar dan aman menelan",
+      "mechanism": "Memberikan glukosa langsung untuk memulihkan suplai energi terutama ke sistem saraf pusat.",
+      "adultDose": "Hipoglikemia berat/neuroglikopenia: PERKENI 2024 mencantumkan D10 150 mL IV selama 10–15 menit (≈15 g glukosa). Periksa ulang glukosa 10–15 menit; ulangi/atur infus sesuai respons, penyebab dan protokol. Jika pasien sudah pulih tetapi belum bisa makan, kebutuhan infus lanjutan harus dititrasi—D10 100 mL/jam bukan laju universal.",
+      "pediatricDose": "Anak/remaja dengan DM (ISPAD 2022): D10 2 mL/kg IV (0,2 g/kg) selama beberapa menit; batas yang disebut guideline sampai 0,5 g/kg = 5 mL/kg, dengan re-evaluasi. Anak >1 bulan dengan hipoglikemia akut non-DM (UCSF 2025): D10 5 mL/kg IV, maksimum 250 mL; bayi <1 bulan: D10 3 mL/kg sesuai protokol neonatal UCSF. Jalur ini berbeda—jangan dicampur.",
+      "contra": "Tidak diberikan per oral pada pasien tidak sadar, kejang, atau tidak aman menelan. Hindari konsentrasi hipertonik perifer melebihi protokol; perhatikan ekstravasasi.",
+      "cautions": "Pantau glukosa setelah bolus, lokasi IV, dan hiperglikemia rebound. Dextrose D50/D25 bukan pilihan rutin untuk semua anak; konsentrasi tinggi dapat merusak vena dan perubahan osmolaritas cepat dapat berbahaya.",
+      "renal": "Atur cairan dan volume sesuai status jantung/ginjal; bila cairan dibatasi pertimbangkan konsentrasi/akses sesuai protokol rumah sakit.",
+      "hepatic": "Pada hipoglikemia akibat gagal hati atau malnutrisi, glukagon mungkin kurang efektif; glukosa IV dan penanganan penyebab diperlukan.",
+      "pregnancy": {
+        "status": "Bukan klasifikasi penggunaan rutin; glukosa IV dapat diperlukan untuk koreksi hipoglikemia akut pada ibu hamil sesuai protokol emergensi."
+      },
+      "lactation": {
+        "status": "Tidak relevan sebagai label obat rumatan; koreksi glukosa maternal tetap harus dilakukan bila indikasi."
+      },
+      "pediatric": {
+        "status": "Gunakan protokol spesifik: DM anak (ISPAD), anak non-DM (mis. UCSF), dan neonatus memiliki dosis/target berbeda."
+      },
+      "monitor": "Glukosa darah 10–15 menit setelah bolus; monitor serial, kesadaran, akses IV, elektrolit dan penyebab hipoglikemia.",
+      "excelRef": "INTERNA!91-92; ANAK!47-51",
+      "sources": [
+        {
+          "title": "PB PERKENI. Pedoman Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 Dewasa di Indonesia (2024).",
+          "url": "https://pbperkeni.or.id/wp-content/uploads/2025/09/Pedoman-DMT2_Pengajuan-ISBN.pdf"
+        },
+        {
+          "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and Management of Hypoglycemia in Children and Adolescents with Diabetes.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
+        },
+        {
+          "title": "UCSF Pediatrics. Acute New-Onset Hypoglycemia in Children: Consensus Clinical Practice Guideline (updated 2025).",
+          "url": "https://medconnection.ucsfbenioffchildrens.org/hypoglycemia-in-children"
+        },
+        {
+          "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Hypoglycemia in Children and Adolescents with Diabetes.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
+        }
+      ]
+    },
+    {
+      "id": "glucagon",
+      "name": "Glucagon",
+      "generic": "Glucagon",
+      "class": "Hormon antihipoglikemik",
+      "systems": [
+        "Hipoglikemia",
+        "Pediatri"
+      ],
+      "topics": [
+        "hypoglycemia",
+        "diabetes-melitus-tipe-1",
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "IM/SC; intranasal untuk sediaan khusus",
+      "mechanism": "Merangsang glikogenolisis dan glukoneogenesis hati; efektivitas berkurang bila cadangan glikogen rendah.",
+      "adultDose": "Hipoglikemia berat bila akses IV belum tersedia: glukagon 1 mg IM/SC sesuai sediaan; panggil bantuan, posisikan miring karena mual/muntah dapat terjadi, dan berikan karbohidrat saat sadar/aman menelan.",
+      "pediatricDose": "Sediaan injeksi: >25 kg atau berat tidak diketahui 1 mg; <25 kg 0,5 mg IM/SC/IV sesuai label. Sediaan intranasal 3 mg untuk usia >4 tahun (produk tertentu); jangan tertukar antar produk/autoinjector.",
+      "contra": "Feokromositoma dan insulinoma merupakan kontraindikasi pada label untuk beberapa sediaan; cek label produk. Hipersensitivitas.",
+      "cautions": "Dapat menyebabkan mual/muntah; risiko aspirasi. Kurang efektif pada puasa lama, malnutrisi, alkohol berat, atau penyakit hati dengan cadangan glikogen rendah. Setelah sadar tetap berikan glukosa/karbohidrat dan observasi.",
+      "renal": "Tidak ada penyesuaian rutin yang ditampilkan pada dosis emergensi label; kondisi pasien tetap dievaluasi.",
+      "hepatic": "Respons mungkin buruk bila simpanan glikogen hati sangat rendah.",
+      "pregnancy": {
+        "status": "Bila diperlukan untuk hipoglikemia berat, manfaat koreksi hipoglikemia maternal dinilai lebih besar daripada menunda terapi; ikuti label dan protokol emergensi."
+      },
+      "lactation": {
+        "status": "Data khusus laktasi terbatas; penggunaan emergensi tidak boleh ditunda bila indikasi."
+      },
+      "pediatric": {
+        "status": "Dosis berbasis berat badan dan formulasi. Intranasal/dasiglucagon/autoinjector memiliki batas usia/berat berbeda."
+      },
+      "monitor": "Glukosa ulang sekitar 15 menit, kesadaran, muntah/aspirasi, kemungkinan hipoglikemia berulang.",
+      "excelRef": "INTERNA!92; dosis anak juga dirujuk pada ANAK!47-51 namun skema konsentrasi D10/D25/D50 di Excel tidak dipakai sebagai aturan universal.",
+      "sources": [
+        {
+          "title": "FDA/DailyMed. Glucagon for Injection: Prescribing Information (2025).",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/201849Orig1s024lbl.pdf"
+        },
+        {
+          "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and Management of Hypoglycemia in Children and Adolescents with Diabetes.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
+        }
+      ]
+    },
+    {
+      "id": "methimazole",
+      "name": "Methimazole (thiamazole)",
+      "generic": "Methimazole",
+      "class": "Thionamide / obat antitiroid",
+      "systems": [
+        "Tiroid"
+      ],
+      "topics": [
+        "hipertiroidisme-graves",
+        "graves-disease",
+        "thyroid-storm"
+      ],
+      "route": "PO",
+      "mechanism": "Menghambat thyroid peroxidase (TPO), sehingga organifikasi iodida dan coupling residu tirosin pada tiroglobulin berkurang.",
+      "adultDose": "Hipertiroidisme dewasa: dosis awal umumnya 5–30 mg/hari menurut derajat peningkatan hormon; pada banyak pasien dapat diberikan sekali sehari. Titrasi berdasarkan FT4/T3 dan respons klinis; bukan obat untuk tiroiditis destruktif.",
+      "pediatricDose": "Hipertiroidisme anak memerlukan dosis berbasis berat badan dan pemantauan dokter anak-endokrin; jangan gunakan dosis dewasa. PTU umumnya dihindari pada anak kecuali kondisi sangat khusus karena hepatotoksisitas.",
+      "contra": "Hipersensitivitas serius terhadap thionamide. Jangan digunakan sebagai terapi tiroiditis destruktif/pelepasan hormon dari folikel.",
+      "cautions": "Agranulositosis dan hepatotoksisitas. Edukasi: demam atau nyeri tenggorok → hentikan sementara dan segera CBC/ANC; ikterus/urin gelap → evaluasi fungsi hati. Jangan mulai tanpa diagnosis dan baseline yang sesuai.",
+      "renal": "Tidak ada penyesuaian rutin umum; ikuti label dan kondisi klinis.",
+      "hepatic": "Riwayat gangguan hati perlu penilaian risiko; monitor gejala hepatotoksisitas.",
+      "pregnancy": {
+        "status": "ATA 2026: bila memulai antitiroid sebelum 16 minggu kehamilan, PTU dapat dipakai; pada pasien yang sudah memakai methimazole, pertimbangkan beralih ke PTU hingga 16 minggu berdasarkan kondisi/dosis. Setelah 16 minggu, keputusan melanjutkan atau mengganti harus individual; gunakan dosis efektif terendah."
+      },
+      "lactation": {
+        "status": "LactMed/ATA 2026: methimazole hingga 20 mg/hari tidak menunjukkan gangguan fungsi tiroid/perkembangan pada bayi dalam data yang tersedia.",
+        "note": "Dosis sesudah menyusui dan jeda 3–4 jam dapat mengurangi paparan, tetapi keputusan tetap individual; pertimbangkan pemantauan sesuai klinisi."
+      },
+      "pediatric": {
+        "status": "Terapi anak oleh spesialis; gunakan dosis berbasis berat dan monitor fungsi tiroid, CBC bila gejala, fungsi hati bila indikasi."
+      },
+      "monitor": "TSH, FT4/FT3 tiap 4–6 minggu saat titrasi; CBC segera bila demam/nyeri tenggorok; fungsi hati bila gejala.",
+      "excelRef": "INTERNA!99-101",
+      "sources": [
+        {
+          "title": "ATA 2026. Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+        },
+        {
+          "title": "American Thyroid Association 2026 Guidelines: Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+        },
+        {
+          "title": "NIH LactMed. Methimazole (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501024/"
+        }
+      ]
+    },
+    {
+      "id": "ptu",
+      "name": "Propylthiouracil (PTU)",
+      "generic": "Propylthiouracil",
+      "class": "Thionamide / obat antitiroid",
+      "systems": [
+        "Tiroid",
+        "Kegawatdaruratan"
+      ],
+      "topics": [
+        "hipertiroidisme-graves",
+        "graves-disease",
+        "thyroid-storm"
+      ],
+      "route": "PO; regimen storm/kehamilan memerlukan protokol spesialis",
+      "mechanism": "Menghambat TPO dan mengurangi konversi perifer T4 menjadi T3.",
+      "adultDose": "Label dewasa: dosis awal 300 mg/hari dibagi tiap ±8 jam; hipertiroidisme berat dapat memerlukan 400 mg/hari, kadang 600–900 mg/hari pada kondisi terpilih. Dosis pemeliharaan umumnya 100–150 mg/hari. Jangan tulis satuan mg/jam untuk dosis harian.",
+      "pediatricDose": "Secara umum tidak direkomendasikan pada anak kecuali jarang ketika alternatif tidak sesuai, karena risiko cedera hati berat; label memberi contoh awal 50 mg/hari untuk usia ≥6 tahun hanya dengan titrasi hati-hati oleh spesialis.",
+      "contra": "Hipersensitivitas terhadap PTU; riwayat cedera hati serius terkait PTU menjadi alasan kuat menghindari penggunaan ulang.",
+      "cautions": "Black-box/risiko hepatotoksisitas berat, termasuk gagal hati; agranulositosis/vasculitis. Pada pasien demam/nyeri tenggorok, hentikan dan periksa CBC; tanda hepatik perlu evaluasi segera.",
+      "renal": "Tidak ada penyesuaian rutin umum dalam ringkasan ini; konsultasi farmasi/spesialis untuk gangguan berat.",
+      "hepatic": "Risiko hepatotoksisitas signifikan; hindari bila ada cedera hati serius dan monitor gejala/fungsi hati sesuai kondisi.",
+      "pregnancy": {
+        "status": "ATA 2026: PTU dapat dipertimbangkan bila antitiroid harus dimulai sebelum 16 minggu. Jika sudah memakai methimazole, beralih ke PTU hingga 16 minggu dapat dipertimbangkan. Setelah 16 minggu, bukti tidak jelas apakah harus lanjut PTU atau kembali methimazole; diskusikan spesialis dan gunakan dosis efektif terendah."
+      },
+      "lactation": {
+        "status": "LactMed menyatakan PTU dibatasi maksimal 750 mg/hari, lebih disukai ≤450 mg/hari; ATA 2026 juga menyebut data sampai 750 mg/hari, lebih kuat sampai 450 mg/hari. MMI umumnya lebih disukai karena risiko hepatotoksisitas PTU."
+      },
+      "pediatric": {
+        "status": "Bukan pilihan rutin anak; hanya kasus terpilih oleh spesialis bila alternatif tidak sesuai."
+      },
+      "monitor": "FT4/T3/TSH; CBC bila demam/nyeri tenggorok; tanda dan laboratorium hepatik bila gejala.",
+      "excelRef": "INTERNA!102-105 (baris PTU di Excel menulis mg/jam; tidak diadopsi, dikoreksi ke dosis harian berdasarkan label).",
+      "sources": [
+        {
+          "title": "DailyMed. Propylthiouracil: Prescribing Information (2026).",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0c23a2c-b250-4c0d-9b2a-c1483faa2ca0"
+        },
+        {
+          "title": "American Thyroid Association 2026 Guidelines: Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+        },
+        {
+          "title": "NIH LactMed. Propylthiouracil (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501084/"
+        }
+      ]
+    },
+    {
+      "id": "propranolol",
+      "name": "Propranolol",
+      "generic": "Propranolol hydrochloride",
+      "class": "Non-selective beta blocker",
+      "systems": [
+        "Tiroid",
+        "Kardiovaskular"
+      ],
+      "topics": [
+        "hipertiroidisme-graves",
+        "graves-disease",
+        "thyroid-storm"
+      ],
+      "route": "PO; IV hanya dalam protokol monitored/emergency",
+      "mechanism": "Menghambat reseptor β-adrenergik untuk mengurangi palpitasi, tremor, dan gejala adrenergik; pada dosis tinggi juga mengurangi konversi T4→T3 secara perifer.",
+      "adultDose": "Untuk gejala hipertiroidisme dewasa, regimen oral sering dimulai 10–40 mg tiap 6–8 jam dan dititrasi menurut nadi, tekanan darah, dan kondisi jantung. Ini bukan dosis universal untuk semua pasien. Regimen IV/thyroid storm hanya di ICU/area monitoring dan tidak boleh dihitung dari dosis rawat jalan.",
+      "pediatricDose": "Tidak memberikan dosis pediatrik dalam katalog; pada anak perlu indikasi, berat badan, penyakit jantung/asma, dan pengawasan spesialis.",
+      "contra": "Asma/bronkospasme berat, bradikardia bermakna, blok AV derajat tinggi tanpa pacemaker, syok kardiogenik atau gagal jantung dekompensasi.",
+      "cautions": "Dapat menutupi gejala adrenergik hipoglikemia (palpitasi/tremor), menyebabkan hipotensi/bradikardia, dan memperburuk bronkospasme. Hati-hati pada diabetes dan penyakit jantung.",
+      "renal": "Tidak ada penyesuaian rutin umum; individualisasi.",
+      "hepatic": "Metabolisme hepatik; mulai rendah dan titrasi hati-hati pada gangguan hati.",
+      "pregnancy": {
+        "status": "ATA 2026: dapat digunakan pada dosis rutin untuk jangka pendek guna meredakan palpitasi/gejala; hindari penggunaan berkepanjangan bila tidak perlu dan monitor pertumbuhan janin sesuai konteks."
+      },
+      "lactation": {
+        "status": "LactMed: kadar di ASI rendah dan jumlah yang masuk ke bayi kecil; tidak ada tindakan khusus rutin yang diperlukan untuk kebanyakan bayi cukup bulan."
+      },
+      "pediatric": {
+        "status": "Dosis anak bergantung pada indikasi; tidak dicantumkan di sini."
+      },
+      "monitor": "Nadi, tekanan darah, tanda bronkospasme, gagal jantung, glukosa pada pasien DM/risiko hipoglikemia.",
+      "excelRef": "INTERNA!105",
+      "sources": [
+        {
+          "title": "American Thyroid Association 2026 Guidelines: Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+        },
+        {
+          "title": "NIH LactMed. Propranolol (revised 2024).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501162/"
+        }
+      ]
+    },
+    {
+      "id": "levothyroxine",
+      "name": "Levothyroxine (T4)",
+      "generic": "Levothyroxine sodium",
+      "class": "Hormon tiroid pengganti",
+      "systems": [
+        "Tiroid"
+      ],
+      "topics": [
+        "hipotiroidisme",
+        "koma-miksedema",
+        "preclinical"
+      ],
+      "route": "PO; IV untuk koma miksedema/absorpsi tidak adekuat",
+      "mechanism": "Hormon T4 sintetis yang dikonversi menjadi T3 di jaringan; mengganti kekurangan hormon tiroid dan menormalkan umpan balik hipofisis.",
+      "adultDose": "Hipotiroid primer dewasa sehat/non-lansia: dosis pengganti penuh rata-rata sekitar 1,6 mcg/kg/hari. Lansia/penyakit jantung koroner: mulai 12,5–25 mcg/hari dan titrasi lambat. Ubah dosis 12,5–25 mcg dan evaluasi TSH umumnya 4–6 minggu (lebih lama pada risiko jantung). Minum konsisten saat perut kosong 30–60 menit sebelum makan; pisahkan kalsium/zat besi sekitar 4 jam.",
+      "pediatricDose": "Dosis anak bersifat sangat bergantung usia (neonatus, bayi, anak, remaja) dan indikasi. Jangan memakai 1,6 mcg/kg dewasa untuk neonatus/anak kecil; gunakan pedoman congenital/pediatric hypothyroidism yang sesuai.",
+      "contra": "Tirotoksikosis yang belum diobati; insufisiensi adrenal yang belum dikoreksi (mulai glukokortikoid dulu bila dicurigai pada kondisi tertentu); hipersensitivitas eksipien spesifik. Bukan untuk obesitas/penurunan berat badan.",
+      "cautions": "Over-replacement dapat menyebabkan takikardia, aritmia, angina, osteoporosis. Absorpsi terganggu oleh makanan, kalsium, besi, antasida, sucralfate, dan beberapa obat. Pada hipotiroid sentral, pantau FT4/klinis—TSH tidak dapat menjadi satu-satunya target.",
+      "renal": "Tidak ada penyesuaian rutin; monitor konteks komorbid.",
+      "hepatic": "Tidak ada penyesuaian rutin umum; status klinis dan interaksi perlu evaluasi.",
+      "pregnancy": {
+        "status": "Terapi pengganti wajib diteruskan pada hipotiroidisme. Kebutuhan sering meningkat saat hamil; cek TSH segera setelah konfirmasi kehamilan dan pantau berkala, dosis disesuaikan target trimester/pedoman."
+      },
+      "lactation": {
+        "status": "Kompatibel dengan menyusui; levothyroxine merupakan komponen normal ASI. Pengobatan hipotiroidisme tetap dianjurkan."
+      },
+      "pediatric": {
+        "status": "Dosis berbasis usia/berat dan etiologi; congenital hypothyroidism memerlukan dosis awal lebih tinggi per kg dibanding anak besar/dewasa dan terapi tidak boleh tertunda."
+      },
+      "monitor": "TSH (primer) atau FT4/klinis (sentral), nadi/angina pada risiko jantung, kepatuhan dan interaksi absorpsi; evaluasi 4–6 minggu setelah perubahan dosis.",
+      "excelRef": "INTERNA!107-108 (satuan/jam pada catatan sumber tidak diadopsi; dosis rumatan dihitung per hari).",
+      "sources": [
+        {
+          "title": "DailyMed. Levothyroxine Sodium: Prescribing Information.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac10b751-5195-4987-a841-400ae79730f0"
+        },
+        {
+          "title": "NIH LactMed. Levothyroxine (revised 2026).",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK501003/"
+        },
+        {
+          "title": "American Thyroid Association 2026 Guidelines: Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+        },
+        {
+          "title": "ETA/BTA/Society for Endocrinology. Joint Consensus on Management of Myxoedema Coma (2026).",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+        }
+      ]
+    },
+    {
+      "id": "myxedema-emergency",
+      "name": "Regimen koma miksedema: levothyroxine IV + hidrokortison",
+      "generic": "Levothyroxine IV; hydrocortisone IV",
+      "class": "Regimen kegawatdaruratan endokrin",
+      "systems": [
+        "Tiroid",
+        "Kegawatdaruratan"
+      ],
+      "topics": [
+        "hipotiroidisme",
+        "koma-miksedema"
+      ],
+      "route": "IV di ICU/HDU sesuai konsensus dan protokol rumah sakit",
+      "mechanism": "Penggantian hormon tiroid untuk membalikkan hipometabolisme berat; glukokortikoid empiris mencegah krisis adrenal pada insufisiensi adrenal bersamaan yang belum tersingkirkan.",
+      "adultDose": "Konsensus gabungan 2026: levothyroxine IV loading 200–400 mcg; pertimbangkan 100–200 mcg pada pasien lebih tua, berat badan kecil, penyakit jantung iskemik/aritmia. Setelah loading, dosis pengganti sekitar 1,6 mcg/kg/hari; bila IV, sekitar 75% dosis oral ekuivalen. Hidrokortison 100 mg IV segera, lalu 50 mg IV tiap 6 jam atau 200 mg/24 jam infus kontinu. Tim ICU/endokrin menyesuaikan respons dan risiko jantung.",
+      "pediatricDose": "Regimen ini khusus dewasa. Anak/neonatus memerlukan jalur khusus dan konsultasi endokrinologi pediatrik; jangan ekstrapolasi.",
+      "contra": "Tidak ada kontra absolut pada kegawatdaruratan yang mengancam jiwa bila indikasi kuat; loading hormon harus menimbang usia, iskemia/aritmia, dan diagnosis banding.",
+      "cautions": "Jangan menunda hidrokortison empiris sampai evaluasi adrenal tersedia bila koma miksedema dicurigai. Pemanasan pasif; hindari pemanasan perifer aktif. Cari pencetus (sepsis, obat sedatif, dingin, stroke, gangguan elektrolit).",
+      "renal": "Dosis ditentukan kondisi kritis dan respons; pantau cairan/elektrolit.",
+      "hepatic": "Pantau penyebab sistemik dan metabolisme; individualisasi ICU.",
+      "pregnancy": {
+        "status": "Kegawatdaruratan memerlukan tim multidisiplin ibu-janin; tidak menggunakan kategori huruf lama."
+      },
+      "lactation": {
+        "status": "Kondisi ICU maternal; evaluasi setelah stabil, levothyroxine sendiri kompatibel dengan laktasi."
+      },
+      "pediatric": {
+        "status": "Tidak berlaku untuk anak; butuh protokol pediatrik tersendiri."
+      },
+      "monitor": "EKG, hemodinamik, suhu, kesadaran, Na/glukosa, FT4/T3/TSH serial, respons klinis, kultur/penanganan pencetus; evaluasi aksis adrenal untuk menghentikan steroid bila aman.",
+      "excelRef": "INTERNA!108 (angka “100 mcg/jam” pada catatan sumber tidak diadopsi; dosis konsensus diatur sebagai loading mcg IV lalu dosis harian).",
+      "sources": [
+        {
+          "title": "ETA/BTA/Society for Endocrinology. Joint Consensus on Management of Myxoedema Coma (2026).",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+        },
+        {
+          "title": "DailyMed. Levothyroxine Sodium: Prescribing Information.",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac10b751-5195-4987-a841-400ae79730f0"
+        }
+      ]
+    },
+    {
+      "id": "hydrocortisone-adrenal-crisis",
+      "name": "Hydrocortisone untuk krisis adrenal",
+      "generic": "Hydrocortisone sodium succinate",
+      "class": "Glukokortikoid",
+      "systems": [
+        "Adrenal",
+        "Kegawatdaruratan"
+      ],
+      "topics": [
+        "koma-miksedema",
+        "adrenal-insufficiency",
+        "preclinical"
+      ],
+      "route": "IV atau IM segera",
+      "mechanism": "Mengganti kortisol saat insufisiensi akut; mempertahankan respons vaskular terhadap katekolamin dan membantu homeostasis glukosa/stres.",
+      "adultDose": "Dewasa dengan dugaan krisis adrenal: hidrokortison 100 mg IV/IM segera, diikuti 200 mg/24 jam infus kontinu atau 50 mg IV/IM tiap 6 jam sampai pulih dan rencana endokrin dibuat. Jangan menunda pemberian untuk menunggu tes bila klinis kuat.",
+      "pediatricDose": "Dosis pediatrik berbasis umur/luas permukaan tubuh dan formulasi; tidak dicantumkan sebagai satu dosis dewasa untuk semua anak. Gunakan emergency card/protokol adrenal anak lokal dan spesialis.",
+      "contra": "Pada krisis adrenal yang mengancam jiwa, tidak ada kontra absolut untuk dosis emergensi bila kecurigaan kuat; evaluasi alergi/reaksi obat.",
+      "cautions": "Ambil sampel kortisol/ACTH sebelum dosis bila dapat dilakukan tanpa menunda terapi. Berikan saline 0,9% dan koreksi hipoglikemia/elektrolit sesuai status.",
+      "renal": "Tidak ada penyesuaian dosis emergensi standar; monitor cairan dan elektrolit.",
+      "hepatic": "Dosis stres mengikuti protokol; pada gangguan hati evaluasi elektrolit/glukosa dan kondisi pasien.",
+      "pregnancy": {
+        "status": "Krisis adrenal tetap harus ditangani segera; gunakan protokol obstetri/endokrinologi."
+      },
+      "lactation": {
+        "status": "Hydrocortisone dosis pengganti/stres umumnya kompatibel; dosis sangat tinggi dan kondisi maternal perlu penilaian klinis."
+      },
+      "pediatric": {
+        "status": "Gunakan protokol pediatrik berdasarkan usia/luas permukaan tubuh; jangan memakai dosis dewasa tanpa penyesuaian."
+      },
+      "monitor": "Tekanan darah, nadi, perfusi, glukosa, Na/K, diuresis, respons cairan/steroid, pencetus dan kultur bila infeksi.",
+      "excelRef": "INTERNA!110-112 (dosis pemeliharaan dan krisis pada catatan sumber disatukan ulang berdasarkan panduan emergensi; “100 mg tiap 4–6 jam” tidak otomatis dipakai).",
+      "sources": [
+        {
+          "title": "Society for Endocrinology. Emergency Management of Acute Adrenal Insufficiency (Adrenal Crisis).",
+          "url": "https://www.endocrinology.org/clinical-practice/clinical-guidance/adrenal-crisis/"
+        },
+        {
+          "title": "ETA/BTA/Society for Endocrinology. Joint Consensus on Management of Myxoedema Coma (2026).",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+        }
+      ]
+    },
+    {
+      "id": "pregabalin",
+      "name": "Pregabalin untuk neuropati diabetik nyeri",
+      "generic": "Pregabalin",
+      "class": "Gabapentinoid / analgesik neuropatik",
+      "systems": [
+        "Komplikasi diabetes"
+      ],
+      "topics": [
+        "komplikasi-kronis-diabetes"
+      ],
+      "route": "PO",
+      "mechanism": "Berikatan dengan subunit α2δ kanal kalsium voltase-gated dan menurunkan pelepasan neurotransmiter eksitatorik; bukan agonis GABA langsung.",
+      "adultDose": "Contoh awal dewasa pada nyeri neuropatik: 75 mg PO dua kali sehari atau 50 mg tiga kali sehari; titrasi berdasarkan respons/toleransi. Dosis maksimum bergantung indikasi dan fungsi ginjal; jangan menetapkan 600 mg/hari untuk semua pasien.",
+      "pediatricDose": "Penggunaan nyeri neuropati diabetik pediatrik tidak ditetapkan di katalog; jangan memakai dosis dewasa.",
+      "contra": "Hipersensitivitas terhadap pregabalin.",
+      "cautions": "Pusing, somnolen, edema, kenaikan berat badan, risiko depresi napas bila bersama opioid/sedatif, potensi penyalahgunaan/ketergantungan dan gejala putus obat.",
+      "renal": "Eliminasi terutama ginjal; wajib menyesuaikan dosis menurut creatinine clearance/eGFR dan hemodialisis sesuai tabel produk.",
+      "hepatic": "Metabolisme hati minimal; tetap evaluasi komorbid dan interaksi sedatif.",
+      "pregnancy": {
+        "status": "Data kehamilan menunjukkan potensi risiko dan belum memadai untuk menyatakan aman; gunakan hanya bila manfaat jelas setelah penilaian risiko."
+      },
+      "lactation": {
+        "status": "LactMed: kadar ASI rendah pada data terbatas; bila diperlukan, hati-hati pada neonatus/prematur dan amati sedasi/feeding."
+      },
+      "pediatric": {
+        "status": "Bukan untuk nyeri neuropati diabetik pediatrik dalam katalog ini."
+      },
+      "monitor": "Nyeri/fungsi, sedasi, edema, berat badan, mood, fungsi ginjal, opioid/sedatif bersamaan.",
+      "excelRef": "INTERNA!89-90",
+      "sources": [
+        {
+          "title": "NIH LactMed. Pregabalin (revised 2024).",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501821/"
+        },
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        }
+      ]
+    },
+    {
+      "id": "statin-class",
+      "name": "Statin untuk dislipidemia pada diabetes",
+      "generic": "Atorvastatin, rosuvastatin, simvastatin, dll.",
+      "class": "HMG-CoA reductase inhibitor",
+      "systems": [
+        "Kardiometabolik",
+        "Komplikasi diabetes"
+      ],
+      "topics": [
+        "komplikasi-kronis-diabetes",
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "PO",
+      "mechanism": "Menghambat HMG-CoA reductase sehingga sintesis kolesterol hati turun dan ekspresi reseptor LDL meningkat.",
+      "adultDose": "Pilih intensitas menurut usia, ASCVD, risiko kardiovaskular, interaksi dan toleransi. Contoh intensitas tinggi pada dewasa: atorvastatin 40–80 mg/hari atau rosuvastatin 20–40 mg/hari; bukan dosis otomatis untuk semua pasien diabetes.",
+      "pediatricDose": "Tidak ada dosis umum untuk semua anak; familial hypercholesterolemia dan indikasi pediatrik membutuhkan produk/usia/target spesifik serta supervisi spesialis.",
+      "contra": "Hipersensitivitas; penyakit hati aktif atau peningkatan transaminase persisten yang tidak dapat dijelaskan memerlukan evaluasi.",
+      "cautions": "Mialgia, miopati/rhabdomiolisis, interaksi obat, dan peningkatan enzim hati. Pilih statin dan dosis sesuai risiko serta fungsi ginjal/hati.",
+      "renal": "Berbeda antar statin; rosuvastatin memerlukan perhatian/dosis lebih rendah pada gangguan ginjal berat.",
+      "hepatic": "Hindari pada penyakit hati aktif; nilai fungsi hati dan gejala.",
+      "pregnancy": {
+        "status": "FDA: hentikan statin pada kebanyakan pasien hamil; kelanjutan dapat dipertimbangkan hanya pada kelompok risiko kardiovaskular sangat tinggi secara individual."
+      },
+      "lactation": {
+        "status": "FDA menyatakan pasien yang memerlukan statin setelah melahirkan karena risiko sangat tinggi sebaiknya tidak menyusui; alternatif dipilih bersama klinisi."
+      },
+      "pediatric": {
+        "status": "Tergantung molekul, usia, diagnosis (mis. familial hypercholesterolemia), dan label; tidak ada dosis kelas universal."
+      },
+      "monitor": "LDL-C dan respons, gejala otot/CK bila indikasi, interaksi obat, fungsi hati bila gejala/indikasi.",
+      "excelRef": "INTERNA!93-95",
+      "sources": [
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        },
+        {
+          "title": "FDA. Statin use in pregnancy and breastfeeding: safety communication (2021).",
+          "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+        }
+      ]
+    },
+    {
+      "id": "fenofibrate",
+      "name": "Fenofibrate untuk hipertrigliseridemia",
+      "generic": "Fenofibrate",
+      "class": "Fibrate / PPAR-α agonist",
+      "systems": [
+        "Kardiometabolik"
+      ],
+      "topics": [
+        "komplikasi-kronis-diabetes",
+        "diabetes-melitus-tipe-2"
+      ],
+      "route": "PO",
+      "mechanism": "Mengaktifkan PPAR-α, meningkatkan oksidasi asam lemak dan aktivitas lipoprotein lipase sehingga trigliserida dapat turun.",
+      "adultDose": "Dosis tergantung formulasi (mis. micronized 67–200 mg, tablet 48–145 mg); gunakan satuan/formulasi label yang spesifik. Tidak boleh menyalin “fenofibrat 300 mg” tanpa menyebut jenis garam/sediaan.",
+      "pediatricDose": "Tidak dimasukkan sebagai dosis pediatrik rutin; spesialis lipid anak bila indikasi khusus.",
+      "contra": "Penyakit kandung empedu aktif; penyakit hati berat; gangguan ginjal berat; hipersensitivitas. Kontraindikasi rinci berbeda menurut formulasi.",
+      "cautions": "Miopati/rhabdomiolisis (risiko naik jika kombinasi statin, gangguan ginjal/hipotiroid), hepatotoksisitas, batu empedu. Pertimbangkan hanya pada indikasi lipid spesifik; bukan untuk semua pasien diabetes.",
+      "renal": "Perlu dosis lebih rendah pada penurunan eGFR dan hindari pada gangguan ginjal berat sesuai label produk.",
+      "hepatic": "Hindari penyakit hati aktif; monitor fungsi hati sesuai label.",
+      "pregnancy": {
+        "status": "Data terbatas; bukan terapi rutin kehamilan. Gunakan hanya setelah penilaian spesialis bila manfaat maternal khusus melebihi risiko."
+      },
+      "lactation": {
+        "status": "Data laktasi terbatas; alternatif lebih dipilih selama menyusui."
+      },
+      "pediatric": {
+        "status": "Dosis/indikasi anak tidak dicantumkan; spesialis."
+      },
+      "monitor": "Trigliserida, ALT/AST bila indikasi, kreatinin/eGFR, gejala otot, interaksi statin.",
+      "excelRef": "INTERNA!94",
+      "sources": [
+        {
+          "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+        }
+      ]
+    }
+  ],
+  "references": {
+    "perkeni": {
+      "title": "PB PERKENI. Pedoman Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 Dewasa di Indonesia (2024).",
+      "url": "https://pbperkeni.or.id/wp-content/uploads/2025/09/Pedoman-DMT2_Pengajuan-ISBN.pdf"
+    },
+    "ada_pharm": {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
+      "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
+    },
+    "ada_preg": {
+      "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
+      "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
+    },
+    "ispar_insulin": {
+      "title": "ISPAD Clinical Practice Consensus Guidelines 2024: Insulin and Adjunctive Treatments in Children and Adolescents with Diabetes.",
+      "url": "https://www.ispad.org/static/3b8e00b2-9f33-43a5-a84f-9eda1accef64/ICPCG-Chapter-9-2024.pdf"
+    },
+    "ispar_hypo": {
+      "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and Management of Hypoglycemia in Children and Adolescents with Diabetes.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
+    },
+    "ucsfpeds": {
+      "title": "UCSF Pediatrics. Acute New-Onset Hypoglycemia in Children: Consensus Clinical Practice Guideline (updated 2025).",
+      "url": "https://medconnection.ucsfbenioffchildrens.org/hypoglycemia-in-children"
+    },
+    "glucagon_label": {
+      "title": "FDA/DailyMed. Glucagon for Injection: Prescribing Information (2025).",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/201849Orig1s024lbl.pdf"
+    },
+    "fda_pllr": {
+      "title": "FDA. Pregnancy and Lactation Labeling Rule (PLLR).",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/biologics-rules/pregnancy-and-lactation-labeling-final-rule"
+    },
+    "metformin_label": {
+      "title": "DailyMed. Metformin Hydrochloride Extended-Release: Prescribing Information (2026).",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ef9de1a-b786-4b6c-a250-3f5ac532b16a"
+    },
+    "metformin_lact": {
+      "title": "NIH LactMed. Metformin (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501020/"
+    },
+    "glimepiride_label": {
+      "title": "DailyMed. Glimepiride: Prescribing Information (2026).",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa533cde-4b32-450e-b080-127351524678"
+    },
+    "sitagliptin_label": {
+      "title": "DailyMed. Sitagliptin: Prescribing Information (2026).",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1fcc6005-bf54-4212-859c-8358c23e9358"
+    },
+    "dapagliflozin_label": {
+      "title": "DailyMed. Dapagliflozin: Prescribing Information (2026).",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8019c87e-752c-4b06-8485-e21ed4391231"
+    },
+    "dapagliflozin_lact": {
+      "title": "NIH LactMed. Dapagliflozin (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500971/"
+    },
+    "pioglitazone_label": {
+      "title": "DailyMed. Pioglitazone: Prescribing Information.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e64b46e5-3c94-4635-908e-cdc2263bd3d4"
+    },
+    "liraglutide_label": {
+      "title": "DailyMed. Liraglutide: Prescribing Information (2026).",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2100ec49-57b2-4330-ab5f-057ce9b7e4d0"
+    },
+    "liraglutide_lact": {
+      "title": "NIH LactMed. Liraglutide (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500977/"
+    },
+    "semaglutide_label": {
+      "title": "DailyMed. Ozempic (semaglutide) injection: Prescribing Information.",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+    },
+    "semaglutide_lact": {
+      "title": "NIH LactMed. Semaglutide (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500980/"
+    },
+    "insulin_lact": {
+      "title": "NIH LactMed. Insulin (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK500991/"
+    },
+    "methimazole_label": {
+      "title": "ATA 2026. Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+    },
+    "methimazole_lact": {
+      "title": "NIH LactMed. Methimazole (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501024/"
+    },
+    "ptu_label": {
+      "title": "DailyMed. Propylthiouracil: Prescribing Information (2026).",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0c23a2c-b250-4c0d-9b2a-c1483faa2ca0"
+    },
+    "ptu_lact": {
+      "title": "NIH LactMed. Propylthiouracil (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501084/"
+    },
+    "propranolol_lact": {
+      "title": "NIH LactMed. Propranolol (revised 2024).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501162/"
+    },
+    "ata_hyper_preg": {
+      "title": "American Thyroid Association 2026 Guidelines: Thyroid Disease in Preconception, Pregnancy, and Postpartum.",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/10507256261445624"
+    },
+    "levothyroxine_label": {
+      "title": "DailyMed. Levothyroxine Sodium: Prescribing Information.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac10b751-5195-4987-a841-400ae79730f0"
+    },
+    "levothyroxine_lact": {
+      "title": "NIH LactMed. Levothyroxine (revised 2026).",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501003/"
+    },
+    "myxedema_2026": {
+      "title": "ETA/BTA/Society for Endocrinology. Joint Consensus on Management of Myxoedema Coma (2026).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
+    },
+    "adrenal_crisis": {
+      "title": "Society for Endocrinology. Emergency Management of Acute Adrenal Insufficiency (Adrenal Crisis).",
+      "url": "https://www.endocrinology.org/clinical-practice/clinical-guidance/adrenal-crisis/"
+    },
+    "pregabalin_lact": {
+      "title": "NIH LactMed. Pregabalin (revised 2024).",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501821/"
+    },
+    "statin_preg": {
+      "title": "FDA. Statin use in pregnancy and breastfeeding: safety communication (2021).",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+    },
+    "glucose_tox": {
+      "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Hypoglycemia in Children and Adolescents with Diabetes.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
+    },
+    "dka_consensus": {
+      "title": "Umpierrez et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (2024).",
+      "url": "https://doi.org/10.2337/dci24-0032"
+    }
+  }
+}

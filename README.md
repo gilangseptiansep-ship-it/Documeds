@@ -183,3 +183,8 @@ Lihat `docs/CLINICAL-CONTENT-AUDIT-v18.md` untuk ringkasan pemeriksaan sembilan 
 - Current sample banks: 100 Preclinical questions, 100 Preclinical recall cards, 69 Clinical questions, and 74 Clinical recall cards (review status remains documented in the data).
 - All public HTML pages carry the developer identity footer.
 - See `docs/MASTER-CONTENT-AUDIT-v19.md` for content coverage and remaining gaps.
+
+
+## DOKI Drug & Dose Lab (v20)
+
+Katalog farmakologi Endokrin tahap pertama, tautan obat pada halaman Clinical/Preclinical, kalkulator dosis berbasis berat badan, kalkulator GIR, dan konversi dekstrosa. Katalog tidak memberikan rekomendasi dosis otomatis. Kategori kehamilan FDA A/B/C/D/X dijelaskan sebagai sistem historis; penilaian kehamilan, laktasi, pediatri, ginjal dan hati dipisahkan. Lihat `docs/DRUG-LIST-REVIEW-v20.md`.

@@ -1,8 +1,7 @@
 {
   "schemaVersion": "1.0",
   "updated": "2026-12-03",
-  "scope": "Tahap 1: obat yang terkait langsung dengan sembilan halaman Clinical Endocrinology aktif. Daftar obat lintas sistem lain dari List Obat.xlsx dipetakan untuk tahap berikutnya dan belum dianggap tervalidasi.",
-  "sourceWorkbook": "List Obat.xlsx (sheet INTERNA: baris 77–112, 89–95; sheet ANAK: baris 47–51; dipakai sebagai daftar awal, bukan sumber tunggal dosis).",
+  "scope": "Profil obat Endokrin yang dikurasi untuk pembelajaran klinis; dosis harus dibaca bersama indikasi, populasi, dan sumber rujukan.",
   "pregnancyCategoryNotice": "Kategori FDA A/B/C/D/X adalah klasifikasi historis. FDA menghapusnya melalui PLLR sejak 30 Juni 2015 dan menggantinya dengan informasi naratif Pregnancy, Lactation, dan Females/Males of Reproductive Potential. Kategori huruf tidak berlaku untuk menyusui atau anak. Jangan tetapkan huruf bila label historis produk tidak jelas.",
   "drugs": [
     {
@@ -171,8 +170,6 @@
       ],
       "topics": [
         "diabetes-melitus-tipe-2",
-        "diabetes-melitus-gestasional",
-        "diabetes-melitus-tipe-1",
         "komplikasi-kronis-diabetes"
       ],
       "route": "PO",

@@ -14,3 +14,39 @@
 
 .related-drug-section{margin:24px 0;padding:18px;border:1px solid #dcebe3;border-radius:18px;background:linear-gradient(135deg,#f5fbf7,#f4f8fc)}
 .related-drug-head{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}.related-drug-kicker{font-size:.68rem;letter-spacing:.12em;font-weight:850;color:#347c70}.related-drug-head h2{font-size:1.05rem;margin:3px 0}.related-drug-head p{font-size:.82rem;color:#677a7a;margin:0;max-width:680px}.related-drug-open{display:inline-block;background:#2d766a;color:#fff;text-decoration:none;padding:9px 13px;border-radius:11px;font-weight:800;font-size:.8rem;white-space:nowrap}.related-drug-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:13px}.related-drug-card{background:#fff;border:1px solid #e1ece5;border-radius:13px;padding:12px;min-width:0}.related-drug-card strong{display:block;color:#284b49;font-size:.88rem}.related-drug-card span{font-size:.71rem;color:#66807a}.related-drug-card p{font-size:.77rem;color:#4c6263;margin:7px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.related-drug-empty{font-size:.82rem;color:#6d7e7e;margin-top:10px}
+
+/* v21: concise profiles, global system index, prescription practice, and navigation */
+.drug-card{padding:15px}
+.drug-card .drug-mechanism{margin:8px 0;font-size:.8rem;line-height:1.45}
+.drug-card .drug-detail-grid{margin-top:8px}
+.drug-card details.drug-more{margin-top:10px;border-top:1px solid #e7efea;padding-top:9px}
+.drug-card details.drug-more>summary{cursor:pointer;color:#2b786c;font-weight:800;font-size:.8rem;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.drug-card details.drug-more>summary::-webkit-details-marker{display:none}
+.drug-card details.drug-more>summary:after{content:"＋"}
+.drug-card details.drug-more[open]>summary:after{content:"−"}
+.drug-card .drug-dose-block{margin:7px 0;padding:9px 10px}
+.system-drug-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.system-drug-card{background:#fff;border:1px solid #e0ebe5;border-radius:16px;padding:15px;min-width:0}
+.system-drug-card h3{font-size:.98rem;margin:0 0 5px;color:#294f4c}
+.system-drug-condition{font-size:.77rem;color:#758483;margin:0 0 9px}
+.system-drug-tags{display:flex;flex-wrap:wrap;gap:6px}
+.system-drug-tag{font-size:.72rem;background:#eaf5ee;color:#2b675b;padding:5px 8px;border-radius:999px;font-weight:750}
+.system-drug-status{font-size:.7rem;color:#7a6128;background:#fff5df;border:1px solid #f0e0b9;border-radius:9px;padding:7px 9px;margin-top:10px}
+.system-drug-category{display:flex;align-items:center;gap:10px;margin:20px 0 10px;padding-bottom:7px;border-bottom:1px solid #e2ebe5}
+.system-drug-category strong{font-size:1rem;color:#284c49}
+.system-drug-category span{font-size:1.3rem}
+.rx-example-figure{margin:12px 0 18px;background:#f6faf7;border:1px solid #e0ebe5;border-radius:18px;padding:10px}
+.rx-example-figure img{display:block;width:100%;height:auto;border-radius:12px}
+.rx-example-figure figcaption{font-size:.76rem;color:#667c75;margin:8px 4px 3px}
+.rx-example-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rx-example-card{background:#fff;border:1px solid #e0ebe5;border-radius:16px;padding:15px;min-width:0}
+.rx-example-card h3{font-size:.95rem;margin:8px 0}
+.rx-example-card p{font-size:.78rem;color:#637572;line-height:1.5}
+.rx-copy-text{white-space:pre-wrap;word-break:break-word;background:#f5f9f6;border:1px solid #e3eee7;border-radius:11px;padding:12px;font-size:.78rem;line-height:1.55;color:#294b48}
+.related-prescription-link{margin-top:10px}
+.related-drug-mini-note{font-size:.76rem;color:#75827d;margin:8px 0 0}
+.documeds-page-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:28px 0 10px;padding:15px;border-radius:16px;border:1px solid #dce9e2;background:#f5faf7}
+.documeds-page-nav a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:#286d62;font-weight:800;font-size:.82rem;padding:9px 12px;background:#fff;border:1px solid #dce9e2;border-radius:11px}
+.documeds-page-nav a.is-next{background:#2d806f;color:#fff;border-color:#2d806f}
+.documeds-page-nav a:hover{filter:brightness(.97);transform:translateY(-1px)}
+@media(max-width:760px){.system-drug-grid,.rx-example-grid{grid-template-columns:1fr}.documeds-page-nav{display:grid;grid-template-columns:1fr}.documeds-page-nav a{width:100%;box-sizing:border-box}}

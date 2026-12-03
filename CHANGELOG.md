@@ -1,11 +1,21 @@
 # Changelog
 
+## v21 — DOKI Drug & Dose Lab lintas sistem
+- Menambah indeks nama obat per sistem dan diagnosis untuk 12 bidang klinis.
+- Menjaga dosis terperinci hanya pada profil yang memiliki sumber terverifikasi; indeks lain tidak menampilkan angka dosis mentah.
+- Menambah Prescription Lab dengan contoh format resep dewasa, instruksi D10 dewasa, dan template perhitungan pediatri.
+- Memadatkan kartu profil obat; detail kontraindikasi, populasi khusus, ginjal/hati, monitoring, dan sumber dapat dibuka.
+- Memindahkan ringkasan obat ke dekat bagian tatalaksana pada sembilan halaman Clinical Endokrin.
+- Menambah tombol kembali berbasis riwayat dan navigasi halaman sebelumnya/berikutnya.
+- Menghapus teks footer yang tidak relevan dan memperjelas status indeks.
+
+
 ## v20 — DOKI Drug & Dose Lab
 - Added dedicated Endocrine Drug & Dose Lab with searchable drug profiles.
 - Added weight-based dose, GIR, and dextrose concentration calculators; calculators compute only from user-entered prescribed/protocol doses.
 - Added separate pregnancy, lactation, pediatric, renal and hepatic safety notes. Explained legacy FDA A/B/C/D/X letters and current PLLR narrative labeling.
 - Embedded topic-specific medication summaries into all 9 active Clinical Endocrine pages and added Preclinical pharmacology link.
-- Reviewed endocrine-related entries in List Obat.xlsx; flagged incorrect/ambiguous units and non-universal dosing instructions instead of copying them.
+- Reviewed medication references; flagged ambiguous units and non-universal dosing instructions before publication.
 - Added source audit and references in docs/DRUG-LIST-REVIEW-v20.md.
 
 # Changelog

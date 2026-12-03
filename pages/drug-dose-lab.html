@@ -1,105 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="dr. Gilang Septian, MMRS"><meta name="description" content="DOKI Drug & Dose Lab — belajar farmakologi, keamanan obat, dan perhitungan dosis untuk mahasiswa kedokteran.">
-<title>DOKI Drug & Dose Lab | Documeds</title>
-<link rel="stylesheet" href="../assets/css/materials.css"><link rel="stylesheet" href="../assets/css/documeds-signature.css"><link rel="stylesheet" href="../assets/css/drug-dose-lab.css">
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="dr. Gilang Septian, MMRS" name="author"/><meta content="DOKI Drug &amp; Dose Lab — belajar farmakologi, keamanan obat, dan perhitungan dosis untuk mahasiswa kedokteran." name="description"/>
+<title>DOKI Drug &amp; Dose Lab | Documeds</title>
+<link href="../assets/css/materials.css" rel="stylesheet"/><link href="../assets/css/documeds-signature.css" rel="stylesheet"/><link href="../assets/css/drug-dose-lab.css" rel="stylesheet"/>
 </head>
 <body class="drug-lab-page">
-<header class="drug-topbar"><a class="drug-brand" href="../index.html">D+ <strong>documeds.</strong></a><nav><a href="../index.html#page-library">Clinical & Preclinical Library</a><a href="exam-center.html">Exam Center</a></nav></header>
+<header class="drug-topbar"><a class="drug-brand" href="../index.html">D+ <strong>documeds.</strong></a><nav><a data-smart-back="" href="../index.html#page-library">← Kembali ke halaman sebelumnya</a><a href="../index.html#page-library">Clinical &amp; Preclinical Library</a><a href="exam-center.html">Exam Center</a></nav></header>
 <main class="drug-shell">
-  <section class="drug-hero">
-    <div class="drug-eyebrow">PHARMACOLOGY · SAFE DOSE CALCULATION</div>
-    <h1>💊 DOKI Drug & Dose Lab</h1>
-    <p>Belajar obat tidak cukup menghafal nama dan dosis. Pahami golongan, mekanisme, indikasi, cara pakai, batas keamanan, kontraindikasi, dan cara menghitungnya.</p>
-    <div class="drug-hero-meta"><span>Clinical Endocrinology · Tahap 1</span><span>Materi edukasi untuk mahasiswa kedokteran</span></div>
-  </section>
+<section class="drug-hero">
+<div class="drug-eyebrow">PHARMACOLOGY · SAFE DOSE CALCULATION</div>
+<h1>💊 DOKI Drug &amp; Dose Lab</h1>
+<p>Belajar obat tidak cukup menghafal nama dan dosis. Pahami golongan, mekanisme, indikasi, cara pakai, batas keamanan, kontraindikasi, dan cara menghitungnya.</p>
+<div class="drug-hero-meta"><span>Katalog lintas sistem klinis</span><span>Detail dosis terkurasi</span><span>Populasi khusus &amp; perhitungan</span></div>
+</section>
+<section class="drug-warning" role="note">
+<strong>⚠️ Penting sebelum menggunakan</strong>
+<p>Katalog ini adalah alat belajar, bukan perintah terapi atau pengganti formularium, label produk, panduan lokal, konsultasi farmasi, maupun supervisi klinis. Kalkulator <strong>hanya menghitung angka dari dosis yang sudah ditentukan oleh sumber/protokol</strong>; kalkulator tidak memilih atau merekomendasikan dosis. Selalu periksa pasien, indikasi, sediaan/konsentrasi, rute, fungsi ginjal-hati, kehamilan, dan protokol fasilitas. Obat high-alert (mis. insulin, elektrolit pekat, infus vasopresor) membutuhkan pemeriksaan ganda sesuai kebijakan rumah sakit.</p>
+</section>
+<section class="drug-section" id="calculator">
+<div class="drug-section-head"><div><span class="drug-eyebrow">CALCULATION TOOL</span><h2>🧮 Dose Calculator</h2><p>Masukkan dosis dari resep/protokol yang sedang dipelajari. Hasilnya matematika dosis—bukan rekomendasi klinis.</p></div></div>
+<div class="calc-grid">
+<article class="calc-card">
+<h3>1. Dosis berbasis berat badan</h3>
+<p class="calc-intro">Untuk latihan menghitung mg atau mcg per dosis. Periksa apakah sumber menulis dosis per dosis atau per hari.</p>
+<div class="calc-fields">
+<label>Berat badan (kg)<input id="doseWeight" min="0.1" placeholder="mis. 18" step="0.1" type="number"/></label>
+<label>Dosis dari protokol<input id="doseRate" min="0" placeholder="mis. 0.2" step="any" type="number"/></label>
+<label>Satuan dosis<select id="doseUnit"><option value="mg">mg</option><option value="mcg">mcg</option><option value="unit">unit (U)</option></select></label>
+<label>Dasar dosis<select id="doseBasis"><option value="per-dose">per kg per dosis</option><option value="per-day">per kg per hari</option></select></label>
+<label>Frekuensi dosis per hari<input id="doseFrequency" max="24" min="1" step="1" type="number" value="1"/></label>
+<label>Dosis maksimum per dosis (opsional)<input id="doseMax" min="0" placeholder="kosongkan bila tidak ada" step="any" type="number"/></label>
+<label>Konsentrasi sediaan (opsional)<input id="doseConcentration" min="0" placeholder="mis. 100 mg/mL" step="any" type="number"/></label>
+<label>Satuan konsentrasi<select id="concentrationUnit"><option value="mg">mg/mL</option><option value="mcg">mcg/mL</option><option value="unit">unit/mL</option></select></label>
+</div>
+<button class="calc-button" id="calculateDose" type="button">Hitung dosis</button>
+<div aria-live="polite" class="calc-result" id="doseResult">Hasil perhitungan akan muncul di sini.</div>
+</article>
+<article class="calc-card">
+<h3>2. Glucose Infusion Rate (GIR)</h3>
+<p class="calc-intro">Latihan menghitung GIR atau laju infus dari konsentrasi dekstrosa. Gunakan protokol usia/populasi pasien yang tepat.</p>
+<div class="calc-fields">
+<label>Berat badan (kg)<input id="girWeight" min="0.1" placeholder="mis. 3.5" step="0.1" type="number"/></label>
+<label>Konsentrasi dekstrosa<select id="girConcentration"><option value="5">D5</option><option selected="" value="10">D10</option><option value="12.5">D12.5</option><option value="20">D20</option><option value="25">D25</option><option value="40">D40</option><option value="50">D50</option></select></label>
+<label>Mode hitung<select id="girMode"><option value="from-rate">Dari laju infus → GIR</option><option value="from-gir">Dari target GIR → laju infus</option></select></label>
+<label id="girRateField">Laju infus (mL/jam)<input id="girRate" min="0" placeholder="mis. 12" step="any" type="number"/></label>
+<label hidden="" id="girTargetField">Target GIR (mg/kg/menit)<input id="girTarget" min="0" placeholder="mis. 5" step="any" type="number"/></label>
+</div>
+<button class="calc-button" id="calculateGir" type="button">Hitung GIR</button>
+<div aria-live="polite" class="calc-result" id="girResult">Hasil perhitungan akan muncul di sini.</div>
+<p class="calc-footnote">Rumus: GIR = (% dekstrosa × 10 × mL/jam) ÷ (berat kg × 60). D10 = 100 mg/mL.</p>
+</article>
+<article class="calc-card">
+<h3>3. Konversi dekstrosa</h3>
+<p class="calc-intro">Mengubah konsentrasi dan volume menjadi jumlah gram glukosa.</p>
+<div class="calc-fields">
+<label>Konsentrasi<select id="dexPercent"><option>5</option><option selected="">10</option><option>12.5</option><option>20</option><option>25</option><option>40</option><option>50</option></select></label>
+<label>Volume (mL)<input id="dexVolume" min="0" placeholder="mis. 150" step="any" type="number"/></label>
+</div>
+<button class="calc-button" id="calculateDex" type="button">Konversi ke gram</button>
+<div aria-live="polite" class="calc-result" id="dexResult">Contoh: D10 150 mL = 15 gram glukosa.</div>
+</article>
+</div>
+<div class="calc-safety"><strong>Double-check:</strong> mg ≠ mcg; 1 mg = 1.000 mcg. Persentase dekstrosa adalah gram per 100 mL (w/v). Jangan hitung volume dari konsentrasi yang tidak sama dengan label ampul/bag yang tersedia. Hasil harus diverifikasi ulang oleh klinisi/farmasis.</div>
+</section><section class="drug-section" id="prescription-lab"><div class="drug-section-head"><div><span class="drug-eyebrow">PRESCRIPTION WRITING PRACTICE</span><h2>🧾 DOKI Prescription Lab</h2><p>Latihan menulis resep dan instruksi terapi: identitas, nama generik, kekuatan sediaan, jumlah, rute, frekuensi, dan signa.</p></div></div><figure class="rx-example-figure"><img alt="Contoh format penulisan resep metformin untuk latihan" src="../assets/illustrations/drug-lab/prescription-example-metformin.svg"/><figcaption>Contoh format resep dewasa untuk latihan. Gunakan resep elektronik/formulir resmi dan lengkapi data dokter serta pasien pada pelayanan nyata.</figcaption></figure><div class="rx-example-grid"><article class="rx-example-card"><span class="drug-class">CONTOH DEWASA · METFORMIN IR</span><h3>Resep rawat jalan (edukatif)</h3><pre class="rx-copy-text" id="rxMetformin">R/ Metformin HCl tablet 500 mg (immediate-release)
+No. LX
+S: Minum 1 tablet per oral, 2 kali sehari bersama makan.</pre><p>Contoh dosis awal dewasa pada label IR. Periksa eGFR sebelum memulai; jangan gunakan bila eGFR &lt;30 mL/menit/1,73 m² dan inisiasi tidak dianjurkan pada eGFR 30–45. Sesuaikan dengan pasien dan produk lokal.</p><button class="calc-button" data-copy-target="rxMetformin" type="button">Salin contoh resep</button></article><article class="rx-example-card"><span class="drug-class">CONTOH INSTRUKSI RS · DEWASA</span><h3>Instruksi D10 pada hipoglikemia berat</h3><pre class="rx-copy-text" id="rxDextrose">Order: Dextrose 10% 150 mL IV selama 10–15 menit.
+Cek glukosa ulang 10–15 menit; ulangi/titrasi sesuai respons dan protokol.</pre><p>Contoh pembelajaran dewasa. Bukan dosis pediatri; anak memiliki protokol berbasis berat badan dan harus mengikuti pedoman pediatrik.</p><button class="calc-button" data-copy-target="rxDextrose" type="button">Salin instruksi terapi</button></article><article class="rx-example-card"><span class="drug-class">TEMPLATE PEDIATRI</span><h3>Format resep berbasis berat badan</h3><pre class="rx-copy-text" id="rxPediatric">Berat badan: ____ kg
+Dosis sumber: ____ mg/kg/dosis
+Perhitungan: ____ mg/dosis
+Konsentrasi: ____ mg/mL
+Volume: ____ mL/dosis
+Dosis maksimum: ____ mg/dosis atau ____ mg/hari
+Rute + frekuensi: ____________________</pre><p>Isi hanya setelah memastikan usia, indikasi, dosis maksimum, konsentrasi sediaan, fungsi ginjal/hati, dan protokol yang berlaku.</p><button class="calc-button" data-copy-target="rxPediatric" type="button">Salin template pediatri</button></article></div></section>
+<section class="drug-section special-populations" id="special-populations">
+<div class="drug-section-head"><div><span class="drug-eyebrow">PREGNANCY · LACTATION · PEDIATRICS</span><h2>🤰 Keamanan obat pada populasi khusus</h2><p>Jangan gabungkan kehamilan, menyusui, dan anak dalam satu label risiko.</p></div></div>
+<div class="legacy-callout"><strong>Kategori A/B/C/D/X = sistem lama, bukan standar FDA saat ini.</strong><p>FDA menghapus kategori huruf kehamilan untuk label resep manusia melalui Pregnancy and Lactation Labeling Rule (PLLR), efektif 30 Juni 2015. Label modern menyajikan ringkasan risiko, pertimbangan klinis, dan data untuk <em>Pregnancy</em>, <em>Lactation</em>, serta potensi reproduksi. Huruf lama tidak berlaku untuk menyusui atau anak.</p><a href="https://www.fda.gov/vaccines-blood-biologics/biologics-rules/pregnancy-and-lactation-labeling-final-rule" rel="noopener noreferrer" target="_blank">Baca penjelasan FDA tentang PLLR ↗</a></div>
+<div class="legacy-grid">
+<article><span class="legacy-letter">A</span><h3>Kategori lama A</h3><p>Studi terkontrol pada manusia tidak menunjukkan risiko janin pada konteks studi tersebut. Bukan jaminan risiko nol.</p></article>
+<article><span class="legacy-letter">B</span><h3>Kategori lama B</h3><p>Data hewan tidak menunjukkan risiko, tetapi data manusia memadai belum tersedia; atau sinyal hewan tidak terkonfirmasi pada data manusia.</p></article>
+<article><span class="legacy-letter">C</span><h3>Kategori lama C</h3><p>Data hewan menunjukkan efek merugikan atau data manusia/hewan tidak memadai. Dulu dipakai bila manfaat potensial dinilai dapat membenarkan risiko.</p></article>
+<article><span class="legacy-letter">D</span><h3>Kategori lama D</h3><p>Ada bukti risiko janin pada manusia, tetapi pada kondisi tertentu manfaat terapi dapat lebih besar setelah pertimbangan ketat.</p></article>
+<article><span class="legacy-letter legacy-x">X</span><h3>Kategori lama X</h3><p>Risiko pada janin dinilai melebihi manfaat; penggunaan pada kehamilan dikontraindikasikan dalam sistem lama.</p></article>
+</div>
+<div class="special-population-rules">
+<article><h3>🤰 Kehamilan</h3><p>Lihat rekomendasi per obat, trimester, indikasi, dan label lokal. “Tidak ada data” bukan berarti aman; “pernah dipakai” bukan berarti first-line.</p></article>
+<article><h3>🤱 Menyusui</h3><p>Lihat transfer ke ASI, relative infant dose bila tersedia, usia bayi, prematuritas, fungsi ginjal/hati bayi, dan efek yang perlu dipantau. Gunakan LactMed/label, bukan huruf A/B/C.</p></article>
+<article><h3>🧒 Anak</h3><p>Periksa usia yang disetujui, dosis mg/kg/dosis atau mg/kg/hari, maksimum per dosis/hari, konsentrasi sediaan, fungsi ginjal, dan batas vena/perifer untuk infus.</p></article>
+<article><h3>🧓 Ginjal, hati, lansia</h3><p>Jangan menganggap dosis dewasa standar berlaku. Periksa eGFR/CrCl, fungsi hati, frailty, interaksi, dan risiko hipoglikemia/efek samping.</p></article>
+</div>
+</section>
+<section class="drug-section" id="drug-catalogue">
+<div class="drug-section-head"><div><span class="drug-eyebrow">VERIFIED DRUG PROFILES</span><h2>📚 Katalog obat dengan detail terverifikasi</h2><p>Profil obat yang telah memiliki ringkasan dosis, kontraindikasi, populasi khusus, dan sumber rujukan.</p></div></div>
+<div class="drug-filter-row"><input aria-label="Cari obat" id="drugSearch" placeholder="Cari: metformin, insulin, PTU, levotiroksin…" type="search"/><select id="drugSystem"><option value="all">Semua kelompok</option><option value="Diabetes">Diabetes</option><option value="Hipoglikemia">Hipoglikemia</option><option value="Tiroid">Tiroid</option><option value="Adrenal">Adrenal</option><option value="Komplikasi diabetes">Komplikasi diabetes</option><option value="Kardiometabolik">Kardiometabolik</option></select><select id="drugPopulation"><option value="all">Semua populasi</option><option value="pregnancy">Kehamilan</option><option value="lactation">Menyusui</option><option value="pediatric">Anak</option></select></div>
+<div aria-live="polite" class="drug-count" id="drugCount">Memuat katalog obat…</div>
+<div class="drug-list" id="drugList"><p class="muted">Memuat data obat…</p></div>
+</section><section class="drug-section" id="all-system-catalogue"><div class="drug-section-head"><div><span class="drug-eyebrow">ALL CLINICAL SYSTEMS</span><h2>🗂️ Indeks obat berdasarkan sistem dan diagnosis</h2><p>Cari obat berdasarkan bidang klinis atau kondisi. Buka profil terkurasi untuk dosis, keamanan, dan sumber rujukan.</p></div></div><div class="drug-filter-row global-drug-filter"><input aria-label="Cari obat lintas sistem" id="globalDrugSearch" placeholder="Cari diagnosis atau nama obat…" type="search"/><select aria-label="Pilih sistem klinis" id="globalDrugSystem"><option value="all">Semua sistem</option><option value="penyakit-dalam">Penyakit Dalam</option><option value="pediatri">Anak &amp; Pediatri</option><option value="kardiologi">Kardiologi</option><option value="respirasi">Respirasi</option><option value="neurologi">Neurologi</option><option value="psikiatri">Psikiatri</option><option value="oftalmologi">Mata</option><option value="tht">THT</option><option value="dermatologi">Dermatologi &amp; Venereologi</option><option value="obgyn">Obstetri &amp; Ginekologi</option></select></div><div aria-live="polite" class="drug-count" id="globalDrugCount">Memuat indeks obat…</div><div class="system-drug-grid" id="systemDrugList"></div><p class="drug-reference-note">Nama obat membantu navigasi belajar. Detail dosis dan penggunaan pada populasi khusus hanya ditampilkan bila rujukan obat sudah dikurasi.</p></section>
 
-  <section class="drug-warning" role="note">
-    <strong>⚠️ Penting sebelum menggunakan</strong>
-    <p>Katalog ini adalah alat belajar, bukan perintah terapi atau pengganti formularium, label produk, panduan lokal, konsultasi farmasi, maupun supervisi klinis. Kalkulator <strong>hanya menghitung angka dari dosis yang sudah ditentukan oleh sumber/protokol</strong>; kalkulator tidak memilih atau merekomendasikan dosis. Selalu periksa pasien, indikasi, sediaan/konsentrasi, rute, fungsi ginjal-hati, kehamilan, dan protokol fasilitas. Obat high-alert (mis. insulin, elektrolit pekat, infus vasopresor) membutuhkan pemeriksaan ganda sesuai kebijakan rumah sakit.</p>
-  </section>
-
-  <section class="drug-section" id="calculator">
-    <div class="drug-section-head"><div><span class="drug-eyebrow">CALCULATION TOOL</span><h2>🧮 Dose Calculator</h2><p>Masukkan dosis dari resep/protokol yang sedang dipelajari. Hasilnya matematika dosis—bukan rekomendasi klinis.</p></div></div>
-    <div class="calc-grid">
-      <article class="calc-card">
-        <h3>1. Dosis berbasis berat badan</h3>
-        <p class="calc-intro">Untuk latihan menghitung mg atau mcg per dosis. Periksa apakah sumber menulis dosis per dosis atau per hari.</p>
-        <div class="calc-fields">
-          <label>Berat badan (kg)<input id="doseWeight" type="number" min="0.1" step="0.1" placeholder="mis. 18"></label>
-          <label>Dosis dari protokol<input id="doseRate" type="number" min="0" step="any" placeholder="mis. 0.2"></label>
-          <label>Satuan dosis<select id="doseUnit"><option value="mg">mg</option><option value="mcg">mcg</option><option value="unit">unit (U)</option></select></label>
-          <label>Dasar dosis<select id="doseBasis"><option value="per-dose">per kg per dosis</option><option value="per-day">per kg per hari</option></select></label>
-          <label>Frekuensi dosis per hari<input id="doseFrequency" type="number" min="1" max="24" step="1" value="1"></label>
-          <label>Dosis maksimum per dosis (opsional)<input id="doseMax" type="number" min="0" step="any" placeholder="kosongkan bila tidak ada"></label>
-          <label>Konsentrasi sediaan (opsional)<input id="doseConcentration" type="number" min="0" step="any" placeholder="mis. 100 mg/mL"></label>
-          <label>Satuan konsentrasi<select id="concentrationUnit"><option value="mg">mg/mL</option><option value="mcg">mcg/mL</option><option value="unit">unit/mL</option></select></label>
-        </div>
-        <button class="calc-button" id="calculateDose" type="button">Hitung dosis</button>
-        <div class="calc-result" id="doseResult" aria-live="polite">Hasil perhitungan akan muncul di sini.</div>
-      </article>
-      <article class="calc-card">
-        <h3>2. Glucose Infusion Rate (GIR)</h3>
-        <p class="calc-intro">Latihan menghitung GIR atau laju infus dari konsentrasi dekstrosa. Gunakan protokol usia/populasi pasien yang tepat.</p>
-        <div class="calc-fields">
-          <label>Berat badan (kg)<input id="girWeight" type="number" min="0.1" step="0.1" placeholder="mis. 3.5"></label>
-          <label>Konsentrasi dekstrosa<select id="girConcentration"><option value="5">D5</option><option value="10" selected>D10</option><option value="12.5">D12.5</option><option value="20">D20</option><option value="25">D25</option><option value="40">D40</option><option value="50">D50</option></select></label>
-          <label>Mode hitung<select id="girMode"><option value="from-rate">Dari laju infus → GIR</option><option value="from-gir">Dari target GIR → laju infus</option></select></label>
-          <label id="girRateField">Laju infus (mL/jam)<input id="girRate" type="number" min="0" step="any" placeholder="mis. 12"></label>
-          <label id="girTargetField" hidden>Target GIR (mg/kg/menit)<input id="girTarget" type="number" min="0" step="any" placeholder="mis. 5"></label>
-        </div>
-        <button class="calc-button" id="calculateGir" type="button">Hitung GIR</button>
-        <div class="calc-result" id="girResult" aria-live="polite">Hasil perhitungan akan muncul di sini.</div>
-        <p class="calc-footnote">Rumus: GIR = (% dekstrosa × 10 × mL/jam) ÷ (berat kg × 60). D10 = 100 mg/mL.</p>
-      </article>
-      <article class="calc-card">
-        <h3>3. Konversi dekstrosa</h3>
-        <p class="calc-intro">Mengubah konsentrasi dan volume menjadi jumlah gram glukosa.</p>
-        <div class="calc-fields">
-          <label>Konsentrasi<select id="dexPercent"><option>5</option><option selected>10</option><option>12.5</option><option>20</option><option>25</option><option>40</option><option>50</option></select></label>
-          <label>Volume (mL)<input id="dexVolume" type="number" min="0" step="any" placeholder="mis. 150"></label>
-        </div>
-        <button class="calc-button" id="calculateDex" type="button">Konversi ke gram</button>
-        <div class="calc-result" id="dexResult" aria-live="polite">Contoh: D10 150 mL = 15 gram glukosa.</div>
-      </article>
-    </div>
-    <div class="calc-safety"><strong>Double-check:</strong> mg ≠ mcg; 1 mg = 1.000 mcg. Persentase dekstrosa adalah gram per 100 mL (w/v). Jangan hitung volume dari konsentrasi yang tidak sama dengan label ampul/bag yang tersedia. Hasil harus diverifikasi ulang oleh klinisi/farmasis.</div>
-  </section>
-
-  <section class="drug-section special-populations" id="special-populations">
-    <div class="drug-section-head"><div><span class="drug-eyebrow">PREGNANCY · LACTATION · PEDIATRICS</span><h2>🤰 Keamanan obat pada populasi khusus</h2><p>Jangan gabungkan kehamilan, menyusui, dan anak dalam satu label risiko.</p></div></div>
-    <div class="legacy-callout"><strong>Kategori A/B/C/D/X = sistem lama, bukan standar FDA saat ini.</strong><p>FDA menghapus kategori huruf kehamilan untuk label resep manusia melalui Pregnancy and Lactation Labeling Rule (PLLR), efektif 30 Juni 2015. Label modern menyajikan ringkasan risiko, pertimbangan klinis, dan data untuk <em>Pregnancy</em>, <em>Lactation</em>, serta potensi reproduksi. Huruf lama tidak berlaku untuk menyusui atau anak.</p><a href="https://www.fda.gov/vaccines-blood-biologics/biologics-rules/pregnancy-and-lactation-labeling-final-rule" target="_blank" rel="noopener noreferrer">Baca penjelasan FDA tentang PLLR ↗</a></div>
-    <div class="legacy-grid">
-      <article><span class="legacy-letter">A</span><h3>Kategori lama A</h3><p>Studi terkontrol pada manusia tidak menunjukkan risiko janin pada konteks studi tersebut. Bukan jaminan risiko nol.</p></article>
-      <article><span class="legacy-letter">B</span><h3>Kategori lama B</h3><p>Data hewan tidak menunjukkan risiko, tetapi data manusia memadai belum tersedia; atau sinyal hewan tidak terkonfirmasi pada data manusia.</p></article>
-      <article><span class="legacy-letter">C</span><h3>Kategori lama C</h3><p>Data hewan menunjukkan efek merugikan atau data manusia/hewan tidak memadai. Dulu dipakai bila manfaat potensial dinilai dapat membenarkan risiko.</p></article>
-      <article><span class="legacy-letter">D</span><h3>Kategori lama D</h3><p>Ada bukti risiko janin pada manusia, tetapi pada kondisi tertentu manfaat terapi dapat lebih besar setelah pertimbangan ketat.</p></article>
-      <article><span class="legacy-letter legacy-x">X</span><h3>Kategori lama X</h3><p>Risiko pada janin dinilai melebihi manfaat; penggunaan pada kehamilan dikontraindikasikan dalam sistem lama.</p></article>
-    </div>
-    <div class="special-population-rules">
-      <article><h3>🤰 Kehamilan</h3><p>Lihat rekomendasi per obat, trimester, indikasi, dan label lokal. “Tidak ada data” bukan berarti aman; “pernah dipakai” bukan berarti first-line.</p></article>
-      <article><h3>🤱 Menyusui</h3><p>Lihat transfer ke ASI, relative infant dose bila tersedia, usia bayi, prematuritas, fungsi ginjal/hati bayi, dan efek yang perlu dipantau. Gunakan LactMed/label, bukan huruf A/B/C.</p></article>
-      <article><h3>🧒 Anak</h3><p>Periksa usia yang disetujui, dosis mg/kg/dosis atau mg/kg/hari, maksimum per dosis/hari, konsentrasi sediaan, fungsi ginjal, dan batas vena/perifer untuk infus.</p></article>
-      <article><h3>🧓 Ginjal, hati, lansia</h3><p>Jangan menganggap dosis dewasa standar berlaku. Periksa eGFR/CrCl, fungsi hati, frailty, interaksi, dan risiko hipoglikemia/efek samping.</p></article>
-    </div>
-  </section>
-
-  <section class="drug-section" id="drug-catalogue">
-    <div class="drug-section-head"><div><span class="drug-eyebrow">ENDOCRINE PHARMACOLOGY</span><h2>📚 Katalog obat Endokrin</h2><p>Daftar tahap pertama disusun dari obat pada List Obat.xlsx dan diperkaya dengan label resmi, pedoman, serta LactMed. Cari nama generik atau golongan.</p></div></div>
-    <div class="drug-filter-row"><input type="search" id="drugSearch" placeholder="Cari: metformin, insulin, PTU, levotiroksin…" aria-label="Cari obat"><select id="drugSystem"><option value="all">Semua topik</option><option value="Diabetes">Diabetes</option><option value="Hipoglikemia">Hipoglikemia</option><option value="Tiroid">Tiroid</option><option value="Adrenal">Adrenal</option><option value="Komplikasi diabetes">Komplikasi diabetes</option></select><select id="drugPopulation"><option value="all">Semua populasi</option><option value="pregnancy">Kehamilan</option><option value="lactation">Menyusui</option><option value="pediatric">Anak</option></select></div>
-    <div class="drug-count" id="drugCount" aria-live="polite">Memuat katalog obat…</div>
-    <div class="drug-list" id="drugList"><p class="muted">Memuat data obat…</p></div>
-  </section>
-
-  <section class="drug-section" id="future-scope">
-    <div class="drug-section-head"><div><span class="drug-eyebrow">ROADMAP</span><h2>Obat dari sistem lain</h2><p>List Obat.xlsx juga mencakup Kardio, Respi, Neuro, Psikiatri, Mata, THT, Dermatologi, OBGYN, Bedah, dan Forensik. Sistem tersebut akan dimasukkan setelah materi sistem organnya melalui audit klinis masing-masing—bukan langsung dipublikasikan tanpa verifikasi.</p></div></div>
-    <p class="drug-roadmap">Tahap 1: Endokrinologi aktif · Tahap berikutnya: Kardiovaskular, Respirasi, Neurologi, OBGYN, dan sistem lainnya.</p>
-  </section>
-
-  <section class="drug-reference-note"><strong>Standar referensi katalog</strong><p>Urutan prioritas: pedoman nasional Indonesia untuk konteks layanan lokal; guideline profesi internasional; label resmi obat (BPOM/DailyMed/FDA sesuai wilayah); LactMed untuk laktasi; serta jurnal/monograf farmakologi. Dosis adalah ringkasan belajar dan harus dicocokkan dengan sediaan/formularium lokal.</p></section>
-  <footer class="documeds-signature" aria-label="Identitas dan hak cipta Documeds"><div class="documeds-signature__brand">documeds.</div><div class="documeds-signature__owner">Developed by <strong>dr. Gilang Septian, MMRS</strong><div class="documeds-signature__social"><a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer">TikTok @gilang__septian</a></div><small class="documeds-signature__legal">© 2026 DOCUMEDS · Educational material · Perlu review akademik/klinis independen.</small></div></footer>
+<section class="drug-reference-note"><strong>Standar referensi katalog</strong><p>Urutan prioritas: pedoman nasional Indonesia untuk konteks layanan lokal; guideline profesi internasional; label resmi obat (BPOM/DailyMed/FDA sesuai wilayah); LactMed untuk laktasi; serta jurnal/monograf farmakologi. Dosis adalah ringkasan belajar dan harus dicocokkan dengan sediaan/formularium lokal.</p></section>
+<nav aria-label="Navigasi halaman Drug Lab" class="documeds-page-nav"><a data-smart-back="" href="../index.html#page-library">← Kembali ke halaman sebelumnya</a><a href="exam-center.html">Lanjut ke Exam Center →</a></nav><footer aria-label="Identitas dan hak cipta Documeds" class="documeds-signature"><div class="documeds-signature__brand">documeds.</div><div class="documeds-signature__owner">Developed by <strong>dr. Gilang Septian, MMRS</strong><div class="documeds-signature__social"><a href="https://www.instagram.com/angah_gilang/" rel="noopener noreferrer" target="_blank">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" rel="noopener noreferrer" target="_blank">TikTok @gilang__septian</a></div><small class="documeds-signature__legal">© 2026 DOCUMEDS · Educational material · Perlu review akademik/klinis independen.</small></div></footer>
 </main>
-<script src="../assets/js/drug-dose-lab.js" defer></script>
+<script defer="True" src="../assets/js/navigation.js"></script><script defer="" src="../assets/js/drug-dose-lab.js"></script>
 </body></html>

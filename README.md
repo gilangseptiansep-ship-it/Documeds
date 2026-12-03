@@ -188,3 +188,7 @@ Lihat `docs/CLINICAL-CONTENT-AUDIT-v18.md` untuk ringkasan pemeriksaan sembilan 
 ## DOKI Drug & Dose Lab (v20)
 
 Katalog farmakologi Endokrin tahap pertama, tautan obat pada halaman Clinical/Preclinical, kalkulator dosis berbasis berat badan, kalkulator GIR, dan konversi dekstrosa. Katalog tidak memberikan rekomendasi dosis otomatis. Kategori kehamilan FDA A/B/C/D/X dijelaskan sebagai sistem historis; penilaian kehamilan, laktasi, pediatri, ginjal dan hati dipisahkan. Lihat `docs/DRUG-LIST-REVIEW-v20.md`.
+
+
+## DOKI Drug & Dose Lab v21
+Katalog obat lintas sistem, profil dosis terkurasi, contoh penulisan resep edukatif, kalkulator, serta navigasi kembali dan lanjut. Detail dosis hanya dipublikasikan pada profil dengan rujukan yang telah dikurasi.

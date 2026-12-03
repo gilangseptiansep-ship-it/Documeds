@@ -1,0 +1,1487 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-03",
+  "title": "DOKI Drug & Dose Lab — Katalog Obat Lintas Sistem",
+  "note": "Indeks nama obat per sistem dan kondisi. Detail dosis ditampilkan hanya pada profil yang memiliki rujukan terverifikasi. Entri indeks bukan rekomendasi resep.",
+  "systems": [
+    {
+      "id": "penyakit-dalam",
+      "name": "Penyakit Dalam",
+      "icon": "🩺",
+      "description": "Obat untuk penyakit dalam dan metabolik",
+      "conditions": [
+        {
+          "condition": "Abses Hepar",
+          "medications": [
+            "Metronidazole"
+          ]
+        },
+        {
+          "condition": "Anemia Mikrositik",
+          "medications": [
+            "Beta blocker"
+          ]
+        },
+        {
+          "condition": "Anemia Normositik",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Demam Tifoid",
+          "medications": [
+            "Ampicillin",
+            "Ceftriaxone",
+            "Chloramphenicol",
+            "Ciprofloxacin"
+          ]
+        },
+        {
+          "condition": "Diare",
+          "medications": [
+            "Ciprofloxacin",
+            "Metronidazole"
+          ]
+        },
+        {
+          "condition": "Disentri",
+          "medications": [
+            "Ciprofloxacin",
+            "Metronidazole"
+          ]
+        },
+        {
+          "condition": "Dislipidemia",
+          "medications": [
+            "Fenofibrate"
+          ]
+        },
+        {
+          "condition": "Dispepsia",
+          "medications": [
+            "Metoclopramide",
+            "Misoprostol",
+            "PPI",
+            "Rabeprazole"
+          ]
+        },
+        {
+          "condition": "DM",
+          "medications": [
+            "Canagliflozin",
+            "Glibenclamide",
+            "Gliclazide",
+            "Glimepiride",
+            "Glipizide",
+            "Gliquidone",
+            "Metformin",
+            "Pioglitazone"
+          ]
+        },
+        {
+          "condition": "Filariasis",
+          "medications": [
+            "Albendazole",
+            "Ivermectin"
+          ]
+        },
+        {
+          "condition": "Gastritis (H.Pylori)",
+          "medications": [
+            "Clarithromycin"
+          ]
+        },
+        {
+          "condition": "GERD",
+          "medications": [
+            "PPI"
+          ]
+        },
+        {
+          "condition": "Gout Arthritis",
+          "medications": [
+            "Allopurinol",
+            "Colchicine",
+            "Probenecid"
+          ]
+        },
+        {
+          "condition": "Helminthiasis",
+          "medications": [
+            "Albendazole",
+            "Corticosteroid",
+            "Mebendazole",
+            "Prazquantel",
+            "Pyrantel pamoate"
+          ]
+        },
+        {
+          "condition": "Hepatitis",
+          "medications": [
+            "Antiretroviral therapy (ART)",
+            "Lamivudine"
+          ]
+        },
+        {
+          "condition": "Hipertiroid",
+          "medications": [
+            "Lugol / iodide",
+            "Methimazole",
+            "Propranolol",
+            "Propylthiouracil (PTU)",
+            "Radioiodine I-131"
+          ]
+        },
+        {
+          "condition": "Hipoadrenal",
+          "medications": [
+            "Hydrocortisone"
+          ]
+        },
+        {
+          "condition": "Hipoparatiroid",
+          "medications": [
+            "Calcium gluconate"
+          ]
+        },
+        {
+          "condition": "Hipotiroid",
+          "medications": [
+            "Levothyroxine"
+          ]
+        },
+        {
+          "condition": "HIV tanpa komplikasi",
+          "medications": [
+            "Antiretroviral therapy (ART)",
+            "Cotrimoxazole / TMP-SMX",
+            "Efavirenz",
+            "Nevirapine",
+            "Zidovudine"
+          ]
+        },
+        {
+          "condition": "IBS",
+          "medications": [
+            "Loperamide"
+          ]
+        },
+        {
+          "condition": "Inf. Clostridium",
+          "medications": [
+            "Metronidazole"
+          ]
+        },
+        {
+          "condition": "Leptospirosis",
+          "medications": [
+            "Amoxicillin",
+            "Ampicillin",
+            "Ceftriaxone",
+            "Doxycycline"
+          ]
+        },
+        {
+          "condition": "Malaria",
+          "medications": [
+            "Amodiaquine",
+            "Antimalarial combination (ACT)",
+            "Artesunate",
+            "Piperaquine"
+          ]
+        },
+        {
+          "condition": "Malaria Berat",
+          "medications": [
+            "Artemether",
+            "Artesunate",
+            "Beta blocker"
+          ]
+        },
+        {
+          "condition": "Malaria Profilaksis",
+          "medications": [
+            "Chloroquine",
+            "Doxycycline",
+            "Hydroxychloroquine",
+            "Mefloquine"
+          ]
+        },
+        {
+          "condition": "OA",
+          "medications": [
+            "NSAID"
+          ]
+        },
+        {
+          "condition": "Obesitas",
+          "medications": [
+            "Orlistat"
+          ]
+        },
+        {
+          "condition": "Polimyalgia rheumatoid",
+          "medications": [
+            "Corticosteroid",
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "Polisitemia Vera/ Kriptogenik",
+          "medications": [
+            "Aspirin"
+          ]
+        },
+        {
+          "condition": "Pyenonefritis",
+          "medications": [
+            "Cefadroxil",
+            "Ciprofloxacin",
+            "Cotrimoxazole / TMP-SMX",
+            "Fluoroquinolone",
+            "Levofloxacin"
+          ]
+        },
+        {
+          "condition": "RA",
+          "medications": [
+            "Chloroquine",
+            "Diclofenac",
+            "Hydroxychloroquine",
+            "Meloxicam",
+            "Methotrexate",
+            "NSAID",
+            "Sulfasalazine"
+          ]
+        },
+        {
+          "condition": "Serosis hepatis",
+          "medications": [
+            "Propranolol"
+          ]
+        },
+        {
+          "condition": "Sindrom Nefrotik",
+          "medications": [
+            "Beta blocker",
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "Sistitis Komplikata",
+          "medications": [
+            "Amoxicillin",
+            "Ciprofloxacin",
+            "Nitrofurantoin"
+          ]
+        },
+        {
+          "condition": "Sistitis Non Komplikata",
+          "medications": [
+            "Amoxicillin-clavulanate",
+            "Ciprofloxacin",
+            "Cotrimoxazole / TMP-SMX"
+          ]
+        },
+        {
+          "condition": "SLE",
+          "medications": [
+            "Chloroquine",
+            "Hydroxychloroquine",
+            "Methotrexate",
+            "Methylprednisolone"
+          ]
+        },
+        {
+          "condition": "Ulkus Gaster/ Peptik/Duodenal",
+          "medications": [
+            "PPI"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "pediatri",
+      "name": "Anak & Pediatri",
+      "icon": "🧒",
+      "description": "Obat dan regimen pediatri",
+      "conditions": [
+        {
+          "condition": "Asma (6-11 thn)",
+          "medications": [
+            "ICS",
+            "LABA"
+          ]
+        },
+        {
+          "condition": "Bronchiolitis",
+          "medications": [
+            "Amoxicillin",
+            "Beta blocker",
+            "Paracetamol"
+          ]
+        },
+        {
+          "condition": "Diare",
+          "medications": [
+            "Beta blocker",
+            "Oral rehydration salts",
+            "Zinc"
+          ]
+        },
+        {
+          "condition": "Gizi Buruk",
+          "medications": [
+            "Beta blocker",
+            "Glucose / Dextrose"
+          ]
+        },
+        {
+          "condition": "Hipoglikemia",
+          "medications": [
+            "Glucose / Dextrose"
+          ]
+        },
+        {
+          "condition": "Kawasaki Disease",
+          "medications": [
+            "Aspirin"
+          ]
+        },
+        {
+          "condition": "Kejang Demam",
+          "medications": [
+            "Beta blocker",
+            "Diazepam",
+            "Midazolam",
+            "Phenobarbital",
+            "Phenytoin"
+          ]
+        },
+        {
+          "condition": "Penyakit Jantung Bawaan",
+          "medications": [
+            "Morphine"
+          ]
+        },
+        {
+          "condition": "Pertusis",
+          "medications": [
+            "Azithromycin",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Pnemonia",
+          "medications": [
+            "Beta blocker"
+          ]
+        },
+        {
+          "condition": "Pneumonia kongenital",
+          "medications": [
+            "Beta blocker"
+          ]
+        },
+        {
+          "condition": "Profilaksis Kejang Demam",
+          "medications": [
+            "Beta blocker",
+            "Diazepam",
+            "Phenobarbital",
+            "Valproate"
+          ]
+        },
+        {
+          "condition": "Scarlet Fever",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Sindrom Nefritik",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Sindrom Nefrotik",
+          "medications": [
+            "Beta blocker",
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "TB",
+          "medications": [
+            "Ethambutol",
+            "Isoniazid"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "kardiologi",
+      "name": "Kardiologi",
+      "icon": "❤️",
+      "description": "Obat kardiovaskular",
+      "conditions": [
+        {
+          "condition": "ACS",
+          "medications": [
+            "Alteplase",
+            "Aspirin",
+            "Calcium channel blocker",
+            "Clopidogrel",
+            "Enoxaparin",
+            "Fondaparinux",
+            "Morphine",
+            "Streptokinase"
+          ]
+        },
+        {
+          "condition": "Atrial Fibrilasi",
+          "medications": [
+            "Beta blocker",
+            "Calcium channel blocker"
+          ]
+        },
+        {
+          "condition": "Atrial Flutter",
+          "medications": [
+            "Beta blocker",
+            "Bisoprolol",
+            "Calcium channel blocker",
+            "Diltiazem",
+            "Metoprolol",
+            "Verapamil"
+          ]
+        },
+        {
+          "condition": "AV Blok",
+          "medications": [
+            "Atropine"
+          ]
+        },
+        {
+          "condition": "Cardiac Arrest",
+          "medications": [
+            "Adrenaline / Epinephrine",
+            "Amiodarone",
+            "Epinephrine"
+          ]
+        },
+        {
+          "condition": "CHF",
+          "medications": [
+            "Digoxin",
+            "Furosemide",
+            "Spironolactone"
+          ]
+        },
+        {
+          "condition": "Edema Paru",
+          "medications": [
+            "Furosemide",
+            "Morphine",
+            "Nitroglycerin"
+          ]
+        },
+        {
+          "condition": "Gang. Elektrolit",
+          "medications": [
+            "Calcium gluconate",
+            "Potassium chloride"
+          ]
+        },
+        {
+          "condition": "Hipertensi",
+          "medications": [
+            "Amlodipine",
+            "Beta blocker",
+            "Bisoprolol",
+            "Calcium channel blocker",
+            "Diltiazem",
+            "Hydrochlorothiazide",
+            "Propranolol",
+            "Verapamil"
+          ]
+        },
+        {
+          "condition": "Penyakit Jantung Rematik",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Premature Complex",
+          "medications": [
+            "Beta blocker",
+            "Calcium channel blocker",
+            "Verapamil"
+          ]
+        },
+        {
+          "condition": "Sinus bradikardi (HR <60)",
+          "medications": [
+            "Adrenaline / Epinephrine",
+            "Atropine",
+            "Epinephrine"
+          ]
+        },
+        {
+          "condition": "SVT (HR >150)",
+          "medications": [
+            "Adenosine",
+            "Beta blocker",
+            "Bisoprolol",
+            "Calcium channel blocker",
+            "Diltiazem",
+            "Verapamil"
+          ]
+        },
+        {
+          "condition": "Syok Kardiogenik",
+          "medications": [
+            "Nitroglycerin"
+          ]
+        },
+        {
+          "condition": "VT",
+          "medications": [
+            "Amiodarone",
+            "Magnesium sulfate"
+          ]
+        },
+        {
+          "condition": "~Pulsus defisit",
+          "medications": [
+            "Rivaroxaban",
+            "Warfarin"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "respirasi",
+      "name": "Respirasi",
+      "icon": "🫁",
+      "description": "Obat saluran napas dan penyakit paru",
+      "conditions": [
+        {
+          "condition": "Abses Paru",
+          "medications": [
+            "Clindamycin",
+            "Metronidazole"
+          ]
+        },
+        {
+          "condition": "Asma",
+          "medications": [
+            "Adrenaline / Epinephrine",
+            "Budesonide",
+            "Corticosteroid",
+            "Epinephrine",
+            "Formoterol",
+            "ICS",
+            "LABA",
+            "LAMA",
+            "SABA",
+            "SAMA",
+            "Salbutamol",
+            "Terbutaline",
+            "Theophylline"
+          ]
+        },
+        {
+          "condition": "Pneumonia komunitas",
+          "medications": [
+            "Linezolid",
+            "Vancomycin"
+          ]
+        },
+        {
+          "condition": "Pneumonitis hipertensif",
+          "medications": [
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "PPOK",
+          "medications": [
+            "ICS",
+            "LABA",
+            "LAMA",
+            "SAMA"
+          ]
+        },
+        {
+          "condition": "TB Paru tanpa komplikasi",
+          "medications": [
+            "Corticosteroid",
+            "Streptomycin"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "neurologi",
+      "name": "Neurologi",
+      "icon": "🧠",
+      "description": "Obat saraf dan nyeri neurologis",
+      "conditions": [
+        {
+          "condition": "Abses cerebri",
+          "medications": [
+            "Ceftriaxone"
+          ]
+        },
+        {
+          "condition": "Cerebral toxoplasmosis",
+          "medications": [
+            "Clindamycin",
+            "Sulfadiazine"
+          ]
+        },
+        {
+          "condition": "Chorea Huntington",
+          "medications": [
+            "Haloperidol"
+          ]
+        },
+        {
+          "condition": "Cluster",
+          "medications": [
+            "Amitriptyline",
+            "Calcium channel blocker",
+            "Corticosteroid",
+            "Diltiazem",
+            "Lithium",
+            "Verapamil"
+          ]
+        },
+        {
+          "condition": "CTS",
+          "medications": [
+            "Gabapentin"
+          ]
+        },
+        {
+          "condition": "Grand Mal / Mioklonik / Atonik",
+          "medications": [
+            "Gabapentin",
+            "Phenytoin"
+          ]
+        },
+        {
+          "condition": "Guillain Barre Syndrome",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "HNP",
+          "medications": [
+            "NSAID"
+          ]
+        },
+        {
+          "condition": "Kejang Parsial",
+          "medications": [
+            "Phenytoin"
+          ]
+        },
+        {
+          "condition": "Meningitis",
+          "medications": [
+            "Ampicillin",
+            "Ceftriaxone",
+            "Fluconazole",
+            "Prednisone",
+            "Vancomycin"
+          ]
+        },
+        {
+          "condition": "Migran",
+          "medications": [
+            "Amitriptyline",
+            "Ibuprofen",
+            "Propranolol",
+            "Sumatriptan",
+            "Valproate"
+          ]
+        },
+        {
+          "condition": "Myasthenia Gravis",
+          "medications": [
+            "Atropine"
+          ]
+        },
+        {
+          "condition": "Neuralgia Post Herpetik",
+          "medications": [
+            "Amitriptyline",
+            "Gabapentin",
+            "Valproate"
+          ]
+        },
+        {
+          "condition": "Neuralgia Trigeminal",
+          "medications": [
+            "Amitriptyline",
+            "Gabapentin"
+          ]
+        },
+        {
+          "condition": "Sindrom Parkinson",
+          "medications": [
+            "Bromocriptine"
+          ]
+        },
+        {
+          "condition": "Status Epileptikus",
+          "medications": [
+            "Diazepam",
+            "Midazolam",
+            "Phenytoin"
+          ]
+        },
+        {
+          "condition": "Stroke Hemoragik",
+          "medications": [
+            "Calcium channel blocker"
+          ]
+        },
+        {
+          "condition": "Stroke Iskemik",
+          "medications": [
+            "Alteplase",
+            "Aspirin",
+            "Clopidogrel"
+          ]
+        },
+        {
+          "condition": "Syndenham Chorea",
+          "medications": [
+            "Haloperidol"
+          ]
+        },
+        {
+          "condition": "Tension Type Headache",
+          "medications": [
+            "Amitriptyline",
+            "Ibuprofen",
+            "NSAID"
+          ]
+        },
+        {
+          "condition": "Tetanus",
+          "medications": [
+            "Diazepam",
+            "Penicillin procaine",
+            "Procaine penicillin"
+          ]
+        },
+        {
+          "condition": "TIA",
+          "medications": [
+            "Aspirin",
+            "Warfarin"
+          ]
+        },
+        {
+          "condition": "Tremor",
+          "medications": [
+            "Propranolol"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "psikiatri",
+      "name": "Psikiatri",
+      "icon": "💬",
+      "description": "Obat psikiatri dan adiksi",
+      "conditions": [
+        {
+          "condition": "(Amfe/MDMA, kokain, ketamin)",
+          "medications": [
+            "Bromocriptine"
+          ]
+        },
+        {
+          "condition": "ASD",
+          "medications": [
+            "Risperidone"
+          ]
+        },
+        {
+          "condition": "Depresi ringan sedang",
+          "medications": [
+            "Amitriptyline",
+            "Fluoxetine",
+            "Sertraline"
+          ]
+        },
+        {
+          "condition": "Ekstrapiramidal Syndrome",
+          "medications": [
+            "Atropine",
+            "Bromocriptine",
+            "Diphenhydramine",
+            "Propranolol"
+          ]
+        },
+        {
+          "condition": "Fobia Spesifik",
+          "medications": [
+            "Diazepam"
+          ]
+        },
+        {
+          "condition": "Gang. Makan & body dismorfik",
+          "medications": [
+            "Amitriptyline"
+          ]
+        },
+        {
+          "condition": "Gang. Motorik: Tic/Tourette",
+          "medications": [
+            "Haloperidol"
+          ]
+        },
+        {
+          "condition": "Gang. Somatoform",
+          "medications": [
+            "Amitriptyline"
+          ]
+        },
+        {
+          "condition": "Gangguan Afektif Bipolar",
+          "medications": [
+            "Lithium",
+            "Valproate"
+          ]
+        },
+        {
+          "condition": "Gangguan Cemas",
+          "medications": [
+            "Diazepam"
+          ]
+        },
+        {
+          "condition": "Gangguan Tidur",
+          "medications": [
+            "Amitriptyline",
+            "Diazepam",
+            "Midazolam"
+          ]
+        },
+        {
+          "condition": "Intoksikasi Obat Depresan",
+          "medications": [
+            "Clonidine",
+            "Phenobarbital"
+          ]
+        },
+        {
+          "condition": "Organofosfat",
+          "medications": [
+            "Atropine"
+          ]
+        },
+        {
+          "condition": "Psikosis",
+          "medications": [
+            "Haloperidol",
+            "Olanzapine",
+            "Risperidone"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "oftalmologi",
+      "name": "Mata",
+      "icon": "👁️",
+      "description": "Obat dan sediaan oftalmik",
+      "conditions": [
+        {
+          "condition": "Episkleritis",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Glaukoma",
+          "medications": [
+            "Acetazolamide",
+            "Latanoprost",
+            "Potassium chloride",
+            "Timolol"
+          ]
+        },
+        {
+          "condition": "Kalazion",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Keratitis",
+          "medications": [
+            "Acyclovir",
+            "Ceftriaxone"
+          ]
+        },
+        {
+          "condition": "Konjungtivitis Alergi",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Konjungtivitis Infeksi",
+          "medications": [
+            "Acyclovir",
+            "Azithromycin",
+            "Beta blocker",
+            "Cefotaxime",
+            "Ceftriaxone",
+            "Chloramphenicol",
+            "Doxycycline",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Konjungtivitis Sicca (Dry Eye Syndrome)",
+          "medications": [
+            "Carboxymethylcellulose"
+          ]
+        },
+        {
+          "condition": "Neuritis Optik",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Pterygium",
+          "medications": [
+            "Carboxymethylcellulose"
+          ]
+        },
+        {
+          "condition": "Skleritis",
+          "medications": [
+            "Corticosteroid",
+            "NSAID"
+          ]
+        },
+        {
+          "condition": "Uveitis",
+          "medications": [
+            "Corticosteroid"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "tht",
+      "name": "THT",
+      "icon": "👂",
+      "description": "Obat telinga, hidung, dan tenggorok",
+      "conditions": [
+        {
+          "condition": "Difteri",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Herpes Zoster Otika",
+          "medications": [
+            "Acyclovir"
+          ]
+        },
+        {
+          "condition": "Meniere Disease",
+          "medications": [
+            "Diazepam",
+            "Hydrochlorothiazide"
+          ]
+        },
+        {
+          "condition": "Miringitis Bullosa",
+          "medications": [
+            "Amoxicillin"
+          ]
+        },
+        {
+          "condition": "Otitis Eksterna",
+          "medications": [
+            "Ampicillin",
+            "Ciprofloxacin"
+          ]
+        },
+        {
+          "condition": "Otitis Media Supuratif Akut",
+          "medications": [
+            "Oxymetazoline"
+          ]
+        },
+        {
+          "condition": "Perikondritis/kondritis",
+          "medications": [
+            "Ciprofloxacin",
+            "Gentamicin"
+          ]
+        },
+        {
+          "condition": "Pertusis",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Polip Nasal",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Rhinitis Alergi",
+          "medications": [
+            "Corticosteroid",
+            "Phenylephrine"
+          ]
+        },
+        {
+          "condition": "Rhinitis Medikamentosa",
+          "medications": [
+            "Corticosteroid",
+            "Phenylephrine"
+          ]
+        },
+        {
+          "condition": "Sindroma Croup (Laringo-trakeo-bronkhitis)",
+          "medications": [
+            "Adrenaline / Epinephrine",
+            "Epinephrine"
+          ]
+        },
+        {
+          "condition": "Tonsilitis",
+          "medications": [
+            "Amoxicillin",
+            "Azithromycin"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "dermatologi",
+      "name": "Dermatologi & Venereologi",
+      "icon": "🧴",
+      "description": "Obat kulit dan infeksi menular seksual",
+      "conditions": [
+        {
+          "condition": "Acne vulgaris",
+          "medications": [
+            "Clindamycin",
+            "Corticosteroid",
+            "Doxycycline",
+            "Erythromycin",
+            "Isotretinoin"
+          ]
+        },
+        {
+          "condition": "Alopesia",
+          "medications": [
+            "Finasteride",
+            "Minoxidil"
+          ]
+        },
+        {
+          "condition": "Angioedema",
+          "medications": [
+            "Chlorpheniramine",
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Bakterial Vaginosis",
+          "medications": [
+            "Clindamycin"
+          ]
+        },
+        {
+          "condition": "Candidiasis Vulvovaginalis",
+          "medications": [
+            "Nystatin"
+          ]
+        },
+        {
+          "condition": "Cutaneus Larva Migran",
+          "medications": [
+            "Hydrocortisone"
+          ]
+        },
+        {
+          "condition": "Dermatitis Atopi",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Dermatitis Herpetiformis",
+          "medications": [
+            "Dapsone"
+          ]
+        },
+        {
+          "condition": "Dermatitis Kontak",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Dermatitis Perioral",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Dermatitis Popok/ Napkin eczema",
+          "medications": [
+            "Hydrocortisone"
+          ]
+        },
+        {
+          "condition": "Dermatitis seborik ringan",
+          "medications": [
+            "Hydrocortisone",
+            "Ketoconazole"
+          ]
+        },
+        {
+          "condition": "Dermatitis Venenata",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Dishidrosis",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Ektima",
+          "medications": [
+            "Chloramphenicol"
+          ]
+        },
+        {
+          "condition": "Erisipelas",
+          "medications": [
+            "Amoxicillin",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Eritrasma",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Flegmon",
+          "medications": [
+            "Penicillin procaine",
+            "Procaine penicillin"
+          ]
+        },
+        {
+          "condition": "Folikulitis",
+          "medications": [
+            "Povidone-iodine"
+          ]
+        },
+        {
+          "condition": "GO",
+          "medications": [
+            "Cefixime"
+          ]
+        },
+        {
+          "condition": "Granuloma Inguinale/Donovanosis",
+          "medications": [
+            "Azithromycin",
+            "Doxycycline"
+          ]
+        },
+        {
+          "condition": "Herpes Simpleks tanpa komplikasi",
+          "medications": [
+            "Acyclovir",
+            "Valacyclovir"
+          ]
+        },
+        {
+          "condition": "Hidradenitis supurativa Kel. Apokrin",
+          "medications": [
+            "Clindamycin"
+          ]
+        },
+        {
+          "condition": "Hiperhidrosis",
+          "medications": [
+            "Glycopyrrolate"
+          ]
+        },
+        {
+          "condition": "Hipopigmentasi",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "HSV",
+          "medications": [
+            "Acyclovir"
+          ]
+        },
+        {
+          "condition": "Impetigo Krustosa",
+          "medications": [
+            "Bacitracin"
+          ]
+        },
+        {
+          "condition": "Insect bite/Pruritus herba",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Kandidiasis mukokutan",
+          "medications": [
+            "Nystatin"
+          ]
+        },
+        {
+          "condition": "LGV",
+          "medications": [
+            "Doxycycline",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Miliaria Kel. Ekrin",
+          "medications": [
+            "Betamethasone",
+            "Isotretinoin"
+          ]
+        },
+        {
+          "condition": "Morbus Hansen/Lepra tanpa komplikasi",
+          "medications": [
+            "Clofazimine",
+            "Dapsone",
+            "Rifampicin"
+          ]
+        },
+        {
+          "condition": "Neuralgia post herpetik",
+          "medications": [
+            "Amitriptyline",
+            "Corticosteroid",
+            "Gabapentin"
+          ]
+        },
+        {
+          "condition": "NGO",
+          "medications": [
+            "Azithromycin",
+            "Doxycycline",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Pemphigoid bullosa",
+          "medications": [
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "Pemphigus vulgaris",
+          "medications": [
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "Pitiriasis Alba",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Pityriasis rosea",
+          "medications": [
+            "Chlorpheniramine"
+          ]
+        },
+        {
+          "condition": "Reaksi Lepra",
+          "medications": [
+            "Aspirin",
+            "Clofazimine",
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "Reaksi Obat",
+          "medications": [
+            "Prednisone"
+          ]
+        },
+        {
+          "condition": "Rosasea",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Tinea",
+          "medications": [
+            "Griseofulvin",
+            "Terbinafine"
+          ]
+        },
+        {
+          "condition": "Tinea Unguium",
+          "medications": [
+            "Terbinafine"
+          ]
+        },
+        {
+          "condition": "Ulkus Durum/Sifilis (St.I)",
+          "medications": [
+            "Doxycycline",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Ulkus molle/Chancroid",
+          "medications": [
+            "Azithromycin",
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Urtikaria Akut",
+          "medications": [
+            "Cetirizine",
+            "Chlorpheniramine",
+            "Loratadine"
+          ]
+        },
+        {
+          "condition": "Urtikaria Kronis",
+          "medications": [
+            "Corticosteroid"
+          ]
+        },
+        {
+          "condition": "Varicella, Herpes Zoster",
+          "medications": [
+            "Acyclovir",
+            "Famciclovir",
+            "SAMA",
+            "Valacyclovir"
+          ]
+        }
+      ],
+      "status": "index"
+    },
+    {
+      "id": "obgyn",
+      "name": "Obstetri & Ginekologi",
+      "icon": "🤰",
+      "description": "Obat obstetri, ginekologi, dan kehamilan",
+      "conditions": [
+        {
+          "condition": "Endometritis",
+          "medications": [
+            "Ampicillin",
+            "Beta blocker",
+            "Clindamycin",
+            "Gentamicin"
+          ]
+        },
+        {
+          "condition": "Hiperemesis gravidarum",
+          "medications": [
+            "Doxylamine"
+          ]
+        },
+        {
+          "condition": "Hipertensi pada kehamilan",
+          "medications": [
+            "Dexamethasone",
+            "Magnesium sulfate",
+            "Methyldopa"
+          ]
+        },
+        {
+          "condition": "Korioamnionitis",
+          "medications": [
+            "Ampicillin",
+            "Gentamicin"
+          ]
+        },
+        {
+          "condition": "KPD",
+          "medications": [
+            "Erythromycin"
+          ]
+        },
+        {
+          "condition": "Mastalgia (Bendungan)",
+          "medications": [
+            "Bromocriptine"
+          ]
+        },
+        {
+          "condition": "PRP/PID/Salpingitis",
+          "medications": [
+            "Cefotetan",
+            "Ceftriaxone",
+            "Clindamycin",
+            "Doxycycline",
+            "Probenecid"
+          ]
+        },
+        {
+          "condition": "Toxoplasmosis",
+          "medications": [
+            "Folic acid / Folinic acid",
+            "Pyrimethamine",
+            "Spiramycin"
+          ]
+        }
+      ],
+      "status": "index"
+    }
+  ]
+}

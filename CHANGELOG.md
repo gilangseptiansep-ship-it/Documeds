@@ -197,3 +197,9 @@
 - Added `docs/MASTER-CONTENT-AUDIT-v19.md` with page-by-page Clinical coverage, 9-unit/37-subsection Preclinical inventory, and transparent remaining gaps.
 - Existing content, quiz banks, illustrations, and navigation were retained.
 - No module is marked clinically final; independent faculty/clinician review and browser QA remain required.
+
+## v22 — 2026-12-03 — Pilot gaya anak muda: DM tipe 2
+- Quick Learn DM2 ditulis ulang: dari 7 blok yang saling mengulang menjadi 6 kartu (Intinya, Hafalan 10 detik, Diagnosis, DM1 vs DM2, Red flag, Sering keluar di soal), sekitar 390 kata.
+- Memory Lab dan DOKI 6-Lapis yang saling tumpang tindih di halaman ini digabung menjadi satu kotak hafalan.
+- Dihapus: learning objectives, panduan "cara belajar", kotak "Gampangnya dulu" ganda, disclaimer analogi yang berulang, emoji berlebihan di judul.
+- Deep Learn (mekanisme, tatalaksana, dosis, latihan) tidak diubah isinya.

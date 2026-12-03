@@ -124,3 +124,7 @@ img, svg, video, iframe { max-width: 100%; }
 .dose-reference table{font-size:.84rem}
 .dose-reference td,.dose-reference th{vertical-align:top}
 @media(max-width:760px){.clinical-glossary-list{grid-template-columns:minmax(0,1fr)}.clinical-glossary>summary{align-items:flex-start;padding:14px}.glossary-summary-action{font-size:.7rem}.clinical-glossary-body{padding:0 13px 14px}.dose-reference{padding:13px}}
+
+/* v12 hafalan 3 kolom */
+.memory-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.memory-grid--3{grid-template-columns:minmax(0,1fr)}}

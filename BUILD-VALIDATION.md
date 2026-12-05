@@ -1,5 +1,5 @@
 # Build Validation — DocuMeds
 
-Validasi terbaru tersedia di **`BUILD-VALIDATION-v25.md`**.
+Validasi terbaru tersedia di **`BUILD-VALIDATION-v26.md`**.
 
-Versi v25 memperbaiki tata letak preview resep sesuai spesifikasi terbaru: identitas dokter di kiri atas, tanggal/alergi di kanan atas, resep di tengah, pasien kiri bawah, serta paraf ilustratif dan cap biru dinamis kanan bawah.
+Versi v26 menambahkan dukungan beberapa obat dalam satu resep simulasi. Setiap obat memiliki jumlah sediaan dan signa tersendiri; preview, salin resep, dan penilaian membaca seluruh baris obat. Kasus terpandu yang tersedia tetap menggunakan satu obat berkunci, sedangkan mode bebas menerima beberapa obat dan hanya menilai kelengkapan format.

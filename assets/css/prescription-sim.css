@@ -98,3 +98,24 @@
 .rx-feedback-note{font-size:.68rem;line-height:1.5;color:#89938e;margin:10px 0 0}
 @media(max-width:1000px){.rx-sim-layout{grid-template-columns:1fr}.rx-form-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.rx-sim-hero{padding:17px}.rx-sim-illustration{flex-basis:70px;width:70px;height:70px;font-size:2rem}.rx-form-grid.three{grid-template-columns:1fr}.rx-allergy-field{grid-column:auto}.rx-sim-case-controls{grid-template-columns:1fr}.rx-sim-case-controls label{grid-column:auto}.rx-sim-case-controls .btn{width:100%}.rx-sim-actions .btn{flex:1}}
+
+/* Multi-medicine prescription entries */
+.rx-medication-list{display:grid;gap:12px}
+.rx-medication-entry{padding:13px;border:1px solid #dceae3;border-radius:14px;background:linear-gradient(145deg,#fbfefc,#f6faf8)}
+.rx-medication-entry-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.rx-medication-entry-head strong{font-size:.78rem;color:#2f655d}
+.rx-remove-medication{border:1px solid #ecd9d6;border-radius:9px;padding:6px 10px;background:#fff8f7;color:#a34e47;font-family:inherit;font-size:.68rem;font-weight:800;line-height:1.2;cursor:pointer}
+.rx-remove-medication:disabled{opacity:.35;cursor:not-allowed}
+.rx-add-medication{margin-top:11px}
+.rx-paper-medications{width:100%;max-width:560px;min-height:180px;margin:auto;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:15px;padding:12px 0;text-align:center}
+.rx-paper-medication-item{width:100%;display:flex;flex-direction:column;align-items:center;gap:2px;break-inside:avoid}
+.rx-paper-medication-item p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+.rx-paper-medication-item p:first-child{font-weight:700}
+.rx-paper-medication-item+.rx-paper-medication-item{padding-top:10px;border-top:1px dashed #e5eae6}
+@media(max-width:560px){
+  .rx-medication-entry{padding:11px}
+  .rx-medication-entry .rx-form-grid.three{grid-template-columns:1fr}
+  .rx-paper-medications{min-height:145px;gap:11px;padding:10px 0}
+  .rx-paper-medication-item p{font-size:11px}
+  .rx-paper-medication-item+.rx-paper-medication-item{padding-top:8px}
+}

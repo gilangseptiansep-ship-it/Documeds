@@ -259,3 +259,13 @@
 - Menghapus input paraf manual karena tanda tangan preview kini dibuat otomatis; rubrik tetap bernilai maksimum 85 poin untuk kelengkapan format dan 15 poin untuk kecocokan kasus.
 - Menambahkan penanda kecil SIMULASI AKADEMIK pada cap/lembar untuk membedakan preview latihan dari resep resmi.
 - Preview diuji melalui Chromium dengan komponen HTML, CSS, dan JavaScript aktual pada desktop serta lebar mobile 390 px; cap dinamis, data pasien, signa, dan penilaian skenario berhasil diuji.
+
+
+## v26 — Simulasi resep multi-obat (6 Desember 2026)
+- Mengganti satu form obat dengan daftar dinamis yang mendukung tambah/hapus baris obat dalam satu lembar resep.
+- Setiap obat memiliki nama generik, kekuatan, bentuk sediaan, jumlah, dosis tiap kali pakai, frekuensi, rute, waktu/aturan pakai, dan catatan signa tersendiri.
+- Preview lembar resep menampilkan semua entri `R/` dan `S` secara berurutan di area tengah; setiap obat dipisahkan dengan jarak dan garis tipis agar mudah dibaca.
+- Fitur salin resep menyertakan seluruh obat, masing-masing dengan jumlah dan signa sendiri.
+- Penilaian format memeriksa kelengkapan setiap obat dan membagi bobot bagian obat ke semua entri; pemeriksaan kecocokan kasus memakai struktur `expected.medications[]` agar dapat mendukung skenario berkunci multi-obat di masa mendatang.
+- Skenario terpandu yang tersedia tetap memakai satu obat karena itulah regimen yang dijelaskan di masing-masing kasus. Mode bebas mendukung beberapa obat, tetapi tidak mengklaim menilai ketepatan kombinasi atau dosis klinis secara otomatis.
+- Menambahkan petunjuk singkat pada form bahwa setiap obat memiliki baris R/ dan signa masing-masing.

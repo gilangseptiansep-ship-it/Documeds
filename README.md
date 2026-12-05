@@ -1,6 +1,6 @@
 # Documeds
 
-> Pembaruan terbaru: **v25** — tata letak preview resep disusun ulang: dokter/SIP di kiri atas, tanggal/alergi di kanan atas, obat di tengah, pasien di kiri bawah, serta paraf ilustratif dan cap biru dinamis di kanan bawah.
+> Pembaruan terbaru: **v26** — Simulasi Resep mendukung beberapa obat dalam satu lembar. Setiap obat memiliki kekuatan, bentuk sediaan, jumlah, dosis, rute, frekuensi, dan signa masing-masing; preview, salin resep, dan penilaian memproses semua baris obat.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
@@ -32,7 +32,7 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 - Preclinical Library dengan materi Endokrin.
 - Clinical Library dengan modul pilot diabetes dan tiroid: DM tipe 1/2, DM gestasional, MODY/LADA, hipoglikemia, DKA/HHS, komplikasi kronis diabetes, hipertiroidisme/Graves, serta hipotiroidisme/koma miksedema.
 - Exam Center: Quiz Arena, Recall Center, latihan blok, dan kerangka Try Out.
-- Simulasi Resep: latihan menulis resep dari kasus terpandu atau mode bebas, dengan penilaian format dan kecocokan kasus; preview lembar resep menampilkan identitas dokter, tanggal/alergi, obat terpusat, identitas pasien, paraf ilustratif, dan cap biru dinamis.
+- Simulasi Resep: latihan menulis resep dari kasus terpandu atau mode bebas, mendukung satu atau beberapa obat dalam satu lembar; setiap obat memiliki signa sendiri dan seluruh obat masuk ke preview, salin resep, serta penilaian format. Kasus terpandu yang tersedia saat ini tetap memiliki satu obat berkunci; mode bebas dapat dipakai untuk berlatih menulis beberapa obat tanpa penilaian otomatis terhadap ketepatan klinis.
 - DOKI Drug & Dose Lab: katalog sistem organ → penyakit → obat, 19 profil obat Endokrin terkurasi, kamus singkatan resep, dan kalkulator dosis/GIR/dekstrosa.
 - Visual Learning Center untuk gambar, diagram, dan video tersemat.
 

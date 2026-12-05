@@ -1,0 +1,56 @@
+/* DOKI Prescription Simulator */
+.rx-sim-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 16px;padding:22px 24px;border:1px solid #dcebe7;border-radius:22px;background:linear-gradient(118deg,#e5f6ec,#eff4ff 65%,#f8eef8);box-shadow:0 9px 24px rgba(43,76,73,.06);overflow:hidden}
+.rx-sim-kicker{font-size:.66rem;letter-spacing:.13em;font-weight:900;color:#358477}
+.rx-sim-hero h2{margin:6px 0;font-size:1.32rem;letter-spacing:-.5px;color:#294a4a}
+.rx-sim-hero p{margin:0;color:#657b79;font-size:.84rem}
+.rx-sim-hero-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+.rx-sim-link{font-size:.76rem;font-weight:850;text-decoration:none;color:#2d786c;padding:7px 10px;border:1px solid #cfe6dc;border-radius:10px;background:#ffffffbd}
+.rx-sim-illustration{position:relative;flex:0 0 110px;width:110px;height:110px;display:grid;place-items:center;border-radius:30px;background:rgba(255,255,255,.55);font-size:3rem;transform:rotate(4deg)}
+.rx-sim-illustration span{position:absolute;right:8px;top:7px;color:#d7a847;font-size:1.3rem}
+.rx-sim-layout{display:grid;grid-template-columns:minmax(270px,.72fr) minmax(0,1.28fr);gap:15px;align-items:start}
+.rx-sim-case-controls{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end}
+.rx-sim-case-controls label{grid-column:1/-1;font-size:.74rem;font-weight:800;color:#627779}
+.rx-sim-case-controls select{width:100%;min-width:0}
+.rx-sim-case-controls .btn{white-space:nowrap}
+.rx-sim-scenario{margin-top:14px;padding:17px;border:1px solid #dcebe4;border-radius:16px;background:linear-gradient(145deg,#f5fbf6,#f3f7ff)}
+.rx-sim-case-label{font-size:.63rem;letter-spacing:.11em;font-weight:900;color:#398577}
+.rx-sim-scenario h3{font-size:1.02rem;margin:7px 0;color:#2b4c4b}
+.rx-sim-scenario p{font-size:.81rem;line-height:1.62;color:#526a69;margin:0}
+.rx-sim-case-clues{display:grid;gap:6px;margin-top:12px}
+.rx-sim-case-clues span{position:relative;padding:7px 9px 7px 27px;background:#fff;border:1px solid #e6efea;border-radius:9px;color:#526b65;font-size:.73rem;font-weight:750}
+.rx-sim-case-clues span:before{content:"✓";position:absolute;left:10px;color:#388a72}
+.rx-sim-small-note{font-size:.72rem;color:#7b8985;line-height:1.55;margin:12px 0 0}
+.rx-form-section{padding:14px 0;border-top:1px solid #edf1ef}
+.rx-form-section:first-of-type{padding-top:0;border-top:0}
+.rx-form-section h4{margin:0 0 10px;color:#2f655d;font-size:.78rem;letter-spacing:.02em}
+.rx-form-grid{display:grid;gap:10px}
+.rx-form-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rx-form-grid label{display:grid;gap:5px;font-size:.7rem;font-weight:800;color:#62777a;min-width:0}
+.rx-form-grid input,.rx-form-grid select{min-width:0;width:100%;box-sizing:border-box;border:1px solid #dce7e1;border-radius:10px;padding:9px 10px;background:#fbfdfb;color:#294b49;font:inherit;font-weight:500;font-size:.8rem}
+.rx-form-grid input:focus,.rx-form-grid select:focus{outline:3px solid rgba(61,143,126,.15);border-color:#4c9b89}
+.rx-allergy-field{grid-column:span 2}
+.rx-live-preview{padding:13px 14px;border:1px solid #dceae3;border-radius:14px;background:#f3f9f5}
+.rx-live-preview>div{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.rx-live-preview span{font-size:.62rem;letter-spacing:.1em;font-weight:900;color:#518277}
+.rx-live-preview strong{font-size:.78rem;color:#2d6259}
+.rx-live-preview pre{white-space:pre-wrap;word-break:break-word;margin:9px 0 0;padding:11px;border-radius:9px;background:#fff;border:1px solid #e2ebe5;font: .83rem/1.65 Georgia,serif;color:#263f3d}
+.rx-sim-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
+.rx-feedback{margin-top:14px;padding:16px;border:1px solid #dcebe4;border-radius:16px;background:#fff;box-shadow:0 8px 22px rgba(43,76,73,.05)}
+.rx-feedback[hidden]{display:none}
+.rx-feedback-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid #edf1ee}
+.rx-feedback-head span{font-size:.61rem;letter-spacing:.12em;font-weight:900;color:#418273}
+.rx-feedback-head h3{font-size:1.02rem;margin:4px 0 2px;color:#294f49}
+.rx-feedback-head p{font-size:.72rem;color:#75837f;margin:0}
+.rx-score{min-width:61px;height:61px;display:grid;place-items:center;align-content:center;border-radius:17px;background:#e9f6ed;color:#286f5d;font-size:1.35rem;font-weight:950;line-height:1}
+.rx-score small{font-size:.58rem;font-weight:800}
+.rx-feedback ul{list-style:none;padding:0;margin:12px 0;display:grid;gap:7px}
+.rx-feedback li{display:flex;gap:9px;align-items:flex-start;font-size:.75rem;line-height:1.45;color:#5b6c68}
+.rx-feedback li span{flex:0 0 18px;width:18px;height:18px;display:grid;place-items:center;border-radius:6px;font-size:.68rem;font-weight:900}
+.rx-feedback li.is-good span{background:#e5f4e9;color:#287a5d}
+.rx-feedback li.is-fix span{background:#fff2de;color:#9b6d21}
+.rx-feedback-prescription{padding:11px;border-radius:12px;background:#f8faf8;border:1px solid #e7efea}
+.rx-feedback-prescription strong{font-size:.73rem;color:#47665e}
+.rx-feedback-prescription pre{white-space:pre-wrap;margin:7px 0 0;font: .81rem/1.6 Georgia,serif;color:#2d4643}
+.rx-feedback-note{font-size:.68rem;line-height:1.5;color:#89938e;margin:10px 0 0}
+@media(max-width:1000px){.rx-sim-layout{grid-template-columns:1fr}.rx-form-grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rx-sim-hero{padding:17px}.rx-sim-illustration{flex-basis:70px;width:70px;height:70px;font-size:2rem}.rx-form-grid.three{grid-template-columns:1fr}.rx-allergy-field{grid-column:auto}.rx-sim-case-controls{grid-template-columns:1fr}.rx-sim-case-controls label{grid-column:auto}.rx-sim-case-controls .btn{width:100%}.rx-sim-actions .btn{flex:1}}

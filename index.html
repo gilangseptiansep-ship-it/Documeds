@@ -278,7 +278,7 @@
 @media(max-width:760px){.learning-embed-shell{padding:7px;border-radius:16px}.learning-embed-head{padding:4px 5px 9px}.learning-engine-frame{height:1450px;border-radius:12px}}
 
 </style>
-  <link rel="stylesheet" href="assets/css/dashboard-v2.css"><link rel="stylesheet" href="assets/css/documeds-signature.css">
+  <link rel="stylesheet" href="assets/css/dashboard-v2.css"><link rel="stylesheet" href="assets/css/documeds-signature.css"><link rel="stylesheet" href="assets/css/prescription-sim.css">
 </head>
 <body>
 <div class="app">
@@ -295,6 +295,7 @@
         <button class="nav-link" data-page="daily"><span class="ico">✨</span> Daily Dose</button>
         <button class="nav-link" data-page="recall"><span class="ico">🧠</span> Recall Cards</button>
         <button class="nav-link" data-page="quiz"><span class="ico">🏆</span> Quiz Arena</button>
+        <button class="nav-link" data-page="prescription"><span class="ico">🧾</span> Simulasi Resep</button>
         <button class="nav-link" data-page="mynotes"><span class="ico">📝</span> My Notes</button>
       </nav>
     </div>
@@ -380,7 +381,7 @@
         <article class="card daily-card">
           <div class="card-head"><div><div class="daily-kicker">✨ Medical Daily Dose</div><h3 id="dailyTitle">Satu fakta kecil untuk hari ini</h3></div><span class="tag">1 menit baca</span></div>
           <p id="dailyText"></p>
-          <div class="daily-footer"><span class="tag" id="dailyTag">Clinical pearl</span><button class="text-link" data-go="daily">Baca dose lainnya →</button></div>
+          <div class="daily-footer home-dose-footer"><span class="tag" id="dailyTag">Clinical pearl</span><div class="dose-switcher" aria-label="Ganti Medical Daily Dose"><button type="button" class="dose-switch" data-dose-shift="-1" aria-label="Dose sebelumnya">‹</button><span id="homeDoseCounter">1 / 64</span><button type="button" class="dose-switch" data-dose-shift="1" aria-label="Dose berikutnya">›</button></div><button class="text-link" data-go="daily">Jelajahi semua dose →</button></div>
         </article>
         <article class="card">
           <div class="card-head"><div><h3>🗓️ Target belajar hari ini</h3><p>Mulai dari yang kecil dulu, yuk.</p></div><button class="text-link" data-go="planner">Lihat semua →</button></div>
@@ -396,6 +397,7 @@
         <button class="quick" data-go="planner"><span class="quick-icon" style="background:#eee8fb">🗓️</span><span><strong>Study Planner</strong><small>Atur targetmu</small></span></button>
         <button class="quick" data-go="recall"><span class="quick-icon" style="background:#fff2ce">🧠</span><span><strong>Recall Cards</strong><small>Asah ingatan</small></span></button>
         <button class="quick" data-go="quiz"><span class="quick-icon" style="background:#ffe9e1">🏆</span><span><strong>Quiz Arena</strong><small>Uji pemahaman</small></span></button>
+        <button class="quick" data-go="prescription"><span class="quick-icon" style="background:#e7f1fb">🧾</span><span><strong>Simulasi Resep</strong><small>Latihan menulis resep</small></span></button>
       </div>
 
       <div class="section-title"><div><h2>Keep going, you're doing great! 🌱</h2><p>Progress kecil tetap progress.</p></div><button class="text-link" data-go="library">Lihat materi →</button></div>
@@ -411,6 +413,35 @@
       </details>
     </section>
 
+    <!-- PRESCRIPTION SIMULATOR -->
+    <section class="page" id="page-prescription">
+      <div class="section-intro"><div class="eyebrow">PRACTICE · WRITE · REVIEW</div><h1>Simulasi Resep Dokter 🧾</h1><p>Pilih kasus klinis, tulis resep dengan format yang benar, lalu lihat penilaian dan saran perbaikannya.</p></div>
+      <div class="rx-sim-hero">
+        <div><span class="rx-sim-kicker">DOKI PRESCRIPTION PRACTICE</span><h2>Belajar menulis resep, langkah demi langkah.</h2><p>Lengkapi identitas, tulis obat dan signa, lalu evaluasi hasil latihanmu.</p><div class="rx-sim-hero-actions"><a href="pages/drug-dose-lab.html#prescription-format" class="rx-sim-link">Lihat panduan format resep ↗</a><a href="pages/drug-dose-lab.html#prescription-terms" class="rx-sim-link">Pelajari singkatan resep ↗</a></div></div>
+        <div class="rx-sim-illustration" aria-hidden="true">🩺<span>✦</span></div>
+      </div>
+      <div class="rx-sim-layout">
+        <article class="card rx-sim-case-card">
+          <div class="card-head"><div><h3>1. Pilih kasus klinis</h3><p>Kasus dibuat untuk latihan akademik.</p></div><span class="tag">Clinical case</span></div>
+          <div class="rx-sim-case-controls"><label for="rxScenarioSelect">Pilih skenario</label><select id="rxScenarioSelect" class="field field-select"><option value="metformin-er">DM tipe 2 · Metformin XR</option><option value="levothyroxine">Hipotiroidisme · Levothyroxine</option><option value="free">Kasus pilihan sendiri</option></select><button type="button" class="btn btn-soft" id="rxRandomScenario">🎲 Kasus acak</button></div>
+          <div class="rx-sim-scenario" id="rxScenarioCard" aria-live="polite"><span class="rx-sim-case-label">KASUS 01</span><h3 id="rxScenarioTitle">Pasien dewasa dengan DM tipe 2</h3><p id="rxScenarioText">Kasus akan dimuat.</p><div class="rx-sim-case-clues" id="rxScenarioClues"></div></div>
+          <p class="rx-sim-small-note">Untuk kasus yang memiliki kunci latihan, sistem akan membandingkan resep dengan rincian skenario. Pada kasus bebas, sistem menilai kelengkapan dan format saja.</p>
+        </article>
+        <article class="card rx-sim-form-card">
+          <div class="card-head"><div><h3>2. Tulis resep</h3><p>Gunakan data pasien fiktif dari latihan.</p></div><span class="tag">Prescription sheet</span></div>
+          <form id="rxPracticeForm" novalidate>
+            <div class="rx-form-section"><h4>Identitas dokter dan fasilitas</h4><div class="rx-form-grid three"><label>Nama dokter<input class="field" id="rxDoctorName" placeholder="Nama dokter" autocomplete="off"></label><label>Nomor SIP<input class="field" id="rxDoctorSIP" placeholder="Nomor SIP" autocomplete="off"></label><label>Ruang / Poliklinik<input class="field" id="rxDoctorRoom" placeholder="Ruang rawat / poliklinik" autocomplete="off"></label><label>Unit / Instalasi<input class="field" id="rxDoctorUnit" placeholder="Contoh: Instalasi Rawat Jalan" autocomplete="off"></label><label>Nama DPJP (bila PPDS)<input class="field" id="rxDoctorDPJP" placeholder="Nama dokter penanggung jawab" autocomplete="off"></label><label>Paraf / tanda tangan<input class="field" id="rxDoctorSignature" placeholder="Nama atau paraf dokter" autocomplete="off"></label></div></div>
+            <div class="rx-form-section"><h4>Identitas pasien</h4><div class="rx-form-grid three"><label>Nama pasien<input class="field" id="rxPatientName" placeholder="Nama pasien fiktif" value="" autocomplete="off"></label><label>No. rekam medis<input class="field" id="rxPatientMRN" placeholder="Nomor RM" value="" autocomplete="off"></label><label>Tanggal lahir<input class="field" id="rxPatientDOB" type="date"></label><label>Berat badan (kg)<input class="field" id="rxPatientWeight" type="number" min="0" step="0.1" placeholder="Opsional"></label><label class="rx-allergy-field">Riwayat alergi<input class="field" id="rxPatientAllergy" placeholder="Tidak ada / tuliskan alergi"></label><label>Tanggal resep<input class="field" id="rxPrescriptionDate" type="date"></label></div></div>
+            <div class="rx-form-section"><h4>Obat dan aturan pakai</h4><div class="rx-form-grid three"><label>Nama obat generik<input class="field" id="rxDrugName" placeholder="Contoh: Metformin HCl" autocomplete="off" required></label><label>Kekuatan dosis<input class="field" id="rxDrugStrength" placeholder="Contoh: 500 mg" autocomplete="off" required></label><label>Bentuk sediaan<select class="field field-select" id="rxDrugForm"><option value="tab">Tablet (tab)</option><option value="caps">Kapsul (caps)</option><option value="syr">Sirup (syr)</option><option value="sol">Larutan (sol)</option><option value="inj">Injeksi (inj)</option><option value="cream">Krim (cream)</option><option value="ung">Salep (ung)</option><option value="drop">Tetes (gtt)</option></select></label><label>Jumlah sediaan<input class="field" id="rxDrugQuantity" type="number" min="1" step="1" placeholder="Contoh: 30" required></label><label>Dosis tiap kali pakai<input class="field" id="rxDosePerUse" placeholder="Contoh: Tab I" required></label><label>Frekuensi<select class="field field-select" id="rxFrequency"><option value="1 dd">1 dd · 1 kali sehari</option><option value="2 dd">2 dd · 2 kali sehari</option><option value="3 dd">3 dd · 3 kali sehari</option><option value="4 dd">4 dd · 4 kali sehari</option><option value="prn">p.r.n. · bila perlu</option><option value="stat">stat · segera satu kali</option></select></label><label>Rute pemberian<select class="field field-select" id="rxRoute"><option value="PO">PO · oral</option><option value="IV">IV · intravena</option><option value="IM">IM · intramuskular</option><option value="SC">SC · subkutan</option><option value="topikal">Topikal</option><option value="inhalasi">Inhalasi</option><option value="rektal">Rektal</option></select></label><label>Waktu / aturan pakai<select class="field field-select" id="rxTiming"><option value="pc">p.c. · sesudah makan</option><option value="ac">a.c. · sebelum makan</option><option value="prn">p.r.n. · bila perlu</option><option value="hs">h.s. · sebelum tidur</option><option value="none">Tidak khusus</option></select></label><label>Catatan signa<input class="field" id="rxExtraSig" placeholder="Contoh: bersama makan malam"></label></div></div>
+            <div class="rx-live-preview"><div><span>PREVIEW PENULISAN</span><strong id="rxPreviewTitle">R/ —</strong></div><pre id="rxPrescriptionPreview">R/ [Nama obat] [Kekuatan] [Bentuk] No. [Jumlah]
+S [Frekuensi] [Dosis] [Aturan pakai]</pre></div>
+            <div class="rx-sim-actions"><button type="button" class="btn btn-primary" id="rxGradeButton">Nilai resepku ✨</button><button type="button" class="btn btn-soft" id="rxCopyButton">Salin resep</button><button type="reset" class="btn btn-soft" id="rxClearButton">Kosongkan resep</button></div>
+          </form>
+          <div class="rx-feedback" id="rxFeedback" aria-live="polite" hidden></div>
+        </article>
+      </div>
+    </section>
+
     <!-- PLANNER -->
     <section class="page" id="page-planner">
       <div class="section-intro"><div class="eyebrow">PLAN A LITTLE, ACHIEVE A LOT</div><h1>Study Planner 🗓️</h1><p>Bikin target dari tanggal mulai sampai selesai. DOKI bantu pecah jadi belajar materi, recall, dan latihan soal. Kamu atur ritmenya, ya!</p></div>
@@ -421,6 +452,16 @@
           <div class="card-head"><div><h3>🪴 Bikin rencana belajar</h3><p>Tentukan periode dan jenis latihan yang ingin kamu lakukan.</p></div><span class="tag">Study plan</span></div>
           <form id="studyPlanForm">
             <div class="form-field"><label for="planTitle">Nama target / ujian</label><input class="field" id="planTitle" maxlength="90" placeholder="Contoh: Persiapan UKMPPD atau Blok Endokrin" required></div>
+            <div class="plan-duration-picker" aria-label="Pilih durasi rencana belajar">
+              <span class="plan-duration-label">Durasi cepat</span>
+              <div class="plan-duration-options">
+                <button type="button" class="plan-duration-chip" data-plan-days="3">3 hari</button>
+                <button type="button" class="plan-duration-chip active" data-plan-days="7">7 hari</button>
+                <button type="button" class="plan-duration-chip" data-plan-days="14">14 hari</button>
+                <button type="button" class="plan-duration-chip" data-plan-days="30">30 hari</button>
+              </div>
+              <p id="planDurationHint" class="plan-duration-hint">Rencana 7 hari · tanggal tetap bisa kamu ubah.</p>
+            </div>
             <div class="planner-form-grid" style="margin-top:10px">
               <div class="form-field"><label for="planStart">Mulai tanggal</label><input class="field" id="planStart" type="date" required></div>
               <div class="form-field"><label for="planEnd">Sampai tanggal</label><input class="field" id="planEnd" type="date" required></div>
@@ -523,7 +564,7 @@
       <div class="section-intro"><div class="eyebrow">A TINY DOSE OF KNOWLEDGE</div><h1>Medical Daily Dose ✨</h1><p>Fakta singkat untuk memantik rasa penasaran. Baca sebentar, ingat lebih lama.</p></div>
       <div class="two-col">
         <article class="card daily-card">
-          <div class="daily-kicker">TODAY'S LITTLE PEARL</div><h2 id="dailyPageTitle" style="font-size:1.45rem;margin:9px 0"></h2><p id="dailyPageText"></p><div class="daily-footer"><span class="tag" id="dailyPageTag"></span><span class="small-muted">± 1 menit baca</span></div>
+          <div class="daily-kicker">TODAY'S LITTLE PEARL</div><h2 id="dailyPageTitle" style="font-size:1.45rem;margin:9px 0"></h2><p id="dailyPageText"></p><div class="daily-footer"><span class="tag" id="dailyPageTag"></span><span class="small-muted" id="dailyPageCounter">1 / 64 · ± 1 menit baca</span></div><div class="dose-page-controls"><button type="button" class="btn btn-soft" data-dose-shift="-1">← Sebelumnya</button><button type="button" class="btn btn-primary" data-dose-random>🎲 Dose acak</button><button type="button" class="btn btn-soft" data-dose-shift="1">Berikutnya →</button></div>
         </article>
         <article class="card">
           <div class="card-head"><div><h3>🩺 Kenapa ini penting?</h3><p>Hubungkan fakta dengan konsep klinis.</p></div></div>
@@ -531,8 +572,9 @@
           <div style="background:#fff;border:1px solid var(--line);padding:13px;border-radius:14px"><strong style="font-size:.8rem">Recall kecil:</strong><p style="margin:4px 0 0;font-size:.82rem;color:var(--muted)" id="dailyQuestion"></p></div>
         </article>
       </div>
-      <div class="section-title"><div><h2>Dose lainnya 💡</h2><p>Beberapa fakta untuk dibaca kapan saja.</p></div></div>
-      <div class="quick-grid" id="doseList"></div>
+      <div class="section-title"><div><h2>Jelajahi Medical Daily Dose 💡</h2><p>Pilih topik mana saja untuk membaca fakta singkat lainnya.</p></div></div>
+      <input id="doseSearch" class="field dose-search" type="search" placeholder="Cari topik: jantung, ginjal, respirasi, obat…" aria-label="Cari Medical Daily Dose">
+      <div class="quick-grid dose-grid" id="doseList"></div>
     </section>
 
     <!-- RECALL: full Recall Center embedded directly on this page -->
@@ -551,7 +593,7 @@
       <div class="learning-embed-shell">
         <div class="learning-embed-head"><div><strong>Quiz Arena · atur latihan tanpa pindah halaman</strong><br><span>Ujian bebas, ujian blok, try out, hasil belajar, dan random challenge tersedia di panel ini.</span></div><a href="pages/exam-center.html?tab=quiz" target="_blank" rel="noopener">Buka layar penuh ↗</a></div>
         <iframe class="learning-engine-frame" data-exam-embed="quiz" src="pages/exam-center.html?embed=1&amp;tab=quiz&amp;view=quiz" title="Quiz Arena Documeds" loading="lazy"></iframe>
-        <div class="learning-embed-caption">Bank soal saat ini masih merupakan bank percontohan dan berstatus perlu review akademik/klinis. Hasil latihan bukan prediksi kelulusan ujian nasional.</div>
+        <div class="learning-embed-caption">Pilih materi dan jumlah soal, lalu mulai latihanmu.</div>
       </div>
     </section>
 
@@ -586,6 +628,7 @@
 
 <script src="assets/js/dashboard.js" defer></script>
 <script src="assets/js/home-engage.js" defer></script>
+<script src="assets/js/prescription-sim.js" defer></script>
 <script src="assets/js/exam-embed-resize.js" defer></script>
 
 </body>

@@ -1,6 +1,6 @@
 # Documeds
 
-> Pembaruan terbaru: **v13** — aset anatomi tiroid normal kini tersedia secara lokal di Visual Lab opsional, dengan atribusi dan lisensi.
+> Pembaruan terbaru: **v23** — dashboard lebih interaktif, Medical Daily Dose berisi 64 topik, Study Planner memiliki preset durasi, dan tersedia Simulasi Resep serta katalog obat bertingkat.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
@@ -26,11 +26,14 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 
 ## Fitur yang tersedia
 
-- Dashboard dengan sapaan sesuai waktu, kartu “Lanjutkan belajar”, statistik belajar, dan pendamping DOKI.
-- Study Planner, Daily Dose, dan My Notes.
+- Dashboard dengan sapaan sesuai waktu, kartu DOKI, statistik belajar, shortcut, dan Medical Daily Dose yang dapat dijelajahi.
+- Study Planner dengan durasi cepat 3/7/14/30 hari, checklist harian, dan countdown event.
+- Medical Daily Dose berisi 64 clinical pearls yang dapat dicari, dipilih, dan diacak; serta My Notes.
 - Preclinical Library dengan materi Endokrin.
 - Clinical Library dengan modul pilot diabetes dan tiroid: DM tipe 1/2, DM gestasional, MODY/LADA, hipoglikemia, DKA/HHS, komplikasi kronis diabetes, hipertiroidisme/Graves, serta hipotiroidisme/koma miksedema.
 - Exam Center: Quiz Arena, Recall Center, latihan blok, dan kerangka Try Out.
+- Simulasi Resep: latihan menulis resep dari kasus terpandu atau mode bebas, dengan penilaian format dan kecocokan kasus.
+- DOKI Drug & Dose Lab: katalog sistem organ → penyakit → obat, 19 profil obat Endokrin terkurasi, kamus singkatan resep, dan kalkulator dosis/GIR/dekstrosa.
 - Visual Learning Center untuk gambar, diagram, dan video tersemat.
 
 Kelengkapan materi dan bank soal berbeda untuk setiap topik. Status pilot atau pengembangan harus diperhatikan sebelum fitur digunakan sebagai sumber belajar utama.
@@ -192,3 +195,10 @@ Katalog farmakologi Endokrin tahap pertama, tautan obat pada halaman Clinical/Pr
 
 ## DOKI Drug & Dose Lab v21
 Katalog obat lintas sistem, profil dosis terkurasi, contoh penulisan resep edukatif, kalkulator, serta navigasi kembali dan lanjut. Detail dosis hanya dipublikasikan pada profil dengan rujukan yang telah dikurasi.
+
+
+## Perubahan UX dan Prescription Lab v23
+
+Dashboard memiliki shortcut Simulasi Resep, Daily Dose yang bisa dijelajahi, dan preset Study Planner. Simulasi resep memeriksa kelengkapan identitas, bentuk resep, signa, dan kecocokan dengan skenario latihan. Mode kasus terpandu saat ini mencakup dua skenario dewasa; mode bebas dapat dipakai untuk latihan kasus lain.
+
+Drug Lab disusun sebagai katalog sistem organ → penyakit → obat. Indeks nama obat mencakup berbagai bidang, sedangkan profil farmakologi terperinci yang tersedia pada versi ini masih 19 profil Endokrin. Entri indeks tanpa profil terkurasi tidak menampilkan dosis atau detail klinis yang belum ditinjau.

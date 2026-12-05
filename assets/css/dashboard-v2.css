@@ -243,3 +243,35 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
 }
+
+/* v23 — warmer dashboard, calm planner controls, and browseable daily pearls */
+.welcome{background:radial-gradient(circle at 88% 10%,rgba(255,255,255,.74),transparent 25%),linear-gradient(118deg,#e5f7ec 0%,#eaf4ff 54%,#f5edff 100%);border-color:#dceee3;box-shadow:0 12px 32px rgba(44,103,81,.075)}
+.welcome:before{content:"✦";position:absolute;right:24%;top:13px;color:#d6b65f;font-size:1.2rem;opacity:.65;pointer-events:none}
+.welcome:after{content:"";position:absolute;right:-60px;bottom:-100px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(178,221,199,.34),transparent 68%);pointer-events:none}
+.home-dose-footer{flex-wrap:wrap}
+.dose-switcher{display:inline-flex;align-items:center;gap:7px;padding:3px 5px;border:1px solid #eedda9;border-radius:999px;background:#fffdf6;color:#98783a;font-size:.68rem;font-weight:850;font-variant-numeric:tabular-nums}
+.dose-switch{width:25px;height:25px;border:0;border-radius:50%;background:#fff1c9;color:#8a6b2e;font-size:1.12rem;line-height:1;cursor:pointer;transition:transform .16s,background .16s}
+.dose-switch:hover{background:#f8e4a5;transform:scale(1.08)}
+.dose-page-controls{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-top:15px}
+.dose-page-controls .btn{flex:1;min-width:120px}
+.dose-search{max-width:510px;margin:0 0 13px;background:#fff}
+.dose-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.dose-card{min-width:0;padding:11px;border-radius:14px;align-items:flex-start}
+.dose-card .quick-icon{width:34px;height:34px;font-size:1rem;border-radius:11px}
+.dose-card strong{font-size:.67rem;color:#688078}
+.dose-card small{font-size:.72rem;line-height:1.35;color:#34544f}
+.dose-card.selected{border-color:#8fc8ab;background:#f0faf3;box-shadow:inset 0 0 0 1px #b8dfc7}
+.plan-duration-picker{margin-top:11px;padding:11px 12px;border:1px solid #e2eee6;border-radius:14px;background:linear-gradient(120deg,#f8fcf8,#f5f7ff)}
+.plan-duration-label{display:block;margin-bottom:7px;color:#70827b;font-size:.68rem;font-weight:850;letter-spacing:.04em}
+.plan-duration-options{display:flex;gap:7px;flex-wrap:wrap}
+.plan-duration-chip{border:1px solid #dce9e1;background:#fff;border-radius:999px;padding:7px 12px;color:#61776f;font-size:.73rem;font-weight:850;cursor:pointer;transition:.16s}
+.plan-duration-chip:hover{border-color:#a5d4ba;background:#f4fbf6;transform:translateY(-1px)}
+.plan-duration-chip.active{background:#2f806d;border-color:#2f806d;color:#fff;box-shadow:0 4px 10px #2f806d20}
+.plan-duration-hint{font-size:.67rem;color:#85938c;margin:7px 0 0}
+#studyPlanForm>.btn{margin-top:4px}
+.plan-item{transition:border-color .18s,transform .18s,box-shadow .18s}
+.plan-item:hover{border-color:#c7e4d3;transform:translateY(-1px);box-shadow:0 7px 17px #315c4b0a}
+.card-head .text-link{white-space:nowrap}
+@media(max-width:900px){.dose-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.dose-page-controls .btn{min-width:0;font-size:.72rem;padding:9px 8px}.dose-grid{grid-template-columns:1fr}.home-dose-footer{align-items:flex-start}.plan-duration-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.plan-duration-chip{padding:7px 5px}.welcome:before{right:10%;top:10px}}
+@media(prefers-reduced-motion:reduce){.plan-duration-chip,.dose-switch,.plan-item{transition:none!important}.welcome:before{animation:none!important}}

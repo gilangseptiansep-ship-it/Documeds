@@ -8,3 +8,8 @@
 - Added history-aware back navigation and previous/next page navigation.
 - Static validation and local-link checks are recorded in `BUILD-VALIDATION-v21.md`.
 - Browser/device testing and independent clinician/pharmacist review remain required before clinical use.
+
+
+## v23 — Dashboard & Prescription Practice
+
+Perubahan dan batas validasi terbaru dirangkum dalam `BUILD-VALIDATION-v23.md`. Katalog obat bertingkat mencakup indeks lintas sistem, tetapi profil farmakologi terperinci tetap terbatas pada 19 profil Endokrin yang tersedia. Simulasi resep adalah alat latihan akademik dan membutuhkan review klinis independen.

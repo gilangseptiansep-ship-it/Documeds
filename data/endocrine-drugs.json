@@ -62,7 +62,15 @@
           "title": "NIH LactMed. Metformin (revised 2026).",
           "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501020/"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2; digunakan sebagai bagian dari rencana pengendalian glikemik sesuai kondisi pasien.",
+      "adverseEffects": "Mual, diare, rasa tidak nyaman di perut, penurunan vitamin B12 pada penggunaan jangka panjang; asidosis laktat jarang tetapi serius.",
+      "pharmacokinetics": {
+        "absorption": "Diserap melalui saluran cerna secara tidak lengkap; makanan dapat memperlambat absorpsi dan memengaruhi toleransi.",
+        "distribution": "Ikatan protein plasma minimal; dapat terdistribusi ke eritrosit.",
+        "metabolism": "Hampir tidak dimetabolisme.",
+        "excretion": "Diekskresikan terutama tidak berubah melalui ginjal; fungsi ginjal berpengaruh besar pada paparannya."
+      }
     },
     {
       "id": "glimepiride",
@@ -110,7 +118,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
           "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2 pada pasien terpilih; bukan untuk DM tipe 1 atau DKA.",
+      "adverseEffects": "Hipoglikemia, kenaikan berat badan, mual, pusing, dan reaksi alergi kulit.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi baik setelah pemberian oral.",
+        "distribution": "Ikatan protein plasma sangat tinggi.",
+        "metabolism": "Dimetabolisme di hati, terutama melalui CYP2C9, menjadi metabolit.",
+        "excretion": "Metabolit diekskresikan melalui urin dan feses."
+      }
     },
     {
       "id": "sitagliptin",
@@ -157,7 +173,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
           "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2 sebagai monoterapi atau kombinasi sesuai kebutuhan kontrol glikemik.",
+      "adverseEffects": "Nasofaringitis, sakit kepala, dan keluhan saluran cerna; jarang pankreatitis, reaksi hipersensitivitas berat, atau nyeri sendi berat.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi cepat setelah pemberian oral; makanan tidak banyak memengaruhi absorpsi.",
+        "distribution": "Ikatan protein plasma relatif rendah.",
+        "metabolism": "Sebagian kecil dimetabolisme; sebagian besar berada sebagai obat utuh.",
+        "excretion": "Terutama diekskresikan tidak berubah melalui ginjal; dosis disesuaikan menurut eGFR."
+      }
     },
     {
       "id": "dapagliflozin",
@@ -210,7 +234,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
           "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2, gagal jantung, dan penyakit ginjal kronik sesuai indikasi serta batas label produk.",
+      "adverseEffects": "Infeksi genital mikotik, poliuria, deplesi volume/hipotensi, dan ketoasidosis yang dapat terjadi meskipun glukosa tidak sangat tinggi.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi setelah pemberian oral; makanan tidak mengubah paparan secara bermakna.",
+        "distribution": "Ikatan protein plasma tinggi.",
+        "metabolism": "Terutama mengalami glukuronidasi, terutama melalui UGT1A9.",
+        "excretion": "Obat dan metabolit dieliminasi melalui urin dan feses; proporsi metabolit lebih besar."
+      }
     },
     {
       "id": "pioglitazone",
@@ -255,7 +287,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
           "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2 pada pasien terpilih; tidak untuk DM tipe 1 atau DKA.",
+      "adverseEffects": "Edema, kenaikan berat badan, fraktur, dan dapat memperburuk atau memicu gagal jantung.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi setelah pemberian oral; makanan dapat memperlambat waktu puncak tetapi tidak banyak mengubah jumlah yang diserap.",
+        "distribution": "Ikatan protein plasma sangat tinggi.",
+        "metabolism": "Dimetabolisme luas di hati, terutama melalui CYP2C8 dan sebagian CYP3A4.",
+        "excretion": "Metabolit terutama dieliminasi melalui feses; ekskresi melalui urin relatif kecil."
+      }
     },
     {
       "id": "liraglutide",
@@ -306,7 +346,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
           "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2; indikasi pengelolaan berat badan bergantung pada produk dan dosis yang digunakan.",
+      "adverseEffects": "Mual, muntah, diare atau konstipasi, penurunan nafsu makan, dan risiko masalah kandung empedu; waspadai dehidrasi.",
+      "pharmacokinetics": {
+        "absorption": "Diserap perlahan setelah injeksi subkutan.",
+        "distribution": "Berikatan kuat dengan protein plasma dan bertahan lebih lama di sirkulasi.",
+        "metabolism": "Diuraikan melalui jalur proteolitik seperti protein endogen; tidak bergantung pada satu jalur enzim CYP utama.",
+        "excretion": "Tidak memiliki satu organ ekskresi utama sebagai obat utuh; metabolit dieliminasi melalui beberapa jalur."
+      }
     },
     {
       "id": "semaglutide",
@@ -358,7 +406,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 15: Management of Diabetes in Pregnancy.",
           "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
         }
-      ]
+      ],
+      "indications": "Diabetes melitus tipe 2; dosis dan indikasi pengelolaan berat badan berbeda menurut produk.",
+      "adverseEffects": "Mual, muntah, diare, konstipasi, dan keluhan abdomen; dapat berkaitan dengan dehidrasi atau gangguan kandung empedu.",
+      "pharmacokinetics": {
+        "absorption": "Absorpsi lambat dan bertahap setelah injeksi subkutan; waktu paruh panjang.",
+        "distribution": "Berikatan kuat dengan albumin.",
+        "metabolism": "Diuraikan melalui proteolisis dan oksidasi rantai asam lemak.",
+        "excretion": "Metabolit dieliminasi melalui urin dan feses; obat bertahan lama sehingga penghentian sebelum kehamilan memerlukan jeda."
+      }
     },
     {
       "id": "insulin",
@@ -418,7 +474,15 @@
           "title": "Umpierrez et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (2024).",
           "url": "https://doi.org/10.2337/dci24-0032"
         }
-      ]
+      ],
+      "indications": "Wajib pada DM tipe 1; digunakan pada DKA/HHS dan dapat diperlukan pada DM tipe 2 atau diabetes gestasional sesuai indikasi.",
+      "adverseEffects": "Hipoglikemia, kenaikan berat badan, reaksi tempat suntikan, dan lipodistrofi bila lokasi suntikan tidak dirotasi.",
+      "pharmacokinetics": {
+        "absorption": "Kecepatan absorpsi bergantung jenis insulin, rute, lokasi suntikan, perfusi, suhu, dan aktivitas.",
+        "distribution": "Beredar terutama di ruang ekstrasel dan berikatan dengan reseptor insulin pada jaringan target.",
+        "metabolism": "Diuraikan terutama di hati, ginjal, dan jaringan perifer.",
+        "excretion": "Produk degradasi dieliminasi; ginjal berperan pada klirens insulin."
+      }
     },
     {
       "id": "dextrose-hypoglycemia",
@@ -470,7 +534,15 @@
           "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Hypoglycemia in Children and Adolescents with Diabetes.",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
         }
-      ]
+      ],
+      "indications": "Koreksi hipoglikemia ketika pemberian glukosa intravena diperlukan.",
+      "adverseEffects": "Hiperglikemia, flebitis atau ekstravasasi, serta beban cairan/elektrolit bergantung konsentrasi dan volume.",
+      "pharmacokinetics": {
+        "absorption": "Rute IV melewati proses absorpsi saluran cerna dan langsung masuk ke sirkulasi.",
+        "distribution": "Terdistribusi ke cairan ekstrasel lalu masuk ke sel melalui transporter glukosa.",
+        "metabolism": "Digunakan melalui glikolisis dan jalur metabolisme energi; akhirnya menghasilkan CO₂ dan air.",
+        "excretion": "Glukosa normalnya dimanfaatkan tubuh; glukosuria dapat muncul bila kadar melampaui ambang ginjal."
+      }
     },
     {
       "id": "glucagon",
@@ -514,7 +586,15 @@
           "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Assessment and Management of Hypoglycemia in Children and Adolescents with Diabetes.",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10107518/"
         }
-      ]
+      ],
+      "indications": "Hipoglikemia berat ketika pasien tidak dapat menerima glukosa oral dan akses IV belum tersedia; indikasi lain mengikuti produk.",
+      "adverseEffects": "Mual, muntah, sakit kepala, dan perubahan sementara denyut jantung atau tekanan darah.",
+      "pharmacokinetics": {
+        "absorption": "Dapat diberikan IV, IM, atau SC; absorpsi IM/SC berlangsung cepat.",
+        "distribution": "Didistribusikan melalui sirkulasi ke hati dan jaringan target.",
+        "metabolism": "Cepat diuraikan oleh hati, ginjal, dan jaringan plasma.",
+        "excretion": "Produk degradasi dieliminasi sebagai metabolit; durasi kerja relatif singkat."
+      }
     },
     {
       "id": "methimazole",
@@ -562,7 +642,15 @@
           "title": "NIH LactMed. Methimazole (revised 2026).",
           "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501024/"
         }
-      ]
+      ],
+      "indications": "Hipertiroidisme akibat peningkatan sintesis hormon, terutama Graves; bukan untuk tiroiditis destruktif.",
+      "adverseEffects": "Ruam, gatal, artralgia, mual; efek serius termasuk agranulositosis dan hepatotoksisitas.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi baik setelah pemberian oral.",
+        "distribution": "Dapat mencapai jaringan tiroid dan menembus plasenta; kadar dalam ASI perlu dipertimbangkan.",
+        "metabolism": "Mengalami metabolisme terutama di hati.",
+        "excretion": "Diekskresikan terutama melalui urin sebagai obat dan metabolit."
+      }
     },
     {
       "id": "ptu",
@@ -610,7 +698,15 @@
           "title": "NIH LactMed. Propylthiouracil (revised 2026).",
           "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501084/"
         }
-      ]
+      ],
+      "indications": "Hipertiroidisme pada kondisi terpilih; dapat dipertimbangkan pada awal kehamilan dan pada keadaan khusus seperti thyroid storm sesuai protokol.",
+      "adverseEffects": "Ruam, pruritus, artralgia, gangguan saluran cerna; efek berat termasuk hepatotoksisitas, agranulositosis, dan vaskulitis.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi cepat setelah pemberian oral.",
+        "distribution": "Ikatan protein plasma tinggi; dapat mencapai plasenta dan ASI.",
+        "metabolism": "Dimetabolisme terutama di hati.",
+        "excretion": "Metabolit terutama dikeluarkan melalui ginjal."
+      }
     },
     {
       "id": "propranolol",
@@ -654,7 +750,15 @@
           "title": "NIH LactMed. Propranolol (revised 2024).",
           "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK501162/"
         }
-      ]
+      ],
+      "indications": "Kontrol gejala adrenergik seperti palpitasi dan tremor pada hipertiroidisme; indikasi kardiovaskular lain mengikuti kondisi pasien.",
+      "adverseEffects": "Bradikardia, hipotensi, kelelahan, gangguan tidur, dan bronkospasme pada pasien rentan.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi baik melalui oral tetapi mengalami first-pass metabolism yang bermakna.",
+        "distribution": "Lipofilik, tersebar luas, dapat menembus sawar darah otak dan plasenta.",
+        "metabolism": "Dimetabolisme luas di hati melalui beberapa enzim CYP.",
+        "excretion": "Metabolit terutama diekskresikan melalui urin."
+      }
     },
     {
       "id": "levothyroxine",
@@ -705,7 +809,15 @@
           "title": "ETA/BTA/Society for Endocrinology. Joint Consensus on Management of Myxoedema Coma (2026).",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
         }
-      ]
+      ],
+      "indications": "Terapi pengganti pada hipotiroidisme; bentuk IV digunakan pada keadaan khusus seperti koma miksedema.",
+      "adverseEffects": "Dosis berlebih dapat menimbulkan gejala hipertiroid: berdebar, takikardia, tremor, insomnia, intoleransi panas, dan aritmia.",
+      "pharmacokinetics": {
+        "absorption": "Diserap terutama di usus halus; absorpsi lebih baik saat perut kosong dan dapat berkurang oleh makanan, kalsium, zat besi, serta antasida.",
+        "distribution": "Lebih dari 99% terikat protein plasma, terutama TBG, transtiretina, dan albumin.",
+        "metabolism": "Mengalami deiodinasi menjadi T3 dan metabolit lain; juga mengalami konjugasi di hati.",
+        "excretion": "Metabolit diekskresikan melalui urin dan feses; sebagian mengalami sirkulasi enterohepatik."
+      }
     },
     {
       "id": "myxedema-emergency",
@@ -748,7 +860,15 @@
           "title": "DailyMed. Levothyroxine Sodium: Prescribing Information.",
           "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac10b751-5195-4987-a841-400ae79730f0"
         }
-      ]
+      ],
+      "indications": "Regimen gabungan untuk koma miksedema dalam perawatan intensif sesuai konsensus dan penilaian tim klinis.",
+      "adverseEffects": "Risiko terkait levothyroxine IV (takikardia/aritmia/iskemia) dan hidrokortison (hiperglikemia, retensi natrium/cairan); perlu pemantauan ketat.",
+      "pharmacokinetics": {
+        "absorption": "Regimen menggunakan rute IV sehingga tidak bergantung pada absorpsi gastrointestinal.",
+        "distribution": "Mengikuti distribusi masing-masing komponen, terutama hormon tiroid dan glukokortikoid.",
+        "metabolism": "Kinetika berbeda untuk levothyroxine dan hidrokortison; tidak dapat diringkas sebagai satu molekul.",
+        "excretion": "Eliminasi mengikuti masing-masing komponen dan fungsi organ pasien."
+      }
     },
     {
       "id": "hydrocortisone-adrenal-crisis",
@@ -792,7 +912,15 @@
           "title": "ETA/BTA/Society for Endocrinology. Joint Consensus on Management of Myxoedema Coma (2026).",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/"
         }
-      ]
+      ],
+      "indications": "Terapi glukokortikoid emergensi pada dugaan krisis adrenal; dosis pemeliharaan berbeda dari dosis stres.",
+      "adverseEffects": "Hiperglikemia, retensi natrium/cairan, hipertensi, gangguan tidur, dan peningkatan risiko infeksi terutama pada paparan berulang atau jangka panjang.",
+      "pharmacokinetics": {
+        "absorption": "Absorpsi oral baik; pemberian IV/IM digunakan pada krisis adrenal karena membutuhkan terapi segera.",
+        "distribution": "Sebagian terikat corticosteroid-binding globulin dan albumin.",
+        "metabolism": "Dimetabolisme terutama di hati menjadi metabolit yang kurang aktif.",
+        "excretion": "Metabolit terutama diekskresikan melalui ginjal."
+      }
     },
     {
       "id": "pregabalin",
@@ -833,7 +961,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
           "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
         }
-      ]
+      ],
+      "indications": "Nyeri neuropatik, termasuk nyeri neuropati diabetik, sesuai indikasi dan penyesuaian fungsi ginjal.",
+      "adverseEffects": "Pusing, mengantuk, edema perifer, penglihatan kabur, dan kenaikan berat badan.",
+      "pharmacokinetics": {
+        "absorption": "Diabsorpsi cepat; bioavailabilitas oral tinggi dan relatif tidak bergantung dosis.",
+        "distribution": "Ikatan protein plasma dapat diabaikan.",
+        "metabolism": "Hampir tidak dimetabolisme.",
+        "excretion": "Sebagian besar diekskresikan tidak berubah melalui ginjal; dosis perlu disesuaikan menurut fungsi ginjal."
+      }
     },
     {
       "id": "statin-class",
@@ -876,7 +1012,15 @@
           "title": "FDA. Statin use in pregnancy and breastfeeding: safety communication (2021).",
           "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
         }
-      ]
+      ],
+      "indications": "Penurunan LDL dan pencegahan kejadian kardiovaskular berdasarkan risiko ASCVD; pilihan statin dan intensitas berbeda antar pasien.",
+      "adverseEffects": "Mialgia, peningkatan transaminase; miopati/rabdomiolisis jarang. Profil efek samping dan interaksi berbeda antar statin.",
+      "pharmacokinetics": {
+        "absorption": "Absorpsi berbeda menurut molekul dan formulasi.",
+        "distribution": "Ikatan protein plasma dan penetrasi jaringan berbeda antar statin.",
+        "metabolism": "Sebagian dimetabolisme oleh CYP3A4, CYP2C9, atau jalur lain tergantung molekul.",
+        "excretion": "Ekskresi melalui empedu/feses dan/atau urin berbeda menurut jenis statin; jangan digeneralisasi."
+      }
     },
     {
       "id": "fenofibrate",
@@ -914,7 +1058,15 @@
           "title": "ADA Standards of Care in Diabetes—2026, Section 9: Pharmacologic Approaches to Glycemic Treatment.",
           "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment%E2%81%A0"
         }
-      ]
+      ],
+      "indications": "Hipertrigliseridemia atau dislipidemia pada pasien terpilih; formulasi dan indikasi perlu dicocokkan.",
+      "adverseEffects": "Gangguan saluran cerna, peningkatan enzim hati, batu empedu, dan miopati terutama pada kombinasi/interaksi tertentu.",
+      "pharmacokinetics": {
+        "absorption": "Absorpsi bervariasi menurut formulasi; beberapa produk memerlukan atau lebih baik diberikan bersama makanan.",
+        "distribution": "Fenofibric acid berikatan kuat dengan albumin.",
+        "metabolism": "Ester fenofibrate dihidrolisis menjadi fenofibric acid, kemudian mengalami konjugasi.",
+        "excretion": "Terutama dieliminasi melalui urin sebagai fenofibric acid/metabolit; fungsi ginjal memengaruhi paparannya."
+      }
     }
   ],
   "references": {

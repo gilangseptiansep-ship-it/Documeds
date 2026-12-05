@@ -1,5 +1,17 @@
 # Changelog
 
+## v23 — Dashboard, Daily Dose, Clinical Drug Library, dan Simulasi Resep (6 Desember 2026)
+
+- Menyegarkan dashboard agar lebih hidup dan nyaman, serta menambahkan shortcut dan tab Simulasi Resep.
+- Memperluas Medical Daily Dose menjadi 64 clinical pearls lintas sistem; tersedia navigasi sebelumnya/berikutnya, acak, pencarian, dan daftar topik.
+- Menambahkan preset Study Planner 3, 7, 14, dan 30 hari dengan tanggal yang tetap bisa diedit.
+- Merapikan Quiz Arena dengan menghapus dua catatan cakupan yang terlalu panjang dan menampilkan jumlah soal yang tersedia saja.
+- Menyusun ulang Drug & Dose Lab sebagai Katalog obat: sistem organ → penyakit → obat → profil. Obat tanpa profil terkurasi ditandai jelas sebagai detail belum tersedia.
+- Menambahkan ringkasan indikasi, mekanisme, dosis dewasa, rute, efek samping, kontraindikasi, ADME, keamanan kehamilan/menyusui/anak, perhatian ginjal/hati, dan format resep pada profil yang tersedia.
+- Menambahkan kamus singkatan resep, menyesuaikan contoh format dengan lembar resep yang diunggah pengguna, dan menghapus tiga contoh lama yang tidak diinginkan.
+- Menambahkan Simulasi Resep di dashboard dengan kasus terpandu dan mode bebas. Penilaian memisahkan kelengkapan format (85 poin) dan kecocokan resep terhadap skenario (15 poin).
+- Katalog profil terperinci belum diperluas di luar 19 profil Endokrin yang sudah ada; indeks lintas sistem bukan pengganti profil dosis yang dikurasi.
+
 ## v21 — DOKI Drug & Dose Lab lintas sistem
 - Menambah indeks nama obat per sistem dan diagnosis untuk 12 bidang klinis.
 - Menjaga dosis terperinci hanya pada profil yang memiliki sumber terverifikasi; indeks lain tidak menampilkan angka dosis mentah.
@@ -19,6 +31,18 @@
 - Added source audit and references in docs/DRUG-LIST-REVIEW-v20.md.
 
 # Changelog
+
+## v23 — Dashboard, Daily Dose, Clinical Drug Library, dan Simulasi Resep (6 Desember 2026)
+
+- Menyegarkan dashboard agar lebih hidup dan nyaman, serta menambahkan shortcut dan tab Simulasi Resep.
+- Memperluas Medical Daily Dose menjadi 64 clinical pearls lintas sistem; tersedia navigasi sebelumnya/berikutnya, acak, pencarian, dan daftar topik.
+- Menambahkan preset Study Planner 3, 7, 14, dan 30 hari dengan tanggal yang tetap bisa diedit.
+- Merapikan Quiz Arena dengan menghapus dua catatan cakupan yang terlalu panjang dan menampilkan jumlah soal yang tersedia saja.
+- Menyusun ulang Drug & Dose Lab sebagai Katalog obat: sistem organ → penyakit → obat → profil. Obat tanpa profil terkurasi ditandai jelas sebagai detail belum tersedia.
+- Menambahkan ringkasan indikasi, mekanisme, dosis dewasa, rute, efek samping, kontraindikasi, ADME, keamanan kehamilan/menyusui/anak, perhatian ginjal/hati, dan format resep pada profil yang tersedia.
+- Menambahkan kamus singkatan resep, menyesuaikan contoh format dengan lembar resep yang diunggah pengguna, dan menghapus tiga contoh lama yang tidak diinginkan.
+- Menambahkan Simulasi Resep di dashboard dengan kasus terpandu dan mode bebas. Penilaian memisahkan kelengkapan format (85 poin) dan kecocokan resep terhadap skenario (15 poin).
+- Katalog profil terperinci belum diperluas di luar 19 profil Endokrin yang sudah ada; indeks lintas sistem bukan pengganti profil dosis yang dikurasi.
 
 ## v17 — Clinical page polish and content visibility
 - Fixed Deep Learn accordion headings across Clinical pages: removed inline “Buka/Baca” labels and applied a consistent plus/minus control with accessible spacing.
@@ -82,6 +106,18 @@
 - Menambahkan audit keterbacaan dan penempatan visual.
 
 # Changelog
+
+## v23 — Dashboard, Daily Dose, Clinical Drug Library, dan Simulasi Resep (6 Desember 2026)
+
+- Menyegarkan dashboard agar lebih hidup dan nyaman, serta menambahkan shortcut dan tab Simulasi Resep.
+- Memperluas Medical Daily Dose menjadi 64 clinical pearls lintas sistem; tersedia navigasi sebelumnya/berikutnya, acak, pencarian, dan daftar topik.
+- Menambahkan preset Study Planner 3, 7, 14, dan 30 hari dengan tanggal yang tetap bisa diedit.
+- Merapikan Quiz Arena dengan menghapus dua catatan cakupan yang terlalu panjang dan menampilkan jumlah soal yang tersedia saja.
+- Menyusun ulang Drug & Dose Lab sebagai Katalog obat: sistem organ → penyakit → obat → profil. Obat tanpa profil terkurasi ditandai jelas sebagai detail belum tersedia.
+- Menambahkan ringkasan indikasi, mekanisme, dosis dewasa, rute, efek samping, kontraindikasi, ADME, keamanan kehamilan/menyusui/anak, perhatian ginjal/hati, dan format resep pada profil yang tersedia.
+- Menambahkan kamus singkatan resep, menyesuaikan contoh format dengan lembar resep yang diunggah pengguna, dan menghapus tiga contoh lama yang tidak diinginkan.
+- Menambahkan Simulasi Resep di dashboard dengan kasus terpandu dan mode bebas. Penilaian memisahkan kelengkapan format (85 poin) dan kecocokan resep terhadap skenario (15 poin).
+- Katalog profil terperinci belum diperluas di luar 19 profil Endokrin yang sudah ada; indeks lintas sistem bukan pengganti profil dosis yang dikurasi.
 
 ## 2026-12-02 — Project cleanup
 

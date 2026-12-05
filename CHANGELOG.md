@@ -239,3 +239,13 @@
 - Memory Lab dan DOKI 6-Lapis yang saling tumpang tindih di halaman ini digabung menjadi satu kotak hafalan.
 - Dihapus: learning objectives, panduan "cara belajar", kotak "Gampangnya dulu" ganda, disclaimer analogi yang berulang, emoji berlebihan di judul.
 - Deep Learn (mekanisme, tatalaksana, dosis, latihan) tidak diubah isinya.
+
+
+## v24 — Prescription sheet layout & iframe scroll fix (6 Desember 2026)
+- Mengubah preview Simulasi Resep menjadi lembar resep Klinik Pratama dr. Doki dengan alamat tetap, tanggal resep dan riwayat alergi di kiri atas, identitas dokter/SIP di kanan atas, R/ dan signa di area kanan bawah, paraf di kiri bawah, serta identitas pasien di bawah resep.
+- Menyederhanakan input identitas dokter menjadi nama dokter, SIP, dan paraf/tanda tangan; menghapus kolom ruang, unit, dan DPJP dari form serta rubrik penilaian karena tidak ditampilkan pada preview yang diminta.
+- Data pasien (nama, nomor RM, tanggal lahir, berat badan, dan alergi) otomatis mengikuti skenario terpilih; alamat ditetapkan sebagai Konoha Timur.
+- Memastikan aturan waktu pakai mengikuti kasus: Metformin memakai p.c. dan Levothyroxine memakai a.c.
+- Memperbaiki kalkulasi tinggi iframe Recall/Quiz: tinggi kini diukur dari kontainer konten `main.wrap`, bukan `documentElement.scrollHeight` yang dapat mengikuti tinggi viewport iframe dan memicu loop pertumbuhan. Menambahkan deduplikasi pesan tinggi, menghapus transisi tinggi, dan menonaktifkan scroll anchoring pada shell embed.
+- Pada mode embed, perpindahan tab tidak lagi memaksa scroll iframe ke atas.
+- Pemeriksaan: JavaScript lulus `node --check`; seluruh 23 JSON valid; preview resep diuji terpisah pada Chromium desktop dan mobile; perubahan tinggi konten iframe diuji pada harness terisolasi dan stabil setelah satu kali penyesuaian. Pengujian end-to-end halaman utama melalui server lokal terhambat `ERR_BLOCKED_BY_ADMINISTRATOR` pada browser lingkungan ini.

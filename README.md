@@ -1,6 +1,6 @@
 # Documeds
 
-> Pembaruan terbaru: **v23** — dashboard lebih interaktif, Medical Daily Dose berisi 64 topik, Study Planner memiliki preset durasi, dan tersedia Simulasi Resep serta katalog obat bertingkat.
+> Pembaruan terbaru: **v24** — preview Simulasi Resep memakai tata letak lembar resep Klinik Pratama dr. Doki, identitas pasien mengikuti skenario, dan tinggi panel Recall/Quiz tidak lagi dihitung dari tinggi viewport iframe.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 

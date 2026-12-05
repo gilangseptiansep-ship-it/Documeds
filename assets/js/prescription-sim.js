@@ -34,7 +34,7 @@
   };
 
   const formIds = [
-    "rxDoctorName", "rxDoctorSIP", "rxDoctorRoom", "rxDoctorUnit", "rxDoctorDPJP", "rxDoctorSignature", "rxPatientName", "rxPatientMRN", "rxPatientDOB",
+    "rxDoctorName", "rxDoctorSIP", "rxDoctorSignature", "rxPatientName", "rxPatientMRN", "rxPatientDOB",
     "rxPatientWeight", "rxPatientAllergy", "rxPrescriptionDate", "rxDrugName", "rxDrugStrength",
     "rxDrugForm", "rxDrugQuantity", "rxDosePerUse", "rxFrequency", "rxRoute", "rxTiming", "rxExtraSig"
   ];
@@ -87,7 +87,7 @@
       $("rxDosePerUse").value = "";
       $("rxFrequency").value = "1 dd";
       $("rxRoute").value = "PO";
-      $("rxTiming").value = "pc";
+      $("rxTiming").value = id === "levothyroxine" ? "ac" : "pc";
       $("rxExtraSig").value = "";
     }
     $("rxFeedback").hidden = true;
@@ -111,32 +111,52 @@
   function buildPrescriptionText() {
     const value = (id) => $(id).value.trim();
     const name = value("rxDrugName") || "[Nama obat generik]";
-    const strength = value("rxDrugStrength") || "[Kekuatan]";
+    const strength = value("rxDrugStrength") || "[Kekuatan/dosis]";
     const formText = formLabel($("rxDrugForm").value);
     const quantity = $("rxDrugQuantity").value ? doseRoman($("rxDrugQuantity").value) : "[Jumlah]";
-    const weight = value("rxPatientWeight") ? `${value("rxPatientWeight")} kg` : "—";
-    const doctor = [
+    const dob = value("rxPatientDOB") ? prettyDate(value("rxPatientDOB")) : "[Tanggal lahir]";
+    const weight = value("rxPatientWeight") ? `${value("rxPatientWeight")} kg` : "[Berat badan]";
+    const allergy = value("rxPatientAllergy") || "[Riwayat alergi]";
+    return [
+      "Klinik Pratama dr. Doki",
+      "Jl. Doku, Konoho Barat",
+      "",
+      `Tanggal resep: ${prettyDate(value("rxPrescriptionDate"))}`,
+      `Riwayat Alergi: ${allergy}`,
       `Dokter: ${value("rxDoctorName") || "[Nama dokter]"}`,
       `SIP: ${value("rxDoctorSIP") || "[Nomor SIP]"}`,
-      `Ruang/Poliklinik: ${value("rxDoctorRoom") || "[Ruang / Poliklinik]"}`,
-      `Unit/Instalasi: ${value("rxDoctorUnit") || "[Unit / Instalasi]"}`,
-      value("rxDoctorDPJP") ? `DPJP: ${value("rxDoctorDPJP")}` : "",
-      `Tanggal resep: ${prettyDate(value("rxPrescriptionDate"))}`
-    ].filter(Boolean);
-    const patient = [
+      "",
+      `R/ ${name} ${strength} ${formText} No. ${quantity}`,
+      `S ${buildSig()}`,
+      "",
       `Pasien: ${value("rxPatientName") || "[Nama pasien]"}`,
-      `No. RM: ${value("rxPatientMRN") || "[Nomor rekam medis]"}`,
-      `Tanggal lahir: ${prettyDate(value("rxPatientDOB")) === "[Tanggal]" ? "[Tanggal lahir]" : prettyDate(value("rxPatientDOB"))}`,
+      `No RM: ${value("rxPatientMRN") || "[Nomor RM]"}`,
+      `Tanggal lahir: ${dob}`,
       `Berat badan: ${weight}`,
-      `Riwayat alergi: ${value("rxPatientAllergy") || "[Riwayat alergi]"}`
-    ];
-    return `${doctor.join("\n")}\n\n${patient.join("\n")}\n\nR/ ${name} ${strength} ${formText} No. ${quantity}\nS ${buildSig()}\n\nParaf dokter: ${value("rxDoctorSignature") || "[Paraf / tanda tangan]"}`;
+      "Alamat: Konoha Timur",
+      "",
+      `Paraf dokter: ${value("rxDoctorSignature") || "[Paraf / tanda tangan]"}`
+    ].join("\n");
   }
 
   function updatePreview() {
-    const drug = $("rxDrugName").value.trim();
-    $("rxPreviewTitle").textContent = drug ? `R/ ${drug}` : "R/ —";
-    $("rxPrescriptionPreview").textContent = buildPrescriptionText();
+    const value = (id) => $(id).value.trim();
+    const name = value("rxDrugName") || "[Nama obat generik]";
+    const strength = value("rxDrugStrength") || "[Kekuatan/dosis]";
+    const quantity = $("rxDrugQuantity").value ? doseRoman($("rxDrugQuantity").value) : "[Jumlah]";
+    const dob = value("rxPatientDOB") ? prettyDate(value("rxPatientDOB")) : "[Tanggal lahir]";
+    const weight = value("rxPatientWeight") ? `${value("rxPatientWeight")} kg` : "[Berat badan]";
+    $("rxPreviewDate").textContent = prettyDate(value("rxPrescriptionDate"));
+    $("rxPreviewAllergy").textContent = value("rxPatientAllergy") || "[Riwayat alergi]";
+    $("rxPreviewDoctorName").textContent = value("rxDoctorName") || "[Nama dokter]";
+    $("rxPreviewSIP").textContent = value("rxDoctorSIP") || "[Nomor SIP]";
+    $("rxPreviewSignature").textContent = value("rxDoctorSignature") || "[Paraf / tanda tangan]";
+    $("rxPreviewDrugLine").textContent = `R/ ${name} ${strength} ${formLabel($("rxDrugForm").value)} No. ${quantity}`;
+    $("rxPreviewSigLine").textContent = `S ${buildSig()}`;
+    $("rxPreviewPatientName").textContent = value("rxPatientName") || "[Nama pasien]";
+    $("rxPreviewPatientMRN").textContent = value("rxPatientMRN") || "[Nomor RM]";
+    $("rxPreviewPatientDOB").textContent = dob;
+    $("rxPreviewPatientWeight").textContent = weight;
   }
 
   function addFeedback(list, text, good) {
@@ -160,18 +180,15 @@
     };
 
     // Format score: 85 points. Weight is separate for clinical case matching below.
-    checkFormat(!!field("rxDoctorName"), 3, "Nama dokter sudah diisi.", "Isi nama dokter pada bagian identitas dokter.");
-    checkFormat(!!field("rxDoctorSIP"), 3, "Nomor SIP sudah dicantumkan.", "Nomor SIP perlu dicantumkan.");
-    checkFormat(!!field("rxDoctorRoom"), 2, "Ruang atau poliklinik sudah dicantumkan.", "Isi ruang rawat atau poliklinik.");
-    checkFormat(!!field("rxDoctorUnit"), 2, "Unit atau instalasi sudah dicantumkan.", "Isi unit atau instalasi fasilitas kesehatan.");
-    checkFormat(!!field("rxPrescriptionDate"), 3, "Tanggal resep sudah diisi.", "Tanggal resep belum diisi.");
+    checkFormat(!!field("rxDoctorName"), 4, "Nama dokter sudah diisi.", "Isi nama dokter pada bagian identitas dokter.");
+    checkFormat(!!field("rxDoctorSIP"), 4, "Nomor SIP sudah dicantumkan.", "Nomor SIP perlu dicantumkan.");
+    checkFormat(!!field("rxPrescriptionDate"), 4, "Tanggal resep sudah diisi.", "Tanggal resep belum diisi.");
     checkFormat(!!field("rxDoctorSignature"), 2, "Paraf atau tanda tangan dokter sudah dicantumkan.", "Sediakan kolom paraf atau tanda tangan dokter.");
-    if (field("rxDoctorDPJP")) addFeedback(feedback, "Nama DPJP sudah dicantumkan untuk kebutuhan supervisi.", true);
 
     checkFormat(!!field("rxPatientName"), 4, "Nama pasien sudah diisi.", "Isi nama pasien.");
     checkFormat(!!field("rxPatientMRN"), 4, "Nomor rekam medis sudah dicantumkan.", "Nomor rekam medis belum diisi.");
     checkFormat(!!field("rxPatientDOB"), 3, "Tanggal lahir pasien sudah dicantumkan.", "Isi tanggal lahir pasien.");
-    checkFormat(!!field("rxPatientAllergy"), 4, "Riwayat alergi sudah dicatat.", "Catat riwayat alergi obat; jangan biarkan kolom ini kosong.");
+    checkFormat(!!field("rxPatientAllergy"), 5, "Riwayat alergi sudah dicatat.", "Catat riwayat alergi obat; jangan biarkan kolom ini kosong.");
     if (field("rxPatientWeight")) addFeedback(feedback, "Berat badan pasien sudah dicantumkan.", true);
 
     const drugText = field("rxDrugName");

@@ -33,11 +33,6 @@
     }
   };
 
-  const formIds = [
-    "rxDoctorName", "rxDoctorSIP", "rxDoctorSignature", "rxPatientName", "rxPatientMRN", "rxPatientDOB",
-    "rxPatientWeight", "rxPatientAllergy", "rxPrescriptionDate", "rxDrugName", "rxDrugStrength",
-    "rxDrugForm", "rxDrugQuantity", "rxDosePerUse", "rxFrequency", "rxRoute", "rxTiming", "rxExtraSig"
-  ];
   const romanValues = [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
   const formLabel = (v) => ({ tab: "tab", caps: "caps", syr: "syr", sol: "sol", inj: "inj", cream: "cream", ung: "ung", drop: "gtt" }[v] || v);
   const doseRoman = (value) => {
@@ -117,17 +112,20 @@
     const dob = value("rxPatientDOB") ? prettyDate(value("rxPatientDOB")) : "[Tanggal lahir]";
     const weight = value("rxPatientWeight") ? `${value("rxPatientWeight")} kg` : "[Berat badan]";
     const allergy = value("rxPatientAllergy") || "[Riwayat alergi]";
+    const doctor = value("rxDoctorName") || "[Nama dokter]";
+    const sip = value("rxDoctorSIP") || "[Nomor SIP]";
     return [
       "Klinik Pratama dr. Doki",
       "Jl. Doku, Konoho Barat",
       "",
+      `Dokter: ${doctor}`,
+      `SIP: ${sip}`,
+      "",
       `Tanggal resep: ${prettyDate(value("rxPrescriptionDate"))}`,
       `Riwayat Alergi: ${allergy}`,
-      `Dokter: ${value("rxDoctorName") || "[Nama dokter]"}`,
-      `SIP: ${value("rxDoctorSIP") || "[Nomor SIP]"}`,
       "",
-      `R/ ${name} ${strength} ${formText} No. ${quantity}`,
-      `S ${buildSig()}`,
+      `                 R/ ${name} ${strength} ${formText} No. ${quantity}`,
+      `                    S ${buildSig()}`,
       "",
       `Pasien: ${value("rxPatientName") || "[Nama pasien]"}`,
       `No RM: ${value("rxPatientMRN") || "[Nomor RM]"}`,
@@ -135,7 +133,9 @@
       `Berat badan: ${weight}`,
       "Alamat: Konoha Timur",
       "",
-      `Paraf dokter: ${value("rxDoctorSignature") || "[Paraf / tanda tangan]"}`
+      "Paraf dokter: [Tanda tangan ilustratif]",
+      `Cap: KLINIK dr. DOKI · ${doctor} · SIP: ${sip}`,
+      "SIMULASI AKADEMIK"
     ].join("\n");
   }
 
@@ -148,9 +148,12 @@
     const weight = value("rxPatientWeight") ? `${value("rxPatientWeight")} kg` : "[Berat badan]";
     $("rxPreviewDate").textContent = prettyDate(value("rxPrescriptionDate"));
     $("rxPreviewAllergy").textContent = value("rxPatientAllergy") || "[Riwayat alergi]";
-    $("rxPreviewDoctorName").textContent = value("rxDoctorName") || "[Nama dokter]";
-    $("rxPreviewSIP").textContent = value("rxDoctorSIP") || "[Nomor SIP]";
-    $("rxPreviewSignature").textContent = value("rxDoctorSignature") || "[Paraf / tanda tangan]";
+    const doctorName = value("rxDoctorName") || "[Nama dokter]";
+    const doctorSIP = value("rxDoctorSIP") || "[Nomor SIP]";
+    $("rxPreviewDoctorName").textContent = doctorName;
+    $("rxPreviewSIP").textContent = doctorSIP;
+    $("rxPreviewStampDoctor").textContent = doctorName;
+    $("rxPreviewStampSIP").textContent = `SIP: ${doctorSIP}`;
     $("rxPreviewDrugLine").textContent = `R/ ${name} ${strength} ${formLabel($("rxDrugForm").value)} No. ${quantity}`;
     $("rxPreviewSigLine").textContent = `S ${buildSig()}`;
     $("rxPreviewPatientName").textContent = value("rxPatientName") || "[Nama pasien]";
@@ -180,10 +183,9 @@
     };
 
     // Format score: 85 points. Weight is separate for clinical case matching below.
-    checkFormat(!!field("rxDoctorName"), 4, "Nama dokter sudah diisi.", "Isi nama dokter pada bagian identitas dokter.");
-    checkFormat(!!field("rxDoctorSIP"), 4, "Nomor SIP sudah dicantumkan.", "Nomor SIP perlu dicantumkan.");
+    checkFormat(!!field("rxDoctorName"), 5, "Nama dokter sudah diisi dan akan tampil pada cap.", "Isi nama dokter pada bagian identitas dokter.");
+    checkFormat(!!field("rxDoctorSIP"), 5, "Nomor SIP sudah dicantumkan pada identitas dan cap.", "Nomor SIP perlu dicantumkan.");
     checkFormat(!!field("rxPrescriptionDate"), 4, "Tanggal resep sudah diisi.", "Tanggal resep belum diisi.");
-    checkFormat(!!field("rxDoctorSignature"), 2, "Paraf atau tanda tangan dokter sudah dicantumkan.", "Sediakan kolom paraf atau tanda tangan dokter.");
 
     checkFormat(!!field("rxPatientName"), 4, "Nama pasien sudah diisi.", "Isi nama pasien.");
     checkFormat(!!field("rxPatientMRN"), 4, "Nomor rekam medis sudah dicantumkan.", "Nomor rekam medis belum diisi.");

@@ -1,6 +1,6 @@
 # Documeds
 
-> Pembaruan terbaru: **v24** — preview Simulasi Resep memakai tata letak lembar resep Klinik Pratama dr. Doki, identitas pasien mengikuti skenario, dan tinggi panel Recall/Quiz tidak lagi dihitung dari tinggi viewport iframe.
+> Pembaruan terbaru: **v25** — tata letak preview resep disusun ulang: dokter/SIP di kiri atas, tanggal/alergi di kanan atas, obat di tengah, pasien di kiri bawah, serta paraf ilustratif dan cap biru dinamis di kanan bawah.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
@@ -32,7 +32,7 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 - Preclinical Library dengan materi Endokrin.
 - Clinical Library dengan modul pilot diabetes dan tiroid: DM tipe 1/2, DM gestasional, MODY/LADA, hipoglikemia, DKA/HHS, komplikasi kronis diabetes, hipertiroidisme/Graves, serta hipotiroidisme/koma miksedema.
 - Exam Center: Quiz Arena, Recall Center, latihan blok, dan kerangka Try Out.
-- Simulasi Resep: latihan menulis resep dari kasus terpandu atau mode bebas, dengan penilaian format dan kecocokan kasus.
+- Simulasi Resep: latihan menulis resep dari kasus terpandu atau mode bebas, dengan penilaian format dan kecocokan kasus; preview lembar resep menampilkan identitas dokter, tanggal/alergi, obat terpusat, identitas pasien, paraf ilustratif, dan cap biru dinamis.
 - DOKI Drug & Dose Lab: katalog sistem organ → penyakit → obat, 19 profil obat Endokrin terkurasi, kamus singkatan resep, dan kalkulator dosis/GIR/dekstrosa.
 - Visual Learning Center untuk gambar, diagram, dan video tersemat.
 

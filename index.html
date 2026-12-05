@@ -430,24 +430,52 @@
         <article class="card rx-sim-form-card">
           <div class="card-head"><div><h3>2. Tulis resep</h3><p>Gunakan data pasien fiktif dari latihan.</p></div><span class="tag">Prescription sheet</span></div>
           <form id="rxPracticeForm" novalidate>
-            <div class="rx-form-section"><h4>Identitas dokter</h4><div class="rx-form-grid three"><label>Nama dokter<input class="field" id="rxDoctorName" placeholder="Nama dokter" autocomplete="off"></label><label>Nomor SIP<input class="field" id="rxDoctorSIP" placeholder="Nomor SIP" autocomplete="off"></label><label>Paraf / tanda tangan<input class="field" id="rxDoctorSignature" placeholder="Nama atau paraf dokter" autocomplete="off"></label></div></div>
+            <div class="rx-form-section"><h4>Identitas dokter</h4><div class="rx-form-grid three"><label>Nama dokter<input class="field" id="rxDoctorName" placeholder="Nama dokter" autocomplete="off"></label><label>Nomor SIP<input class="field" id="rxDoctorSIP" placeholder="Nomor SIP" autocomplete="off"></label></div></div>
             <div class="rx-form-section"><h4>Identitas pasien</h4><div class="rx-form-grid three"><label>Nama pasien<input class="field" id="rxPatientName" placeholder="Nama pasien fiktif" value="" autocomplete="off"></label><label>No. rekam medis<input class="field" id="rxPatientMRN" placeholder="Nomor RM" value="" autocomplete="off"></label><label>Tanggal lahir<input class="field" id="rxPatientDOB" type="date"></label><label>Berat badan (kg)<input class="field" id="rxPatientWeight" type="number" min="0" step="0.1" placeholder="Opsional"></label><label>Riwayat alergi<input class="field" id="rxPatientAllergy" placeholder="Tidak ada / tuliskan alergi"></label><label>Tanggal resep<input class="field" id="rxPrescriptionDate" type="date"></label></div></div>
             <div class="rx-form-section"><h4>Obat dan aturan pakai</h4><div class="rx-form-grid three"><label>Nama obat generik<input class="field" id="rxDrugName" placeholder="Contoh: Metformin HCl" autocomplete="off" required></label><label>Kekuatan dosis<input class="field" id="rxDrugStrength" placeholder="Contoh: 500 mg" autocomplete="off" required></label><label>Bentuk sediaan<select class="field field-select" id="rxDrugForm"><option value="tab">Tablet (tab)</option><option value="caps">Kapsul (caps)</option><option value="syr">Sirup (syr)</option><option value="sol">Larutan (sol)</option><option value="inj">Injeksi (inj)</option><option value="cream">Krim (cream)</option><option value="ung">Salep (ung)</option><option value="drop">Tetes (gtt)</option></select></label><label>Jumlah sediaan<input class="field" id="rxDrugQuantity" type="number" min="1" step="1" placeholder="Contoh: 30" required></label><label>Dosis tiap kali pakai<input class="field" id="rxDosePerUse" placeholder="Contoh: Tab I" required></label><label>Frekuensi<select class="field field-select" id="rxFrequency"><option value="1 dd">1 dd · 1 kali sehari</option><option value="2 dd">2 dd · 2 kali sehari</option><option value="3 dd">3 dd · 3 kali sehari</option><option value="4 dd">4 dd · 4 kali sehari</option><option value="prn">p.r.n. · bila perlu</option><option value="stat">stat · segera satu kali</option></select></label><label>Rute pemberian<select class="field field-select" id="rxRoute"><option value="PO">PO · oral</option><option value="IV">IV · intravena</option><option value="IM">IM · intramuskular</option><option value="SC">SC · subkutan</option><option value="topikal">Topikal</option><option value="inhalasi">Inhalasi</option><option value="rektal">Rektal</option></select></label><label>Waktu / aturan pakai<select class="field field-select" id="rxTiming"><option value="pc">p.c. · sesudah makan</option><option value="ac">a.c. · sebelum makan</option><option value="prn">p.r.n. · bila perlu</option><option value="hs">h.s. · sebelum tidur</option><option value="none">Tidak khusus</option></select></label><label>Catatan signa<input class="field" id="rxExtraSig" placeholder="Contoh: bersama makan malam"></label></div></div>
             <div class="rx-live-preview">
               <div class="rx-preview-label"><span>PREVIEW PENULISAN RESEP</span><small>Pratinjau lembar resep</small></div>
-              <article class="rx-prescription-paper" aria-label="Preview lembar resep Klinik Pratama dr. Doki">
+              <article class="rx-prescription-paper" aria-label="Preview lembar resep simulasi Klinik Pratama dr. Doki">
                 <header class="rx-paper-clinic"><h3>Klinik Pratama dr. Doki</h3><p>Jl. Doku, Konoho Barat</p></header>
                 <div class="rx-paper-top">
-                  <section class="rx-paper-date-allergy"><p><strong>Tanggal resep:</strong> <span id="rxPreviewDate">[Tanggal]</span></p><p><strong>Riwayat Alergi:</strong> <span id="rxPreviewAllergy">[Riwayat alergi]</span></p></section>
-                  <section class="rx-paper-doctor"><p><strong>Dokter:</strong> <span id="rxPreviewDoctorName">[Nama dokter]</span></p><p><strong>SIP:</strong> <span id="rxPreviewSIP">[Nomor SIP]</span></p></section>
-                </div>
-                <div class="rx-paper-lower">
-                  <section class="rx-paper-signature"><strong>Paraf dokter:</strong><div id="rxPreviewSignature" class="rx-paper-signature-mark">[Paraf / tanda tangan]</div></section>
-                  <section class="rx-paper-right">
-                    <div class="rx-paper-medication"><p id="rxPreviewDrugLine">R/ [Nama obat generik] [Kekuatan] tab No. [Jumlah]</p><p id="rxPreviewSigLine">S 1 dd [Dosis] p.c.</p></div>
-                    <div class="rx-paper-patient"><p><strong>Pasien:</strong> <span id="rxPreviewPatientName">[Nama pasien]</span></p><p><strong>No RM:</strong> <span id="rxPreviewPatientMRN">[Nomor RM]</span></p><p><strong>Tanggal lahir:</strong> <span id="rxPreviewPatientDOB">[Tanggal lahir]</span></p><p><strong>Berat badan:</strong> <span id="rxPreviewPatientWeight">[Berat badan]</span></p><p><strong>Alamat:</strong> Konoha Timur</p></div>
+                  <section class="rx-paper-doctor">
+                    <p><strong>Dokter:</strong> <span id="rxPreviewDoctorName">[Nama dokter]</span></p>
+                    <p><strong>SIP:</strong> <span id="rxPreviewSIP">[Nomor SIP]</span></p>
+                  </section>
+                  <section class="rx-paper-date-allergy">
+                    <p><strong>Tanggal resep:</strong> <span id="rxPreviewDate">[Tanggal]</span></p>
+                    <p><strong>Riwayat Alergi:</strong> <span id="rxPreviewAllergy">[Riwayat alergi]</span></p>
                   </section>
                 </div>
+                <section class="rx-paper-medication" aria-label="Rincian obat">
+                  <p id="rxPreviewDrugLine">R/ [Nama obat generik] [Kekuatan] tab No. [Jumlah]</p>
+                  <p id="rxPreviewSigLine">S 1 dd [Dosis] p.c.</p>
+                </section>
+                <div class="rx-paper-bottom">
+                  <section class="rx-paper-patient" aria-label="Identitas pasien">
+                    <p><strong>Pasien:</strong> <span id="rxPreviewPatientName">[Nama pasien]</span></p>
+                    <p><strong>No RM:</strong> <span id="rxPreviewPatientMRN">[Nomor RM]</span></p>
+                    <p><strong>Tanggal lahir:</strong> <span id="rxPreviewPatientDOB">[Tanggal lahir]</span></p>
+                    <p><strong>Berat badan:</strong> <span id="rxPreviewPatientWeight">[Berat badan]</span></p>
+                    <p><strong>Alamat:</strong> Konoha Timur</p>
+                  </section>
+                  <section class="rx-paper-signature" aria-label="Paraf dan cap dokter">
+                    <strong>Paraf dokter:</strong>
+                    <div class="rx-paper-stamp-wrap">
+                      <svg class="rx-paper-autograph" viewBox="0 0 230 74" role="img" aria-label="Ilustrasi tanda tangan simulasi">
+                        <path d="M8 53 C20 42 23 22 30 25 C36 28 25 59 36 57 C45 56 50 29 57 31 C64 34 48 63 62 58 C75 53 80 35 87 38 C93 41 79 57 92 56 C104 54 112 21 121 26 C130 31 108 61 124 57 C140 54 147 39 153 43 C158 47 147 58 161 54 C176 49 182 34 188 37 C194 40 184 51 198 48 C208 45 213 39 222 34" />
+                        <path d="M16 63 C63 68 110 63 157 64 C180 64 199 60 222 57" />
+                      </svg>
+                      <div class="rx-paper-stamp">
+                        <span class="rx-stamp-clinic">KLINIK dr. DOKI</span>
+                        <strong id="rxPreviewStampDoctor">[Nama dokter]</strong>
+                        <span id="rxPreviewStampSIP">SIP: [Nomor SIP]</span>
+                        <small>SIMULASI AKADEMIK</small>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+                <div class="rx-paper-sim-mark">PREVIEW · SIMULASI RESEP</div>
               </article>
             </div>
             <div class="rx-sim-actions"><button type="button" class="btn btn-primary" id="rxGradeButton">Nilai resepku ✨</button><button type="button" class="btn btn-soft" id="rxCopyButton">Salin resep</button><button type="reset" class="btn btn-soft" id="rxClearButton">Kosongkan resep</button></div>

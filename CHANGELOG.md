@@ -249,3 +249,13 @@
 - Memperbaiki kalkulasi tinggi iframe Recall/Quiz: tinggi kini diukur dari kontainer konten `main.wrap`, bukan `documentElement.scrollHeight` yang dapat mengikuti tinggi viewport iframe dan memicu loop pertumbuhan. Menambahkan deduplikasi pesan tinggi, menghapus transisi tinggi, dan menonaktifkan scroll anchoring pada shell embed.
 - Pada mode embed, perpindahan tab tidak lagi memaksa scroll iframe ke atas.
 - Pemeriksaan: JavaScript lulus `node --check`; seluruh 23 JSON valid; preview resep diuji terpisah pada Chromium desktop dan mobile; perubahan tinggi konten iframe diuji pada harness terisolasi dan stabil setelah satu kali penyesuaian. Pengujian end-to-end halaman utama melalui server lokal terhambat `ERR_BLOCKED_BY_ADMINISTRATOR` pada browser lingkungan ini.
+
+
+## v25 — Revisi tata letak lembar resep (6 Desember 2026)
+- Mengubah posisi identitas dokter dan SIP ke kiri atas; tanggal resep serta riwayat alergi berada di kanan atas.
+- Memusatkan baris R/ dan signa di area tengah lembar resep, dengan ruang kosong di sisi kiri dan kanan.
+- Memindahkan data pasien ke kiri bawah, tetap mengikuti skenario yang dipilih dan mempertahankan alamat Konoha Timur.
+- Memindahkan blok paraf ke kanan bawah sejajar dengan identitas pasien. Paraf dibuat sebagai ilustrasi coretan biru; cap kotak biru otomatis menampilkan Klinik dr. Doki, nama dokter, dan SIP dari input.
+- Menghapus input paraf manual karena tanda tangan preview kini dibuat otomatis; rubrik tetap bernilai maksimum 85 poin untuk kelengkapan format dan 15 poin untuk kecocokan kasus.
+- Menambahkan penanda kecil SIMULASI AKADEMIK pada cap/lembar untuk membedakan preview latihan dari resep resmi.
+- Preview diuji melalui Chromium dengan komponen HTML, CSS, dan JavaScript aktual pada desktop serta lebar mobile 390 px; cap dinamis, data pasien, signa, dan penilaian skenario berhasil diuji.

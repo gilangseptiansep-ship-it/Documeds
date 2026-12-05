@@ -33,24 +33,51 @@
 .rx-preview-label{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
 .rx-preview-label span{font-size:.62rem;letter-spacing:.1em;font-weight:900;color:#518277}
 .rx-preview-label small{font-size:.68rem;color:#80918a}
-.rx-prescription-paper{max-width:790px;min-height:370px;margin:0 auto;padding:24px 28px;background:#fff;border:1px solid #d9e0dc;box-shadow:0 5px 18px rgba(37,76,66,.08);color:#253b38;font:13px/1.5 Georgia,"Times New Roman",serif}
+/* Prescription sheet — clinic header, split identification, centered medication, patient + stamp footer */
+.rx-prescription-paper{position:relative;display:flex;flex-direction:column;max-width:790px;min-height:440px;margin:0 auto;padding:25px 30px 30px;background:#fff;border:1px solid #d9e0dc;box-shadow:0 5px 18px rgba(37,76,66,.08);color:#253b38;font:13px/1.5 Georgia,"Times New Roman",serif;overflow:hidden}
 .rx-paper-clinic{text-align:center;padding-bottom:13px;border-bottom:1px solid #dfe7e2}
-.rx-paper-clinic h3{margin:0;font:700 17px/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em;color:#203b37}
+.rx-paper-clinic h3{margin:0;font:700 18px/1.25 Georgia,"Times New Roman",serif;letter-spacing:.02em;color:#203b37}
 .rx-paper-clinic p{margin:3px 0 0;font:12px/1.4 Georgia,"Times New Roman",serif;color:#536964}
-.rx-paper-top{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:15px 0 20px;border-bottom:1px solid #edf1ee}
+.rx-paper-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding:15px 0 10px;align-items:start}
 .rx-paper-top p,.rx-paper-patient p{margin:3px 0;overflow-wrap:anywhere}
-.rx-paper-date-allergy{min-width:0}
-.rx-paper-doctor{min-width:0;text-align:right}
+.rx-paper-doctor{min-width:0;text-align:left}
+.rx-paper-date-allergy{min-width:0;text-align:right}
 .rx-paper-top strong,.rx-paper-patient strong,.rx-paper-signature>strong{font-weight:700;color:#243f3a}
-.rx-paper-lower{display:grid;grid-template-columns:.75fr 1.25fr;gap:20px;padding-top:18px;min-height:220px}
-.rx-paper-signature{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.rx-paper-signature-mark{min-height:65px;min-width:145px;padding:8px 0;border-bottom:1px solid #7d8d86;color:#77877f;font-style:italic;overflow-wrap:anywhere}
-.rx-paper-right{min-width:0;display:flex;flex-direction:column;gap:20px}
-.rx-paper-medication{padding:2px 0 12px}
+.rx-paper-medication{width:100%;max-width:560px;min-height:180px;margin:auto;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px 0;text-align:center}
 .rx-paper-medication p{margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
 .rx-paper-medication p:first-child{font-weight:700}
-.rx-paper-patient{padding-top:10px;border-top:1px solid #edf1ee;font-size:12px}
-@media(max-width:560px){.rx-prescription-paper{padding:18px 14px;min-height:0;font-size:11px}.rx-paper-clinic h3{font-size:15px}.rx-paper-top{gap:10px;grid-template-columns:1fr 1fr}.rx-paper-lower{gap:12px;grid-template-columns:.72fr 1.28fr}.rx-paper-medication p{font-size:12px}.rx-paper-patient{font-size:10px}.rx-paper-signature-mark{min-width:95px}}
+.rx-paper-bottom{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:20px;align-items:end;padding-top:17px;margin-top:auto;border-top:1px solid #edf1ee}
+.rx-paper-patient{min-width:0;font-size:12px}
+.rx-paper-signature{min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:3px;text-align:right}
+.rx-paper-signature>strong{align-self:flex-end;margin-right:5px}
+.rx-paper-stamp-wrap{position:relative;width:100%;max-width:230px;height:126px;display:flex;justify-content:flex-end;align-items:flex-end}
+.rx-paper-autograph{position:absolute;z-index:2;right:1px;top:-20px;width:min(100%,225px);height:74px;overflow:visible;transform:rotate(-3deg)}
+.rx-paper-autograph path{fill:none;stroke:#263da5;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rx-paper-stamp{position:relative;z-index:1;width:184px;max-width:100%;min-height:83px;padding:19px 7px 5px;border:2px solid #334db5;color:#2944a8;background:rgba(255,255,255,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-1deg);font-family:Arial,sans-serif;line-height:1.2}
+.rx-stamp-clinic{font-size:10px;font-weight:900;letter-spacing:.06em}
+.rx-paper-stamp strong{display:block;max-width:100%;margin:3px 0 1px;font-size:11px;font-weight:900;overflow-wrap:anywhere}
+.rx-paper-stamp>span:not(.rx-stamp-clinic){font-size:9px;font-weight:700;overflow-wrap:anywhere}
+.rx-paper-stamp small{margin-top:3px;font-size:6px;font-weight:900;letter-spacing:.12em}
+.rx-paper-sim-mark{position:absolute;right:12px;bottom:7px;color:#9ba9a2;font:700 7px/1 Arial,sans-serif;letter-spacing:.11em}
+@media(max-width:560px){
+  .rx-prescription-paper{padding:17px 13px 25px;min-height:0;font-size:10px}
+  .rx-paper-clinic h3{font-size:15px}
+  .rx-paper-clinic p{font-size:10px}
+  .rx-paper-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px;padding:12px 0 7px;font-size:9px}
+  .rx-paper-medication{min-height:145px;padding:10px 0}
+  .rx-paper-medication p{font-size:11px}
+  .rx-paper-bottom{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:8px;padding-top:13px}
+  .rx-paper-patient{font-size:9px}
+  .rx-paper-signature{gap:2px;font-size:9px}
+  .rx-paper-stamp-wrap{height:105px;max-width:160px}
+  .rx-paper-autograph{height:60px;top:-22px}
+  .rx-paper-stamp{width:145px;min-height:70px;padding:15px 4px 4px;border-width:1.5px}
+  .rx-stamp-clinic{font-size:8px}
+  .rx-paper-stamp strong{font-size:9px}
+  .rx-paper-stamp>span:not(.rx-stamp-clinic){font-size:8px}
+  .rx-paper-stamp small{font-size:5px}
+  .rx-paper-sim-mark{font-size:5px;right:7px;bottom:5px}
+}
 .rx-sim-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}
 .rx-feedback{margin-top:14px;padding:16px;border:1px solid #dcebe4;border-radius:16px;background:#fff;box-shadow:0 8px 22px rgba(43,76,73,.05)}
 .rx-feedback[hidden]{display:none}

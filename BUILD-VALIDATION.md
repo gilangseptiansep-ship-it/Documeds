@@ -1,20 +1,30 @@
-# DocuMeds v28 — Build Validation
+# Build Validation — DocuMeds v30 (Diabetes Infographics)
 
 Tanggal: 7 Desember 2026
+Basis proyek: DocuMeds v29
 
-## Cakupan perubahan
-- Struktur dashboard diselaraskan dengan kode UI referensi pengguna (sidebar fixed 256 px, grup navigasi, topbar pencarian/tanggal/notifikasi/profil, hero dan kartu statistik).
-- Shared UI shell dipasang pada halaman Drug & Dose Lab, Exam Center, Visual Learning, serta 13 halaman materi/template.
-- Mode embed Exam Center tidak menambahkan sidebar kedua dan menyembunyikan header internal saat ditampilkan di Recall Cards/Quiz Arena.
-- Emote/mood DOKI dan teks motivasi dipertahankan.
+## Perubahan
+- 5 infografis yang diunggah pengguna disalin tanpa modifikasi ke `assets/images/infographics/`.
+- Lokasi integrasi:
+  - `materials/preclinical/endokrinologi.html` → Visual Lab → regulasi glukosa normal.
+  - `materials/clinical/diabetes-melitus-tipe-1.html` → Quick Learn → infografik DM tipe 1.
+  - `materials/clinical/diabetes-melitus-tipe-2.html` → Quick Learn → mekanisme DM2 dan perbandingan DM1/DM2.
+  - `materials/clinical/komplikasi-kronis-diabetes.html` → Quick Learn → komplikasi mikro/makrovaskular.
+- 4 halaman menggunakan stylesheet bersama `assets/css/documeds-infographics.css`.
+- Semua gambar memiliki alt text, caption, lazy loading, dan link ukuran penuh.
+- Catatan edukasi membatasi interpretasi angka glukosa, usia onset DM2, pilihan terapi, dan target HbA1c.
 
-## Pemeriksaan otomatis
-- 17 dokumen HTML aktif diperiksa: tidak ditemukan ID duplikat atau referensi lokal CSS/JS yang hilang.
-- 21 file JSON berhasil diparse.
-- Seluruh JavaScript di `assets/js/` dan file script root lulus `node --check`.
-- Seluruh referensi `getElementById()` pada script utama ditemukan di DOM `index.html`.
-- 16 halaman eksternal menggunakan stylesheet dan script shared shell; halaman Exam Center mendeteksi `?embed=1` dan tidak membuat shell ganda.
-- 18 aset pada `assets/doki/` tidak diubah; seluruh folder data dan bank soal tetap dipertahankan.
+## Pemeriksaan statis
+- 5/5 file WebP valid dan dapat dibaca.
+- 4/4 halaman yang diubah berhasil diparse dengan HTML parser.
+- Tidak ditemukan ID HTML ganda pada empat halaman yang diubah.
+- Semua gambar yang ditanam memiliki alt text, figcaption, dan tautan ukuran penuh.
+- Semua referensi lokal baru (gambar dan CSS) ditemukan.
+- 23/23 file JSON berhasil diparse.
+- Semua file JavaScript di `assets/js/` lulus `node --check`.
+- Konten gambar asli tidak diedit; aset DOKI dan kode fitur lain tidak disentuh.
 
-## Batasan verifikasi
-Browser headless tidak dapat mengakses server lokal pada lingkungan eksekusi (akses localhost/file diblokir oleh kebijakan lingkungan). Karena itu screenshot dan uji visual real-browser tidak diklaim lulus. Setelah ZIP diunggah ke GitHub Pages, periksa sidebar desktop, hamburger mobile, pencarian, navigasi ke halaman materi, serta tampilan embed Quiz/Recall.
+## Batas pengujian
+- Uji visual Playwright/Chromium dicoba melalui server lokal, tetapi navigasi ditolak oleh lingkungan (`ERR_BLOCKED_BY_ADMINISTRATOR`).
+- Karena itu, screenshot browser, zoom gambar, dan tampilan di GitHub Pages masih perlu diperiksa setelah deploy.
+- Sumber pembuat dan lisensi distribusi gambar tidak disertakan bersama unggahan. Pastikan hak distribusi sudah dimiliki sebelum repository dipublikasikan secara terbuka.

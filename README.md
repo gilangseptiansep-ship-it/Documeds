@@ -1,11 +1,14 @@
-## Update v29
-Materi DM tipe 1 mendapat penjelasan mekanisme gejala yang lebih mudah dipahami, istilah interaktif (tap-to-explain), dan progres membaca. Konten inti DOKI/diagnosis/tatalaksana yang ada dipertahankan.
-
 # Documeds
 
-> Pembaruan terbaru: **v28** — Penerapan ulang struktur UI berdasarkan kode referensi pengguna: sidebar tetap di kiri dengan grup Learning Space/Perpustakaan/Ujian, topbar berisi pencarian/tanggal/notifikasi/profil, serta dashboard hero dan kartu statistik seperti referensi. Layout yang sama diterapkan pada halaman katalog obat, Exam Center, Visual Learning, dan seluruh materi. Emote DOKI dan pesan penyemangatnya dipertahankan; fitur belajar serta data DocuMeds tetap digunakan.
+> Pembaruan terbaru: **v30** — Integrasi lima infografis diabetes pada materi Preclinical dan Clinical. UI referensi dari v28 tetap digunakan; emote DOKI dan pesan penyemangat dipertahankan. Dasar UI sebelumnya: sidebar tetap di kiri dengan grup Learning Space/Perpustakaan/Ujian, topbar berisi pencarian/tanggal/notifikasi/profil, serta dashboard hero dan kartu statistik seperti referensi. Layout yang sama diterapkan pada halaman katalog obat, Exam Center, Visual Learning, dan seluruh materi. Emote DOKI dan pesan penyemangatnya dipertahankan; fitur belajar serta data DocuMeds tetap digunakan.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
+
+## Pembaruan terbaru — v30
+Lima infografis diabetes yang diunggah pengguna telah ditambahkan ke materi terkait: regulasi glukosa pada Preclinical Visual Lab; perbandingan DM1/DM2, infografis DM1, DM2, dan komplikasi kronis pada halaman Clinical masing-masing. Gambar disimpan lokal, responsif, lazy-loaded, dan dapat dibuka ukuran penuh. Catatan klinis di bawah gambar menjelaskan penyederhanaan angka/terapi agar tidak dibaca sebagai aturan universal.
+
+## Pembaruan sebelumnya — v29
+Materi DM tipe 1 mendapat penjelasan mekanisme gejala yang lebih mudah dipahami, istilah interaktif (tap-to-explain), dan progres membaca. Konten inti DOKI/diagnosis/tatalaksana yang ada dipertahankan.
 
 > Proyek ini masih dikembangkan bertahap. Konten yang tersedia belum mewakili seluruh materi kedokteran atau seluruh cakupan UKMPPD.
 

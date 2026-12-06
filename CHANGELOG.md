@@ -1,3 +1,9 @@
+## v30 — Integrasi infografis diabetes dari pengguna (7 Desember 2026)
+- Menambahkan lima infografis lokal ke lokasi materi yang relevan: regulasi glukosa normal (Preclinical Visual Lab), perbandingan normal/DM1/DM2, mekanisme DM2, DM1, dan komplikasi kronis DM.
+- Infografis ditampilkan responsif, menggunakan lazy loading, teks alternatif, caption, dan tautan untuk membuka gambar ukuran penuh.
+- Menambahkan catatan klinis di bawah visual untuk mencegah pembacaan simplifikasi secara literal: rentang glukosa 70–130 mg/dL, usia onset DM2, pemilihan metformin/obat kardiorenal, dan target HbA1c.
+- Menjaga gambar unggahan tetap utuh; tidak melakukan edit pada infografis. Konten rinci, tatalaksana, dan sumber pada materi utama tetap menjadi rujukan penjelasan.
+
 
 ## v29 — Integrasi materi DM tipe 1 dari referensi tambahan
 - Mengambil pendekatan penjelasan sebab-akibat gejala (poliuria, polidipsia, polifagia/penurunan BB) dan mengintegrasikannya ke Deep Learn tanpa menduplikasi materi yang sudah ada.

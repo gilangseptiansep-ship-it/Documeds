@@ -1,0 +1,14 @@
+/* DocuMeds · user-supplied diabetes infographics */
+.documeds-infographic-card{overflow:hidden}
+.documeds-infographic-card .documeds-infographic-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.documeds-infographic-card .documeds-infographic-heading h2{margin:0 0 6px}
+.documeds-infographic-card .documeds-infographic-heading p{margin:0;color:var(--muted,#657a78);font-size:.9rem}
+.documeds-infographic{margin:15px 0 10px;padding:9px;border:1px solid var(--line,#dce9e2);border-radius:16px;background:#fbfefc}
+.documeds-infographic__link{display:block;border-radius:12px;background:#fff;overflow:hidden;cursor:zoom-in;outline-offset:3px}
+.documeds-infographic-card .documeds-infographic__link img{display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:0 auto;border:0;border-radius:12px;padding:0;background:#fff;box-shadow:none}
+.documeds-infographic figcaption{font-size:.78rem;line-height:1.55;color:var(--muted,#657a78);margin:9px 3px 2px}
+.documeds-infographic__open{display:inline-flex;align-items:center;gap:5px;margin:4px 3px 2px;font-size:.78rem;font-weight:800;color:var(--teal,#168a78)}
+.documeds-infographic-note{margin:12px 0 2px;padding:12px 14px;border-left:4px solid #e7bd50;border-radius:0 12px 12px 0;background:#fff8e7;color:#66552d;font-size:.84rem;line-height:1.6}
+.documeds-infographic-note strong{color:#765d20}
+.documeds-infographic-note a{font-weight:800}
+@media(max-width:640px){.documeds-infographic{padding:6px;margin:12px 0}.documeds-infographic-card .documeds-infographic-heading h2{font-size:1.12rem}.documeds-infographic figcaption{font-size:.74rem}.documeds-infographic-note{font-size:.8rem;padding:10px 11px}}

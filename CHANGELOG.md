@@ -333,3 +333,15 @@
 - Mempertahankan progres Mind Map DM pada key sebelumnya (`diabetesMapProgress`/`diabetesMapQuiz`) dan memisahkan progres Preclinical (`mindMapProgress-glucose-homeostasis`). ID Recall untuk peta baru diberi namespace terpisah.
 - Mempertahankan modal Quick View, akses keyboard, pencarian, mini quiz, penandaan learned/review, dan integrasi Recall Cards/My Notes.
 - Uji statis: semua JavaScript lolos `node --check`, seluruh JSON valid, halaman HTML tidak memiliki ID duplikat, dan rujukan CSS/JS serta tautan halaman lokal yang diperiksa tersedia. Uji Chromium interaktif tidak berhasil diselesaikan dalam lingkungan ini; perlu uji visual setelah dipasang di GitHub Pages.
+
+
+## v34 — Responsive layout audit and spacing corrections (7 Desember 2026)
+- Menambahkan `assets/css/layout-audit-v34.css` ke halaman aktif, template materi, dan demo visual untuk mengunci overflow horizontal, memperbaiki lebar konten, membatasi kartu/gambar, dan mengadaptasi grid terhadap lebar layar.
+- Menyamakan breakpoint navigasi tablet di 1100 px. Dashboard dan halaman standalone kini menutup sidebar dengan overlay; menu dapat ditutup dengan klik di luar atau tombol Escape.
+- Memperbaiki progress bar materi yang sebelumnya menghitung lebar sidebar dua kali sehingga bergeser pada halaman bershell.
+- Mind Map Library kini menggunakan `reference-shell.js`, sehingga sidebar dan topbar konsisten dengan halaman modul lain.
+- Daftar isi materi dan navigasi unit berubah menjadi strip horizontal saat layout dua kolom mulai terlalu sempit; tabel tetap dapat digulir di kontainernya sendiri.
+- Mengurangi tinggi awal iframe Quiz/Recall dan menurunkan batas minimum resize agar tidak menyisakan ruang kosong setelah tinggi konten dilaporkan.
+- Mengurangi `min-height` detail panel Katalog Obat dan mengatur ulang sticky panel agar tidak tertutup topbar.
+- Mempertahankan semua data, bank soal, Mind Map si DOKI, dan infografis DMG serta MODY/LADA di materi Clinical lengkap.
+- Validasi sintaks JavaScript, parsing CSS, JSON, ID HTML, dan referensi lokal wajib dijalankan sebelum rilis. Pengujian browser visual masih memerlukan verifikasi manual karena lingkungan pengembangan memblokir Chromium.

@@ -93,10 +93,26 @@
   });
 
   const toggle = document.getElementById('referenceMenuToggle');
-  toggle?.addEventListener('click', () => sidebar.classList.toggle('open'));
-  document.addEventListener('click', event => {
-    if (window.innerWidth <= 900 && sidebar.classList.contains('open') && !event.target.closest('#referenceSidebar') && !event.target.closest('#referenceMenuToggle')) sidebar.classList.remove('open');
+  toggle?.addEventListener('click', () => {
+    const isOpen = sidebar.classList.toggle('open');
+    document.body.classList.toggle('reference-nav-open', isOpen);
+    toggle.setAttribute('aria-expanded', String(isOpen));
   });
+  document.addEventListener('click', event => {
+    if (window.innerWidth <= 1100 && sidebar.classList.contains('open') && !event.target.closest('#referenceSidebar') && !event.target.closest('#referenceMenuToggle')) {
+      sidebar.classList.remove('open');
+      document.body.classList.remove('reference-nav-open');
+      toggle?.setAttribute('aria-expanded','false');
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && sidebar.classList.contains('open')) {
+      sidebar.classList.remove('open');
+      document.body.classList.remove('reference-nav-open');
+      toggle?.setAttribute('aria-expanded','false');
+    }
+  });
+
   sidebar.querySelectorAll('[data-library-mode]').forEach(link => link.addEventListener('click', () => {
     try { sessionStorage.setItem('documeds.lastLibraryMode', link.dataset.libraryMode); } catch (_) {}
   }));

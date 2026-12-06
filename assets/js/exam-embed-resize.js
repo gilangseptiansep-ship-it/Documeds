@@ -8,7 +8,7 @@ window.addEventListener('message', function (event) {
   if (!['quiz', 'recall'].includes(data.view) || !Number.isFinite(data.height)) return;
   const frame = document.querySelector(`iframe[data-exam-embed="${data.view}"]`);
   if (!frame) return;
-  const nextHeight = Math.max(850, Math.min(Math.ceil(data.height), 12000));
+  const nextHeight = Math.max(360, Math.min(Math.ceil(data.height), 12000));
   const previousHeight = Number(frame.dataset.appliedHeight || 0);
   if (Math.abs(nextHeight - previousHeight) < 2) return;
   frame.dataset.appliedHeight = String(nextHeight);

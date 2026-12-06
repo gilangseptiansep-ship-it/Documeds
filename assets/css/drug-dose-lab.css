@@ -64,7 +64,7 @@
 .catalog-system-tab.active{background:linear-gradient(130deg,#e8f6ed,#eef4fc);border-color:#9ed0b6;box-shadow:0 4px 14px #3b8b6b12}
 .clinical-drug-library{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.65fr);gap:13px;align-items:start}
 .catalog-condition-panel,.catalog-condition-detail{min-width:0;background:#fff;border:1px solid #e0ebe5;border-radius:18px;box-shadow:0 5px 18px #24494a06}
-.catalog-condition-panel{padding:13px;position:sticky;top:16px;max-height:690px;overflow:auto}
+.catalog-condition-panel{padding:13px;position:sticky;top:84px;max-height:calc(100vh - 108px);overflow:auto}
 .catalog-panel-title{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 3px 10px;border-bottom:1px solid #edf2ee;color:#385d55;font-size:.84rem}
 .catalog-panel-title span{font-size:.69rem;color:#889691;background:#f3f7f4;padding:3px 7px;border-radius:999px}
 .catalog-condition-list{display:grid;gap:5px;padding-top:8px}
@@ -73,7 +73,7 @@
 .catalog-condition-item small{font-size:.63rem;color:#8b9b94;white-space:nowrap}
 .catalog-condition-item:hover{background:#f6faf7;color:#2f715f}
 .catalog-condition-item.active{background:#e9f6ed;color:#276c59;box-shadow:inset 3px 0 #57a886}
-.catalog-condition-detail{padding:17px;min-height:360px}
+.catalog-condition-detail{padding:17px;min-height:220px}
 .catalog-selected-condition{padding-bottom:12px;border-bottom:1px solid #edf2ee}
 .catalog-selected-condition h3{font-size:1.18rem;letter-spacing:-.025em;margin:4px 0;color:#294e49}
 .catalog-selected-condition p{font-size:.78rem;color:#7b8b85;margin:0}

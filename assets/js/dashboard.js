@@ -477,6 +477,8 @@
     const libraryCrumb = currentMode === "preclinical" ? "Preclinical Library" : "Clinical Library";
     document.getElementById("crumbText").textContent=label||({home:"Beranda",planner:"Study Planner",library:libraryCrumb,ukmppd:"UKMPPD Prep",daily:"Daily Dose",recall:"Recall Cards",quiz:"Quiz Arena",prescription:"Simulasi Resep",mynotes:"My Notes"}[page]||"Documeds");
     document.getElementById("sidebar").classList.remove("open");
+    document.body.classList.remove("dashboard-nav-open");
+    document.getElementById("menuToggle")?.setAttribute("aria-expanded", "false");
     window.scrollTo({top:0,behavior:"smooth"});
   }
   document.querySelectorAll("[data-page]").forEach(button => button.addEventListener("click", () => {
@@ -494,7 +496,28 @@
     const page=button.dataset.page; showPage(page);
   }));
   document.querySelectorAll("[data-go]").forEach(button=>button.addEventListener("click",()=>showPage(button.dataset.go)));
-  document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("sidebar").classList.toggle("open"));
+  const dashboardSidebar = document.getElementById("sidebar");
+  const dashboardMenuToggle = document.getElementById("menuToggle");
+  dashboardMenuToggle.addEventListener("click",()=>{
+    const isOpen = dashboardSidebar.classList.toggle("open");
+    document.body.classList.toggle("dashboard-nav-open", isOpen);
+    dashboardMenuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+  document.addEventListener("click",event=>{
+    if(window.innerWidth<=1100 && dashboardSidebar.classList.contains("open") &&
+       !event.target.closest("#sidebar") && !event.target.closest("#menuToggle")){
+      dashboardSidebar.classList.remove("open");
+      document.body.classList.remove("dashboard-nav-open");
+      dashboardMenuToggle.setAttribute("aria-expanded","false");
+    }
+  });
+  document.addEventListener("keydown",event=>{
+    if(event.key==="Escape" && dashboardSidebar.classList.contains("open")){
+      dashboardSidebar.classList.remove("open");
+      document.body.classList.remove("dashboard-nav-open");
+      dashboardMenuToggle.setAttribute("aria-expanded","false");
+    }
+  });
   document.getElementById("nameButton").addEventListener("click",()=>{
     const next=prompt("DOKI mau manggil kamu siapa? 😊", name);
     if (next && next.trim()) { name=next.trim().slice(0,35); write("name",name); document.getElementById("nameDisplay").textContent=name; const topName=document.getElementById("topProfileName"); if(topName) topName.textContent=name; document.dispatchEvent(new CustomEvent("documeds:namechange",{detail:{name}})); toast("Sapaan kamu sudah diperbarui!"); }

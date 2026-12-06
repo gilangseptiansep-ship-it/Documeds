@@ -1,0 +1,282 @@
+/*
+  DOCUMEDS RESPONSIVE LAYOUT AUDIT · v34
+  Shared layout corrections for the dashboard, standalone modules,
+  Clinical/Preclinical articles, Mind Map library and embedded Exam Center.
+  Presentational only: learning data, DOKI assets and clinical content are unchanged.
+*/
+:root{
+  --documeds-sidebar-width:256px;
+  --documeds-content-gutter:clamp(14px,2.2vw,34px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;scroll-padding-top:88px}
+body{width:100%;max-width:100%;min-width:0;overflow-x:clip}
+img,picture,video,iframe,svg,canvas{max-width:100%}
+main,section,article,aside,header,footer,nav,form,fieldset,.card,.panel,.content,.wrap,.drug-shell,.dm-wrap,.diabetes-map-main,.mm-hub-main,.reference-content{min-width:0}
+pre,code,td,th,p,li,h1,h2,h3,h4,a,strong,span{overflow-wrap:break-word}
+.reference-shell-enabled .dm-map-node,.reference-shell-enabled .mm-hub-card,.reference-shell-enabled .catalog-condition-item{overflow-wrap:anywhere}
+input,select,textarea,button{max-width:100%}
+button,a{touch-action:manipulation}
+
+/* The standalone shell consumes the remaining viewport after the fixed sidebar. */
+body.reference-shell-enabled{padding-left:var(--documeds-sidebar-width);min-width:0}
+body.reference-shell-enabled>main{
+  width:100%!important;
+  max-width:1600px!important;
+  min-width:0!important;
+  margin:0 auto!important;
+  padding:clamp(15px,2.1vw,30px) clamp(14px,2.2vw,36px) 40px!important;
+}
+body.reference-shell-enabled>footer{width:100%;max-width:1600px;margin:0 auto;padding-inline:clamp(14px,2.2vw,36px)!important}
+body.reference-shell-enabled .ref-app-topbar{min-width:0}
+body.reference-shell-enabled .ref-app-topbar>div:first-child{min-width:0;flex:1 1 auto}
+body.reference-shell-enabled .ref-app-topbar .ref-search{min-width:0;width:min(360px,100%)}
+body.reference-shell-enabled .ref-app-topbar .ref-search input{min-width:0}
+body.reference-shell-enabled .ref-app-sidebar{min-width:0}
+
+/* Articles: keep the reading column generous; move the TOC above content before it becomes cramped. */
+body.reference-shell-enabled .layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(205px,238px);
+  gap:clamp(14px,1.7vw,22px);
+  align-items:start;
+}
+body.reference-shell-enabled .content,
+body.reference-shell-enabled .layout>*{min-width:0;max-width:100%}
+body.reference-shell-enabled .toc,
+body.reference-shell-enabled .side{min-width:0;max-width:100%}
+body.reference-shell-enabled .toc{top:84px;max-height:calc(100vh - 104px);overflow:auto}
+body.reference-shell-enabled .toc-links{min-width:0}
+body.reference-shell-enabled .content .card,
+body.reference-shell-enabled .content .panel,
+body.reference-shell-enabled .content .doki-friendly,
+body.reference-shell-enabled .content .doki-six-layer,
+body.reference-shell-enabled .content .deep-accordion{min-width:0;max-width:100%}
+body.reference-shell-enabled .figure img,
+body.reference-shell-enabled .documeds-infographic img,
+body.reference-shell-enabled .dm-added-infographic img{max-width:100%;height:auto}
+body.reference-shell-enabled .table-wrap{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+body.reference-shell-enabled .table-wrap table{width:100%;min-width:520px}
+
+/* Endocrine unit navigation: prevent tall side columns and allow a horizontal unit strip. */
+body.reference-shell-enabled .side .unit-nav,
+body.reference-shell-enabled .unit-nav{min-width:0;max-width:100%}
+body.reference-shell-enabled .unit-btn{min-width:0;max-width:100%;overflow-wrap:anywhere}
+
+/* Drug catalogue: sticky list clears the shared top bar; detail panel grows only with its content. */
+body.reference-shell-enabled .catalog-condition-panel{top:84px;max-height:calc(100vh - 108px)}
+body.reference-shell-enabled .catalog-condition-detail{min-height:160px}
+body.reference-shell-enabled .drug-section{min-width:0}
+body.reference-shell-enabled .catalog-search-row,
+body.reference-shell-enabled .catalog-search-row>*{min-width:0;max-width:100%}
+body.reference-shell-enabled .catalog-system-tabs{max-width:100%;overscroll-behavior-x:contain}
+
+/* Diabetes map and Mind Map shelf: avoid narrow fixed canvas and preserve readable branch cards. */
+body.reference-shell-enabled .diabetes-map-main,
+body.reference-shell-enabled .mm-hub-main,
+body.reference-shell-enabled .dm-wrap{width:100%;max-width:none;margin-inline:auto}
+body.reference-shell-enabled .dm-map-branch-grid,
+body.reference-shell-enabled .mm-hub-grid{min-width:0}
+body.reference-shell-enabled .dm-map-branch,
+body.reference-shell-enabled .dm-map-node,
+body.reference-shell-enabled .mm-hub-card{min-width:0}
+body.reference-shell-enabled .dm-map-node{overflow-wrap:anywhere}
+
+/* Progress indicator previously counted the sidebar twice. The shell already offsets body content. */
+body.reference-shell-enabled .material-reading-progress{
+  position:sticky;
+  top:68px;
+  display:block;
+  width:100%!important;
+  margin-left:0!important;
+}
+
+/* Dashboard: content should use the available canvas without fixed iframe whitespace. */
+.reference-content{width:100%;max-width:1600px;margin-inline:auto;min-width:0}
+.reference-content>*{min-width:0}
+.reference-content .two-col,
+.reference-content .hero-grid,
+.reference-content .quick-grid,
+.reference-content .stat-grid,
+.reference-content .home-feature-grid{min-width:0}
+.reference-content .card,.reference-content .stat,.reference-content .quick{min-width:0;max-width:100%}
+.learning-embed-shell{min-width:0;max-width:100%;padding:10px}
+.learning-engine-frame{
+  display:block;
+  width:100%;
+  height:540px;
+  min-height:360px;
+  max-width:100%;
+  border:0;
+  border-radius:13px;
+  background:#f8fbf8;
+  overflow-anchor:none;
+}
+
+/* Dashboard and standalone modules share the same tablet navigation breakpoint. */
+@media(max-width:1100px){
+  .app{grid-template-columns:minmax(0,1fr)!important}
+  .app>.sidebar{
+    position:fixed!important;left:0!important;top:0!important;bottom:0!important;
+    width:256px!important;height:100vh!important;min-height:100vh!important;
+    transform:translateX(-105%);transition:transform .25s ease;
+    z-index:80!important;box-shadow:8px 0 28px rgba(31,41,55,.12)!important;
+  }
+  .app>.sidebar.open{transform:translateX(0)}
+  .app>.main{margin-left:0!important;min-width:0;width:100%;padding:0!important}
+  .app .mobile-menu{display:inline-flex;align-items:center;justify-content:center}
+  body.dashboard-nav-open::before,
+  body.reference-nav-open::before{
+    content:"";position:fixed;inset:0;background:rgba(31,41,55,.28);
+    z-index:65;backdrop-filter:blur(1px);
+  }
+  body.reference-shell-enabled{padding-left:0!important}
+  body.reference-shell-enabled .ref-app-sidebar{transform:translateX(-105%);transition:transform .25s ease;z-index:70}
+  body.reference-shell-enabled .ref-app-sidebar.open{transform:translateX(0)}
+  body.reference-shell-enabled .ref-app-topbar .ref-menu-toggle{display:inline-grid;place-items:center}
+  body.reference-shell-enabled>main{padding:18px clamp(14px,2.5vw,26px) 36px!important}
+  body.reference-shell-enabled>footer{padding-inline:clamp(14px,2.5vw,26px)!important}
+}
+
+/* Responsive breakpoint accounts for the shell's 256px sidebar, not just the module viewport. */
+@media(max-width:1180px){
+  body.reference-shell-enabled .layout{grid-template-columns:minmax(0,1fr);gap:14px}
+  body.reference-shell-enabled .toc,
+  body.reference-shell-enabled .side{position:static!important;top:auto!important;width:100%;max-height:none!important;overflow:visible!important;order:-1}
+  body.reference-shell-enabled .toc{padding:11px 13px;margin:0 0 2px}
+  body.reference-shell-enabled .toc h3{margin:0 0 7px}
+  body.reference-shell-enabled .toc-links,
+  body.reference-shell-enabled .unit-nav{
+    display:flex!important;
+    flex-wrap:nowrap;
+    align-items:center;
+    gap:7px;
+    max-width:100%;
+    overflow-x:auto;
+    overflow-y:hidden;
+    padding:2px 2px 6px;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+  }
+  body.reference-shell-enabled .toc-links a,
+  body.reference-shell-enabled .unit-nav a,
+  body.reference-shell-enabled .unit-nav button{flex:0 0 auto;white-space:nowrap}
+  body.reference-shell-enabled .catalog-condition-panel{position:static;max-height:260px}
+}
+
+/* Collapse the sidebar slightly earlier so tablet-sized pages do not inherit a squeezed content area. */
+@media(max-width:1100px){
+  body.reference-shell-enabled{padding-left:0!important}
+  body.reference-shell-enabled .ref-app-sidebar{transform:translateX(-105%);transition:transform .25s ease}
+  body.reference-shell-enabled .ref-app-sidebar.open{transform:translateX(0)}
+  body.reference-shell-enabled .ref-app-topbar .ref-menu-toggle{display:inline-grid;place-items:center}
+  body.reference-shell-enabled>main{padding:18px clamp(14px,2.5vw,26px) 36px!important}
+  body.reference-shell-enabled>footer{padding-inline:clamp(14px,2.5vw,26px)!important}
+  body.reference-shell-enabled .catalog-condition-panel{position:static;max-height:260px}
+}
+
+@media(max-width:760px){
+  html{scroll-padding-top:70px}
+  body.reference-shell-enabled>main{padding:15px 13px 30px!important}
+  body.reference-shell-enabled>footer{padding-inline:13px!important}
+  body.reference-shell-enabled .ref-app-topbar{min-height:58px;padding:8px 11px;gap:8px}
+  body.reference-shell-enabled .ref-app-topbar>div:first-child{gap:8px}
+  body.reference-shell-enabled .ref-app-topbar .ref-menu-toggle{width:36px;height:36px;flex:0 0 36px}
+  body.reference-shell-enabled .ref-app-topbar .ref-search{height:38px;width:auto;max-width:none;flex:1 1 auto;padding-inline:9px}
+  body.reference-shell-enabled .ref-app-topbar .ref-date{display:none}
+  body.reference-shell-enabled .ref-app-topbar .ref-profile>span:not(.ref-avatar){display:none}
+  body.reference-shell-enabled .ref-app-topbar .ref-avatar{width:32px;height:32px}
+  body.reference-shell-enabled .ref-app-topbar .ref-notification-button{width:32px;height:32px}
+  body.reference-shell-enabled .material-reading-progress{top:58px}
+  .reference-content{padding:16px 13px 30px}
+  .reference-hero{min-height:0;gap:12px}
+  .reference-stats-grid .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .learning-embed-shell{padding:7px;border-radius:15px}
+  .learning-engine-frame{height:520px;min-height:360px;border-radius:11px}
+  .mm-hub-main,.diabetes-map-main,.drug-shell,.dm-wrap{width:100%;max-width:none}
+  .dm-map-decision-explorers,.dm-map-quiz-grid,.dm-media-grid,.dm-video-demo{grid-template-columns:minmax(0,1fr)}
+  .rx-format-grid,.rx-sim-layout{grid-template-columns:minmax(0,1fr)}
+  .catalog-condition-detail{min-height:150px}
+}
+
+@media(max-width:560px){
+  body.reference-shell-enabled .ref-app-topbar{padding-inline:9px;gap:6px}
+  body.reference-shell-enabled .ref-app-topbar .ref-search{padding-inline:8px}
+  body.reference-shell-enabled .ref-app-topbar .ref-search input{font-size:.74rem}
+  body.reference-shell-enabled .ref-app-topbar .ref-profile{display:none}
+  .reference-content{padding-inline:11px}
+  .reference-hero{padding:16px!important;border-radius:15px!important}
+  .reference-hero .welcome-actions{gap:7px}
+  .reference-hero .welcome-actions .btn{flex:1 1 auto;min-width:0}
+  .section-title{align-items:flex-start;flex-direction:column;gap:6px}
+  .card-head{align-items:flex-start;flex-wrap:wrap}
+  .quick-grid,.grid-2,.grid-3,.calc-grid,.system-drug-grid,.drug-list,.resource-grid,.doki-friendly__grid,.doki-six-layer__grid{grid-template-columns:minmax(0,1fr)}
+  .stat-grid,.reference-stats-grid .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .learning-engine-frame{height:480px;min-height:360px}
+  .dm-map-progress-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dm-map-branch-grid{grid-template-columns:minmax(0,1fr)}
+  .dm-map-node-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mm-hub-toolbar{align-items:stretch;flex-direction:column}
+  .mm-hub-grid{grid-template-columns:minmax(0,1fr)}
+  .dm-visual-index-grid,.dm-curated-video-list{grid-template-columns:minmax(0,1fr)}
+  .endocrine-source-gallery__grid{grid-template-columns:minmax(0,1fr)}
+  .endocrine-thyroid-compare__grid{grid-template-columns:minmax(0,1fr)}
+  .catalog-condition-list{grid-template-columns:minmax(0,1fr)}
+  .drug-profile-info-grid,.population-grid{grid-template-columns:minmax(0,1fr)}
+  .rx-form-grid.three{grid-template-columns:minmax(0,1fr)}
+  .rx-paper-identities{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .top-actions{gap:6px}
+  .top-actions .btn{min-width:0;white-space:normal}
+}
+
+@media(max-width:390px){
+  body.reference-shell-enabled>main{padding-inline:10px!important}
+  body.reference-shell-enabled>footer{padding-inline:10px!important}
+  .reference-content{padding-inline:9px}
+  .dm-map-node-list{grid-template-columns:minmax(0,1fr)}
+  .dm-map-modal-actions{grid-template-columns:minmax(0,1fr)}
+  .dm-map-modal-actions .dm-map-btn:last-child{grid-column:auto}
+  .rx-paper-identities{grid-template-columns:minmax(0,1fr)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
+
+/* Final compactness and fit guards for cards, forms and wide content blocks. */
+body.reference-shell-enabled .card,
+body.reference-shell-enabled .panel,
+body.reference-shell-enabled .section-card,
+body.reference-shell-enabled .resource,
+body.reference-shell-enabled .dm-card,
+body.reference-shell-enabled .drug-section,
+body.reference-shell-enabled .rx-sim-form-card,
+body.reference-shell-enabled .rx-live-preview{max-width:100%;min-width:0}
+body.reference-shell-enabled .grid-2,
+body.reference-shell-enabled .grid-3,
+body.reference-shell-enabled .quick-grid,
+body.reference-shell-enabled .resource-grid,
+body.reference-shell-enabled .doki-six-layer__grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+body.reference-shell-enabled .reference-hero,
+body.reference-shell-enabled .hero,
+body.reference-shell-enabled .drug-hero,
+body.reference-shell-enabled .dm-hero{min-width:0;max-width:100%}
+body.reference-shell-enabled .figure,
+body.reference-shell-enabled figure{min-width:0;max-width:100%}
+body.reference-shell-enabled .figure img,
+body.reference-shell-enabled figure img{display:block;width:100%;height:auto;object-fit:contain}
+@media(max-width:1100px){
+  .app .hero-grid,.app .two-col{grid-template-columns:minmax(0,1fr)}
+  .app .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .app>.main .topbar{align-items:flex-start;flex-wrap:wrap;gap:9px}
+  .app>.main .topbar .top-left{min-width:0;flex:1 1 100%}
+  .app>.main .topbar .top-actions{min-width:0;max-width:100%;flex-wrap:wrap}
+  .app .catalog-layout{grid-template-columns:minmax(0,1fr)}
+  .app .catalog-sidebar{position:static;max-height:none}
+  .app .category-list{display:flex;max-width:100%;overflow-x:auto;gap:7px;padding-bottom:6px}
+  .app .category-btn{flex:0 0 auto;white-space:nowrap}
+  .app .two-col{grid-template-columns:minmax(0,1fr)}
+}

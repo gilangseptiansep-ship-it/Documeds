@@ -220,3 +220,8 @@ Drug Lab disusun sebagai katalog sistem organ → penyakit → obat. Indeks nama
 - Tampilan halaman materi dibuat konsisten tanpa mengubah susunan atau isi klinis, sumber, ilustrasi, diagram, bank soal, atau mekanisme pembelajaran.
 - **DOKI dipertahankan sepenuhnya:** karakter dan mood board, animasi, sapaan, kartu DOKI, DOKI 6-Lapis, Memory Lab, Kamus DOKI, serta DOKI Random Challenge tidak diganti atau dihapus. Aset pada `assets/doki/`, kode JavaScript, dan data aplikasi dipertahankan.
 - Referensi UI yang ditempel hanya berupa potongan dashboard; angka statistik dummy, nama profil contoh, dan konten mockup tidak disalin ke aplikasi. Struktur fungsional DocuMeds tetap menjadi sumber utama.
+
+
+## v31 — Diabetes Mellitus Interactive Learning Map
+
+Buka **Peta Diabetes** dari sidebar / Clinical Library untuk menjelajahi tujuh cabang belajar (konsep dasar, diagnosis, tatalaksana, algoritma pengobatan, komplikasi, hipoglikemia, dan KAD/HHS) dengan 65 node interaktif. Setiap node menyediakan quick view dan tautan ke materi lengkap yang sudah ada. Progress disimpan dalam `documeds.v1.*`; konsep dapat ditambahkan ke Recall Cards dan My Notes. Lihat `docs/DIABETES-INTERACTIVE-LEARNING-MAP-v31.md` untuk struktur, sumber, dan batas penggunaan medis.

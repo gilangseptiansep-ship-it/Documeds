@@ -301,3 +301,14 @@
 - Mempertahankan struktur, konten, logika, dan alur yang sudah ada. Tidak menyalin data dummy dashboard referensi ke aplikasi.
 - Mempertahankan karakter DOKI dan semua mood/ekspresi, gambar resmi, animasi, sapaan, Memory Lab, DOKI 6-Lapis, Kamus DOKI, serta DOKI Random Challenge. Tidak ada aset DOKI, JavaScript aplikasi, atau data konten yang diganti.
 - Menambahkan validasi UI global, stylesheet lokal bersama, dan dokumentasi v27.
+
+
+## v31 — Diabetes Mellitus Interactive Learning Map (7 Desember 2026)
+- Menambahkan `pages/diabetes-learning-map.html` sebagai peta belajar besar Diabetes Mellitus dengan tujuh cabang dan 65 node yang bisa diklik.
+- Node membuka quick view dengan penjelasan sederhana, mekanisme, analogi, DOKI Memory Tip, Clinical Pearl, dan tautan ke materi lengkap yang sudah tersedia.
+- Menambahkan pencarian konsep, node sebelumnya/berikutnya, navigasi keyboard, modal aksesibel, progress eksplorasi, penanda learned/review, mini clinical challenge, serta dua decision explorer untuk diagnosis dan pertimbangan terapi DM2.
+- Menggunakan penyimpanan `documeds.v1.*` yang telah digunakan aplikasi; konsep dapat ditambahkan ke Recall Center dan My Notes tanpa membuat database baru. Exam Center membaca kartu Recall tambahan dari peta.
+- Menambahkan tautan dari sidebar, Clinical Library, materi Clinical Diabetes, dan halaman Preclinical Endokrin.
+- Menyertakan lima infografis diabetes dari unggahan pengguna serta dua ilustrasi vektor internal untuk hipoglikemia dan KAD/HHS; sumber lain dibuat sebagai flow-node interaktif, bukan gambar sumber yang tidak tersedia.
+- Diagnosis dan prediabetes diselaraskan dengan ADA 2026; PERKENI 2019 diberi label historis dan dipisahkan dari PERKENI 2024/ADA 2026; DKA/HHS mengacu pada konsensus 2024.
+- Dosis emergensi tidak diperlakukan sebagai order otomatis. Jalur dewasa dan pediatrik dipisahkan serta diberi batas edukasi dan protokol.

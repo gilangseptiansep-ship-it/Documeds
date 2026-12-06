@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Peta belajar interaktif Diabetes Mellitus DocuMeds: konsep dasar, diagnosis, tatalaksana, obat, algoritma terapi, komplikasi, hipoglikemia, KAD, dan HHS.">
+  <meta name="theme-color" content="#e8f5ef">
+  <title>Diabetes Mellitus · Interactive Learning Map | DocuMeds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../assets/css/documeds-ui-refresh.css">
+  <link rel="stylesheet" href="../assets/css/reference-ui.css">
+  <link rel="stylesheet" href="../assets/css/documeds-signature.css">
+  <link rel="stylesheet" href="../assets/css/diabetes-learning-map.css">
+</head>
+<body class="diabetes-map-page">
+  <main class="diabetes-map-main">
+    <div class="dm-breadcrumb"><a href="../index.html#page-home">Home</a><span>›</span><a href="../index.html#page-library">Clinical Library</a><span>›</span><a href="../materials/clinical/diabetes-melitus-tipe-2.html">Endokrinologi</a><span>›</span><strong>Diabetes Mellitus</strong></div>
+
+    <section class="dm-map-hero">
+      <div class="dm-map-hero-copy">
+        <span class="dm-map-eyebrow">CLICK A CONCEPT · UNDERSTAND THE WHY · GO DEEPER</span>
+        <h1>Diabetes Mellitus<br><span>Interactive Learning Map</span></h1>
+        <p>Mulai dari konsep paling dasar, lanjut ke diagnosis dan obat, sampai alur kegawatdaruratan. Pilih bagian pada bagan untuk membuka penjelasan singkat DOKI atau masuk ke materi lengkap DocuMeds.</p>
+        <div class="dm-map-hero-actions">
+          <a class="dm-map-btn primary" href="#interactive-map"><i class="fa fa-sitemap"></i> Jelajahi bagan besar</a>
+          <a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html#quick-overview"><i class="fa fa-book-open"></i> Mulai dari materi DM</a>
+        </div>
+      </div>
+      <div class="dm-map-hero-mascot">
+        <img src="../assets/doki/doki-focused.png" alt="DOKI siap menemani belajar diabetes" loading="lazy">
+        <div class="dm-map-doki-bubble">Klik satu konsep dulu, ya! Kita pahami pelan-pelan. 💚</div>
+      </div>
+    </section>
+
+    <section class="dm-map-progress card" aria-label="Progres belajar Diabetes Mellitus">
+      <div class="dm-map-progress-main">
+        <div><span class="dm-map-eyebrow">YOUR LEARNING JOURNEY</span><h2>Perjalanan belajarmu</h2><p>Progres tersimpan di browser ini. Kamu bisa kembali kapan saja.</p></div>
+        <div class="dm-map-progress-percent" id="dmMapProgressPercent">0%</div>
+      </div>
+      <div class="dm-map-progress-track"><span id="dmMapProgressFill"></span></div>
+      <div class="dm-map-progress-stats">
+        <div><strong id="dmMapExplored">0</strong><span>konsep dibuka</span></div>
+        <div><strong id="dmMapLearned">0</strong><span>ditandai dipelajari</span></div>
+        <div><strong id="dmMapFullOpened">0</strong><span>materi lengkap dibuka</span></div>
+        <div><strong id="dmMapQuizScore">—</strong><span>hasil mini quiz terakhir</span></div>
+      </div>
+    </section>
+
+    <section class="dm-map-toolbar" id="interactive-map">
+      <div class="dm-map-toolbar-heading"><div><span class="dm-map-eyebrow">THE BIG PICTURE</span><h2>Bagan besar Diabetes Mellitus</h2><p>Tujuh cabang utama. Setiap kotak kecil dapat diklik.</p></div><span class="dm-map-count" id="dmMapNodeCount">65 konsep interaktif</span></div>
+      <label class="dm-map-search"><i class="fa fa-search" aria-hidden="true"></i><input id="dmMapSearch" type="search" placeholder="Cari konsep: HbA1c, metformin, DKA, nefropati…" autocomplete="off"><button id="dmMapClearSearch" type="button" aria-label="Hapus pencarian" hidden>×</button></label>
+      <div class="dm-map-legend"><span><i class="legend-dot mint"></i> Konsep</span><span><i class="legend-dot sky"></i> Diagnosis</span><span><i class="legend-dot gold"></i> Obat</span><span><i class="legend-dot lavender"></i> Algoritma</span><span><i class="legend-dot coral"></i> Komplikasi</span><span><i class="legend-dot red"></i> Hipoglikemia</span><span><i class="legend-dot teal"></i> KAD &amp; HHS</span></div>
+    </section>
+
+    <section class="dm-map-canvas" aria-label="Bagan interaktif tujuh cabang Diabetes Mellitus">
+      <svg class="dm-map-connectors" id="dmMapConnectors" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <div class="dm-map-root" id="dmMapRoot">
+        <span class="dm-map-root-icon">🩺</span>
+        <div><span class="dm-map-root-kicker">PUSAT PEMBELAJARAN</span><strong>DIABETES MELLITUS</strong><small>Konsep → Diagnosis → Terapi → Komplikasi</small></div>
+        <span class="dm-map-root-doki">DOKI 💚</span>
+      </div>
+      <div class="dm-map-branch-grid" id="dmMapBranchGrid" aria-live="polite">
+        <div class="dm-map-loading"><span class="dm-map-spinner"></span><strong>Menyiapkan peta belajar…</strong><small>Konsep diabetes sedang dimuat.</small></div>
+      </div>
+      <p class="dm-map-no-results" id="dmMapNoResults" hidden>Tidak ada konsep yang cocok. Coba kata kunci lain, ya.</p>
+    </section>
+
+    <section class="dm-map-decision-explorers">
+      <article class="dm-map-decision card" id="dmMapDiagnosticExplorer">
+        <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">INTERACTIVE DECISION PATH</span><h2>Mulai dari jalur diagnosis</h2><p>Pilih keadaan klinis untuk melihat alur pemeriksaan yang sesuai. Ini alat belajar, bukan pengganti penilaian pasien.</p></div><img src="../assets/doki/doki-focused.png" alt="DOKI menilai petunjuk klinis" loading="lazy"></div>
+        <div class="dm-map-choice-row" role="group" aria-label="Gejala klasik hiperglikemia"><span>Apakah pasien memiliki gejala klasik atau krisis hiperglikemik?</span><button type="button" data-dm-diagnosis-branch="yes" aria-pressed="false">Ya</button><button type="button" data-dm-diagnosis-branch="no" aria-pressed="false">Tidak / belum jelas</button></div>
+        <div class="dm-map-decision-result" id="dmMapDiagnosticResult" aria-live="polite"><strong>Pilih salah satu jalur di atas.</strong><p>Gejala klasik meliputi poliuria, polidipsia, penurunan berat badan yang tidak dapat dijelaskan, atau gambaran krisis hiperglikemik.</p></div>
+      </article>
+      <article class="dm-map-decision card" id="dmMapTherapyExplorer">
+        <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">GUIDELINE UPDATE · EDUCATIONAL PATHWAY</span><h2>Jelajahi pertimbangan terapi DM tipe 2</h2><p>Pilih faktor yang mengubah prioritas terapi. Hasilnya berupa prinsip belajar, bukan resep pasien.</p></div><img src="../assets/doki/doki-book.png" alt="DOKI belajar farmakologi" loading="lazy"></div>
+        <div class="dm-map-choice-group"><div class="dm-map-choice-row" role="group" aria-label="Komorbid kardiorenal"><span>ASCVD, gagal jantung, atau CKD?</span><button type="button" data-dm-therapy-comorbidity="yes" aria-pressed="false">Ada</button><button type="button" data-dm-therapy-comorbidity="no" aria-pressed="false">Tidak diketahui / tidak ada</button></div><div class="dm-map-choice-row" role="group" aria-label="Hiperglikemia berat"><span>Hiperglikemia berat, gejala katabolik, atau gejala nyata?</span><button type="button" data-dm-therapy-severe="yes" aria-pressed="false">Ada</button><button type="button" data-dm-therapy-severe="no" aria-pressed="false">Tidak</button></div></div>
+        <div class="dm-map-decision-result" id="dmMapTherapyResult" aria-live="polite"><strong>Belum ada skenario yang dipilih.</strong><p>Pilih kedua kelompok faktor untuk melihat bagaimana komorbid dan derajat hiperglikemia memengaruhi jalur pembelajaran terapi.</p></div>
+      </article>
+    </section>
+
+    <section class="dm-map-decision card" id="dmMapDecisionLab">
+      <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">TRY YOUR CLINICAL REASONING</span><h2>Mini Clinical Challenge</h2><p>Latih pemahaman dari bagan diagnosis dan kegawatdaruratan.</p></div><img src="../assets/doki/doki-focused.png" alt="DOKI sedang berpikir" loading="lazy"></div>
+      <div class="dm-map-quiz-grid" id="dmMapQuizGrid"></div>
+      <div class="dm-map-quiz-summary" id="dmMapQuizSummary" aria-live="polite">Jawab mini case untuk melihat pembahasan dan menyimpan hasil latihan.</div>
+    </section>
+
+    <section class="dm-map-reference card">
+      <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">VISUAL SOURCE &amp; READING</span><h2>Visual pendamping materi</h2><p>Infografis yang kamu kirim tetap tersedia; diagram yang tidak memiliki file sumber dibuat sebagai bagan interaktif DocuMeds.</p></div><img src="../assets/doki/doki-book.png" alt="DOKI membawa buku" loading="lazy"></div>
+      <div class="dm-map-visual-grid">
+        <a class="dm-map-visual-item" href="../assets/images/infographics/normal-glucose-regulation-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/normal-glucose-regulation-doki.webp" alt="Regulasi gula darah normal bersama DOKI" loading="lazy"><span>Regulasi glukosa normal</span><small>Preclinical · Homeostasis</small></a>
+        <a class="dm-map-visual-item" href="../assets/images/infographics/dm1-dm2-comparison-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm1-dm2-comparison-doki.webp" alt="Perbandingan kondisi normal, DM tipe 1 dan tipe 2" loading="lazy"><span>Normal · DM1 · DM2</span><small>Konsep dasar</small></a>
+        <a class="dm-map-visual-item" href="../assets/images/infographics/dm1-education-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm1-education-doki.webp" alt="Infografis Diabetes Melitus tipe 1" loading="lazy"><span>Diabetes tipe 1</span><small>Autoimunitas · Insulin</small></a>
+        <a class="dm-map-visual-item" href="../assets/images/infographics/dm2-pathophysiology-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm2-pathophysiology-doki.webp" alt="Infografis Diabetes Melitus tipe 2" loading="lazy"><span>Diabetes tipe 2</span><small>Resistensi insulin</small></a>
+        <a class="dm-map-visual-item" href="../assets/images/infographics/dm-complications-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm-complications-doki.webp" alt="Infografis komplikasi diabetes" loading="lazy"><span>Komplikasi diabetes</span><small>Mikro · Makrovaskular</small></a>
+        <a class="dm-map-visual-item dm-map-vector-visual" href="../assets/illustrations/hypoglycemia-first-aid.svg" target="_blank" rel="noopener"><img src="../assets/illustrations/hypoglycemia-first-aid.svg" alt="Diagram vektor pertolongan pertama hipoglikemia" loading="lazy"><span>Alur hipoglikemia</span><small>Diagram vektor DocuMeds</small></a>
+        <a class="dm-map-visual-item dm-map-vector-visual" href="../assets/illustrations/dka-hhs-comparison.svg" target="_blank" rel="noopener"><img src="../assets/illustrations/dka-hhs-comparison.svg" alt="Diagram vektor perbandingan DKA dan HHS" loading="lazy"><span>KAD vs HHS</span><small>Diagram vektor DocuMeds</small></a>
+      </div>
+      <p class="dm-map-source-note"><strong>Catatan sumber:</strong> lima infografis yang tersedia pada paket unggahan digunakan tanpa mengubah gambar. Dua alur lain (hipoglikemia dan KAD/HHS) menggunakan ilustrasi vektor internal DocuMeds. Bagan diagnosis, farmakologi, dan algoritma terapi dibuat sebagai node interaktif berdasarkan isi brief dan sumber pedoman yang ditautkan di bawah.</p>
+    </section>
+
+    <section class="dm-map-guidelines card">
+      <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">MEDICAL CONTENT CHECK</span><h2>Pedoman dan sumber utama</h2><p>Angka dan prinsip klinis yang ditampilkan pada peta diberi konteks sumber serta tahun.</p></div></div>
+      <div class="dm-map-guideline-grid">
+        <a href="https://doi.org/10.2337/dc26-S002" target="_blank" rel="noopener"><strong>ADA Standards of Care 2026 · Diagnosis &amp; Classification</strong><span>Kriteria diagnosis, prediabetes, klasifikasi, dan konfirmasi hasil.</span><small>Buka pedoman ↗</small></a>
+        <a href="https://doi.org/10.2337/dc26-S009" target="_blank" rel="noopener"><strong>ADA Standards of Care 2026 · Pharmacologic Approaches</strong><span>Pemilihan obat DM2, terapi berbasis komorbid, dan intensifikasi.</span><small>Buka pedoman ↗</small></a>
+        <a href="https://doi.org/10.2337/dc26-S006" target="_blank" rel="noopener"><strong>ADA Standards of Care 2026 · Hypoglycemia</strong><span>Level hipoglikemia, aturan 15–15, dan glukagon.</span><small>Buka pedoman ↗</small></a>
+        <a href="https://pbperkeni.or.id/wp-content/uploads/2025/08/DMT2-2024-Protected.pdf" target="_blank" rel="noopener"><strong>PERKENI · Pedoman DMT2 Indonesia 2024</strong><span>Algoritma target kardiorenal dan kendali glikemik/berat badan.</span><small>Buka pedoman ↗</small></a>
+        <a href="https://doi.org/10.2337/dci24-0032" target="_blank" rel="noopener"><strong>Consensus Report · DKA &amp; HHS 2024</strong><span>Kriteria diagnosis dan prinsip tatalaksana krisis hiperglikemik dewasa.</span><small>Buka konsensus ↗</small></a>
+      </div>
+      <div class="dm-map-history-note"><strong>Algoritma PERKENI 2019:</strong> dipertahankan sebagai referensi historis sesuai catatan belajar, tetapi tidak ditampilkan sebagai rekomendasi terkini. Bagian “Guideline Update” memisahkan prinsip PERKENI 2024 dan ADA 2026. Keputusan pasien nyata tetap memerlukan penilaian klinis dan protokol fasilitas.</div>
+    </section>
+
+    <div class="dm-map-footer-actions"><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-1.html">Materi DM Tipe 1</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html">Materi DM Tipe 2</a><a class="dm-map-btn secondary" href="../pages/drug-dose-lab.html">Katalog Obat</a><a class="dm-map-btn primary" href="../index.html#page-library">Kembali ke Clinical Library</a></div>
+  </main>
+
+  <div class="dm-map-modal-backdrop" id="dmMapModalBackdrop" hidden></div>
+  <section class="dm-map-modal" id="dmMapQuickView" role="dialog" aria-modal="true" aria-labelledby="dmMapModalTitle" aria-describedby="dmMapModalQuick" hidden>
+    <div class="dm-map-modal-top"><span class="dm-map-modal-tag" id="dmMapModalTag">KONSEP</span><button type="button" class="dm-map-modal-close" id="dmMapModalClose" aria-label="Tutup penjelasan">×</button></div>
+    <div class="dm-map-modal-title-row"><div class="dm-map-modal-icon" id="dmMapModalIcon">🧠</div><div class="dm-map-modal-heading"><h2 id="dmMapModalTitle">Judul konsep</h2><p id="dmMapModalCategory">Kategori</p></div><img class="dm-map-modal-doki" id="dmMapDokiMood" src="../assets/doki/doki-focused.png" alt="DOKI menemani belajar" loading="lazy"></div>
+    <div class="dm-map-modal-content">
+      <div class="dm-map-modal-art" id="dmMapModalArt" hidden></div>
+      <article class="dm-map-modal-block"><span>QUICK EXPLANATION</span><p id="dmMapModalQuick"></p></article>
+      <article class="dm-map-modal-block"><span>KENAPA BISA TERJADI?</span><p id="dmMapModalWhy"></p></article>
+      <article class="dm-map-modal-analogy"><strong>💡 Bayangkan begini</strong><p id="dmMapModalAnalogy"></p></article>
+      <article class="dm-map-modal-memory"><strong>💚 DOKI MEMORY TIP</strong><p id="dmMapModalMemory"></p></article>
+      <article class="dm-map-modal-pearl"><strong>🎯 UKMPPD / CLINICAL PEARL</strong><p id="dmMapModalPearl"></p><small id="dmMapModalKeywords"></small></article>
+    </div>
+    <div class="dm-map-modal-actions"><button type="button" class="dm-map-btn secondary" id="dmMapSaveReview"><i class="fa fa-bookmark-o"></i> Tandai untuk diulang</button><button type="button" class="dm-map-btn soft" id="dmMapMarkLearned"><i class="fa fa-check"></i> Tandai dipelajari</button><button type="button" class="dm-map-btn secondary" id="dmMapAddRecall"><i class="fa fa-clone"></i> Tambah ke Recall</button><button type="button" class="dm-map-btn secondary" id="dmMapAddNote"><i class="fa fa-sticky-note-o"></i> Simpan ke My Notes</button><a class="dm-map-btn primary" id="dmMapReadFull" href="#"><i class="fa fa-book-open"></i> Baca materi lengkap</a></div><div class="dm-map-modal-stepper"><button type="button" id="dmMapPrevNode" class="dm-map-step-button">← Konsep sebelumnya</button><button type="button" id="dmMapNextNode" class="dm-map-step-button">Konsep berikutnya →</button></div>
+    <p class="dm-map-modal-status" id="dmMapModalStatus" aria-live="polite"></p>
+  </section>
+
+  <footer class="documeds-signature" aria-label="Identitas dan hak cipta Documeds">
+    <div class="documeds-signature__inner"><div><div class="documeds-signature__brand">documeds.</div><div class="documeds-signature__tagline">Learn a little, grow a lot ♡</div></div><div class="documeds-signature__owner">Developed by <strong>dr. Gilang Septian, MMRS</strong><div class="documeds-signature__social"><a href="https://www.instagram.com/angah_gilang/" target="_blank" rel="noopener noreferrer">Instagram @angah_gilang</a><a href="https://www.tiktok.com/@gilang__septian" target="_blank" rel="noopener noreferrer">TikTok @gilang__septian</a></div><small class="documeds-signature__legal">© 2026 DOCUMEDS · Materi edukasi untuk mahasiswa kedokteran; bukan pengganti penilaian klinis.</small></div></div>
+    <p class="documeds-signature__note">Peta belajar ini adalah alat edukasi. Algoritma dosis emergensi pada pasien nyata harus mengikuti pedoman terkini, kondisi pasien, supervisi, dan protokol fasilitas.</p>
+  </footer>
+  <script defer src="../assets/js/diabetes-learning-map.js"></script>
+  <script defer src="../assets/js/reference-shell.js"></script>
+</body>
+</html>

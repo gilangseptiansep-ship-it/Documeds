@@ -1,0 +1,23 @@
+/* DM1 sample integration: reading progress and tap-to-explain terms */
+.material-reading-progress{position:sticky;top:68px;z-index:55;margin-left:256px;width:calc(100% - 256px);height:4px;background:#e5e7eb;overflow:hidden}
+.material-reading-progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#10B981,#0EA5E9);transition:width .12s linear}
+.dm1-immunology-note{margin:14px 0;border-radius:14px}
+.dm1-symptom-mechanisms{margin-top:18px}
+.dm1-symptom-mechanisms>h3{font-size:1.08rem;margin:4px 0 8px}
+.dm1-mechanism-grid{margin-top:12px;align-items:stretch}
+.dm1-mechanism-grid .quick-item{height:100%;font-size:.87rem;line-height:1.65}
+.dm1-mechanism-grid .quick-item p{margin:7px 0}
+.term-highlight{display:inline;border:0;border-bottom:1px dashed #0EA5E9;border-radius:0;background:transparent;color:#0284c7;padding:0 1px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none}
+.term-highlight:hover{color:#0369a1;border-bottom-style:solid}
+.term-highlight:focus-visible{outline:2px solid rgba(14,165,233,.42);outline-offset:3px;border-radius:3px}
+.dm-term-dialog{width:min(520px,calc(100% - 28px));max-width:520px;border:1px solid #dbe8ed;border-radius:18px;padding:0;background:#fff;color:#1f2937;box-shadow:0 22px 70px rgba(15,23,42,.24)}
+.dm-term-dialog::backdrop{background:rgba(15,23,42,.48);backdrop-filter:blur(3px)}
+.dm-term-dialog__inner{padding:22px 22px 18px}
+.dm-term-dialog__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dm-term-dialog__eyebrow{margin:0;color:#0d9488;font-size:.68rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+.dm-term-dialog__close{width:34px;height:34px;border:0;border-radius:10px;background:#f3f4f6;color:#4b5563;font-size:1.1rem}
+.dm-term-dialog h2{margin:12px 0 8px;color:#1f2937;font-size:1.35rem;line-height:1.25}
+.dm-term-dialog__description{margin:0;color:#52616b;font-size:.93rem;line-height:1.7}
+.dm-term-dialog__hint{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:#ecfdf5;color:#176b55;font-size:.78rem}
+@media(max-width:900px){.material-reading-progress{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){.material-reading-progress span{transition:none}}

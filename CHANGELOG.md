@@ -1,3 +1,10 @@
+
+## v29 — Integrasi materi DM tipe 1 dari referensi tambahan
+- Mengambil pendekatan penjelasan sebab-akibat gejala (poliuria, polidipsia, polifagia/penurunan BB) dan mengintegrasikannya ke Deep Learn tanpa menduplikasi materi yang sudah ada.
+- Menambahkan istilah interaktif yang dapat diketuk untuk membuka penjelasan singkat, serta indikator progres membaca pada halaman materi.
+- Memperjelas bahwa autoantibodi merupakan penanda autoimunitas; tidak tepat menyederhanakannya sebagai satu-satunya penyebab langsung destruksi sel beta.
+- Menandai bahwa angka kerusakan 80% bukan ambang universal dan honeymoon/remisi parsial terjadi setelah diagnosis/terapi, bukan fase sebelum gejala.
+- Tidak mengganti DOKI 6-Lapis, materi diagnosis, tatalaksana, dosis, clinical case, atau bank soal yang sudah ada.
 # Changelog
 
 ## v28 — Penerapan UI referensi ke seluruh DocuMeds (7 Desember 2026)

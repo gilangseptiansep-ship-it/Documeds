@@ -1,5 +1,16 @@
 # Changelog
 
+## v28 — Penerapan UI referensi ke seluruh DocuMeds (7 Desember 2026)
+
+- Mengganti struktur sidebar utama mengikuti kode referensi: logo DOCUMEDS, grup Learning Space, Perpustakaan, dan Ujian, dengan item navigasi yang terhubung ke fitur DocuMeds yang sudah ada.
+- Mengubah topbar menjadi pencarian materi, tanggal lokal, notifikasi, dan profil; pencarian dapat membuka menu atau heading yang cocok.
+- Menyusun ulang hero dashboard dan empat kartu statistik mengikuti struktur referensi; emote DOKI tetap menjadi ilustrasi utama dan pesan penyemangat DOKI tetap ditampilkan.
+- Menata kartu, tombol, tab, input, dan section-intro secara konsisten sesuai palet emerald, sky, gold, coral, lavender serta font Plus Jakarta Sans dari referensi.
+- Menambahkan shared navigation shell untuk Drug & Dose Lab/Katalog Obat, Exam Center, Visual Learning, dan seluruh halaman materi preclinical/clinical agar layout sidebar dan topbar konsisten.
+- Menyembunyikan topbar internal Exam Center saat mode embed supaya tidak muncul header ganda di Recall Cards dan Quiz Arena.
+- Mempertahankan bank soal, data, konten materi, fitur resep multi-obat, progres belajar, seluruh 18 aset DOKI, mood dan teks penyemangat.
+- Pengujian statis JavaScript, JSON, ID HTML, serta referensi CSS/JS lokal lulus. Pengujian browser otomatis tidak dapat diselesaikan karena akses browser ke server lokal diblokir oleh lingkungan; verifikasi visual akhir tetap perlu dilakukan di browser/GitHub Pages.
+
 ## v23 — Dashboard, Daily Dose, Clinical Drug Library, dan Simulasi Resep (6 Desember 2026)
 
 - Menyegarkan dashboard agar lebih hidup dan nyaman, serta menambahkan shortcut dan tab Simulasi Resep.

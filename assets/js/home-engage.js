@@ -51,12 +51,12 @@
     if (oldCard) oldCard.remove();
 
     var item = readLastMaterial();
-    var hero = home.querySelector(".hero-grid");
+    var hero = home.querySelector(".home-feature-grid");
     if (!item || !hero || !hero.parentNode) return;
 
     var card = document.createElement("section");
     card.id = CARD_ID;
-    card.className = "dm-continue";
+    card.className = "dm-continue card";
     card.setAttribute("aria-label", "Lanjutkan belajar terakhir");
 
     var icon = document.createElement("span");
@@ -79,7 +79,7 @@
     link.setAttribute("aria-label", "Lanjutkan materi " + item.title);
 
     card.append(icon, copy, link);
-    hero.parentNode.insertBefore(card, hero.nextSibling);
+    hero.insertBefore(card, hero.firstChild);
   }
 
   function updateGreeting() {

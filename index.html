@@ -279,94 +279,107 @@
 
 </style>
   <link rel="stylesheet" href="assets/css/dashboard-v2.css"><link rel="stylesheet" href="assets/css/documeds-signature.css"><link rel="stylesheet" href="assets/css/prescription-sim.css">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/documeds-ui-refresh.css"></head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css"><link rel="stylesheet" href="assets/css/documeds-ui-refresh.css"><link rel="stylesheet" href="assets/css/reference-ui.css"></head>
 <body>
 <div class="app">
-  <aside class="sidebar" id="sidebar">
-    <a class="brand" href="#page-home" data-page="home">
-      <span class="brand-mark">✚</span>
-      <span><span class="brand-name">documeds.</span><span class="brand-sub">learn a little, grow a lot</span></span>
-    </a>
-    <div>
-      <div class="nav-label">Your learning space</div>
-      <nav class="nav-list" aria-label="Navigasi utama">
-        <button class="nav-link active" data-page="home"><span class="ico">🏡</span> Beranda</button>
-        <button class="nav-link" data-page="planner"><span class="ico">🗓️</span> Study Planner</button>
-        <button class="nav-link" data-page="daily"><span class="ico">✨</span> Daily Dose</button>
-        <button class="nav-link" data-page="recall"><span class="ico">🧠</span> Recall Cards</button>
-        <button class="nav-link" data-page="quiz"><span class="ico">🏆</span> Quiz Arena</button>
-        <button class="nav-link" data-page="prescription"><span class="ico">🧾</span> Simulasi Resep</button>
-        <button class="nav-link" data-page="mynotes"><span class="ico">📝</span> My Notes</button>
-      </nav>
+  <aside class="sidebar" id="sidebar" aria-label="Navigasi DocuMeds">
+    <div class="reference-brand-wrap">
+      <a class="brand reference-brand" href="#page-home" data-page="home" aria-label="DocuMeds Beranda">
+        <span class="brand-mark"><i class="fa fa-stethoscope" aria-hidden="true"></i></span>
+        <span><span class="brand-name">DOCUMEDS</span><span class="brand-sub">Belajar Medis Lebih Mudah</span></span>
+      </a>
     </div>
-    <div>
-      <div class="nav-label">Learning libraries</div>
-      <nav class="nav-list" aria-label="Perpustakaan belajar">
-        <button class="nav-link" data-page="library" data-library-mode="preclinical"><span class="ico">📚</span> Preclinical Library</button>
-        <button class="nav-link" data-page="library" data-library-mode="clinical"><span class="ico">🩺</span> Clinical Library</button>
-        <a class="nav-link" href="pages/drug-dose-lab.html"><span class="ico">💊</span> DOKI Drug &amp; Dose Lab</a>
-        <a class="nav-link" href="pages/visual-learning.html"><span class="ico">🖼️</span> Visual Learning</a>
-      </nav>
+
+    <nav class="reference-navigation" aria-label="Navigasi utama">
+      <div class="reference-nav-group">
+        <p class="nav-label">Learning Space</p>
+        <div class="nav-list">
+          <button class="nav-link active" data-page="home"><span class="ico"><i class="fa fa-home"></i></span><span>Beranda</span></button>
+          <button class="nav-link" data-page="planner"><span class="ico"><i class="fa fa-calendar"></i></span><span>Rencana</span></button>
+          <button class="nav-link" data-page="daily"><span class="ico"><i class="fa fa-lightbulb-o"></i></span><span>Harian</span></button>
+          <button class="nav-link" data-page="recall"><span class="ico"><i class="fa fa-clone"></i></span><span>Hafalan</span></button>
+          <button class="nav-link" data-page="quiz"><span class="ico"><i class="fa fa-trophy"></i></span><span>Latihan</span></button>
+          <button class="nav-link" data-page="prescription"><span class="ico"><i class="fa fa-pencil-square-o"></i></span><span>Resep</span></button>
+          <button class="nav-link" data-page="mynotes"><span class="ico"><i class="fa fa-sticky-note-o"></i></span><span>Catatan</span></button>
+        </div>
+      </div>
+
+      <div class="reference-nav-group">
+        <p class="nav-label">Perpustakaan</p>
+        <div class="nav-list">
+          <button class="nav-link" data-page="library" data-library-mode="preclinical"><span class="ico"><i class="fa fa-book"></i></span><span>Preclinical Library</span></button>
+          <button class="nav-link" data-page="library" data-library-mode="clinical"><span class="ico"><i class="fa fa-heartbeat"></i></span><span>Clinical Library</span></button>
+          <a class="nav-link" href="pages/drug-dose-lab.html"><span class="ico"><i class="fa fa-medkit"></i></span><span>Katalog Obat</span></a>
+          <a class="nav-link" href="pages/visual-learning.html"><span class="ico"><i class="fa fa-picture-o"></i></span><span>Visual Learning</span></a>
+        </div>
+      </div>
+
+      <div class="reference-nav-group">
+        <p class="nav-label">Ujian</p>
+        <div class="nav-list">
+          <button class="nav-link" data-page="ukmppd"><span class="ico"><i class="fa fa-graduation-cap"></i></span><span>UKMPPD</span></button>
+          <a class="nav-link" href="pages/exam-center.html"><span class="ico"><i class="fa fa-list-alt"></i></span><span>Exam Center</span></a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="sidebar-note reference-doki-note">
+      <p class="reference-doki-quote">✨ “Semangat, kamu sudah hebat!”</p>
+      <p class="reference-doki-credit">— DOKI</p>
     </div>
-    <div>
-      <div class="nav-label">Exam preparation</div>
-      <nav class="nav-list" aria-label="Persiapan ujian">
-        <button class="nav-link" data-page="ukmppd"><span class="ico">🎯</span> UKMPPD Prep</button>
-        <a class="nav-link" href="pages/exam-center.html"><span class="ico">📝</span> Exam Center</a>
-      </nav>
-    </div>
-    <div class="sidebar-note">
-      <strong>💚 Pelan-pelan juga sampai.</strong>
-      <p>Nggak harus sempurna setiap hari. Yang penting tetap bertumbuh.</p>
-    </div>
-    <div class="sidebar-credit">Dikembangkan oleh<strong>dr. Gilang Septian, MMRS</strong></div>
   </aside>
 
   <main class="main">
-    <header class="topbar">
-      <div class="top-left">
-        <button class="mobile-menu" id="menuToggle" aria-label="Buka menu">☰</button>
-        <span class="crumb">Documeds <span aria-hidden="true">/</span> <strong id="crumbText">Beranda</strong></span>
+    <header class="topbar reference-topbar">
+      <div class="reference-search-wrap">
+        <button class="mobile-menu" id="menuToggle" aria-label="Buka menu"><i class="fa fa-bars"></i></button>
+        <label class="reference-search" for="globalSearch">
+          <i class="fa fa-search" aria-hidden="true"></i>
+          <input id="globalSearch" type="search" placeholder="Cari materi medis..." autocomplete="off" aria-label="Cari menu dan materi medis">
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="reference-search-results" id="globalSearchResults" hidden></div>
       </div>
-      <div class="top-actions">
-        <div class="top-clock" aria-live="off"><span>🕒</span><span><strong id="liveClock">--:--:--</strong><small id="liveDate">Memuat tanggal…</small></span></div>
-        <span class="pill">🌱 Free learning space</span>
-        <div class="avatar" title="Medical student">🩺</div>
+      <div class="top-actions reference-top-actions">
+        <span class="reference-date" id="referenceDateDisplay">Memuat tanggal…</span>
+        <span class="sr-only" id="liveDate">Memuat tanggal…</span><span class="sr-only" id="liveClock">--:--:--</span><span class="sr-only" id="crumbText">Beranda</span>
+        <div class="reference-notification-wrap">
+          <button class="reference-icon-button" id="notificationToggle" type="button" aria-label="Notifikasi" aria-expanded="false"><i class="fa fa-bell-o"></i></button>
+          <div class="reference-notification-panel" id="notificationPanel" hidden><strong>Notifikasi</strong><p>Belum ada notifikasi baru. Tetap semangat belajar! 🌱</p></div>
+        </div>
+        <div class="reference-profile"><span class="reference-avatar"><i class="fa fa-user-md"></i></span><span class="reference-profile-name" id="topProfileName">Medical Student</span></div>
       </div>
     </header>
+    <div class="reference-content">
 
     <!-- HOME -->
     <section class="page active" id="page-home">
-      <div class="welcome">
-        <div>
-          <div class="eyebrow">YOUR LITTLE MEDICAL COMPANION</div>
+      <section class="welcome reference-hero" id="dokiCard">
+        <div class="reference-hero-copy">
+          <div class="eyebrow" id="dokiMoodLabel">DOKI SAYS · MOOD CERIA</div>
           <h1>Hai, <span id="nameDisplay">Future Doctor</span>! 👋</h1>
-          <p>Sudah siap nambah satu ilmu kecil hari ini?</p>
-        </div>
-        <div class="welcome-actions">
-          <button class="btn btn-soft" id="nameButton">✏️ Ganti sapaan</button>
-          <button class="btn btn-primary" data-go="library">Mulai belajar ↗</button>
-        </div>
-      </div>
-
-      <div class="hero-grid">
-        <article class="doki-card" id="dokiCard">
-          <div class="doki-copy">
-            <div class="eyebrow" id="dokiMoodLabel">DOKI SAYS · MOOD CERIA</div>
-            <h2 id="dokiTitle">Haii! Aku DOKI! 💚</h2>
-            <p id="dokiMessage">Teman belajar kamu di Documeds. Yuk, belajar sedikit demi sedikit. Aku temenin!</p>
-            <span class="doki-status" id="dokiStatus">🌱 Mood: semangat</span>
+          <p class="reference-greeting">Yuk kita taklukkan hari ini! Satu langkah kecil setiap hari = perubahan besar.</p>
+          <h2 class="doki-title" id="dokiTitle">Haii! Aku DOKI! 💚</h2>
+          <p class="doki-message" id="dokiMessage">Teman belajar kamu di Documeds. Yuk, belajar sedikit demi sedikit. Aku temenin!</p>
+          <span class="doki-status" id="dokiStatus">🌱 Mood: semangat</span>
+          <div class="welcome-actions">
+            <button class="btn btn-soft" id="nameButton"><i class="fa fa-pencil" aria-hidden="true"></i> Ganti sapaan</button>
+            <button class="btn btn-primary" data-go="library">Mulai Belajar <i class="fa fa-arrow-right" aria-hidden="true"></i></button>
           </div>
-          <div class="doki-image-wrap"><img class="doki-image" id="dokiImage" alt="DOKI tersenyum menyemangati kamu"></div>
-        </article>
+        </div>
+        <div class="doki-image-wrap reference-hero-doki"><img class="doki-image" id="dokiImage" src="assets/doki/doki-main.png" alt="DOKI tersenyum menyemangati kamu"></div>
+      </section>
+
+      <div class="hero-grid reference-stats-grid">
         <div class="stat-grid">
-          <article class="stat"><div class="stat-top"><span>📖 Materi dipelajari</span><span>↗</span></div><div class="stat-value" id="statMaterials">0</div><div class="stat-sub">Topik sudah kamu tandai</div></article>
-          <article class="stat"><div class="stat-top"><span>✅ Target selesai</span><span>↗</span></div><div class="stat-value" id="statTasks">0</div><div class="stat-sub">Checklist planner hari ini</div></article>
-          <article class="stat"><div class="stat-top"><span>🧠 Skor quiz terakhir</span><span>↗</span></div><div class="stat-value" id="statScore">—</div><div class="stat-sub">Nilai latihan terakhirmu</div></article>
-          <article class="stat"><div class="stat-top"><span>🔥 Study streak</span><span>↗</span></div><div class="stat-value" id="statStreak">0 hari</div><div class="stat-sub">Kebiasaan belajar dibangun pelan-pelan</div></article>
+          <article class="stat"><div class="stat-top"><span><i class="fa fa-book"></i> Materi dipelajari</span><span class="stat-label">Total</span></div><div class="stat-value" id="statMaterials">0</div><div class="stat-sub">Topik sudah kamu tandai</div></article>
+          <article class="stat"><div class="stat-top"><span><i class="fa fa-bullseye"></i> Target selesai</span><span class="stat-label">Hari ini</span></div><div class="stat-value" id="statTasks">0</div><div class="stat-sub">Checklist planner hari ini</div></article>
+          <article class="stat"><div class="stat-top"><span><i class="fa fa-star"></i> Skor quiz terakhir</span><span class="stat-label">Latihan</span></div><div class="stat-value" id="statScore">—</div><div class="stat-sub">Nilai latihan terakhirmu</div></article>
+          <article class="stat"><div class="stat-top"><span><i class="fa fa-fire"></i> Study streak</span><span class="stat-label">Beruntun</span></div><div class="stat-value" id="statStreak">0 hari</div><div class="stat-sub">Kebiasaan belajar dibangun pelan-pelan</div></article>
         </div>
       </div>
 
+      <div class="home-feature-grid">
       <article class="card event-card" id="homeEventCard">
         <div class="card-head"><div><div class="daily-kicker">🎯 NEXT BIG MOMENT</div><h3 id="homeEventTitle">Belum ada ujian atau event terjadwal</h3><p class="event-meta" id="homeEventMeta">Tambahkan tanggal ujian atau target penting lewat Study Planner, ya.</p></div><button class="text-link" data-go="planner">Atur event →</button></div>
         <div class="countdown-grid" id="homeCountdown" hidden>
@@ -376,6 +389,7 @@
           <div class="countdown-unit"><strong id="countSeconds">00</strong><span>Detik</span></div>
         </div>
       </article>
+      </div>
 
       <div class="two-col">
         <article class="card daily-card">
@@ -664,10 +678,12 @@
       </div>
     <div class="small-muted" style="margin-top:8px">© 2026 DOCUMEDS · Materi edukasi untuk mahasiswa kedokteran; perlu review akademik/klinis independen.</div>
     </div>
+    </div>
   </main>
 </div>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="assets/js/reference-ui.js" defer></script>
 <script src="assets/js/dashboard.js" defer></script>
 <script src="assets/js/home-engage.js" defer></script>
 <script src="assets/js/prescription-sim.js" defer></script>

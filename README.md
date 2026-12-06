@@ -1,6 +1,6 @@
 # Documeds
 
-> Pembaruan terbaru: **v27** — Penyegaran UI menyeluruh dengan gaya emerald–sky–gold–coral–lavender, font Plus Jakarta Sans, kartu dan navigasi yang lebih konsisten, serta responsivitas yang diseragamkan. Seluruh karakter, mood, aset, dan interaksi DOKI dipertahankan. Fitur multi-obat Simulasi Resep dari v26 tetap tersedia.
+> Pembaruan terbaru: **v28** — Penerapan ulang struktur UI berdasarkan kode referensi pengguna: sidebar tetap di kiri dengan grup Learning Space/Perpustakaan/Ujian, topbar berisi pencarian/tanggal/notifikasi/profil, serta dashboard hero dan kartu statistik seperti referensi. Layout yang sama diterapkan pada halaman katalog obat, Exam Center, Visual Learning, dan seluruh materi. Emote DOKI dan pesan penyemangatnya dipertahankan; fitur belajar serta data DocuMeds tetap digunakan.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
@@ -26,7 +26,7 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 
 ## Fitur yang tersedia
 
-- Dashboard dengan sapaan sesuai waktu, kartu DOKI, statistik belajar, shortcut, dan Medical Daily Dose yang dapat dijelajahi.
+- Dashboard dengan layout referensi terbaru, sidebar berkelompok, topbar pencarian/tanggal/notifikasi/profil, sapaan, emote DOKI, statistik belajar, shortcut, dan Medical Daily Dose yang dapat dijelajahi.
 - Study Planner dengan durasi cepat 3/7/14/30 hari, checklist harian, dan countdown event.
 - Medical Daily Dose berisi 64 clinical pearls yang dapat dicari, dipilih, dan diacak; serta My Notes.
 - Preclinical Library dengan materi Endokrin.
@@ -75,7 +75,9 @@ Documeds/
 |---|---|
 | Mengubah dashboard dan navigasi utama | `index.html` dan `assets/js/dashboard.js` |
 | Menambah micro-interaction dashboard (sapaan, lanjutkan belajar, streak) | `assets/js/home-engage.js` |
-| Mengatur penyegaran visual dashboard | `assets/css/dashboard-v2.css` |
+| Mengatur tampilan dashboard sesuai kode referensi pengguna | `assets/css/reference-ui.css` dan `assets/js/reference-ui.js` |
+| Mengatur sidebar dan topbar pada halaman materi/modul terpisah | `assets/js/reference-shell.js` dan `assets/css/reference-ui.css` |
+| Mengatur penyegaran visual dashboard lama | `assets/css/dashboard-v2.css` |
 | Mengatur sistem desain visual seluruh aplikasi | `assets/css/documeds-ui-refresh.css` |
 | Mengatur tinggi Exam Center yang tertanam di dashboard | `assets/js/exam-embed-resize.js` |
 | Mengatur navigasi halaman materi | `assets/js/navigation.js` |

@@ -1,6 +1,6 @@
 # Documeds
 
-> Pembaruan terbaru: **v26** — Simulasi Resep mendukung beberapa obat dalam satu lembar. Setiap obat memiliki kekuatan, bentuk sediaan, jumlah, dosis, rute, frekuensi, dan signa masing-masing; preview, salin resep, dan penilaian memproses semua baris obat.
+> Pembaruan terbaru: **v27** — Penyegaran UI menyeluruh dengan gaya emerald–sky–gold–coral–lavender, font Plus Jakarta Sans, kartu dan navigasi yang lebih konsisten, serta responsivitas yang diseragamkan. Seluruh karakter, mood, aset, dan interaksi DOKI dipertahankan. Fitur multi-obat Simulasi Resep dari v26 tetap tersedia.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
@@ -76,6 +76,7 @@ Documeds/
 | Mengubah dashboard dan navigasi utama | `index.html` dan `assets/js/dashboard.js` |
 | Menambah micro-interaction dashboard (sapaan, lanjutkan belajar, streak) | `assets/js/home-engage.js` |
 | Mengatur penyegaran visual dashboard | `assets/css/dashboard-v2.css` |
+| Mengatur sistem desain visual seluruh aplikasi | `assets/css/documeds-ui-refresh.css` |
 | Mengatur tinggi Exam Center yang tertanam di dashboard | `assets/js/exam-embed-resize.js` |
 | Mengatur navigasi halaman materi | `assets/js/navigation.js` |
 | Data kurikulum Endokrin | `data/endocrine-curriculum.json` |
@@ -202,3 +203,12 @@ Katalog obat lintas sistem, profil dosis terkurasi, contoh penulisan resep eduka
 Dashboard memiliki shortcut Simulasi Resep, Daily Dose yang bisa dijelajahi, dan preset Study Planner. Simulasi resep memeriksa kelengkapan identitas, bentuk resep, signa, dan kecocokan dengan skenario latihan. Mode kasus terpandu saat ini mencakup dua skenario dewasa; mode bebas dapat dipakai untuk latihan kasus lain.
 
 Drug Lab disusun sebagai katalog sistem organ → penyakit → obat. Indeks nama obat mencakup berbagai bidang, sedangkan profil farmakologi terperinci yang tersedia pada versi ini masih 19 profil Endokrin. Entri indeks tanpa profil terkurasi tidak menampilkan dosis atau detail klinis yang belum ditinjau.
+
+
+## v27 — Penyegaran UI menyeluruh
+
+- Mengadaptasi referensi UI terbaru ke dalam sistem desain bersama: font Plus Jakarta Sans, palet emerald/sky/gold/coral/lavender, latar netral, kartu membulat, bayangan lembut, tombol dan form konsisten, serta elemen navigasi yang lebih jelas.
+- Menerapkan stylesheet bersama ke dashboard dan seluruh halaman aktif: Study Planner, Daily Dose, Recall Cards, Quiz Arena, Simulasi Resep, Preclinical/Clinical Library, DOKI Drug & Dose Lab, Exam Center, Visual Learning, dan template materi.
+- Tampilan halaman materi dibuat konsisten tanpa mengubah susunan atau isi klinis, sumber, ilustrasi, diagram, bank soal, atau mekanisme pembelajaran.
+- **DOKI dipertahankan sepenuhnya:** karakter dan mood board, animasi, sapaan, kartu DOKI, DOKI 6-Lapis, Memory Lab, Kamus DOKI, serta DOKI Random Challenge tidak diganti atau dihapus. Aset pada `assets/doki/`, kode JavaScript, dan data aplikasi dipertahankan.
+- Referensi UI yang ditempel hanya berupa potongan dashboard; angka statistik dummy, nama profil contoh, dan konten mockup tidak disalin ke aplikasi. Struktur fungsional DocuMeds tetap menjadi sumber utama.

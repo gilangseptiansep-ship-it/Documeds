@@ -1,5 +1,3 @@
-# Build Validation — DocuMeds
+# Build Validation — DocuMeds v27
 
-Validasi terbaru tersedia di **`BUILD-VALIDATION-v26.md`**.
-
-Versi v26 menambahkan dukungan beberapa obat dalam satu resep simulasi. Setiap obat memiliki jumlah sediaan dan signa tersendiri; preview, salin resep, dan penilaian membaca seluruh baris obat. Kasus terpandu yang tersedia tetap menggunakan satu obat berkunci, sedangkan mode bebas menerima beberapa obat dan hanya menilai kelengkapan format.
+Latest build: v27 UI refresh. See `BUILD-VALIDATION-v27.md` for detailed scope, DOKI retention checks, static validation, and browser-QA limitations.

@@ -269,3 +269,11 @@
 - Penilaian format memeriksa kelengkapan setiap obat dan membagi bobot bagian obat ke semua entri; pemeriksaan kecocokan kasus memakai struktur `expected.medications[]` agar dapat mendukung skenario berkunci multi-obat di masa mendatang.
 - Skenario terpandu yang tersedia tetap memakai satu obat karena itulah regimen yang dijelaskan di masing-masing kasus. Mode bebas mendukung beberapa obat, tetapi tidak mengklaim menilai ketepatan kombinasi atau dosis klinis secara otomatis.
 - Menambahkan petunjuk singkat pada form bahwa setiap obat memiliki baris R/ dan signa masing-masing.
+
+
+## v27 — Penyegaran UI menyeluruh (7 Desember 2026)
+- Mengadaptasi visual referensi pengguna menjadi sistem desain bersama: Plus Jakarta Sans, palet emerald/sky/gold/coral/lavender, kartu membulat, shadow lembut, tombol dan field yang seragam, navigasi aktif yang lebih jelas, serta header transparan/sticky.
+- Menerapkan `assets/css/documeds-ui-refresh.css` ke dashboard, seluruh halaman standalone, materi Clinical dan Preclinical, template materi, serta demo animasi.
+- Mempertahankan struktur, konten, logika, dan alur yang sudah ada. Tidak menyalin data dummy dashboard referensi ke aplikasi.
+- Mempertahankan karakter DOKI dan semua mood/ekspresi, gambar resmi, animasi, sapaan, Memory Lab, DOKI 6-Lapis, Kamus DOKI, serta DOKI Random Challenge. Tidak ada aset DOKI, JavaScript aplikasi, atau data konten yang diganti.
+- Menambahkan validasi UI global, stylesheet lokal bersama, dan dokumentasi v27.

@@ -1,0 +1,16 @@
+/* User-supplied diabetes visuals · expandable to keep the learning page calm. */
+.dm-added-infographic{margin:16px 0 22px;border:1px solid #dcebe3;border-radius:16px;background:linear-gradient(135deg,#fbfefc,#f5faf7);overflow:hidden;}
+.dm-added-infographic>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;cursor:pointer;list-style:none;color:#315f55;font-weight:850;}
+.dm-added-infographic>summary::-webkit-details-marker{display:none;}
+.dm-added-infographic>summary::after{content:'+';display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#e5f3eb;color:#24775d;font-size:1.1rem;}
+.dm-added-infographic[open]>summary::after{content:'−';}
+.dm-added-infographic>summary small{display:block;font-size:.68rem;font-weight:650;color:#81948b;margin-top:2px;}
+.dm-added-infographic__body{padding:0 13px 13px;border-top:1px solid #e5eee8;}
+.dm-added-infographic__body figure{margin:12px 0 0;padding:8px;border:1px solid #e3ece6;border-radius:13px;background:#fff;}
+.dm-added-infographic__body a{display:block;cursor:zoom-in;}
+.dm-added-infographic__body img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:9px;}
+.dm-added-infographic__body figcaption{margin:9px 3px 2px;color:#687e74;font-size:.76rem;line-height:1.55;}
+.dm-added-infographic__note{margin:10px 0 0;padding:10px 12px;border-left:4px solid #e8c35e;border-radius:0 10px 10px 0;background:#fff8e7;color:#725f34;font-size:.76rem;line-height:1.55;}
+.dm-map-return-link{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border:1px solid #dcebe3;border-radius:999px;background:#fff;color:#28765f;text-decoration:none;font-size:.68rem;font-weight:850;white-space:nowrap;}
+.dm-map-return-link:hover{background:#edf8f1;border-color:#b9ddc8;}
+@media(max-width:620px){.dm-map-return-link{font-size:.6rem;padding:6px 8px}.dm-added-infographic>summary{padding:12px 13px;font-size:.84rem}.dm-added-infographic__body{padding:0 9px 10px}}

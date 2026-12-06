@@ -13,7 +13,7 @@
   const indexUrl = base + 'index.html';
   const currentFile = path.split('/').pop() || '';
   const active = currentFile === 'drug-dose-lab.html' ? 'drug' :
-    currentFile === 'diabetes-learning-map.html' ? 'diabetes' :
+    (currentFile === 'diabetes-learning-map.html' || currentFile === 'mind-map-library.html') ? 'mindmap' :
     currentFile === 'visual-learning.html' ? 'visual' :
     currentFile === 'exam-center.html' ? 'exam' :
     path.includes('/materials/preclinical/') ? 'preclinical' :
@@ -44,7 +44,7 @@
         ${navLink(indexUrl+'#page-library','<i class="fa fa-book"></i>','Preclinical Library','data-library-mode="preclinical"', 'preclinical')}
         ${navLink(indexUrl+'#page-library','<i class="fa fa-heartbeat"></i>','Clinical Library','data-library-mode="clinical"', 'clinical')}
         ${navLink(base+'pages/drug-dose-lab.html','<i class="fa fa-medkit"></i>','Katalog Obat','', 'drug')}
-        ${navLink(base+'pages/diabetes-learning-map.html','<i class="fa fa-sitemap"></i>','Peta Diabetes','', 'diabetes')}
+        ${navLink(base+'pages/mind-map-library.html','<i class="fa fa-sitemap"></i>','Mind Map si DOKI','', 'mindmap')}
         ${navLink(base+'pages/visual-learning.html','<i class="fa fa-picture-o"></i>','Visual Learning','', 'visual')}
       </div></section>
       <section class="ref-nav-group"><p class="ref-nav-label">Ujian</p><div class="ref-nav-list">

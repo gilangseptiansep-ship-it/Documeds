@@ -1,3 +1,12 @@
+## v33 — Perbaikan navigasi Mind Map dan visual DM gestasional/MODY/LADA (7 Desember 2026)
+- Menambahkan tombol kembali berbasis riwayat pada halaman katalog Mind Map dan halaman peta konsep; fallback selalu tersedia jika halaman dibuka langsung.
+- Meneruskan asal navigasi (`clinical-library`, `preclinical-library`, `mind-map-hub`, atau `clinical-material`) agar tombol kembali mengarah ke tempat yang tepat dan mengembalikan konteks dashboard.
+- Menyamakan nama item sidebar menjadi “Mind Map si DOKI”; tidak lagi menampilkan label “Peta Diabetes” untuk halaman peta yang sama. Breadcrumb disederhanakan menjadi Beranda → Mind Map si DOKI → nama peta yang sedang dibuka.
+- Memperbaiki tautan Knowledge Bridge Preclinical agar membuka Mind Map Regulasi Glukosa & Insulin, bukan Mind Map DM.
+- Menambahkan infografis DM Gestasional ke materi DMG, dan infografis DMG/MODY/LADA ke materi diabetes khusus; keduanya ditampilkan dalam accordion yang dapat dibuka serta tautan gambar ukuran penuh.
+- Menambahkan kedua visual sebagai gambar terkait pada node DMG dan Tipe Spesifik Lain di Mind Map DM, serta ke galeri referensi peta.
+- Catatan pendamping menjelaskan bahwa visual adalah ringkasan belajar; kriteria/terapi tetap mengikuti pembahasan lengkap dan konteks pedoman.
+
 ## v30 — Integrasi infografis diabetes dari pengguna (7 Desember 2026)
 - Menambahkan lima infografis lokal ke lokasi materi yang relevan: regulasi glukosa normal (Preclinical Visual Lab), perbandingan normal/DM1/DM2, mekanisme DM2, DM1, dan komplikasi kronis DM.
 - Infografis ditampilkan responsif, menggunakan lazy loading, teks alternatif, caption, dan tautan untuk membuka gambar ukuran penuh.

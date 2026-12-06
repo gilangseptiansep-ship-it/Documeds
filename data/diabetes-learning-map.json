@@ -67,7 +67,8 @@
           "keywords": "Plasenta · TTGO 75 g · postpartum",
           "fullUrl": "../materials/clinical/diabetes-melitus-gestasional.html",
           "category": "Konsep Dasar DM",
-          "doki": "DOKI temani kamu memahami konsep ini satu langkah demi satu langkah. 💚"
+          "doki": "DOKI temani kamu memahami konsep ini satu langkah demi satu langkah. 💚",
+          "image": "../assets/images/infographics/diabetes-gestational-doki.webp"
         },
         {
           "id": "other-types",
@@ -81,7 +82,8 @@
           "keywords": "MODY · LADA · pankreas eksokrin · obat",
           "fullUrl": "../materials/clinical/diabetes-monogenik-mody-lada.html",
           "category": "Konsep Dasar DM",
-          "doki": "DOKI temani kamu memahami konsep ini satu langkah demi satu langkah. 💚"
+          "doki": "DOKI temani kamu memahami konsep ini satu langkah demi satu langkah. 💚",
+          "image": "../assets/images/infographics/diabetes-special-types-gdm-mody-lada-doki.webp"
         },
         {
           "id": "symptoms-4p",

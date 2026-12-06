@@ -442,6 +442,20 @@
     if (heroTitle && data.heroTitle) heroTitle.innerHTML = `${esc(data.heroTitle)}<br><span>Jelajahi bersama DOKI</span>`;
     setText('#dmMapHeroDescription', data.heroDescription);
     setText('#dmMapBreadcrumbCurrent', data.breadcrumbCurrent || data.heroTitle);
+    const from = new URLSearchParams(window.location.search).get('from') || 'mind-map-hub';
+    const returnTargets = {
+      'clinical-library': {href: '../index.html#page-library', label: '← Kembali ke Clinical Library'},
+      'preclinical-library': {href: '../index.html#page-library', label: '← Kembali ke Preclinical Library'},
+      'mind-map-hub': {href: 'mind-map-library.html', label: '← Kembali ke Mind Map si DOKI'},
+      'clinical-material': {href: 'mind-map-library.html', label: '← Kembali ke materi sebelumnya'},
+      'preclinical-material': {href: 'mind-map-library.html', label: '← Kembali ke materi sebelumnya'}
+    };
+    const returnTarget = returnTargets[from] || returnTargets['mind-map-hub'];
+    document.querySelectorAll('[data-mm-return]').forEach(link => {
+      link.setAttribute('href', returnTarget.href);
+      link.textContent = returnTarget.label;
+      link.setAttribute('aria-label', returnTarget.label.replace(/^← /, ''));
+    });
     setText('#dmMapRootTitle', data.rootTitle);
     setText('#dmMapRootSubtitle', data.rootSubtitle);
     setText('#dmMapToolbarTitle', data.toolbarTitle);
@@ -468,8 +482,6 @@
       moreTools.querySelector('summary strong').textContent = 'Mini quiz & catatan belajar';
       moreTools.querySelector('summary small').textContent = 'Latihan singkat untuk menguatkan konsep regulasi glukosa';
     }
-    const footerBack = document.querySelector('.dm-map-footer-actions a[href="../index.html#page-library"]');
-    if (footerBack) footerBack.textContent = data.mapType === 'preclinical' ? 'Kembali ke Preclinical Library' : 'Kembali ke Clinical Library';
     if (data.mapType === 'preclinical') {
       const footer = $('.dm-map-footer-actions');
       if (footer) footer.querySelectorAll('a').forEach(a => { if (a.href.includes('diabetes-melitus-tipe-1.html') || a.href.includes('diabetes-melitus-tipe-2.html') || a.href.includes('drug-dose-lab.html')) a.hidden = true; });

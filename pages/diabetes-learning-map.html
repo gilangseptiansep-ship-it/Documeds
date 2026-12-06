@@ -17,7 +17,7 @@
 </head>
 <body class="diabetes-map-page">
   <main class="diabetes-map-main">
-    <div class="dm-breadcrumb"><a href="../index.html#page-home">Home</a><span>›</span><a href="mind-map-library.html">Mind Map si DOKI</a><span>›</span><a href="../index.html#page-library">Library</a><span>›</span><strong id="dmMapBreadcrumbCurrent">Mind Map DM</strong></div>
+    <nav class="dm-breadcrumb" aria-label="Breadcrumb"><a href="../index.html#page-home">Beranda</a><span>›</span><a href="mind-map-library.html">Mind Map si DOKI</a><span>›</span><strong id="dmMapBreadcrumbCurrent">Mind Map DM</strong><a class="dm-map-return-link" id="dmMapReturnLink" data-mm-return data-smart-back href="mind-map-library.html">← Kembali</a></nav>
 
     <section class="dm-map-hero">
       <div class="dm-map-hero-copy">
@@ -92,6 +92,8 @@
       <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">VISUAL SOURCE &amp; READING</span><h2>Visual pendamping materi</h2><p>Infografis yang kamu kirim tetap tersedia; diagram yang tidak memiliki file sumber dibuat sebagai bagan interaktif DocuMeds.</p></div><img src="../assets/doki/doki-book.png" alt="DOKI membawa buku" loading="lazy"></div>
       <div class="dm-map-visual-grid">
         <a class="dm-map-visual-item" href="../assets/images/infographics/normal-glucose-regulation-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/normal-glucose-regulation-doki.webp" alt="Regulasi gula darah normal bersama DOKI" loading="lazy"><span>Regulasi glukosa normal</span><small>Preclinical · Homeostasis</small></a>
+        <a class="dm-map-visual-item" href="../assets/images/infographics/diabetes-gestational-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/diabetes-gestational-doki.webp" alt="Infografis DOKI tentang diabetes melitus gestasional" loading="lazy"><span>Diabetes gestasional</span><small>Plasenta · TTGO · postpartum</small></a>
+        <a class="dm-map-visual-item" href="../assets/images/infographics/diabetes-special-types-gdm-mody-lada-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/diabetes-special-types-gdm-mody-lada-doki.webp" alt="Infografis DOKI tentang DM gestasional, MODY, dan LADA" loading="lazy"><span>DMG · MODY · LADA</span><small>Diabetes dengan klasifikasi khusus</small></a>
         <a class="dm-map-visual-item" href="../assets/images/infographics/dm1-dm2-comparison-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm1-dm2-comparison-doki.webp" alt="Perbandingan kondisi normal, DM tipe 1 dan tipe 2" loading="lazy"><span>Normal · DM1 · DM2</span><small>Konsep dasar</small></a>
         <a class="dm-map-visual-item" href="../assets/images/infographics/dm1-education-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm1-education-doki.webp" alt="Infografis Diabetes Melitus tipe 1" loading="lazy"><span>Diabetes tipe 1</span><small>Autoimunitas · Insulin</small></a>
         <a class="dm-map-visual-item" href="../assets/images/infographics/dm2-pathophysiology-doki.webp" target="_blank" rel="noopener"><img src="../assets/images/infographics/dm2-pathophysiology-doki.webp" alt="Infografis Diabetes Melitus tipe 2" loading="lazy"><span>Diabetes tipe 2</span><small>Resistensi insulin</small></a>
@@ -115,7 +117,7 @@
     </section>
     </details>
 
-    <div class="dm-map-footer-actions"><a class="dm-map-btn secondary" href="mind-map-library.html">Semua Mind Map si DOKI</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-1.html">Materi DM Tipe 1</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html">Materi DM Tipe 2</a><a class="dm-map-btn secondary" href="../pages/drug-dose-lab.html">Katalog Obat</a><a class="dm-map-btn primary" href="../index.html#page-library">Kembali ke Clinical Library</a></div>
+    <div class="dm-map-footer-actions"><a class="dm-map-btn secondary" href="mind-map-library.html">Semua Mind Map si DOKI</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-1.html">Materi DM Tipe 1</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html">Materi DM Tipe 2</a><a class="dm-map-btn secondary" href="../pages/drug-dose-lab.html">Katalog Obat</a><a class="dm-map-btn primary" id="dmMapFooterBackLink" data-mm-return data-smart-back href="mind-map-library.html">← Kembali</a></div>
   </main>
 
   <div class="dm-map-modal-backdrop" id="dmMapModalBackdrop" hidden></div>
@@ -139,6 +141,7 @@
     <p class="documeds-signature__note">Peta belajar ini adalah alat edukasi. Algoritma dosis emergensi pada pasien nyata harus mengikuti pedoman terkini, kondisi pasien, supervisi, dan protokol fasilitas.</p>
   </footer>
   <script defer src="../assets/js/diabetes-learning-map.js"></script>
+  <script defer src="../assets/js/navigation.js"></script>
   <script defer src="../assets/js/reference-shell.js"></script>
 </body>
 </html>

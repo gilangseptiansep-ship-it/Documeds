@@ -12,7 +12,7 @@
       "conceptCount": 65,
       "branchCount": 7,
       "status": "ready",
-      "href": "diabetes-learning-map.html",
+      "href": "diabetes-learning-map.html?from=mind-map-hub",
       "accent": "mint",
       "icon": "🩺",
       "doki": "DOKI siap menemanimu memahami Diabetes Mellitus."
@@ -27,7 +27,7 @@
       "conceptCount": 17,
       "branchCount": 4,
       "status": "ready",
-      "href": "diabetes-learning-map.html?map=glucose-homeostasis",
+      "href": "diabetes-learning-map.html?map=glucose-homeostasis&from=mind-map-hub",
       "accent": "sky",
       "icon": "🍬",
       "doki": "Yuk pahami cara tubuh menjaga gula darah dari dasar."

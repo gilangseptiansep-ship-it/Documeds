@@ -312,3 +312,15 @@
 - Menyertakan lima infografis diabetes dari unggahan pengguna serta dua ilustrasi vektor internal untuk hipoglikemia dan KAD/HHS; sumber lain dibuat sebagai flow-node interaktif, bukan gambar sumber yang tidak tersedia.
 - Diagnosis dan prediabetes diselaraskan dengan ADA 2026; PERKENI 2019 diberi label historis dan dipisahkan dari PERKENI 2024/ADA 2026; DKA/HHS mengacu pada konsensus 2024.
 - Dosis emergensi tidak diperlakukan sebagai order otomatis. Jalur dewasa dan pediatrik dipisahkan serta diberi batas edukasi dan protokol.
+
+
+## v32 — Mind Map si DOKI (7 Desember 2026)
+- Membuat segmen pusat **Mind Map si DOKI** melalui `pages/mind-map-library.html`, dapat dibuka dari sidebar dan menampilkan katalog berdasarkan kategori Preclinical/Clinical.
+- Menambahkan **Mind Map DM** pada Clinical Library dan **Mind Map Regulasi Glukosa & Insulin** pada Preclinical Library, sehingga peta relevan dapat ditemukan dari dalam bagian materi masing-masing.
+- Memindahkan katalog ke registry `data/doki-mind-maps.json` agar peta baru dapat ditambahkan tanpa membangun ulang sistem katalog.
+- Menggunakan viewer bersama `pages/diabetes-learning-map.html` dengan pemilihan dataset melalui query parameter. Data Preclinical Unit 06 tersedia dalam `data/glucose-homeostasis-map.json` (4 cabang, 17 konsep) dan mengarah ke topik pembelajaran yang sudah ada.
+- Merapikan peta DM: cabang ditampilkan sebagai kartu ringkas yang tertutup pada awalnya; klik cabang untuk membuka node, klik node untuk Quick View. Pencarian otomatis membuka cabang yang cocok. Garis konektor tetap menghubungkan pusat peta dengan cabang.
+- Menyederhanakan visual: mengurangi legenda padat, mengecilkan hero, mempertahankan satu emote DOKI utama, dan memindahkan decision explorer, mini challenge, galeri visual, serta referensi ke panel opsional yang dapat dibuka.
+- Mempertahankan progres Mind Map DM pada key sebelumnya (`diabetesMapProgress`/`diabetesMapQuiz`) dan memisahkan progres Preclinical (`mindMapProgress-glucose-homeostasis`). ID Recall untuk peta baru diberi namespace terpisah.
+- Mempertahankan modal Quick View, akses keyboard, pencarian, mini quiz, penandaan learned/review, dan integrasi Recall Cards/My Notes.
+- Uji statis: semua JavaScript lolos `node --check`, seluruh JSON valid, halaman HTML tidak memiliki ID duplikat, dan rujukan CSS/JS serta tautan halaman lokal yang diperiksa tersedia. Uji Chromium interaktif tidak berhasil diselesaikan dalam lingkungan ini; perlu uji visual setelah dipasang di GitHub Pages.

@@ -13,31 +13,31 @@
   <link rel="stylesheet" href="../assets/css/documeds-ui-refresh.css">
   <link rel="stylesheet" href="../assets/css/reference-ui.css">
   <link rel="stylesheet" href="../assets/css/documeds-signature.css">
-  <link rel="stylesheet" href="../assets/css/diabetes-learning-map.css">
+  <link rel="stylesheet" href="../assets/css/diabetes-learning-map.css"><link rel="stylesheet" href="../assets/css/doki-mindmap-refine.css">
 </head>
 <body class="diabetes-map-page">
   <main class="diabetes-map-main">
-    <div class="dm-breadcrumb"><a href="../index.html#page-home">Home</a><span>›</span><a href="../index.html#page-library">Clinical Library</a><span>›</span><a href="../materials/clinical/diabetes-melitus-tipe-2.html">Endokrinologi</a><span>›</span><strong>Diabetes Mellitus</strong></div>
+    <div class="dm-breadcrumb"><a href="../index.html#page-home">Home</a><span>›</span><a href="mind-map-library.html">Mind Map si DOKI</a><span>›</span><a href="../index.html#page-library">Library</a><span>›</span><strong id="dmMapBreadcrumbCurrent">Mind Map DM</strong></div>
 
     <section class="dm-map-hero">
       <div class="dm-map-hero-copy">
-        <span class="dm-map-eyebrow">CLICK A CONCEPT · UNDERSTAND THE WHY · GO DEEPER</span>
-        <h1>Diabetes Mellitus<br><span>Interactive Learning Map</span></h1>
-        <p>Mulai dari konsep paling dasar, lanjut ke diagnosis dan obat, sampai alur kegawatdaruratan. Pilih bagian pada bagan untuk membuka penjelasan singkat DOKI atau masuk ke materi lengkap DocuMeds.</p>
+        <span class="dm-map-eyebrow" id="dmMapHeroEyebrow">MIND MAP SI DOKI · CLINICAL</span>
+        <h1 id="dmMapHeroTitle">Mind Map DM<br><span>Jelajahi bersama DOKI</span></h1>
+        <p id="dmMapHeroDescription">Lihat gambaran besar Diabetes Mellitus, lalu buka cabang yang ingin kamu pahami. Setiap konsep bisa diklik untuk penjelasan DOKI dan terhubung ke materi lengkap DocuMeds.</p>
         <div class="dm-map-hero-actions">
           <a class="dm-map-btn primary" href="#interactive-map"><i class="fa fa-sitemap"></i> Jelajahi bagan besar</a>
-          <a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html#quick-overview"><i class="fa fa-book-open"></i> Mulai dari materi DM</a>
+          <a class="dm-map-btn secondary" id="dmMapStartMaterial" href="../materials/clinical/diabetes-melitus-tipe-2.html#quick-overview"><i class="fa fa-book-open"></i> Buka materi terkait</a>
         </div>
       </div>
       <div class="dm-map-hero-mascot">
         <img src="../assets/doki/doki-focused.png" alt="DOKI siap menemani belajar diabetes" loading="lazy">
-        <div class="dm-map-doki-bubble">Klik satu konsep dulu, ya! Kita pahami pelan-pelan. 💚</div>
+        <div class="dm-map-doki-bubble" id="dmMapDokiBubble">Klik satu cabang dulu, ya. Kita pahami pelan-pelan. 💚</div>
       </div>
     </section>
 
-    <section class="dm-map-progress card" aria-label="Progres belajar Diabetes Mellitus">
+    <section class="dm-map-progress card" id="dmMapProgressCard" aria-label="Progres Mind Map">
       <div class="dm-map-progress-main">
-        <div><span class="dm-map-eyebrow">YOUR LEARNING JOURNEY</span><h2>Perjalanan belajarmu</h2><p>Progres tersimpan di browser ini. Kamu bisa kembali kapan saja.</p></div>
+        <div><span class="dm-map-eyebrow">YOUR LEARNING JOURNEY</span><h2 id="dmMapProgressHeading">Perjalanan belajarmu</h2><p>Progres tersimpan di browser ini. Kamu bisa kembali kapan saja.</p></div>
         <div class="dm-map-progress-percent" id="dmMapProgressPercent">0%</div>
       </div>
       <div class="dm-map-progress-track"><span id="dmMapProgressFill"></span></div>
@@ -50,16 +50,16 @@
     </section>
 
     <section class="dm-map-toolbar" id="interactive-map">
-      <div class="dm-map-toolbar-heading"><div><span class="dm-map-eyebrow">THE BIG PICTURE</span><h2>Bagan besar Diabetes Mellitus</h2><p>Tujuh cabang utama. Setiap kotak kecil dapat diklik.</p></div><span class="dm-map-count" id="dmMapNodeCount">65 konsep interaktif</span></div>
-      <label class="dm-map-search"><i class="fa fa-search" aria-hidden="true"></i><input id="dmMapSearch" type="search" placeholder="Cari konsep: HbA1c, metformin, DKA, nefropati…" autocomplete="off"><button id="dmMapClearSearch" type="button" aria-label="Hapus pencarian" hidden>×</button></label>
-      <div class="dm-map-legend"><span><i class="legend-dot mint"></i> Konsep</span><span><i class="legend-dot sky"></i> Diagnosis</span><span><i class="legend-dot gold"></i> Obat</span><span><i class="legend-dot lavender"></i> Algoritma</span><span><i class="legend-dot coral"></i> Komplikasi</span><span><i class="legend-dot red"></i> Hipoglikemia</span><span><i class="legend-dot teal"></i> KAD &amp; HHS</span></div>
+      <div class="dm-map-toolbar-heading"><div><span class="dm-map-eyebrow">THE BIG PICTURE</span><h2 id="dmMapToolbarTitle">Peta konsep Diabetes Mellitus</h2><p id="dmMapToolbarDescription">Pilih salah satu cabang. Subkonsep akan muncul setelah cabang dibuka.</p></div><span class="dm-map-count" id="dmMapNodeCount">65 konsep interaktif</span></div>
+      <label class="dm-map-search"><i class="fa fa-search" aria-hidden="true"></i><input id="dmMapSearch" type="search" placeholder="Cari konsep, hormon, atau istilah…" autocomplete="off"><button id="dmMapClearSearch" type="button" aria-label="Hapus pencarian" hidden>×</button></label>
+      <p class="dm-map-map-hint">Buka cabang yang ingin dipelajari. Setiap node bisa diklik untuk membuka penjelasan singkat DOKI.</p>
     </section>
 
-    <section class="dm-map-canvas" aria-label="Bagan interaktif tujuh cabang Diabetes Mellitus">
+    <section class="dm-map-canvas" id="dmMapCanvas" aria-label="Bagan konsep interaktif">
       <svg class="dm-map-connectors" id="dmMapConnectors" aria-hidden="true" preserveAspectRatio="none"></svg>
       <div class="dm-map-root" id="dmMapRoot">
-        <span class="dm-map-root-icon">🩺</span>
-        <div><span class="dm-map-root-kicker">PUSAT PEMBELAJARAN</span><strong>DIABETES MELLITUS</strong><small>Konsep → Diagnosis → Terapi → Komplikasi</small></div>
+        <span class="dm-map-root-icon" id="dmMapRootIcon">🩺</span>
+        <div><span class="dm-map-root-kicker">PUSAT PEMBELAJARAN</span><strong id="dmMapRootTitle">DIABETES MELLITUS</strong><small id="dmMapRootSubtitle">Konsep → Diagnosis → Terapi → Komplikasi</small></div>
         <span class="dm-map-root-doki">DOKI 💚</span>
       </div>
       <div class="dm-map-branch-grid" id="dmMapBranchGrid" aria-live="polite">
@@ -68,6 +68,7 @@
       <p class="dm-map-no-results" id="dmMapNoResults" hidden>Tidak ada konsep yang cocok. Coba kata kunci lain, ya.</p>
     </section>
 
+    <details class="dm-map-more-tools" id="dmMapMoreTools"><summary><span>✨</span><span><strong>Latihan & referensi tambahan</strong><small>Jalur diagnosis, pertimbangan terapi, mini case, visual, dan pedoman</small></span><i class="fa fa-chevron-down" aria-hidden="true"></i></summary>
     <section class="dm-map-decision-explorers">
       <article class="dm-map-decision card" id="dmMapDiagnosticExplorer">
         <div class="dm-map-section-head"><div><span class="dm-map-eyebrow">INTERACTIVE DECISION PATH</span><h2>Mulai dari jalur diagnosis</h2><p>Pilih keadaan klinis untuk melihat alur pemeriksaan yang sesuai. Ini alat belajar, bukan pengganti penilaian pasien.</p></div><img src="../assets/doki/doki-focused.png" alt="DOKI menilai petunjuk klinis" loading="lazy"></div>
@@ -112,8 +113,9 @@
       </div>
       <div class="dm-map-history-note"><strong>Algoritma PERKENI 2019:</strong> dipertahankan sebagai referensi historis sesuai catatan belajar, tetapi tidak ditampilkan sebagai rekomendasi terkini. Bagian “Guideline Update” memisahkan prinsip PERKENI 2024 dan ADA 2026. Keputusan pasien nyata tetap memerlukan penilaian klinis dan protokol fasilitas.</div>
     </section>
+    </details>
 
-    <div class="dm-map-footer-actions"><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-1.html">Materi DM Tipe 1</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html">Materi DM Tipe 2</a><a class="dm-map-btn secondary" href="../pages/drug-dose-lab.html">Katalog Obat</a><a class="dm-map-btn primary" href="../index.html#page-library">Kembali ke Clinical Library</a></div>
+    <div class="dm-map-footer-actions"><a class="dm-map-btn secondary" href="mind-map-library.html">Semua Mind Map si DOKI</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-1.html">Materi DM Tipe 1</a><a class="dm-map-btn secondary" href="../materials/clinical/diabetes-melitus-tipe-2.html">Materi DM Tipe 2</a><a class="dm-map-btn secondary" href="../pages/drug-dose-lab.html">Katalog Obat</a><a class="dm-map-btn primary" href="../index.html#page-library">Kembali ke Clinical Library</a></div>
   </main>
 
   <div class="dm-map-modal-backdrop" id="dmMapModalBackdrop" hidden></div>

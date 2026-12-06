@@ -1,28 +1,30 @@
-# BUILD VALIDATION — DocuMeds v31
+# BUILD VALIDATION — DocuMeds v32
 
-Tanggal pemeriksaan: 7 Desember 2026
+Date: 7 December 2026
 
-## Hasil validasi statis
+## Mind Map si DOKI
+- Hub page: `pages/mind-map-library.html`
+- Registry: `data/doki-mind-maps.json`
+- Active maps: 2
+  - Clinical: Mind Map DM — 7 branches, 65 concepts.
+  - Preclinical: Mind Map Regulasi Glukosa & Insulin — 4 branches, 17 concepts.
+- Clinical Library shelf renders Mind Map DM only.
+- Preclinical Library shelf renders Mind Map Regulasi Glukosa & Insulin only.
+- Sidebar menu label: Mind Map si DOKI.
+- Existing DM progress storage keys preserved.
+- Preclinical map progress/quiz use unique storage keys.
+- Branch cards begin collapsed; branch header opens/closes node list; node opens Quick View; search opens matching branches.
+- Optional diagnostic/therapy explorers, mini cases, visual references, and guidelines are contained in a collapsible section.
 
-- 24 file JSON dapat dibaca.
-- 18 berkas JavaScript eksternal lulus `node --check`.
-- Script inline pada Exam Center (termasuk integrasi Recall tambahan) lulus pemeriksaan sintaks.
-- Peta memiliki 7 cabang dan 65 node interaktif.
-- Semua node memiliki quick explanation, alasan/mekanisme, analogi, DOKI memory tip, clinical pearl, dan tautan materi lengkap.
-- Seluruh tautan file dan anchor materi lengkap pada 65 node ditemukan.
-- Tidak ada ID HTML duplikat pada 11 halaman yang disentuh.
-- Seluruh selector ID yang digunakan JavaScript peta ditemukan pada HTML.
-- Lima infografis unggahan dan dua ilustrasi vektor internal hadir pada galeri peta.
-- Sidebar, Clinical Library, tujuh halaman Clinical diabetes, dan halaman Preclinical Endokrin memiliki akses menuju peta.
-- Integrasi `customRecallCards`, `documeds.v1.notes`, dan `documeds.v1.activityDays` memakai penyimpanan DocuMeds yang sudah ada.
-- 12 endpoint lokal (HTML, CSS, JS, JSON, dan gambar) merespons HTTP 200 melalui server statis lokal.
+## Validation results
+- JavaScript syntax: PASS (`node --check` across `assets/js/*.js`).
+- JSON parsing: PASS (all project JSON files parsed).
+- HTML parse / duplicate IDs: PASS for `index.html`, `pages/diabetes-learning-map.html`, and `pages/mind-map-library.html`.
+- Local script and stylesheet references: PASS for the same pages.
+- Mind map detail URLs: PASS (node links resolve to local Clinical/Preclinical content files).
+- Registry map links: PASS.
+- Branch/node data counts: PASS (DM 7/65; Preclinical 4/17).
 
-## Cakupan peta
-
-A. Konsep dasar DM; B. Diagnosis; C. Tatalaksana; D. Algoritma pengobatan; E. Komplikasi; F. Hipoglikemia; G. KAD dan HHS.
-
-## Batas pengujian
-
-Uji visual dan interaksi end-to-end dengan Chromium tidak dapat dijalankan karena akses browser ke file dan localhost diblokir oleh kebijakan lingkungan (`ERR_BLOCKED_BY_ADMINISTRATOR`). Karena itu, validasi visual lintas perangkat masih perlu dilakukan setelah ZIP dipasang pada GitHub Pages atau server pengguna.
-
-Konten dan alur dosis emergensi merupakan materi edukasi, bukan order klinis. Penggunaan klinis tetap memerlukan pedoman terkini, kondisi pasien, supervisi, dan protokol fasilitas; review klinisi independen tetap disarankan.
+## Not completed
+- Full Chromium click-through / responsive screenshot test could not be completed; headless Chromium did not return a DOM within the execution window. Confirm appearance and interactions after publishing or with a local browser.
+- Content review by faculty/clinician remains recommended before using clinical pathways as reference.

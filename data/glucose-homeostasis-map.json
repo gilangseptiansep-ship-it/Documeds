@@ -1,0 +1,340 @@
+{
+  "id": "glucose-homeostasis",
+  "mapType": "preclinical",
+  "title": "Regulasi Glukosa & Insulin — Mind Map si DOKI",
+  "description": "Peta konsep preklinik Unit 06: pankreas endokrin, sekresi insulin, kerja insulin, glukagon, dan integrasi hormon.",
+  "heroEyebrow": "MIND MAP SI DOKI · PRECLINICAL",
+  "heroTitle": "Mind Map Regulasi Glukosa",
+  "heroDescription": "Ikuti alur dari sel pankreas hingga kerja hormon setelah makan dan saat puasa. Buka cabang untuk melihat konsep, lalu klik node untuk penjelasan DOKI dan materi Unit 06.",
+  "rootTitle": "HOMEOSTASIS GLUKOSA",
+  "rootSubtitle": "Pankreas · Insulin · Glukagon · Jaringan target",
+  "toolbarTitle": "Peta konsep regulasi glukosa",
+  "toolbarDescription": "Pilih cabang untuk membuka konsep preklinik. Semua node terhubung ke materi Endokrin Unit 06.",
+  "breadcrumbCurrent": "Mind Map Regulasi Glukosa",
+  "progressKey": "mindMapProgress-glucose-homeostasis",
+  "quizKey": "mindMapQuiz-glucose-homeostasis",
+  "featureFlags": {
+    "showDiagnostic": false,
+    "showTherapy": false,
+    "showReferences": false,
+    "showMiniQuiz": true
+  },
+  "branches": [
+    {
+      "id": "pancreas",
+      "letter": "A",
+      "title": "Pankreas Endokrin",
+      "subtitle": "Kenali bagian pankreas dan sel yang mengatur hormon glukosa.",
+      "color": "mint",
+      "icon": "🍬",
+      "nodes": [
+        {
+          "id": "exo-endo",
+          "title": "Eksokrin vs endokrin",
+          "tag": "Struktur pankreas",
+          "quick": "Pankreas eksokrin terdiri dari asinus dan duktus yang menyalurkan enzim pencernaan. Bagian endokrin berupa pulau Langerhans yang melepas hormon langsung ke darah.",
+          "why": "Pankreas tidak hanya berfungsi menghasilkan insulin. Sebagian besar jaringannya justru berperan dalam pencernaan, sedangkan pulau Langerhans menjalankan fungsi hormonal.",
+          "analogy": "Bayangkan pankreas seperti gedung dengan dapur pencernaan dan ruang kontrol gula darah.",
+          "memory": "Eksokrin → enzim ke saluran cerna. Endokrin → hormon ke darah.",
+          "pearl": "Jangan menyamakan seluruh pankreas sebagai organ penghasil insulin; sebagian besar massanya bersifat eksokrin.",
+          "keywords": "Asinus · Duktus · Pulau Langerhans",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=1-anatomi-dan-histologi-pankreas",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "islets",
+          "title": "Pulau Langerhans",
+          "tag": "Histologi",
+          "quick": "Pulau Langerhans adalah kumpulan sel endokrin di pankreas yang kaya kapiler dan melepas hormon ke sirkulasi.",
+          "why": "Letak dan susunan sel ini memungkinkan hormon pankreas masuk ke darah dan membantu mengatur metabolisme.",
+          "analogy": "Pulau Langerhans seperti pusat kendali kecil yang tersebar di dalam pankreas.",
+          "memory": "Pulau Langerhans = pusat hormon pankreas.",
+          "pearl": "Sel endokrin pankreas melepas hormon langsung ke sirkulasi, berbeda dari sekresi enzim eksokrin melalui duktus.",
+          "keywords": "Pulau Langerhans · Kapiler",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=1-anatomi-dan-histologi-pankreas",
+          "category": "Pankreas Endokrin",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "islet-cells",
+          "title": "Sel alfa, beta, delta",
+          "tag": "Sel dan hormon",
+          "quick": "Sel alfa menghasilkan glukagon, sel beta menghasilkan insulin dan C-peptide, sedangkan sel delta menghasilkan somatostatin.",
+          "why": "Masing-masing sel memiliki peran berbeda untuk menjaga keseimbangan antara keadaan setelah makan dan saat puasa.",
+          "analogy": "Tiga petugas: beta menurunkan gula, alfa menaikkan gula, delta mengatur agar respons tidak berlebihan.",
+          "memory": "Beta = insulin; alfa = glukagon; delta = somatostatin.",
+          "pearl": "Sel PP/F juga terdapat di pulau pankreas dan menghasilkan pancreatic polypeptide.",
+          "keywords": "Alfa · Beta · Delta · PP/F",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=1-anatomi-dan-histologi-pankreas",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "insulin-cpeptide",
+          "title": "Insulin & C-peptide",
+          "tag": "Produk sel beta",
+          "quick": "Insulin dan C-peptide dilepas bersama saat proinsulin diproses di sel beta. C-peptide dapat membantu menilai produksi insulin endogen.",
+          "why": "Pemeriksaan C-peptide membantu memahami apakah tubuh masih memproduksi insulin, dengan interpretasi sesuai kadar glukosa dan kondisi klinis.",
+          "analogy": "Insulin dan C-peptide seperti dua bagian yang dilepas dari satu proses produksi.",
+          "memory": "C-peptide membantu menilai insulin yang dibuat tubuh sendiri.",
+          "pearl": "C-peptide bukan pengganti pemeriksaan antibodi atau kriteria glikemik untuk diagnosis DM.",
+          "keywords": "Proinsulin · Insulin endogen · C-peptide",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=1-anatomi-dan-histologi-pankreas",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        }
+      ]
+    },
+    {
+      "id": "fed-state",
+      "letter": "B",
+      "title": "Setelah Makan",
+      "subtitle": "Ikuti perjalanan glukosa hingga sel beta melepaskan insulin.",
+      "color": "sky",
+      "icon": "🍽️",
+      "nodes": [
+        {
+          "id": "glucose-rise",
+          "title": "Glukosa darah meningkat",
+          "tag": "Keadaan setelah makan",
+          "quick": "Karbohidrat makanan dicerna dan diserap, sehingga glukosa masuk ke aliran darah dan kadar glukosa meningkat sementara.",
+          "why": "Kenaikan glukosa menjadi sinyal bagi sel beta untuk meningkatkan sekresi insulin.",
+          "analogy": "Setelah makan, bahan bakar masuk ke sirkulasi dan tubuh mulai mengatur penyimpanannya.",
+          "memory": "Setelah makan → glukosa darah naik → insulin meningkat.",
+          "pearl": "Respons insulin dipengaruhi glukosa, inkretin, saraf, dan faktor metabolik lain.",
+          "keywords": "Absorpsi · Glukosa · Postprandial",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=homeostasis-glukosa-dan-metabolisme-karbohidrat",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "beta-sensing",
+          "title": "Sel beta mendeteksi glukosa",
+          "tag": "Sensor metabolik",
+          "quick": "Glukosa masuk dan dimetabolisme di sel beta. Glukokinase membantu sel beta mengenali perubahan kadar glukosa.",
+          "why": "Metabolisme glukosa meningkatkan rasio ATP/ADP yang mengawali rangkaian sinyal listrik untuk sekresi insulin.",
+          "analogy": "Sel beta seperti sensor yang membaca seberapa banyak bahan bakar tersedia.",
+          "memory": "Glukosa dimetabolisme → ATP/ADP meningkat.",
+          "pearl": "Glukokinase bertindak sebagai sensor metabolik glukosa pada sel beta.",
+          "keywords": "Glukokinase · ATP/ADP",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=2-sekresi-insulin-dari-glukosa-ke-eksositosis",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "katp-close",
+          "title": "Kanal KATP menutup",
+          "tag": "Sekresi insulin",
+          "quick": "Peningkatan ATP menutup kanal kalium sensitif ATP (KATP), mengurangi keluarnya K⁺ dan menyebabkan depolarisasi membran.",
+          "why": "Penutupan KATP menghubungkan perubahan metabolik dengan perubahan potensial membran sel beta.",
+          "analogy": "Gerbang kalium menutup sehingga muatan listrik sel berubah.",
+          "memory": "ATP naik → KATP tutup → depolarisasi.",
+          "pearl": "Jebakan konsep: ATP menutup kanal KATP, bukan membukanya.",
+          "keywords": "KATP · Depolarisasi",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=2-sekresi-insulin-dari-glukosa-ke-eksositosis",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "calcium-insulin",
+          "title": "Kalsium memicu insulin keluar",
+          "tag": "Eksositosis",
+          "quick": "Depolarisasi membuka kanal kalsium bergantung tegangan. Ca²⁺ masuk ke sel dan memicu eksositosis granula insulin.",
+          "why": "Peningkatan Ca²⁺ intrasel merupakan pemicu langsung pelepasan granula insulin.",
+          "analogy": "Kalsium menjadi tombol akhir yang memanggil insulin keluar dari tempat penyimpanan.",
+          "memory": "K⁺ keluar berkurang → Ca²⁺ masuk → insulin dilepas.",
+          "pearl": "Urutan ringkas: glukosa → ATP naik → KATP tutup → depolarisasi → Ca²⁺ masuk → eksositosis insulin.",
+          "keywords": "Ca²⁺ · Kanal kalsium · Eksositosis",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=2-sekresi-insulin-dari-glukosa-ke-eksositosis",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "insulin-receptor",
+          "title": "Insulin bekerja pada jaringan",
+          "tag": "Reseptor tirosin kinase",
+          "quick": "Insulin berikatan dengan reseptor tirosin kinase dan mengaktifkan jalur sinyal, termasuk IRS–PI3K–Akt.",
+          "why": "Sinyal insulin mengubah pengambilan dan penyimpanan nutrien pada jaringan sasaran.",
+          "analogy": "Insulin adalah pesan; reseptor adalah penerima pesan yang meneruskan instruksi ke dalam sel.",
+          "memory": "Insulin → reseptor → IRS–PI3K–Akt.",
+          "pearl": "Reseptor insulin memiliki aktivitas tirosin kinase.",
+          "keywords": "Reseptor tirosin kinase · IRS · PI3K–Akt",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=3-kerja-insulin-pada-jaringan",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "glut4",
+          "title": "GLUT4 pada otot & lemak",
+          "tag": "Transport glukosa",
+          "quick": "Pada otot rangka dan jaringan adiposa, insulin meningkatkan translokasi vesikel GLUT4 ke membran sehingga pengambilan glukosa meningkat.",
+          "why": "GLUT4 membantu glukosa masuk ke sel otot dan lemak sebagai respons terhadap insulin.",
+          "analogy": "GLUT4 seperti pintu tambahan yang dibawa ke permukaan sel saat ada sinyal insulin.",
+          "memory": "GLUT4 terutama pada otot rangka dan adiposa.",
+          "pearl": "Jangan menyebut GLUT4 sebagai transporter utama hati; pengambilan glukosa hepatosit terutama melalui GLUT2.",
+          "keywords": "GLUT4 · Otot · Adiposa",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=3-kerja-insulin-pada-jaringan",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        }
+      ]
+    },
+    {
+      "id": "fasting-state",
+      "letter": "C",
+      "title": "Saat Puasa",
+      "subtitle": "Pahami cara tubuh mempertahankan glukosa ketika tidak ada asupan.",
+      "color": "gold",
+      "icon": "🌙",
+      "nodes": [
+        {
+          "id": "alpha-glucagon",
+          "title": "Sel alfa melepas glukagon",
+          "tag": "Keadaan puasa",
+          "quick": "Saat glukosa darah turun, sel alfa meningkatkan sekresi glukagon untuk membantu mempertahankan kadar glukosa.",
+          "why": "Rasio insulin terhadap glukagon berubah dan hati menerima sinyal untuk melepaskan atau membentuk glukosa.",
+          "analogy": "Glukagon seperti pesan cadangan bahan bakar ketika asupan belum masuk.",
+          "memory": "Puasa → glukagon naik.",
+          "pearl": "Glukagon terutama mengatur produksi glukosa hati.",
+          "keywords": "Sel alfa · Glukagon · Puasa",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=4-glukagon-dan-keadaan-puasa",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "glycogenolysis",
+          "title": "Glikogenolisis",
+          "tag": "Cadangan glukosa",
+          "quick": "Glikogenolisis adalah pemecahan glikogen, terutama di hati, untuk menyediakan glukosa saat tubuh membutuhkan.",
+          "why": "Cadangan glikogen hati membantu mempertahankan glukosa darah terutama pada fase awal puasa.",
+          "analogy": "Seperti membuka gudang gula yang sudah disimpan sebelumnya.",
+          "memory": "Glikogenolisis = pecah glikogen.",
+          "pearl": "Otot menggunakan glikogennya sendiri; otot tidak mengekspor glukosa bebas ke darah secara bermakna.",
+          "keywords": "Glikogen · Hati · Puasa awal",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=4-glukagon-dan-keadaan-puasa",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "gluconeogenesis",
+          "title": "Glukoneogenesis",
+          "tag": "Pembentukan glukosa",
+          "quick": "Glukoneogenesis adalah pembentukan glukosa baru dari prekursor nonkarbohidrat, seperti laktat, gliserol, dan asam amino glukogenik.",
+          "why": "Saat puasa berlangsung lebih lama, pembentukan glukosa baru makin penting untuk mempertahankan suplai jaringan yang membutuhkan glukosa.",
+          "analogy": "Tubuh membuat bahan bakar baru dari bahan baku yang tersedia.",
+          "memory": "Glukoneogenesis = buat glukosa baru.",
+          "pearl": "Hati merupakan lokasi utama glukoneogenesis; ginjal juga berkontribusi terutama pada puasa berkepanjangan.",
+          "keywords": "Laktat · Gliserol · Asam amino",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=4-glukagon-dan-keadaan-puasa",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "ketogenesis",
+          "title": "Ketogenesis",
+          "tag": "Badan keton",
+          "quick": "Ketogenesis adalah produksi badan keton di hati yang meningkat ketika insulin rendah dan ketersediaan asam lemak meningkat, misalnya pada puasa berkepanjangan.",
+          "why": "Badan keton dapat menjadi sumber energi alternatif bagi jaringan tertentu ketika ketersediaan glukosa terbatas.",
+          "analogy": "Tubuh menyiapkan bahan bakar alternatif ketika cadangan dan asupan glukosa berkurang.",
+          "memory": "Insulin rendah + asam lemak tersedia → ketogenesis dapat meningkat.",
+          "pearl": "Ketogenesis terkontrol saat puasa berbeda dari ketoasidosis diabetik akibat defisiensi insulin berat.",
+          "keywords": "Badan keton · Asam lemak · Hati",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=4-glukagon-dan-keadaan-puasa",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        }
+      ]
+    },
+    {
+      "id": "integration",
+      "letter": "D",
+      "title": "Integrasi Hormon",
+      "subtitle": "Lihat bagaimana hormon lain membantu menyelaraskan respons makan dan puasa.",
+      "color": "lavender",
+      "icon": "🔄",
+      "nodes": [
+        {
+          "id": "incretin",
+          "title": "Inkretin: GLP-1 & GIP",
+          "tag": "Respons setelah makan",
+          "quick": "Hormon inkretin dari saluran cerna membantu memperkuat sekresi insulin yang bergantung pada glukosa setelah makan.",
+          "why": "Respons inkretin membantu menghubungkan kedatangan nutrien di usus dengan respons sel beta pankreas.",
+          "analogy": "Usus memberi kabar ke pankreas bahwa makanan sudah datang.",
+          "memory": "Inkretin memperkuat respons insulin setelah makan secara bergantung glukosa.",
+          "pearl": "Efek inkretin menjadi dasar kerja obat berbasis GLP-1 dan penghambat DPP-4 pada DM tipe 2.",
+          "keywords": "GLP-1 · GIP · Incretin effect",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=5-incretin-dan-integrasi-makan-puasa",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "somatostatin",
+          "title": "Somatostatin",
+          "tag": "Modulasi sekresi",
+          "quick": "Somatostatin dari sel delta membantu memodulasi dan menahan pelepasan beberapa hormon, termasuk insulin dan glukagon.",
+          "why": "Modulasi ini membantu menjaga respons hormonal tidak berlebihan.",
+          "analogy": "Somatostatin seperti pengatur volume yang meredam sinyal jika perlu.",
+          "memory": "Delta = somatostatin, hormon pengatur.",
+          "pearl": "Efek somatostatin bersifat inhibitori dan bekerja secara parakrin maupun endokrin.",
+          "keywords": "Sel delta · Somatostatin · Parakrin",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=1-anatomi-dan-histologi-pankreas",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        },
+        {
+          "id": "insulin-glucagon-balance",
+          "title": "Keseimbangan insulin–glukagon",
+          "tag": "Homeostasis glukosa",
+          "quick": "Insulin dominan pada keadaan setelah makan, sedangkan glukagon meningkat ketika glukosa turun. Keduanya bekerja terkoordinasi untuk mempertahankan homeostasis glukosa.",
+          "why": "Kadar glukosa dipertahankan bukan oleh satu hormon saja, melainkan oleh keseimbangan sinyal yang berubah sesuai keadaan nutrisi.",
+          "analogy": "Insulin dan glukagon seperti pedal gas dan rem yang bergantian dominan sesuai kebutuhan.",
+          "memory": "Setelah makan: insulin dominan. Puasa: glukagon meningkat.",
+          "pearl": "Respons ini juga dipengaruhi sistem saraf, inkretin, somatostatin, dan hormon kontra-regulator lain.",
+          "keywords": "Insulin · Glukagon · Homeostasis",
+          "fullUrl": "../materials/preclinical/endokrinologi.html?unit=u06&topic=homeostasis-glukosa-dan-metabolisme-karbohidrat",
+          "category": "Pankreas Endokrin & Homeostasis Glukosa",
+          "doki": "Pelan-pelan, satu konsep dulu. DOKI temani kamu memahami alurnya. 💚"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "gh-q1",
+      "question": "Pada sel beta, peningkatan ATP setelah metabolisme glukosa menyebabkan…",
+      "options": [
+        "Kanal KATP terbuka",
+        "Kanal KATP menutup",
+        "Kanal Ca²⁺ menutup permanen",
+        "Glukagon dilepas"
+      ],
+      "answer": 1,
+      "explanation": "ATP meningkat menutup kanal KATP. Membran mengalami depolarisasi, kanal Ca²⁺ terbuka, lalu insulin dilepas."
+    },
+    {
+      "id": "gh-q2",
+      "question": "Hormon yang meningkat untuk membantu mempertahankan glukosa ketika puasa adalah…",
+      "options": [
+        "Insulin",
+        "Somatostatin",
+        "Glukagon",
+        "Amilin"
+      ],
+      "answer": 2,
+      "explanation": "Saat glukosa turun, sel alfa meningkatkan glukagon yang membantu hati menjalankan glikogenolisis dan glukoneogenesis."
+    },
+    {
+      "id": "gh-q3",
+      "question": "Translokasi GLUT4 yang dipicu insulin terutama terjadi pada…",
+      "options": [
+        "Hati dan eritrosit",
+        "Otot rangka dan jaringan adiposa",
+        "Neuron dan eritrosit",
+        "Semua jaringan tanpa pengecualian"
+      ],
+      "answer": 1,
+      "explanation": "GLUT4 penting pada otot rangka dan jaringan adiposa. Pengambilan glukosa oleh hati terutama melalui transporter GLUT2."
+    }
+  ]
+}

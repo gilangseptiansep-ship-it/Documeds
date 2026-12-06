@@ -1,6 +1,7 @@
 (() => {
   'use strict';
-  const DATA_URL = '../data/diabetes-learning-map.json';
+  const requestedMap = new URLSearchParams(window.location.search).get('map');
+  const DATA_URL = requestedMap === 'glucose-homeostasis' ? '../data/glucose-homeostasis-map.json' : '../data/diabetes-learning-map.json';
   const STORAGE = 'documeds.v1.';
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -33,8 +34,11 @@
   const prevNodeButton = $('#dmMapPrevNode');
   const nextNodeButton = $('#dmMapNextNode');
 
+  function progressStorageKey() { return data?.progressKey || 'diabetesMapProgress'; }
+  function quizStorageKey() { return data?.quizKey || 'diabetesMapQuiz'; }
+  function recallCardId(nodeId) { return data?.id === 'diabetes-mellitus' ? `dm-map-${nodeId}` : `mind-map-${data?.id || 'map'}-${nodeId}`; }
   function nodeStore() {
-    const saved = safeRead('diabetesMapProgress', {});
+    const saved = safeRead(progressStorageKey(), {});
     return {
       explored: Array.isArray(saved.explored) ? saved.explored : [],
       learned: Array.isArray(saved.learned) ? saved.learned : [],
@@ -52,7 +56,7 @@
     $('#dmMapExplored').textContent = state.explored.length;
     $('#dmMapLearned').textContent = learned;
     $('#dmMapFullOpened').textContent = state.fullOpened.length;
-    const quiz = safeRead('diabetesMapQuiz', null);
+    const quiz = safeRead(quizStorageKey(), null);
     $('#dmMapQuizScore').textContent = quiz ? `${quiz.score}%` : '—';
     $$('.dm-map-node').forEach(button => {
       const id = button.dataset.nodeId;
@@ -71,7 +75,7 @@
   function recordNode(key, id) {
     const state = nodeStore();
     if (!state[key].includes(id)) state[key].push(id);
-    safeWrite('diabetesMapProgress', state);
+    safeWrite(progressStorageKey(), state);
     recordActivityDay();
     updateProgress();
   }
@@ -79,7 +83,7 @@
     const state = nodeStore();
     const index = state[key].indexOf(id);
     if (index >= 0) state[key].splice(index, 1); else state[key].push(id);
-    safeWrite('diabetesMapProgress', state);
+    safeWrite(progressStorageKey(), state);
     recordActivityDay();
     updateProgress();
     return index < 0;
@@ -103,24 +107,37 @@
   function renderMap() {
     if (!grid || !data) return;
     allNodes = data.branches.flatMap(branch => branch.nodes.map(node => ({...node, branchId: branch.id, branchTitle: branch.title, branchColor: branch.color, branchLetter: branch.letter, branchIcon: branch.icon})));
-    grid.innerHTML = data.branches.map(branch => `
+    grid.innerHTML = data.branches.map((branch, index) => `
       <article class="dm-map-branch" data-branch-id="${esc(branch.id)}" data-color="${esc(branch.color)}">
-        <header class="dm-map-branch-head">
+        <button type="button" class="dm-map-branch-toggle" data-branch-toggle="${esc(branch.id)}" aria-expanded="false" aria-controls="dmMapBranchContent-${esc(branch.id)}">
           <span class="dm-map-branch-letter">${esc(branch.letter)}</span>
-          <div><h3>${esc(branch.title)}</h3><p>${esc(branch.subtitle)}</p></div>
-          <span class="dm-map-branch-icon" aria-hidden="true">${esc(branch.icon)}</span>
-        </header>
-        <div class="dm-map-branch-tools"><small>${branch.nodes.length} konsep interaktif</small><button type="button" class="dm-map-branch-summary" data-branch-summary="${esc(branch.id)}">Ringkasan cabang ↗</button></div>
-        <div class="dm-map-node-list">${branch.nodes.map(node => `
-          <button type="button" class="dm-map-node" data-node-id="${esc(node.id)}" aria-label="Pelajari ${esc(node.title)} · ${esc(branch.title)}" title="Klik untuk penjelasan cepat dan materi lengkap">
-            <span class="dm-map-node-mark"><i class="fa fa-circle-o" aria-hidden="true"></i></span>
-            <span class="dm-map-node-text">${esc(node.title)}<small>${esc(node.tag || node.category || '')}</small></span>
-            <i class="fa fa-angle-right node-arrow" aria-hidden="true"></i>
-          </button>`).join('')}
+          <span class="dm-map-branch-heading"><strong>${esc(branch.title)}</strong><small>${esc(branch.subtitle)}</small></span>
+          <span class="dm-map-branch-count">${branch.nodes.length} konsep</span>
+          <span class="dm-map-branch-chevron" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+        </button>
+        <div class="dm-map-branch-content" id="dmMapBranchContent-${esc(branch.id)}" hidden>
+          <div class="dm-map-branch-tools"><span>Pelajari konsep dalam cabang ini</span><button type="button" class="dm-map-branch-summary" data-branch-summary="${esc(branch.id)}">Ringkasan ↗</button></div>
+          <div class="dm-map-node-list">${branch.nodes.map(node => `
+            <button type="button" class="dm-map-node" data-node-id="${esc(node.id)}" aria-label="Pelajari ${esc(node.title)} · ${esc(branch.title)}" title="Klik untuk penjelasan DOKI">
+              <span class="dm-map-node-mark"><i class="fa fa-circle-o" aria-hidden="true"></i></span>
+              <span class="dm-map-node-text">${esc(node.title)}<small>${esc(node.tag || node.category || '')}</small></span>
+              <i class="fa fa-angle-right node-arrow" aria-hidden="true"></i>
+            </button>`).join('')}
+          </div>
         </div>
       </article>`).join('');
     $('#dmMapNodeCount').textContent = `${allNodes.length} konsep interaktif`;
     updateProgress();
+    requestConnectorUpdate();
+  }
+  function setBranchExpanded(card, expanded) {
+    if (!card) return;
+    const toggle = $('.dm-map-branch-toggle', card);
+    const content = $('.dm-map-branch-content', card);
+    if (!toggle || !content) return;
+    toggle.setAttribute('aria-expanded', String(expanded));
+    content.hidden = !expanded;
+    card.classList.toggle('is-expanded', expanded);
     requestConnectorUpdate();
   }
   function requestConnectorUpdate() {
@@ -191,7 +208,7 @@
     $('#dmMapModalStatus').textContent = '';
     const savedCards = safeRead('customRecallCards', []);
     const customCards = Array.isArray(savedCards) ? savedCards : [];
-    const recallId = `dm-map-${node.id}`;
+    const recallId = recallCardId(node.id);
     const inRecall = customCards.some(card => card.id === recallId);
     if (addRecall) { addRecall.innerHTML = inRecall ? '<i class="fa fa-check"></i> Sudah di Recall' : '<i class="fa fa-clone"></i> Tambah ke Recall'; addRecall.setAttribute('aria-pressed', String(inRecall)); }
     const index = allNodes.findIndex(item => item.id === node.id);
@@ -234,12 +251,11 @@
         button.hidden = !matched;
         if (matched) branchVisible++;
       });
-      const branchMatch = !q || card.querySelector('h3').textContent.toLocaleLowerCase('id-ID').includes(q);
-      if (branchMatch && q) {
-        buttons.forEach(button => { button.hidden = false; branchVisible++; });
-        branchVisible = buttons.length;
-      }
+      const branchMatch = q && card.querySelector('.dm-map-branch-heading strong').textContent.toLocaleLowerCase('id-ID').includes(q);
+      if (branchMatch) { buttons.forEach(button => { button.hidden = false; }); branchVisible = buttons.length; }
       card.hidden = branchVisible === 0;
+      if (q && branchVisible > 0) setBranchExpanded(card, true);
+      else if (!q) buttons.forEach(button => { button.hidden = false; });
       visible += branchVisible;
     });
     $('#dmMapNoResults').hidden = visible > 0;
@@ -281,14 +297,20 @@
     const quizGrid = $('#dmMapQuizGrid');
     const answeredCorrect = [...$$('.dm-map-case[data-answered="true"]', quizGrid)].filter(article => article.dataset.correct === 'true').length;
     const score = Math.round(answeredCorrect / data.quiz.length * 100);
-    $('#dmMapQuizSummary').textContent = `${total}/${data.quiz.length} kasus dijawab · ${answeredCorrect} benar · skor sementara ${score}%. ${total === data.quiz.length ? 'Semua mini case selesai. Bagus!' : 'Lanjutkan dua kasus lainnya.'}`;
+    $('#dmMapQuizSummary').textContent = `${total}/${data.quiz.length} kasus dijawab · ${answeredCorrect} benar · skor sementara ${score}%. ${total === data.quiz.length ? 'Semua mini case selesai. Bagus!' : `Lanjutkan ${data.quiz.length-total} kasus lainnya.`}`;
     if (total === data.quiz.length) {
-      safeWrite('diabetesMapQuiz', {score, correct: answeredCorrect, total: data.quiz.length, date: new Date().toISOString()});
+      safeWrite(quizStorageKey(), {score, correct: answeredCorrect, total: data.quiz.length, date: new Date().toISOString()});
       updateProgress();
     }
   }
   function wireEvents() {
     grid?.addEventListener('click', event => {
+      const branchToggle = event.target.closest('[data-branch-toggle]');
+      if (branchToggle) {
+        const card = branchToggle.closest('.dm-map-branch');
+        setBranchExpanded(card, branchToggle.getAttribute('aria-expanded') !== 'true');
+        return;
+      }
       const summaryButton = event.target.closest('[data-branch-summary]');
       if (summaryButton) {
         const branch = data.branches.find(item => item.id === summaryButton.dataset.branchSummary);
@@ -343,10 +365,10 @@
       if (!activeNode) return;
       const savedCards = safeRead('customRecallCards', []);
       const cards = Array.isArray(savedCards) ? savedCards : [];
-      const id = `dm-map-${activeNode.id}`;
+      const id = recallCardId(activeNode.id);
       const exists = cards.some(card => card.id === id);
       if (exists) { $('#dmMapModalStatus').textContent = 'Konsep ini sudah ada di Recall Cards. 💚'; return; }
-      cards.push({id,front:`Apa inti konsep ${activeNode.title}?`,back:`${activeNode.quick || ''}\n\nClinical pearl: ${activeNode.pearl || ''}`,hint:`${activeNode.category || 'Diabetes Mellitus'} · Peta Interaktif DOKI`,track:'clinical',topic:'Diabetes Mellitus · Peta Interaktif',articleUrl:activeNode.fullUrl || '../materials/clinical/diabetes-melitus-tipe-2.html'});
+      cards.push({id,front:`Apa inti konsep ${activeNode.title}?`,back:`${activeNode.quick || ''}\n\nClinical pearl: ${activeNode.pearl || ''}`,hint:`${activeNode.category || data?.title || 'Mind Map'} · Peta Interaktif DOKI`,track:data?.mapType || 'clinical',topic:`${data?.heroTitle || 'Mind Map si DOKI'} · Peta Interaktif`,articleUrl:activeNode.fullUrl || '../materials/clinical/diabetes-melitus-tipe-2.html'});
       if (safeWrite('customRecallCards', cards)) {
         addRecall.innerHTML = '<i class="fa fa-check"></i> Sudah di Recall';
         addRecall.setAttribute('aria-pressed','true');
@@ -356,7 +378,8 @@
     addNote?.addEventListener('click', () => {
       if (!activeNode) return;
       const existing = safeRead('notes', '');
-      const heading = `## ${activeNode.title} · Diabetes Mellitus`;
+      const mapTitle = data?.heroTitle || 'Mind Map si DOKI';
+      const heading = `## ${activeNode.title} · ${mapTitle}`;
       if (existing.includes(heading)) { $('#dmMapModalStatus').textContent = 'Ringkasan konsep ini sudah tersimpan di My Notes. 💚'; return; }
       const block = `\n\n${heading}\n${activeNode.quick || ''}\n\nClinical pearl: ${activeNode.pearl || ''}\nKata kunci: ${activeNode.keywords || activeNode.tag || ''}`;
       const updated = `${existing}${block}`.trim();
@@ -409,12 +432,56 @@
     if ('ResizeObserver' in window && canvas) new ResizeObserver(requestConnectorUpdate).observe(canvas);
     window.addEventListener('load', requestConnectorUpdate, {once:true});
   }
+  function applyMapConfiguration() {
+    if (!data) return;
+    document.title = `${data.heroTitle || data.title} · Mind Map si DOKI | DocuMeds`;
+    document.body.dataset.mapId = data.id || 'diabetes-mellitus';
+    const setText = (selector, value) => { const el = $(selector); if (el && value) el.textContent = value; };
+    setText('#dmMapHeroEyebrow', data.heroEyebrow);
+    const heroTitle = $('#dmMapHeroTitle');
+    if (heroTitle && data.heroTitle) heroTitle.innerHTML = `${esc(data.heroTitle)}<br><span>Jelajahi bersama DOKI</span>`;
+    setText('#dmMapHeroDescription', data.heroDescription);
+    setText('#dmMapBreadcrumbCurrent', data.breadcrumbCurrent || data.heroTitle);
+    setText('#dmMapRootTitle', data.rootTitle);
+    setText('#dmMapRootSubtitle', data.rootSubtitle);
+    setText('#dmMapToolbarTitle', data.toolbarTitle);
+    setText('#dmMapToolbarDescription', data.toolbarDescription);
+    const materialLink = $('#dmMapStartMaterial');
+    if (materialLink) {
+      const firstNode = data.branches?.[0]?.nodes?.[0];
+      materialLink.href = firstNode?.fullUrl || '#interactive-map';
+      materialLink.innerHTML = '<i class="fa fa-book-open"></i> Buka materi terkait';
+    }
+    setText('#dmMapDokiBubble', data.mapType === 'preclinical' ? 'Mulai dari mekanismenya, ya. DOKI temani dari dasar. 💚' : 'Klik satu cabang dulu, ya. Kita pahami pelan-pelan. 💚');
+    setText('#dmMapProgressHeading', data.mapType === 'preclinical' ? 'Perjalanan memahami fisiologi' : 'Perjalanan belajarmu');
+    const flags = data.featureFlags || {};
+    const diagnostic = $('.dm-map-decision-explorers');
+    const reference = $('.dm-map-reference');
+    const guidelines = $('.dm-map-guidelines');
+    const decisionLab = $('#dmMapDecisionLab');
+    if (diagnostic) diagnostic.hidden = flags.showDiagnostic === false && flags.showTherapy === false;
+    if (reference) reference.hidden = flags.showReferences === false;
+    if (guidelines) guidelines.hidden = flags.showReferences === false;
+    if (decisionLab) decisionLab.hidden = flags.showMiniQuiz === false;
+    const moreTools = $('#dmMapMoreTools');
+    if (moreTools && data.mapType === 'preclinical') {
+      moreTools.querySelector('summary strong').textContent = 'Mini quiz & catatan belajar';
+      moreTools.querySelector('summary small').textContent = 'Latihan singkat untuk menguatkan konsep regulasi glukosa';
+    }
+    const footerBack = document.querySelector('.dm-map-footer-actions a[href="../index.html#page-library"]');
+    if (footerBack) footerBack.textContent = data.mapType === 'preclinical' ? 'Kembali ke Preclinical Library' : 'Kembali ke Clinical Library';
+    if (data.mapType === 'preclinical') {
+      const footer = $('.dm-map-footer-actions');
+      if (footer) footer.querySelectorAll('a').forEach(a => { if (a.href.includes('diabetes-melitus-tipe-1.html') || a.href.includes('diabetes-melitus-tipe-2.html') || a.href.includes('drug-dose-lab.html')) a.hidden = true; });
+    }
+  }
   async function init() {
     wireEvents();
     try {
       const response = await fetch(DATA_URL, {cache:'no-cache'});
       if (!response.ok) throw new Error(`Gagal memuat peta belajar (${response.status}).`);
       data = await response.json();
+      applyMapConfiguration();
       renderMap();
       renderQuiz();
       requestConnectorUpdate();

@@ -420,6 +420,14 @@
     const pct = topics.length ? Math.round(doneCount/topics.length*100) : 0;
     document.getElementById("categoryTitle").textContent = currentCategory;
     const isPreclinical = currentMode === "preclinical";
+    const mindMapShelf = document.getElementById("libraryMindMapShelf");
+    const mindMapCards = document.getElementById("libraryMindMapCards");
+    if (mindMapShelf && mindMapCards) {
+      const selectedMaps = isPreclinical ? [{title:"Mind Map Regulasi Glukosa & Insulin",desc:"Pankreas endokrin, sekresi insulin, kerja insulin, dan glukagon.",meta:"PRECLINICAL · ENDOKRIN UNIT 06",href:"pages/diabetes-learning-map.html?map=glucose-homeostasis",icon:"🍬",count:"4 cabang · 17 konsep",tone:"sky"}] : [{title:"Mind Map DM",desc:"Konsep dasar, diagnosis, tatalaksana, obat, komplikasi, hipoglikemia, KAD, dan HHS.",meta:"CLINICAL · ENDOKRINOLOGI",href:"pages/diabetes-learning-map.html",icon:"🩺",count:"7 cabang · 65 konsep",tone:"mint"}];
+      document.getElementById("libraryMindMapTitle").textContent = isPreclinical ? "Mind Map si DOKI · Preclinical" : "Mind Map si DOKI · Clinical";
+      document.getElementById("libraryMindMapIntro").textContent = isPreclinical ? "Peta konsep untuk membantu memahami dasar fisiologi sebelum masuk ke penyakit." : "Peta konsep untuk menghubungkan konsep penyakit dengan diagnosis dan keputusan klinis.";
+      mindMapCards.innerHTML = selectedMaps.map(map => `<a class="doki-mindmap-library-card ${map.tone}" href="${map.href}"><span class="doki-mindmap-card-icon">${map.icon}</span><span class="doki-mindmap-card-copy"><small>${map.meta}</small><strong>${map.title}</strong><span>${map.desc}</span><em>${map.count}</em></span><span class="doki-mindmap-card-arrow" aria-hidden="true"><i class="fa fa-arrow-right"></i></span></a>`).join("");
+    }
     document.getElementById("catalogEyebrow").textContent = isPreclinical ? "PRECLINICAL LIBRARY · BY BLOCK" : (clinicalView === "system" ? "CLINICAL LIBRARY · ORGAN SYSTEMS" : "CLINICAL LIBRARY · CLINICAL DISCIPLINES");
     document.getElementById("categorySub").textContent = isPreclinical ? "Bangun fondasi dari anatomi, histologi, fisiologi, biokimia, hingga mekanisme penyakit. Materi dibuat bertahap dari dasar." : (clinicalView === "system" ? "Temukan penyakit dan pendekatan klinis berdasarkan sistem organ. Satu topik tetap terhubung ke artikel yang sama." : "Temukan materi klinis berdasarkan bidang praktik. Fokus pada diagnosis, penalaran klinis, tatalaksana, dan high-yield.");
     document.getElementById("libraryPageTitle").textContent = isPreclinical ? "Preclinical Library 📚" : "Clinical Library 🩺";

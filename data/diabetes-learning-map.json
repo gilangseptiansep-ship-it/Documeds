@@ -1029,5 +1029,23 @@
       "answer": 1,
       "explanation": "Riwayat DM, ketonemia ≥3 mmol/L, dan asidosis (pH <7,3 dan/atau bikarbonat <18 mmol/L) memenuhi tiga komponen kriteria DKA dewasa konsensus 2024."
     }
-  ]
+  ],
+  "id": "diabetes-mellitus",
+  "mapType": "clinical",
+  "heroEyebrow": "MIND MAP SI DOKI · CLINICAL",
+  "heroTitle": "Mind Map DM",
+  "heroDescription": "Lihat gambaran besar Diabetes Mellitus, lalu buka cabang yang ingin kamu pahami. Setiap konsep bisa diklik untuk penjelasan DOKI dan terhubung ke materi lengkap DocuMeds.",
+  "rootTitle": "DIABETES MELLITUS",
+  "rootSubtitle": "Konsep dasar · Diagnosis · Terapi · Komplikasi",
+  "toolbarTitle": "Peta konsep Diabetes Mellitus",
+  "toolbarDescription": "Pilih salah satu cabang. Subkonsep akan muncul setelah cabang dibuka.",
+  "breadcrumbCurrent": "Mind Map DM",
+  "progressKey": "diabetesMapProgress",
+  "quizKey": "diabetesMapQuiz",
+  "featureFlags": {
+    "showDiagnostic": true,
+    "showTherapy": true,
+    "showReferences": true,
+    "showMiniQuiz": true
+  }
 }

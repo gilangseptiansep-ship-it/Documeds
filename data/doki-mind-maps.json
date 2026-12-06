@@ -1,0 +1,36 @@
+{
+  "title": "Mind Map si DOKI",
+  "description": "Kumpulan peta konsep interaktif DocuMeds. Pilih satu topik, buka cabangnya, lalu jelajahi setiap konsep bersama DOKI.",
+  "maps": [
+    {
+      "id": "diabetes-mellitus",
+      "title": "Mind Map DM",
+      "subtitle": "Dari konsep dasar hingga diagnosis, obat, komplikasi, hipoglikemia, KAD, dan HHS.",
+      "category": "clinical",
+      "categoryLabel": "Clinical",
+      "subject": "Endokrinologi · Diabetes Mellitus",
+      "conceptCount": 65,
+      "branchCount": 7,
+      "status": "ready",
+      "href": "diabetes-learning-map.html",
+      "accent": "mint",
+      "icon": "🩺",
+      "doki": "DOKI siap menemanimu memahami Diabetes Mellitus."
+    },
+    {
+      "id": "glucose-homeostasis",
+      "title": "Mind Map Regulasi Glukosa & Insulin",
+      "subtitle": "Pankreas endokrin, sekresi insulin, kerja insulin, glukagon, dan keadaan puasa.",
+      "category": "preclinical",
+      "categoryLabel": "Preclinical",
+      "subject": "Endokrinologi · Unit 06",
+      "conceptCount": 17,
+      "branchCount": 4,
+      "status": "ready",
+      "href": "diabetes-learning-map.html?map=glucose-homeostasis",
+      "accent": "sky",
+      "icon": "🍬",
+      "doki": "Yuk pahami cara tubuh menjaga gula darah dari dasar."
+    }
+  ]
+}

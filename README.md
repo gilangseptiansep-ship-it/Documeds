@@ -1,10 +1,13 @@
 # Documeds
 
-> Pembaruan terbaru: **v30** — Integrasi lima infografis diabetes pada materi Preclinical dan Clinical. UI referensi dari v28 tetap digunakan; emote DOKI dan pesan penyemangat dipertahankan. Dasar UI sebelumnya: sidebar tetap di kiri dengan grup Learning Space/Perpustakaan/Ujian, topbar berisi pencarian/tanggal/notifikasi/profil, serta dashboard hero dan kartu statistik seperti referensi. Layout yang sama diterapkan pada halaman katalog obat, Exam Center, Visual Learning, dan seluruh materi. Emote DOKI dan pesan penyemangatnya dipertahankan; fitur belajar serta data DocuMeds tetap digunakan.
+> Pembaruan terbaru: **v32** — Membuat segmen Mind Map si DOKI dengan katalog pusat, peta Clinical DM, dan peta Preclinical Regulasi Glukosa & Insulin. Cabang mind map dibuka satu per satu agar visual tetap rapi dan interaksi menjadi fokus. UI referensi dari v28 tetap digunakan; emote DOKI dan pesan penyemangat dipertahankan. Dasar UI sebelumnya: sidebar tetap di kiri dengan grup Learning Space/Perpustakaan/Ujian, topbar berisi pencarian/tanggal/notifikasi/profil, serta dashboard hero dan kartu statistik seperti referensi. Layout yang sama diterapkan pada halaman katalog obat, Exam Center, Visual Learning, dan seluruh materi. Emote DOKI dan pesan penyemangatnya dipertahankan; fitur belajar serta data DocuMeds tetap digunakan.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
-## Pembaruan terbaru — v30
+## Pembaruan terbaru — v32
+Mind Map si DOKI menjadi segmen tersendiri yang dapat diakses dari sidebar dan Clinical/Preclinical Library. Saat ini tersedia Mind Map DM (7 cabang, 65 konsep) dan Mind Map Regulasi Glukosa & Insulin (4 cabang, 17 konsep). Peta menggunakan cabang yang dapat dibuka satu per satu, node interaktif dengan Quick View DOKI, pencarian, penanda dipelajari/diulang, penyimpanan Recall dan My Notes, serta progres terpisah untuk setiap peta. Struktur katalog menggunakan registry `data/doki-mind-maps.json` agar peta berikutnya dapat ditambahkan bertahap.
+
+## Pembaruan sebelumnya — v30
 Lima infografis diabetes yang diunggah pengguna telah ditambahkan ke materi terkait: regulasi glukosa pada Preclinical Visual Lab; perbandingan DM1/DM2, infografis DM1, DM2, dan komplikasi kronis pada halaman Clinical masing-masing. Gambar disimpan lokal, responsif, lazy-loaded, dan dapat dibuka ukuran penuh. Catatan klinis di bawah gambar menjelaskan penyederhanaan angka/terapi agar tidak dibaca sebagai aturan universal.
 
 ## Pembaruan sebelumnya — v29

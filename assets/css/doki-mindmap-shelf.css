@@ -1,0 +1,19 @@
+
+.doki-mindmap-shelf{margin:14px 0 19px;padding:18px 19px 17px;border:1px solid #dceee4;border-radius:18px;background:linear-gradient(115deg,#fbfffc 0%,#f5fbff 100%);box-shadow:0 5px 18px rgba(26,86,63,.045)}
+.doki-mindmap-shelf-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:13px}
+.doki-mindmap-shelf-head h2{margin:3px 0 3px;font-size:1.08rem;letter-spacing:-.025em;color:#244b43;font-weight:900}
+.doki-mindmap-shelf-head p{margin:0;color:#75877f;font-size:.72rem;line-height:1.55}
+.doki-mindmap-all{flex:0 0 auto;text-decoration:none;color:#168365;font-size:.68rem;font-weight:850;padding:8px 10px;border-radius:10px;background:#e8f7ee}
+.doki-mindmap-all:hover{background:#d9f2e4}
+.doki-mindmap-library-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.doki-mindmap-library-card{--mm-accent:#0d9488;--mm-soft:#e7f8ef;display:flex;align-items:center;gap:13px;min-width:0;padding:13px 14px;border:1px solid #e0eee6;border-radius:14px;background:#fff;text-decoration:none;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.doki-mindmap-library-card.sky{--mm-accent:#1685bd;--mm-soft:#e8f5fd}
+.doki-mindmap-library-card:hover{transform:translateY(-1px);border-color:color-mix(in srgb,var(--mm-accent) 32%,#e0eee6);box-shadow:0 8px 20px rgba(34,78,61,.075)}
+.doki-mindmap-card-icon{display:grid;place-items:center;width:43px;height:43px;flex:0 0 43px;border-radius:13px;background:var(--mm-soft);font-size:1.35rem}
+.doki-mindmap-card-copy{display:grid;gap:3px;min-width:0;flex:1}
+.doki-mindmap-card-copy small{color:var(--mm-accent);font-size:.57rem;letter-spacing:.08em;font-weight:900}
+.doki-mindmap-card-copy strong{color:#294b43;font-size:.82rem;font-weight:900}
+.doki-mindmap-card-copy>span{color:#708179;font-size:.68rem;line-height:1.45}
+.doki-mindmap-card-copy em{color:#7e9689;font-size:.61rem;font-style:normal;font-weight:800;margin-top:2px}
+.doki-mindmap-card-arrow{display:grid;place-items:center;width:31px;height:31px;flex:0 0 31px;border-radius:50%;background:var(--mm-soft);color:var(--mm-accent)}
+@media(max-width:620px){.doki-mindmap-shelf{padding:14px}.doki-mindmap-shelf-head{align-items:flex-start}.doki-mindmap-shelf-head h2{font-size:.95rem}.doki-mindmap-shelf-head p{font-size:.65rem}.doki-mindmap-all{font-size:.61rem;padding:7px 8px}.doki-mindmap-library-card{padding:11px;gap:10px}.doki-mindmap-card-copy strong{font-size:.74rem}.doki-mindmap-card-copy>span{font-size:.62rem}}

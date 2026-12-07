@@ -348,7 +348,7 @@
           <button class="reference-icon-button" id="notificationToggle" type="button" aria-label="Notifikasi" aria-expanded="false"><i class="fa fa-bell-o"></i></button>
           <div class="reference-notification-panel" id="notificationPanel" hidden><strong>Notifikasi</strong><p>Belum ada notifikasi baru. Tetap semangat belajar! 🌱</p></div>
         </div>
-        <div class="reference-profile"><span class="reference-avatar"><i class="fa fa-user-md"></i></span><span class="reference-profile-name" id="topProfileName">Medical Student</span></div>
+        <div class="reference-profile"><span class="reference-avatar"><i class="fa fa-user-md"></i></span><span class="reference-profile-name" id="topProfileName" data-documeds-profile-name>Medical Student</span></div>
       </div>
     </header>
     <div class="reference-content">
@@ -358,7 +358,7 @@
       <section class="welcome reference-hero" id="dokiCard">
         <div class="reference-hero-copy">
           <div class="eyebrow" id="dokiMoodLabel">DOKI SAYS · MOOD CERIA</div>
-          <h1>Hai, <span id="nameDisplay">Future Doctor</span>! 👋</h1>
+          <h1>Hai, <span id="nameDisplay" data-documeds-profile-name>Future Doctor</span>! 👋</h1>
           <p class="reference-greeting">Yuk kita taklukkan hari ini! Satu langkah kecil setiap hari = perubahan besar.</p>
           <h2 class="doki-title" id="dokiTitle">Haii! Aku DOKI! 💚</h2>
           <p class="doki-message" id="dokiMessage">Teman belajar kamu di Documeds. Yuk, belajar sedikit demi sedikit. Aku temenin!</p>
@@ -688,6 +688,7 @@
 </div>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="assets/js/profile-sync.js" defer></script>
 <script src="assets/js/reference-ui.js" defer></script>
 <script src="assets/js/dashboard.js" defer></script>
 <script src="assets/js/home-engage.js" defer></script>

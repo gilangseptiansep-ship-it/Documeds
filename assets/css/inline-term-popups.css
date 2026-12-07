@@ -1,0 +1,16 @@
+/* Inline term helper — explain difficult words without leaving the current lesson. */
+.term-link,.term-highlight{display:inline;border:0;border-bottom:1px dashed #40a58b;border-radius:3px;background:rgba(225,245,235,.72);color:#16745f;padding:0 3px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none;white-space:normal}
+.term-link:hover,.term-highlight:hover{background:#d8f1e3;color:#0e6652;border-bottom-style:solid}
+.term-link:focus-visible,.term-highlight:focus-visible{outline:2px solid rgba(14,165,233,.45);outline-offset:2px}
+.dm-term-dialog{width:min(520px,calc(100% - 28px));max-width:520px;max-height:min(82vh,680px);overflow:auto;border:1px solid #dbe8ed;border-radius:20px;padding:0;background:#fff;color:#1f2937;box-shadow:0 22px 70px rgba(15,23,42,.24)}
+.dm-term-dialog::backdrop{background:rgba(15,23,42,.48);backdrop-filter:blur(3px)}
+.dm-term-dialog__inner{padding:22px 22px 18px}
+.dm-term-dialog__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dm-term-dialog__eyebrow{margin:0;color:#0d9488;font-size:.68rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.dm-term-dialog__close{width:36px;height:36px;border:0;border-radius:11px;background:#f0f5f2;color:#3d6258;font-size:1.3rem;line-height:1}
+.dm-term-dialog h2{margin:12px 0 8px;color:#1f2937;font-size:1.3rem;line-height:1.25}
+.dm-term-dialog__description{margin:0;color:#52616b;font-size:.92rem;line-height:1.7}
+.dm-term-dialog__simple{margin:14px 0 0;padding:12px 14px;border-radius:13px;background:#ecfdf5;color:#176b55;font-size:.85rem;line-height:1.6}
+.dm-term-dialog__simple strong{display:block;margin-bottom:4px}
+.dm-term-dialog__foot{margin:12px 0 0;color:#82918e;font-size:.72rem;line-height:1.5}
+@media(prefers-reduced-motion:no-preference){.dm-term-dialog[open]{animation:dm-term-pop .16s ease-out}@keyframes dm-term-pop{from{opacity:0;transform:translateY(7px) scale(.985)}to{opacity:1;transform:none}}}

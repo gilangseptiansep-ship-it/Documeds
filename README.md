@@ -1,6 +1,10 @@
 # Documeds
+> Update v37: popup istilah inline, sinkronisasi profil terpusat, dan perapian Visual Learning.
 
-## Pembaruan terbaru — v36 (7 Desember 2026)
+## Pembaruan terbaru — v37 (8 Desember 2026)
+Popup istilah medis kini dapat dibuka langsung dari teks tanpa meninggalkan materi; profil dashboard dan modul mandiri memakai satu sumber nama pengguna pada browser/origin yang sama; Visual Learning dirapikan menjadi galeri anatomi, histologi, diagram interaktif, dan infografis yang terfilter serta terhubung ke materi terkait. DMG dan MODY/LADA tetap terpasang di materi Clinical lengkap.
+
+## Pembaruan sebelumnya — v36 (7 Desember 2026)
 Memperbaiki pola grid yang menyebabkan kartu visual/video hanya memakai setengah lebar ketika hanya ada satu item, serta daftar istilah yang menyempit sampai teks patah per karakter. Aturan content-fit diterapkan lintas halaman aktif; data dan fitur belajar tidak diubah.
 
 
@@ -60,7 +64,9 @@ Documeds merupakan aplikasi web statis. Tidak ada proses instalasi dependency un
 - Exam Center: Quiz Arena, Recall Center, latihan blok, dan kerangka Try Out.
 - Simulasi Resep: latihan menulis resep dari kasus terpandu atau mode bebas, mendukung satu atau beberapa obat dalam satu lembar; setiap obat memiliki signa sendiri dan seluruh obat masuk ke preview, salin resep, serta penilaian format. Kasus terpandu yang tersedia saat ini tetap memiliki satu obat berkunci; mode bebas dapat dipakai untuk berlatih menulis beberapa obat tanpa penilaian otomatis terhadap ketepatan klinis.
 - DOKI Drug & Dose Lab: katalog sistem organ → penyakit → obat, 19 profil obat Endokrin terkurasi, kamus singkatan resep, dan kalkulator dosis/GIR/dekstrosa.
-- Visual Learning Center untuk gambar, diagram, dan video tersemat.
+- Visual Learning Center berisi galeri anatomi/histologi, diagram interaktif, infografis, pencarian, filter, dan tautan ke materi lengkap terkait; tidak memakai daftar tautan video yang tidak relevan.
+- Popup istilah medis: ketuk istilah yang ditandai untuk melihat penjelasan singkat tanpa meninggalkan materi; istilah menyesuaikan topik Clinical atau unit Preclinical.
+- Sinkronisasi nama profil dashboard dan modul mandiri menggunakan `documeds.v1.name` pada `localStorage` origin yang sama (bukan akun cloud lintas perangkat).
 
 Kelengkapan materi dan bank soal berbeda untuk setiap topik. Status pilot atau pengembangan harus diperhatikan sebelum fitur digunakan sebagai sumber belajar utama.
 

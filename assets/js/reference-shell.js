@@ -67,17 +67,46 @@
     </div>
     <span class="ref-date" id="referenceDate"></span>
     <div class="ref-notification-wrap"><button class="ref-notification-button" id="refNotificationToggle" type="button" aria-label="Notifikasi" aria-expanded="false"><i class="fa fa-bell-o"></i></button><div class="ref-notification-panel" id="refNotificationPanel" hidden><strong>Notifikasi</strong><p>Belum ada notifikasi baru. Tetap semangat belajar! 🌱</p></div></div>
-    <div class="ref-profile"><span class="ref-avatar"><i class="fa fa-user-md"></i></span><span>Medical Student</span></div>`;
+    <div class="ref-profile"><span class="ref-avatar"><i class="fa fa-user-md"></i></span><span class="ref-profile-name" id="refProfileName" data-documeds-profile-name>Future Doctor</span></div>`;
 
   document.body.classList.add('reference-shell-enabled');
   document.body.insertBefore(topbar, document.body.firstChild);
   document.body.insertBefore(sidebar, topbar);
+  window.DocumedsProfileSync?.refresh();
   const legacyHeader = document.querySelector('body > header:not(.ref-app-topbar)');
   if (legacyHeader) legacyHeader.classList.add('ref-legacy-header');
 
   const date = document.getElementById('referenceDate');
   const updateDate = () => { if (date) date.textContent = new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); };
   updateDate();
+
+  // All standalone modules read the same profile value as the dashboard.
+  // dashboard.js stores JSON.stringify(name) at documeds.v1.name.
+  const profileName = document.getElementById('refProfileName');
+  const profileStorageKey = 'documeds.v1.name';
+  function readSharedProfileName() {
+    if (window.DocumedsProfileSync?.getName) return window.DocumedsProfileSync.getName();
+    try {
+      const raw = localStorage.getItem(profileStorageKey);
+      if (!raw) return 'Future Doctor';
+      const parsed = JSON.parse(raw);
+      if (typeof parsed === 'string' && parsed.trim()) return parsed.trim();
+      if (parsed && typeof parsed === 'object') return String(parsed.displayName || parsed.name || 'Future Doctor').trim();
+      return 'Future Doctor';
+    } catch (_) { return 'Future Doctor'; }
+  }
+  function syncProfileName(value) {
+    const name = typeof value === 'string' && value.trim() ? value.trim().slice(0, 35) : readSharedProfileName();
+    if (profileName) {
+      profileName.textContent = name;
+      profileName.title = name;
+    }
+  }
+  syncProfileName(readSharedProfileName());
+  document.addEventListener('documeds:namechange', event => syncProfileName(event.detail && event.detail.name));
+  window.addEventListener('storage', event => {
+    if (event.key === profileStorageKey || event.key === null) syncProfileName(readSharedProfileName());
+  });
   const notificationToggle = document.getElementById('refNotificationToggle');
   const notificationPanel = document.getElementById('refNotificationPanel');
   notificationToggle?.addEventListener('click', () => {

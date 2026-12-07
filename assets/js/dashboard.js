@@ -520,7 +520,7 @@
   });
   document.getElementById("nameButton").addEventListener("click",()=>{
     const next=prompt("DOKI mau manggil kamu siapa? 😊", name);
-    if (next && next.trim()) { name=next.trim().slice(0,35); write("name",name); document.getElementById("nameDisplay").textContent=name; const topName=document.getElementById("topProfileName"); if(topName) topName.textContent=name; document.dispatchEvent(new CustomEvent("documeds:namechange",{detail:{name}})); toast("Sapaan kamu sudah diperbarui!"); }
+    if (next && next.trim()) { name=next.trim().slice(0,35); if (window.DocumedsProfileSync?.setName) window.DocumedsProfileSync.setName(name); else { write("name",name); document.dispatchEvent(new CustomEvent("documeds:namechange",{detail:{name}})); } document.getElementById("nameDisplay").textContent=name; const topName=document.getElementById("topProfileName"); if(topName) topName.textContent=name; window.DocumedsProfileSync?.refresh(name); toast("Sapaan kamu sudah diperbarui!"); }
   });
   document.getElementById("taskForm").addEventListener("submit",event=>{
     event.preventDefault();
@@ -692,7 +692,7 @@
   document.getElementById("planEnd").value=addDays(today(),7);
   document.getElementById("taskDate").value=today();
   document.getElementById("nameDisplay").textContent=name;
-  const topName=document.getElementById("topProfileName"); if(topName) topName.textContent=name;
+  const topName=document.getElementById("topProfileName"); if(topName) topName.textContent=name; window.DocumedsProfileSync?.refresh(name);
   document.getElementById("dokiMoodBoard").src = DOKI_ASSETS.board;
   document.querySelectorAll("[data-mode]").forEach(t=>t.classList.toggle("active",t.dataset.mode===currentMode));
   document.querySelectorAll("[data-clinical-view]").forEach(t=>t.classList.toggle("active",t.dataset.clinicalView===clinicalView));

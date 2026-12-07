@@ -624,5 +624,122 @@
       "diabetes-melitus-tipe-1",
       "diabetic-ketoacidosis"
     ]
+  },
+  {
+    "term": "Plasenta",
+    "definition": "Organ sementara selama kehamilan yang menjadi tempat pertukaran oksigen, zat gizi, dan sisa metabolisme antara ibu dan janin, sekaligus menghasilkan hormon kehamilan.",
+    "simple": "Organ penghubung ibu dan janin yang juga menghasilkan hormon.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "hPL",
+    "definition": "Human placental lactogen; hormon yang diproduksi plasenta dan ikut mengubah metabolisme ibu selama kehamilan, termasuk menurunkan sensitivitas jaringan terhadap insulin.",
+    "simple": "Hormon plasenta yang membantu menyiapkan nutrisi untuk janin, tetapi ikut meningkatkan resistensi insulin ibu.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Resistensi insulin",
+    "definition": "Keadaan ketika jaringan target seperti otot, hati, dan jaringan lemak merespons insulin lebih lemah daripada yang diharapkan.",
+    "simple": "Insulin ada, tetapi sel kurang peka terhadap pesannya.",
+    "topics": [
+      "diabetes-melitus-gestasional",
+      "diabetes-melitus-tipe-2",
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "Postpartum",
+    "definition": "Periode setelah persalinan. Dalam konteks DM gestasional, evaluasi glukosa tetap diperlukan karena risiko gangguan glukosa dapat berlanjut atau muncul kemudian.",
+    "simple": "Masa setelah ibu melahirkan.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Hipoglikemia neonatal",
+    "definition": "Kadar glukosa darah bayi baru lahir yang lebih rendah dari batas yang diharapkan. Pada bayi dari ibu dengan hiperglikemia, hiperinsulinemia janin dapat berkontribusi setelah suplai glukosa maternal terputus saat lahir.",
+    "simple": "Gula darah bayi turun setelah lahir; salah satu risikonya pada bayi dari ibu dengan diabetes.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Preeklampsia",
+    "definition": "Gangguan hipertensi pada kehamilan yang muncul setelah usia kehamilan 20 minggu, disertai proteinuria dan/atau tanda disfungsi organ maternal sesuai kriteria diagnosis.",
+    "simple": "Komplikasi kehamilan berupa tekanan darah tinggi dengan tanda keterlibatan organ.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "TTGO",
+    "definition": "Tes toleransi glukosa oral; pemeriksaan dengan meminum larutan glukosa lalu mengukur kadar glukosa darah pada waktu yang ditentukan.",
+    "simple": "Tes minum larutan gula, kemudian kadar gula darah diperiksa sesuai jadwal.",
+    "topics": [
+      "diabetes-melitus-gestasional"
+    ]
+  },
+  {
+    "term": "Monogenik",
+    "definition": "Kondisi yang terutama disebabkan oleh varian patogen pada satu gen. MODY merupakan kelompok diabetes monogenik yang memengaruhi fungsi sel beta atau perkembangan pankreas.",
+    "simple": "Penyakit yang berkaitan dengan perubahan pada satu gen.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "Autosomal dominan",
+    "definition": "Pola pewarisan ketika satu salinan varian gen pada kromosom autosom dapat cukup untuk menimbulkan sifat atau penyakit. Banyak bentuk MODY klasik mengikuti pola ini, tetapi pola keluarga tetap perlu dinilai.",
+    "simple": "Dalam pola ini, satu salinan gen yang berubah bisa cukup untuk diwariskan dan menimbulkan penyakit.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "HNF1A-MODY",
+    "definition": "Subtipe MODY akibat varian patogen pada gen HNF1A, yang mengganggu fungsi sel beta dan sekresi insulin.",
+    "simple": "Salah satu jenis MODY karena perubahan gen HNF1A.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "HNF4A-MODY",
+    "definition": "Subtipe MODY akibat varian patogen pada gen HNF4A, yang berperan dalam regulasi fungsi sel beta pankreas.",
+    "simple": "Salah satu jenis MODY karena perubahan gen HNF4A.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "GCK-MODY",
+    "definition": "Subtipe MODY akibat varian patogen pada gen glukokinase (GCK), yang mengubah ambang pengindraan glukosa oleh sel beta dan sering menimbulkan hiperglikemia ringan yang relatif stabil.",
+    "simple": "Jenis MODY karena sensor glukosa sel beta bekerja pada ambang yang berbeda.",
+    "topics": [
+      "diabetes-monogenik-mody-lada"
+    ]
+  },
+  {
+    "term": "Autoimunitas",
+    "definition": "Respons sistem imun terhadap komponen tubuh sendiri. Pada DM tipe 1 dan LADA, proses autoimun berperan dalam kerusakan sel beta pankreas.",
+    "simple": "Sistem imun keliru mengenali bagian tubuh sendiri sebagai sasaran.",
+    "topics": [
+      "diabetes-monogenik-mody-lada",
+      "diabetes-melitus-tipe-1"
+    ]
+  },
+  {
+    "term": "Sekresi insulin",
+    "definition": "Proses pelepasan insulin dari sel beta pankreas ke dalam sirkulasi sebagai respons terhadap rangsangan, terutama peningkatan glukosa.",
+    "simple": "Proses sel beta mengeluarkan insulin ke darah.",
+    "topics": [
+      "diabetes-monogenik-mody-lada",
+      "diabetes-melitus-tipe-1",
+      "diabetes-melitus-tipe-2"
+    ]
   }
 ]

@@ -165,6 +165,12 @@
       return `<path d="M ${startX.toFixed(1)} ${startY.toFixed(1)} C ${startX.toFixed(1)} ${(startY+bend).toFixed(1)}, ${endX.toFixed(1)} ${(endY-bend).toFixed(1)}, ${endX.toFixed(1)} ${endY.toFixed(1)}"></path>`;
     }).join('');
   }
+  function bindQuickViewTerms() {
+    const content = modal?.querySelector('.dm-map-modal-content');
+    if (!content || !window.DocumedsInlineTerms) return;
+    delete content.dataset.inlineTermsReady;
+    window.DocumedsInlineTerms.bind(content);
+  }
   function openModal(node) {
     if (!node || !modal || !backdrop) return;
     const wasAlreadyOpen = !modal.hidden;
@@ -181,6 +187,11 @@
     $('#dmMapModalMemory').textContent = node.memory || node.doki || 'DOKI temani kamu belajar satu langkah demi satu langkah. 💚';
     $('#dmMapModalPearl').textContent = node.pearl || 'Kaitkan konsep dengan konteks klinis dan data pasien.';
     $('#dmMapModalKeywords').textContent = `Kata kunci: ${node.keywords || node.tag || ''}`;
+    // The quick-view paragraphs are generated for each node. Bind the same
+    // inline medical-term helper here so unfamiliar words open in-place too.
+    const glossaryReady = window.DocumedsInlineTerms?.ready;
+    if (glossaryReady && typeof glossaryReady.then === 'function') glossaryReady.then(bindQuickViewTerms);
+    else bindQuickViewTerms();
     const dokiMood = $('#dmMapDokiMood');
     const moodByBranch = {concept:'../assets/doki/doki-happy.png',diagnosis:'../assets/doki/doki-focused.png',management:'../assets/doki/doki-focused.png',algorithm:'../assets/doki/doki-focused.png',complications:'../assets/doki/doki-support.png',hypoglycemia:'../assets/doki/doki-reminder.png','hyperglycemic-crisis':'../assets/doki/doki-support.png'};
     if (dokiMood) { dokiMood.src = moodByBranch[node.branchId] || '../assets/doki/doki-main.png'; dokiMood.alt = `DOKI menemani belajar ${node.category || 'Diabetes Mellitus'}`; }

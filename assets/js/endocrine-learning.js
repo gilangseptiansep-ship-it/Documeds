@@ -97,52 +97,12 @@
     syncLearningUrl();
   }
   function linkGlossaryTerms(root){
-    if(!root || !glossary.length) return;
-    const blocked=new Set(["endokrin","fisiologi","hormon"]);
-    const candidates=glossary
-      .filter(g=>g.term && g.term.trim().length>=4 && !blocked.has(g.term.trim().toLocaleLowerCase("id-ID")))
-      .map(g=>({term:g.term.trim(),lower:g.term.trim().toLocaleLowerCase("id-ID")}))
-      .sort((a,b)=>b.term.length-a.term.length);
-    const linked=new Set($$('[data-term]',root).map(b=>(b.dataset.term||"").toLocaleLowerCase("id-ID")));
-    const isWord=ch=>!!ch && /[\p{L}\p{N}]/u.test(ch);
-    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{
-      acceptNode(node){
-        const parent=node.parentElement;
-        if(!parent || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-        if(parent.closest('button,a,script,style,textarea,select,option,.term-link,[contenteditable="true"]')) return NodeFilter.FILTER_REJECT;
-        return NodeFilter.FILTER_ACCEPT;
-      }
-    });
-    const nodes=[]; while(walker.nextNode()) nodes.push(walker.currentNode);
-    for(const node of nodes){
-      const text=node.nodeValue, lower=text.toLocaleLowerCase("id-ID");
-      let cursor=0, changed=false;
-      const fragment=document.createDocumentFragment();
-      while(cursor<text.length){
-        let best=null;
-        for(const candidate of candidates){
-          if(linked.has(candidate.lower)) continue;
-          let at=lower.indexOf(candidate.lower,cursor);
-          while(at!==-1){
-            const before=at>0?text[at-1]:"";
-            const after=text[at+candidate.term.length]||"";
-            if((!before || !isWord(before)) && (!after || !isWord(after))) break;
-            at=lower.indexOf(candidate.lower,at+1);
-          }
-          if(at!==-1 && (!best || at<best.at || (at===best.at && candidate.term.length>best.candidate.term.length))) best={at,candidate};
-        }
-        if(!best) break;
-        if(best.at>cursor) fragment.append(document.createTextNode(text.slice(cursor,best.at)));
-        const button=document.createElement("button");
-        button.type="button"; button.className="term-link"; button.dataset.term=best.candidate.term;
-        button.textContent=text.slice(best.at,best.at+best.candidate.term.length);
-        button.title=`Buka penjelasan istilah: ${best.candidate.term}`;
-        button.setAttribute("aria-label",`Buka glossary: ${best.candidate.term}`);
-        fragment.append(button);
-        linked.add(best.candidate.lower); cursor=best.at+best.candidate.term.length; changed=true;
-      }
-      if(changed){ if(cursor<text.length) fragment.append(document.createTextNode(text.slice(cursor))); node.replaceWith(fragment); }
-    }
+    if(!window.DocumedsInlineTerms || !root) return;
+    // The content root is reused between units; reset the one-time marker so each
+    // freshly rendered unit receives its own contextual term links and dictionary.
+    window.DocumedsInlineTerms.setGlossary(glossary);
+    delete root.dataset.inlineTermsReady;
+    window.DocumedsInlineTerms.bind(root, glossary);
   }
   function renderInlineMedia(unitId, sectionIndex){
     const item = window.DOCUMEDS_ENDOCRINE_MEDIA?.[unitId]?.[sectionIndex];
@@ -267,7 +227,6 @@
       else if(target==="recall") {setMainTab("recall");document.getElementById("recallUnit").value=btn.dataset.recallUnit||unit.id;refreshRecall();}
       else setLayer(target);
     }));
-    $$('[data-term]').forEach(btn=>btn.addEventListener('click',()=>openGlossaryTerm(btn.dataset.term)));
     $("#unitComplete")?.addEventListener("click",()=>{
       const key=`endokrin-${unit.id}`; let done=readStore("completed",[]);
       done=done.includes(key)?done.filter(x=>x!==key):[...done,key]; writeStore("completed",done); if(done.includes(key)) recordActivity();
@@ -414,8 +373,8 @@
       const unwrapped=name.replace(/[()]/g,"").replace(/\s+/g," ");
       return name===raw || unwrapped===raw || name===target || unwrapped===target;
     });
-    if(!found){toast('Istilah belum ada di glossary. Nanti kita tambahkan, ya.');return;}
-    $("#glossarySearch").value=found.term;renderGlossary();setMainTab("glossary");$("#glossarySearch").focus();
+    if(found && window.DocumedsInlineTerms) window.DocumedsInlineTerms.show(found);
+    else if(!found) toast('Istilah belum ada di glossary. Nanti kita tambahkan, ya.');
   }
   function renderGlossary(){
     const query=$("#glossarySearch").value.trim().toLocaleLowerCase("id-ID");

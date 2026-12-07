@@ -270,3 +270,5 @@ body.reference-embed>header.top{display:none!important}
 body.reference-embed .documeds-signature{display:none!important}
 body.reference-embed>main.wrap{width:min(100% - 16px,1180px);max-width:1180px;margin:0 auto;padding-top:8px}
 .home-feature-grid>#homeEventCard:only-child{grid-column:1/-1}
+
+.ref-app-topbar .ref-profile-name{display:inline-block;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

@@ -1,3 +1,19 @@
+## v37 — Popup istilah, profil bersama, dan Visual Learning (8 Desember 2026)
+- Menambahkan popup istilah medis langsung di halaman melalui `assets/js/inline-term-popups.js` dan `assets/css/inline-term-popups.css`. Istilah dapat diketuk untuk membuka definisi singkat dan versi bahasa sederhana tanpa berpindah ke halaman glosarium.
+- Menambahkan auto-link istilah dari kamus sesuai topik Clinical atau Preclinical; maksimal 30 istilah relevan pertama per kontainer agar penanda tetap membantu tanpa membuat halaman terlalu ramai. Elemen `data-term` yang sudah ada tetap dapat membuka popup dengan definisi kontekstual.
+- Kamus Clinical diperluas dengan istilah yang relevan untuk DM gestasional dan MODY/LADA, termasuk plasenta, hPL, resistensi insulin, postpartum, hipoglikemia neonatal, monogenik, autosomal dominan, HNF1A-MODY, HNF4A-MODY, dan GCK-MODY. Glosarium Preclinical tetap digunakan sesuai unit dan diperbarui ulang setiap kali konten unit berganti.
+- Menambahkan helper `assets/js/profile-sync.js` sebagai sumber tunggal nama profil pada dashboard dan 18 halaman bermenu shell. Helper membaca/menulis format kanonis `documeds.v1.name`, mendukung migrasi dari beberapa key lama, menyinkronkan perubahan antarhalaman/tab pada origin yang sama, dan tidak menulis nilai default ketika profil belum diisi.
+- Menyusun ulang Visual Learning menjadi galeri visual yang lebih terarah: kartu anatomi/histologi, diagram interaktif sumbu HPT, tujuh visual Diabetes, filter kategori, pencarian, pembesaran gambar, serta tautan ke materi terkait. Daftar tautan video yang tidak relevan dihilangkan; tautan sumber/lisensi visual tetap tersedia saat diperlukan.
+- Memastikan infografis DM gestasional dan MODY/LADA tetap tertanam di materi Clinical lengkap, bukan hanya di Mind Map atau Visual Learning.
+- Validasi statis: 24 file JavaScript lolos `node --check`, 26 JSON valid, 21 CSS berhasil diparse, 23 HTML diperiksa tanpa ID duplikat atau rujukan lokal hilang; 18 halaman shell masing-masing memuat tepat satu helper profil dan satu popup istilah. Smoke test helper profil mengonfirmasi nama tersimpan dapat dibaca, perubahan ditulis dalam format kanonis, dan fallback tidak menimpa storage.
+- Uji HTTP lokal untuk halaman serta aset utama berhasil. Uji visual dan interaksi browser menyeluruh belum diselesaikan karena Chromium pada lingkungan build tidak berjalan stabil. Sinkronisasi profil memakai `localStorage` browser pada origin yang sama; bukan sinkronisasi akun/cloud lintas perangkat.
+
+## v37 — Inline Term Popups, Shared Profile & Visual Learning Refresh
+- Istilah medis penting dapat diketuk untuk membuka popup singkat tanpa berpindah halaman atau tab.
+- Popup dipasang pada materi Clinical (termasuk DMG dan MODY/LADA) dan Preclinical Endokrin; setiap unit Preclinical mengikat ulang glosarium kontekstual.
+- Nama profil disatukan melalui `documeds.v1.name` di dashboard dan modul mandiri, dengan sinkronisasi lintas halaman/tab.
+- Visual Learning dirapikan: media memenuhi area kartu, margin figure bawaan direset, dan grid mengikuti jumlah konten.
+
 ## v36 — Perbaikan ruang kosong dan grid konten lintas modul (7 Desember 2026)
 - Menemukan penyebab ruang kosong pada visual Preclinical: komponen media/video memakai grid dua kolom tetap meskipun hanya ada satu kartu. Grid media kini memakai `auto-fit` sehingga satu item menggunakan lebar kontainer, sementara beberapa item tetap tersusun responsif.
 - Memperbaiki daftar istilah anatomi/histologi: kolom istilah dan definisi kini menggunakan lebar minimum yang aman dan beralih menjadi susunan vertikal ketika kartu terlalu sempit, sehingga teks tidak patah per karakter.

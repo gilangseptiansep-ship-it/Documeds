@@ -157,6 +157,16 @@
     const note = typeof data === "object" ? data?.note : "";
     return `<article class="population-card"><h4>${esc(title)}</h4><p>${esc(status || "Belum ada informasi yang cukup pada profil ini.")}</p>${note ? `<details><summary>Catatan tambahan</summary><p>${esc(note)}</p></details>` : ""}</article>`;
   }
+  function bindCatalogTerms() {
+    const run = () => {
+      if (!window.DocumedsInlineTerms || !medicationProfile) return;
+      delete medicationProfile.dataset.inlineTermsReady;
+      window.DocumedsInlineTerms.bind(medicationProfile);
+    };
+    const ready = window.DocumedsInlineTerms?.ready;
+    if (ready && typeof ready.then === 'function') ready.then(run);
+    else run();
+  }
   function buildPrescriptionTemplate(profile) {
     const name = profile.generic || profile.name || "Nama generik";
     return `R/ ${name} [kekuatan] [bentuk sediaan] No. [jumlah]\nS [frekuensi] dd [dosis tiap kali pakai] [a.c. / p.c. / aturan lain]`;
@@ -165,6 +175,7 @@
     const profile = findProfile(medication);
     if (!profile) {
       medicationProfile.innerHTML = `<article class="drug-profile-card"><div class="drug-profile-head"><div><span class="drug-eyebrow">INDEKS OBAT</span><h3>${esc(medication)}</h3><p>Tercantum pada daftar obat untuk ${esc(conditionName)}.</p></div><span class="profile-status pending">Detail belum tersedia</span></div><div class="profile-pending-message"><strong>Profil lengkap belum dikurasi.</strong><p>Nama obat ini sudah tercatat pada indeks sistem organ, tetapi dosis, efek samping, keamanan kehamilan/menyusui/anak, farmakokinetik, dan contoh resep belum tersedia sebagai profil terverifikasi. Jangan gunakan indeks nama obat sebagai instruksi terapi.</p></div><a class="profile-more-link" href="#prescription-format">Lihat pola penulisan resep ↓</a></article>`;
+      bindCatalogTerms();
       return;
     }
     const sources = (profile.sources || []).filter((source) => /^https?:\/\//i.test(source.url || "")).map((source) => `<a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.title || "Sumber rujukan")}</a>`).join("");
@@ -190,6 +201,7 @@
         <details class="drug-more-profile"><summary>Contoh format penulisan resep</summary><pre class="profile-rx-template" id="profileRxTemplate">${esc(template)}</pre><button type="button" class="calc-button copy-profile-rx" data-copy-profile="profileRxTemplate">Salin format</button><p class="profile-template-note">Isi kekuatan, bentuk, jumlah, dosis, frekuensi, dan aturan pakai sesuai indikasi serta pasien. Ini pola penulisan, bukan regimen siap pakai.</p></details>
         <div class="drug-source-list">${sources || '<span class="profile-template-note">Sumber profil belum ditautkan.</span>'}</div>
       </article>`;
+    bindCatalogTerms();
   }
 
   function renderCatalog() {

@@ -16,15 +16,23 @@
   }
   updateTopDate();
   window.setInterval(updateTopDate, 1000);
+  window.DocumedsProfileSync?.refresh();
 
   function setProfileName(name) {
-    if (profileName && name) profileName.textContent = name;
+    if (window.DocumedsProfileSync) window.DocumedsProfileSync.refresh(name);
+    else if (profileName && name) profileName.textContent = name;
   }
   try {
-    const saved = JSON.parse(localStorage.getItem('documeds.v1.name') || 'null');
+    const raw = localStorage.getItem('documeds.v1.name');
+    const saved = raw ? JSON.parse(raw) : null;
     if (typeof saved === 'string' && saved.trim()) setProfileName(saved.trim());
   } catch (_) {}
   document.addEventListener('documeds:namechange', event => setProfileName(event.detail && event.detail.name));
+  window.addEventListener('storage', event => {
+    if (event.key === 'documeds.v1.name' || event.key === null) {
+      try { const raw = localStorage.getItem('documeds.v1.name'); const value = raw ? JSON.parse(raw) : null; setProfileName(typeof value === 'string' && value.trim() ? value.trim() : 'Future Doctor'); } catch (_) {}
+    }
+  });
 
   if (noticeToggle && noticePanel) {
     noticeToggle.addEventListener('click', () => {

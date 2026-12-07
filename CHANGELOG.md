@@ -1,3 +1,12 @@
+## v36 — Perbaikan ruang kosong dan grid konten lintas modul (7 Desember 2026)
+- Menemukan penyebab ruang kosong pada visual Preclinical: komponen media/video memakai grid dua kolom tetap meskipun hanya ada satu kartu. Grid media kini memakai `auto-fit` sehingga satu item menggunakan lebar kontainer, sementara beberapa item tetap tersusun responsif.
+- Memperbaiki daftar istilah anatomi/histologi: kolom istilah dan definisi kini menggunakan lebar minimum yang aman dan beralih menjadi susunan vertikal ketika kartu terlalu sempit, sehingga teks tidak patah per karakter.
+- Memperbaiki renderer media agar tidak menghasilkan kontainer grid kosong ketika suatu subbab hanya memiliki video atau hanya visual.
+- Menambahkan aturan satu-kartu-satu-baris untuk grid konten umum lintas Dashboard, materi Clinical/Preclinical, Mind Map, Katalog Obat, Exam Center, dan Visual Learning.
+- Memastikan Visual Learning Center memuat stylesheet komponen media yang sama dengan modul materi.
+- Data materi, bank soal, profil obat, file DOKI, gambar, dan sistem progres tidak diubah.
+- Validasi JavaScript, JSON, CSS, ID HTML, dan jalur aset lokal dilakukan. Render Chromium visual otomatis tidak tersedia karena proses browser hang pada lingkungan build; uji tampilan akhir tetap disarankan setelah deployment.
+
 ## v33 — Perbaikan navigasi Mind Map dan visual DM gestasional/MODY/LADA (7 Desember 2026)
 - Menambahkan tombol kembali berbasis riwayat pada halaman katalog Mind Map dan halaman peta konsep; fallback selalu tersedia jika halaman dibuka langsung.
 - Meneruskan asal navigasi (`clinical-library`, `preclinical-library`, `mind-map-hub`, atau `clinical-material`) agar tombol kembali mengarah ke tempat yang tepat dan mengembalikan konteks dashboard.

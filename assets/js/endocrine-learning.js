@@ -167,7 +167,13 @@
       return `<article class="dm-curated-video"><div class="dm-curated-video-intro"><span class="dm-media-label">VIDEO PENDAMPING · ${language.toUpperCase()}</span><h4>${title}</h4><p>${note}</p><p class="dm-video-byline">Oleh: <strong>${creator}</strong></p></div><div class="dm-video-embed" data-youtube-id="${id}" data-title="${title}" data-creator="${creator}" data-source-url="${source}"></div><div class="dm-video-source-note">${sourceNote} <a href="${source}" target="_blank" rel="noopener noreferrer">Buka video di YouTube ↗</a></div></article>`;
     }).join("");
     if(!visuals.length && !videos.length) return "";
-    return `<section class="dm-inline-learning-media"><div class="dm-inline-section-title"><span>VISUAL & VIDEO PENDAMPING</span><small>Disusun sesuai subbab yang sedang dipelajari</small></div>${visuals?`<div class="dm-media-grid">${visuals}</div>`:""}${videos?`<div class="dm-curated-video-list">${videos}</div>`:""}</section>`;
+    const visualGrid = visuals.length
+      ? `<div class="dm-media-grid${visuals.length===1?" is-single":""}" data-media-count="${visuals.length}">${visuals}</div>`
+      : "";
+    const videoGrid = videos.length
+      ? `<div class="dm-curated-video-list${videos.length===1?" is-single":""}" data-video-count="${videos.length}">${videos}</div>`
+      : "";
+    return `<section class="dm-inline-learning-media"><div class="dm-inline-section-title"><span>VISUAL & VIDEO PENDAMPING</span><small>Disusun sesuai subbab yang sedang dipelajari</small></div>${visualGrid}${videoGrid}</section>`;
   }
   function visualKindLabel(item){
     const kinds=new Set((item.visuals||[]).map(v=>v.kind));

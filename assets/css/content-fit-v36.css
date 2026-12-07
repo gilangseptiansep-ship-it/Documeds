@@ -1,0 +1,177 @@
+/*
+  DOCUMEDS CONTENT-FIT PATCH v36
+  Fixes sparse card grids and narrow nested glossary columns that create
+  large unused spaces or text wrapping character-by-character.
+*/
+
+/* Keep every grid child shrink-safe without forcing words into narrow tracks. */
+.dm-media-grid,
+.dm-curated-video-list,
+.dm-video-demo,
+.dm-visual-index-grid,
+.endocrine-source-gallery__grid,
+.endocrine-thyroid-compare__grid,
+.resource-grid,
+.memory-grid,
+.clinical-glossary-list {
+  min-width: 0;
+  align-items: stretch;
+}
+
+/* A single visual or video should use the available width, not half a row. */
+.dm-media-grid,
+.dm-curated-video-list,
+.dm-video-demo {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)) !important;
+}
+.dm-visual-index-grid,
+.endocrine-source-gallery__grid,
+.endocrine-thyroid-compare__grid,
+.resource-grid,
+.memory-grid,
+.clinical-glossary-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+}
+.dm-media-grid > *,
+.dm-curated-video-list > *,
+.dm-video-demo > *,
+.dm-visual-index-grid > *,
+.endocrine-source-gallery__grid > *,
+.endocrine-thyroid-compare__grid > *,
+.resource-grid > *,
+.memory-grid > *,
+.clinical-glossary-list > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.dm-media-grid.is-single,
+.dm-curated-video-list.is-single {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.dm-media-grid.is-single > *,
+.dm-curated-video-list.is-single > * {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* General safeguard: card grids with exactly one visible DOM child span the row. */
+@supports selector(:has(> :only-child)) {
+  :is(
+    .grid, .grid-2, .grid-3, .quick-grid, .two-col, .hero-grid, .stat-grid,
+    .resource-grid, .memory-grid, .clinical-glossary-list, .dm-media-grid,
+    .dm-curated-video-list, .dm-video-demo, .dm-visual-index-grid,
+    .endocrine-source-gallery__grid, .endocrine-thyroid-compare__grid,
+    .mm-hub-grid, .dm-map-quiz-grid, .dm-map-guideline-grid, .dose-grid,
+    .catalog-layout, .catalog-toolbar, .exam-shell, .result-hero, .form-grid,
+    .grid-2, .grid-3
+  ):has(> :only-child) {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  :is(
+    .grid, .grid-2, .grid-3, .quick-grid, .two-col, .hero-grid, .stat-grid,
+    .resource-grid, .memory-grid, .clinical-glossary-list, .dm-media-grid,
+    .dm-curated-video-list, .dm-video-demo, .dm-visual-index-grid,
+    .endocrine-source-gallery__grid, .endocrine-thyroid-compare__grid,
+    .mm-hub-grid, .dm-map-quiz-grid, .dm-map-guideline-grid, .dose-grid,
+    .catalog-layout, .catalog-toolbar, .exam-shell, .result-hero, .form-grid,
+    .grid-2, .grid-3
+  ):has(> :only-child) > :only-child {
+    grid-column: 1 / -1;
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+
+/* Glossary rows: let terms and definitions breathe inside narrow cards. */
+.dm-inline-media-card,
+.dm-legend-box {
+  container-type: inline-size;
+  min-width: 0;
+}
+.dm-image-legend li {
+  display: grid;
+  grid-template-columns: minmax(125px, .7fr) minmax(0, 1.3fr);
+  gap: 10px;
+  align-items: start;
+  min-width: 0;
+}
+.dm-image-legend li > strong,
+.dm-image-legend li > span,
+.dm-glossary-legend li > b,
+.dm-glossary-legend li > span {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+.dm-image-legend li > strong { color: #347568; }
+.dm-image-legend li > span { color: #5e7477; }
+.dm-glossary-legend li {
+  display: grid;
+  grid-template-columns: minmax(125px, .65fr) minmax(0, 1.35fr);
+  gap: 10px;
+  align-items: start;
+  min-width: 0;
+}
+.dm-glossary-legend li > b { min-width: 0; }
+
+/* Container queries handle cards narrowed by their parent grid, not viewport width. */
+@container (max-width: 540px) {
+  .dm-image-legend li,
+  .dm-glossary-legend li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
+
+/* Video/image media should never inherit an arbitrary half-width or overflow. */
+.dm-inline-learning-media,
+.dm-inline-media-card,
+.dm-curated-video,
+.dm-media-figure,
+.dm-video-embed,
+.dm-video-stage {
+  min-width: 0;
+  max-width: 100%;
+}
+.dm-inline-media-card,
+.dm-curated-video {
+  width: 100%;
+}
+.dm-media-figure img,
+.dm-video-stage iframe {
+  max-width: 100%;
+}
+.dm-video-stage {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+/* Prevent tall/empty media sections from being caused by fixed minimum heights. */
+.dm-inline-learning-media:empty,
+.dm-media-grid:empty,
+.dm-curated-video-list:empty {
+  display: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+@media (max-width: 760px) {
+  .dm-media-grid,
+  .dm-curated-video-list,
+  .dm-video-demo,
+  .dm-visual-index-grid,
+  .endocrine-source-gallery__grid,
+  .endocrine-thyroid-compare__grid,
+  .resource-grid,
+  .memory-grid,
+  .clinical-glossary-list {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .dm-image-legend li,
+  .dm-glossary-legend li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}

@@ -1,5 +1,8 @@
 # Documeds
-> Update v38: integrasi Hero Section DOKI yang responsif untuk materi Clinical dan Preclinical.
+> Update v39: header Preclinical Endocrine diringkas mengikuti DOKI Study Flow; daftar unit lebih cepat terlihat dan tombol Mulai Belajar menuju navigasi unit aktif.
+
+## Pembaruan terbaru — v39 (8 Desember 2026)
+Halaman Preclinical Endocrine kini memakai compact hero: breadcrumb ringkas, tag DOKI Study Flow, judul dan deskripsi, tombol Mulai Belajar yang menuju daftar unit, serta satu strip pesan DOKI dengan aset maskot asli. Kartu insight ganda dan banner konsep terpisah di area pembuka dihilangkan agar daftar materi lebih cepat terlihat. CSS baru memakai selector khusus halaman Preclinical dan tidak mengubah header Clinical maupun gaya global.
 
 ## Pembaruan terbaru — v38 (8 Desember 2026)
 Hero materi kini menggunakan komponen DOKI yang seragam: breadcrumb, badge kategori, judul dan ringkasan, DOKI Says, Gampangnya Dulu, tombol tandai selesai/simpan materi yang terhubung ke penyimpanan lokal DocuMeds, status progres, serta pintasan Mind Map yang sesuai. CSS dibatasi pada halaman materi untuk menghindari konflik layout dengan dashboard, katalog, dan modul lain. Template materi juga diperbarui agar halaman baru mengikuti pola yang sama.

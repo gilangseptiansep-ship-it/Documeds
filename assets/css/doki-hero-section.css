@@ -264,3 +264,173 @@ body.doki-material-page.reference-shell-enabled > main.doki-container {
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+
+/* Preclinical Endocrine — compact study-flow header (v39).
+   Scoped to this page so the Clinical hero and shared app shell remain unchanged. */
+body.doki-material-page > .preclinical-compact-hero {
+  width: min(1440px, calc(100% - 36px));
+  margin: 16px auto 2px;
+  padding: 17px 22px 15px;
+  border: 1px solid rgba(15, 23, 42, .07);
+  border-radius: 22px;
+  background: linear-gradient(120deg, #ECFDF5 0%, #F5F3FF 60%, #FFFFFF 100%);
+  box-shadow: 0 8px 24px -8px rgba(15, 23, 42, .06);
+  min-width: 0;
+}
+body.doki-material-page .preclinical-compact-toprow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin-bottom: 8px;
+}
+body.doki-material-page .preclinical-compact-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: #94A3B8;
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.45;
+}
+body.doki-material-page .preclinical-compact-breadcrumb a {
+  color: #64748B;
+  text-decoration: none;
+}
+body.doki-material-page .preclinical-compact-breadcrumb a:hover {
+  color: #059669;
+  text-decoration: underline;
+}
+body.doki-material-page .preclinical-compact-breadcrumb strong {
+  color: #059669;
+  font-weight: 700;
+}
+body.doki-material-page .preclinical-compact-tag {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 3px 10px;
+  border: 1px solid #A7F3D0;
+  border-radius: 999px;
+  background: rgba(255,255,255,.86);
+  color: #047857;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+body.doki-material-page .preclinical-compact-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin-bottom: 13px;
+}
+body.doki-material-page .preclinical-compact-title-copy { min-width: 0; flex: 1 1 520px; }
+body.doki-material-page .preclinical-compact-title-row h1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #0F172A;
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+body.doki-material-page .preclinical-compact-subtitle {
+  max-width: 66ch;
+  margin: 3px 0 0;
+  color: #475569;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+body.doki-material-page .preclinical-compact-start {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex: 0 0 auto;
+  min-height: 38px;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #10B981;
+  box-shadow: 0 6px 16px rgba(16,185,129,.22);
+  color: #fff;
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+body.doki-material-page .preclinical-compact-start:hover {
+  background: #059669;
+  box-shadow: 0 8px 18px rgba(16,185,129,.25);
+  transform: translateY(-1px);
+}
+body.doki-material-page .preclinical-compact-start:focus-visible {
+  outline: 3px solid rgba(16,185,129,.3);
+  outline-offset: 3px;
+}
+body.doki-material-page .preclinical-compact-doki-strip {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  padding: 9px 13px;
+  border: 1px solid rgba(16,185,129,.19);
+  border-radius: 16px;
+  background: rgba(255,255,255,.88);
+}
+body.doki-material-page .preclinical-compact-avatar {
+  display: block;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #D1FAE5;
+  object-fit: contain;
+  padding: 2px;
+}
+body.doki-material-page .preclinical-compact-doki-strip p {
+  min-width: 0;
+  margin: 0;
+  color: #475569;
+  font-size: 12.5px;
+  line-height: 1.48;
+  overflow-wrap: break-word;
+}
+body.doki-material-page .preclinical-compact-doki-strip strong { color: #0F172A; font-weight: 800; }
+body.doki-material-page .preclinical-endocrine-layout .side-card:first-child .side-title {
+  color: #0F766E;
+  font-size: .72rem;
+  letter-spacing: .045em;
+}
+@media (max-width: 760px) {
+  body.doki-material-page > .preclinical-compact-hero {
+    width: min(100% - 22px, 1440px);
+    margin-top: 12px;
+    padding: 15px 15px 13px;
+    border-radius: 19px;
+  }
+  body.doki-material-page .preclinical-compact-title-row { align-items: flex-start; }
+  body.doki-material-page .preclinical-compact-title-copy { flex-basis: 100%; }
+  body.doki-material-page .preclinical-compact-start { width: 100%; }
+}
+@media (max-width: 440px) {
+  body.doki-material-page .preclinical-compact-toprow { align-items: flex-start; }
+  body.doki-material-page .preclinical-compact-tag { margin-left: auto; }
+  body.doki-material-page .preclinical-compact-doki-strip { align-items: flex-start; padding: 9px 10px; }
+  body.doki-material-page .preclinical-compact-avatar { flex-basis: 34px; width: 34px; height: 34px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.doki-material-page .preclinical-compact-start { transition: none; }
+}

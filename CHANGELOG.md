@@ -388,3 +388,10 @@
 - Mengunci tab Materi/Quiz/Recall/Glossary/Visual tetap horizontal, termasuk pada layar sempit; navigasi unit berpindah ke strip horizontal di tablet/ponsel.
 - Perubahan dibatasi ke halaman Preclinical Endokrin; pola artikel Clinical (konten + daftar isi) tetap menggunakan layout yang sesuai. Tidak ada materi, bank soal, aset DOKI, data, atau progress yang diubah.
 - Validasi: HTML/ID, JSON, JavaScript, CSS, referensi lokal, dan smoke test HTTP dijalankan. Uji visual Chromium masih tidak dapat diselesaikan pada lingkungan build.
+
+## v39 — Compact Preclinical Endocrine Header
+- Replaced the tall two-card Preclinical hero with the supplied compact study-flow layout.
+- Kept the actual DOKI mascot asset in a single horizontal encouragement strip.
+- Added the functional “Mulai Belajar” anchor to the live unit list and relabeled the unit selector as “Daftar Materi / Unit”.
+- Removed the additional concept banner from the landing area to keep the first-screen view compact; Mind Map navigation remains available in the application.
+- All styles are scoped to the Preclinical Endocrine page and do not reset global typography or modify Clinical hero styles.

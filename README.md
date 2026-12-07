@@ -1,12 +1,17 @@
 # Documeds
 
-> Pembaruan terbaru: **v34** — Audit responsif lintas halaman: breakpoint sidebar diseragamkan, dashboard tablet tidak lagi terjepit sidebar, daftar isi materi berubah menjadi strip horizontal pada layar sempit, progress bar materi tidak bergeser dua kali, tinggi iframe Quiz/Recall mengikuti konten, panel Katalog Obat tidak memaksakan ruang kosong, serta Mind Map Library memakai shell navigasi yang sama. Konten klinis, data belajar, visual DMG/MODY-LADA, dan aset DOKI dipertahankan.
+> Pembaruan terbaru: **v35** — Hotfix layout Preclinical Endokrin: memperbaiki benturan selector `.layout` dan `.main` yang membuat panel materi menyempit/berpindah; unit navigator kembali di kolom kiri dan materi memakai seluruh ruang di kanan. Pada tablet/ponsel, navigator berubah menjadi strip horizontal di atas materi.
+
+> Pembaruan sebelumnya: **v34** — Audit responsif lintas halaman: breakpoint sidebar diseragamkan, dashboard tablet tidak lagi terjepit sidebar, daftar isi materi berubah menjadi strip horizontal pada layar sempit, progress bar materi tidak bergeser dua kali, tinggi iframe Quiz/Recall mengikuti konten, panel Katalog Obat tidak memaksakan ruang kosong, serta Mind Map Library memakai shell navigasi yang sama. Konten klinis, data belajar, visual DMG/MODY-LADA, dan aset DOKI dipertahankan.
 
 > Pembaruan sebelumnya: **v33** — Membuat segmen Mind Map si DOKI dengan katalog pusat, peta Clinical DM, dan peta Preclinical Regulasi Glukosa & Insulin. Cabang mind map dibuka satu per satu agar visual tetap rapi dan interaksi menjadi fokus. UI referensi dari v28 tetap digunakan; emote DOKI dan pesan penyemangat dipertahankan. Dasar UI sebelumnya: sidebar tetap di kiri dengan grup Learning Space/Perpustakaan/Ujian, topbar berisi pencarian/tanggal/notifikasi/profil, serta dashboard hero dan kartu statistik seperti referensi. Layout yang sama diterapkan pada halaman katalog obat, Exam Center, Visual Learning, dan seluruh materi. Emote DOKI dan pesan penyemangatnya dipertahankan; fitur belajar serta data DocuMeds tetap digunakan.
 
 **Documeds** adalah platform belajar kedokteran berbasis web untuk membantu mahasiswa mempelajari materi preklinik dan klinik, mengulang materi dengan recall cards, berlatih soal, serta memantau kegiatan belajar.
 
-## Pembaruan terbaru — v34
+## Pembaruan terbaru — v35
+Hotfix terarah pada halaman `materials/preclinical/endokrinologi.html`. Kelas layout khusus `preclinical-endocrine-layout` memisahkan pola halaman Preclinical (navigator unit + materi) dari pola artikel Clinical (kolom baca + daftar isi). Margin kiri generik `.main` dinetralkan hanya di dalam layout Preclinical ini. Tab Materi/Quiz/Recall/Glossary/Visual dipaksa tetap horizontal; pada tablet, navigasi unit menjadi strip horizontal di atas konten.
+
+## Pembaruan sebelumnya — v34
 Audit layout responsif lintas halaman dilakukan pada Dashboard, Clinical/Preclinical, Mind Map, Katalog Obat, Exam Center, Visual Learning, dan template materi. Ditambahkan `assets/css/layout-audit-v34.css` sebagai lapisan perbaikan bersama, tanpa mengganti struktur aplikasi atau data pembelajaran. Menu samping pada tablet/ponsel kini memakai overlay, klik luar, dan tombol Escape; tinggi embed Recall/Quiz dikurangi agar tidak menyisakan ruang kosong besar.
 
 ## Pembaruan sebelumnya — v33

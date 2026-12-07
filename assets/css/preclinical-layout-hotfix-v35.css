@@ -1,0 +1,153 @@
+/* DocuMeds v35 — targeted fix for the Preclinical Endocrine page layout.
+   The shared v34 article grid assumes .layout = reading column + TOC.
+   Endocrine Library uses .layout = unit sidebar + learning content, so it needs
+   its own explicit grid and must neutralize the generic app .main offset. */
+body.reference-shell-enabled > main.preclinical-endocrine-layout {
+  width: auto !important;
+  max-width: 1440px !important;
+  margin-inline: auto !important;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout.layout {
+  display: grid !important;
+  grid-template-columns: minmax(230px, 280px) minmax(0, 1fr) !important;
+  gap: clamp(16px, 2vw, 26px) !important;
+  align-items: start;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout > .side {
+  grid-column: 1;
+  grid-row: 1;
+  position: sticky !important;
+  top: 84px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  max-height: calc(100vh - 100px) !important;
+  overflow: auto;
+  margin: 0 !important;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout > .main {
+  grid-column: 2;
+  grid-row: 1;
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout > .main > .tabs {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  gap: 8px;
+  margin: 0 0 14px;
+  overflow: visible;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout > .main > .tabs .tab {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  writing-mode: horizontal-tb !important;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout .main-panel,
+body.reference-shell-enabled .preclinical-endocrine-layout .main-panel > *,
+body.reference-shell-enabled .preclinical-endocrine-layout .panel {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout .unit-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  max-width: 100%;
+}
+
+body.reference-shell-enabled .preclinical-endocrine-layout .unit-btn {
+  width: 100%;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* Tablet: move the unit selector above the learning canvas, not beside it. */
+@media (max-width: 1180px) {
+  body.reference-shell-enabled .preclinical-endocrine-layout.layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 14px !important;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout > .side {
+    grid-column: 1;
+    grid-row: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    position: static !important;
+    top: auto !important;
+    width: 100% !important;
+    max-height: none !important;
+    overflow: visible;
+    order: 0;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout > .side > .side-card:first-child {
+    grid-column: 1 / -1;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout > .main {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout .unit-nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 7px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 2px 7px;
+    -webkit-overflow-scrolling: touch;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout .unit-btn {
+    flex: 0 0 auto;
+    width: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 650px) {
+  body.reference-shell-enabled .preclinical-endocrine-layout > .side {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout > .side > .side-card:first-child {
+    grid-column: 1;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout > .main > .tabs {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 1px 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+  body.reference-shell-enabled .preclinical-endocrine-layout > .main > .tabs .tab {
+    flex: 0 0 auto;
+    font-size: .74rem;
+    padding: 8px 11px;
+  }
+}

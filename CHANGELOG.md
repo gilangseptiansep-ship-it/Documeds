@@ -345,3 +345,12 @@
 - Mengurangi `min-height` detail panel Katalog Obat dan mengatur ulang sticky panel agar tidak tertutup topbar.
 - Mempertahankan semua data, bank soal, Mind Map si DOKI, dan infografis DMG serta MODY/LADA di materi Clinical lengkap.
 - Validasi sintaks JavaScript, parsing CSS, JSON, ID HTML, dan referensi lokal wajib dijalankan sebelum rilis. Pengujian browser visual masih memerlukan verifikasi manual karena lingkungan pengembangan memblokir Chromium.
+
+
+## v35 — Preclinical Endocrine layout hotfix (7 Desember 2026)
+- Menelusuri screenshot pengguna pada `materials/preclinical/endokrinologi.html` dan menemukan benturan aturan: `.layout` generik dari `layout-audit-v34.css` memakai grid artikel (baca + TOC), sedangkan halaman Endokrin memakai grid unit navigator + materi.
+- Menambahkan kelas eksplisit `preclinical-endocrine-layout` agar halaman Endokrin memiliki kolom unit navigator 230–280 px dan area materi fleksibel (`minmax(0,1fr)`).
+- Menetralkan `margin-left:256px` yang diwarisi dari selector `.main` shell hanya pada kolom materi Preclinical, sehingga tab dan konten tidak terdesak keluar.
+- Mengunci tab Materi/Quiz/Recall/Glossary/Visual tetap horizontal, termasuk pada layar sempit; navigasi unit berpindah ke strip horizontal di tablet/ponsel.
+- Perubahan dibatasi ke halaman Preclinical Endokrin; pola artikel Clinical (konten + daftar isi) tetap menggunakan layout yang sesuai. Tidak ada materi, bank soal, aset DOKI, data, atau progress yang diubah.
+- Validasi: HTML/ID, JSON, JavaScript, CSS, referensi lokal, dan smoke test HTTP dijalankan. Uji visual Chromium masih tidak dapat diselesaikan pada lingkungan build.

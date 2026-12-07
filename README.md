@@ -1,4 +1,9 @@
 # Documeds
+> Update v41: header halaman dibuat minimalis dan konsisten. Materi Clinical/Preclinical kini memiliki tombol kembali, breadcrumb, dan indikator tab aktif; hero pada Mind Map, Katalog Obat, Visual Learning, Exam Center, dan dashboard ikut dipadatkan.
+
+## Pembaruan terbaru — v41 (8 Desember 2026)
+Header materi tidak lagi mengambil terlalu banyak tinggi layar. Baris konteks menampilkan tombol Kembali, lokasi Library/topik, serta tab yang sedang aktif. Panel DOKI dan ringkasan dipadatkan menjadi kartu kecil; shortcut Mind Map menjadi strip ringkas. Preclinical menampilkan unit dan tab aktif secara dinamis. Modul utama lain juga menggunakan ukuran hero yang lebih pendek dan seragam. Aset DOKI, bank soal, materi, data profil, dan progres tidak diubah.
+
 > Update v40: perbaikan visual Preclinical Endokrin dengan stylesheet baru berversi untuk mencegah CSS compact header tertahan cache, hero gradient ringkas, maskot DOKI 42 px, dan layout unit/konten yang lebih rapi.
 
 ## Pembaruan terbaru — v40 (8 Desember 2026)

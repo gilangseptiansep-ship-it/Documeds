@@ -1,0 +1,296 @@
+/* DOCUMEDS v41 — compact, consistent page headers
+   Scoped overrides only: preserve existing page content, modules and controls. */
+:root {
+  --doki-v41-ink:#183b35;
+  --doki-v41-muted:#647b76;
+  --doki-v41-line:#e3eee8;
+  --doki-v41-mint:#eaf8f0;
+}
+
+/* Context / back / current location row for learning materials and modules. */
+.doki-material-context,
+.doki-section-context {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  width:min(1040px, calc(100% - 32px));
+  min-width:0;
+  margin:10px auto 8px;
+  padding:0;
+  color:#71847d;
+  font:600 11px/1.35 Inter,system-ui,sans-serif;
+}
+.doki-context-back {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  flex:0 0 auto;
+  min-height:28px;
+  padding:5px 9px;
+  border:1px solid #d8e9df;
+  border-radius:9px;
+  background:#fff;
+  color:#28745f;
+  text-decoration:none;
+  font:800 10.5px/1.2 "Plus Jakarta Sans",Inter,sans-serif;
+  transition:background .16s ease,border-color .16s ease,transform .16s ease;
+}
+.doki-context-back:hover {background:#effaf3;border-color:#a9d9bd;transform:translateY(-1px)}
+.doki-context-path {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  min-width:0;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+}
+.doki-context-path a {color:#74877f;text-decoration:none}
+.doki-context-path a:hover {color:#178263;text-decoration:underline}
+.doki-context-path strong {color:#2d715d;font-weight:800}
+.doki-context-current {
+  display:inline-flex;
+  align-items:center;
+  flex:0 0 auto;
+  margin-left:auto;
+  max-width:42%;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+  padding:5px 9px;
+  border:1px solid #d7eee1;
+  border-radius:999px;
+  background:#f0fbf4;
+  color:#26775e;
+  font:800 10px/1.25 "Plus Jakarta Sans",Inter,sans-serif;
+}
+
+/* Clinical / Preclinical lesson hero: compact, clear and easy to scan. */
+html body.doki-material-page .doki-container,
+html body.doki-material-page main.wrap.doki-container {
+  width:min(1040px,calc(100% - 32px)) !important;
+  max-width:1040px !important;
+  padding-top:8px !important;
+  padding-bottom:30px !important;
+}
+html body.doki-material-page .doki-hero-wrapper {
+  padding:13px 16px 11px !important;
+  margin:0 0 8px !important;
+  border-radius:16px !important;
+  border:1px solid rgba(16,185,129,.15) !important;
+  background:linear-gradient(112deg,#f0fbf4 0%,#f5f4fc 56%,#fff 100%) !important;
+  box-shadow:0 4px 14px rgba(28,72,57,.045) !important;
+}
+html body.doki-material-page .doki-hero-wrapper::after {display:none !important}
+html body.doki-material-page .doki-badge-group {gap:5px !important;margin:0 0 5px !important}
+html body.doki-material-page .doki-badge {padding:3px 8px !important;font-size:9.5px !important;line-height:1.25 !important}
+html body.doki-material-page .doki-hero-title {
+  margin:0 0 3px !important;
+  font-size:clamp(1.32rem,2.2vw,1.72rem) !important;
+  line-height:1.18 !important;
+  letter-spacing:-.04em !important;
+}
+html body.doki-material-page .doki-hero-subtitle {
+  max-width:82ch !important;
+  margin:0 0 8px !important;
+  font-size:.78rem !important;
+  line-height:1.45 !important;
+  color:#5c716b !important;
+}
+html body.doki-material-page .doki-insight-grid {
+  display:grid !important;
+  grid-template-columns:minmax(0,1.03fr) minmax(0,1fr) !important;
+  gap:7px !important;
+  margin:0 0 7px !important;
+  align-items:stretch !important;
+}
+html body.doki-material-page .doki-mascot-box {
+  display:flex !important;
+  align-items:center !important;
+  gap:8px !important;
+  min-width:0 !important;
+  padding:7px 9px !important;
+  border:1px solid rgba(16,185,129,.13) !important;
+  border-radius:11px !important;
+  background:rgba(255,255,255,.88) !important;
+  box-shadow:none !important;
+}
+html body.doki-material-page .doki-summary-box {display:block !important;background:linear-gradient(120deg,#f2fbf5,#fff) !important}
+html body.doki-material-page .doki-avatar {
+  flex:0 0 34px !important;
+  width:34px !important;height:34px !important;
+  min-width:34px !important;min-height:34px !important;
+  max-width:34px !important;max-height:34px !important;
+  padding:2px !important;border-radius:9px !important;
+  box-shadow:none !important;
+}
+html body.doki-material-page .doki-box-label {
+  display:block !important;
+  margin:0 0 2px !important;
+  font-size:.68rem !important;
+  line-height:1.25 !important;
+}
+html body.doki-material-page .doki-box-text {
+  margin:0 !important;
+  color:#5f746e !important;
+  font-size:.69rem !important;
+  line-height:1.38 !important;
+  overflow-wrap:break-word !important;
+}
+html body.doki-material-page .doki-action-bar {
+  display:flex !important;
+  align-items:center !important;
+  gap:8px !important;
+  padding-top:7px !important;
+  border-top:1px solid rgba(15,23,42,.06) !important;
+}
+html body.doki-material-page .doki-btn-group {gap:6px !important}
+html body.doki-material-page .doki-btn {
+  min-height:29px !important;
+  padding:6px 10px !important;
+  border-radius:999px !important;
+  font-size:.66rem !important;
+  line-height:1.15 !important;
+}
+html body.doki-material-page .doki-progress-note {
+  flex:1 1 auto !important;
+  font-size:.63rem !important;
+  line-height:1.3 !important;
+  text-align:right !important;
+}
+
+/* Mind-map shortcut is a short utility strip, not a second oversized hero. */
+html body.doki-material-page .doki-concept-banner {
+  display:flex !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:10px !important;
+  margin:0 0 9px !important;
+  padding:7px 11px !important;
+  border:1px solid #dceee3 !important;
+  border-radius:12px !important;
+  background:#fff !important;
+  box-shadow:none !important;
+}
+html body.doki-material-page .doki-concept-banner__copy {display:flex;align-items:center;gap:8px;min-width:0}
+html body.doki-material-page .doki-concept-banner .doki-box-label {margin:0 !important;font-size:.66rem !important;white-space:nowrap}
+html body.doki-material-page .doki-concept-banner .doki-box-text {
+  max-width:none !important;
+  display:-webkit-box !important;
+  -webkit-line-clamp:1 !important;
+  -webkit-box-orient:vertical !important;
+  overflow:hidden !important;
+  font-size:.65rem !important;
+}
+html body.doki-material-page .doki-concept-banner .doki-btn {min-height:28px !important;padding:5px 9px !important;font-size:.64rem !important;white-space:nowrap}
+html body.doki-material-page .layer-switch {gap:6px !important;margin:7px 0 9px !important}
+html body.doki-material-page .layer-switch .tab-btn {padding:6px 10px !important;font-size:.7rem !important}
+html body.doki-material-page .material-reading-progress {height:3px !important}
+
+/* Preclinical header uses the same compact context and rhythm. */
+html body.doki-material-page .preclinical-compact-hero {
+  width:min(1040px,calc(100% - 32px)) !important;
+  max-width:1040px !important;
+  margin:7px auto 2px !important;
+  padding:11px 14px !important;
+  border-radius:15px !important;
+  box-shadow:0 4px 13px rgba(30,91,75,.045) !important;
+}
+html body.doki-material-page .preclinical-compact-breadcrumb {display:none !important}
+html body.doki-material-page .preclinical-compact-toprow {justify-content:flex-end !important;margin:0 0 4px !important}
+html body.doki-material-page .preclinical-compact-title-row {margin:0 0 7px !important;gap:8px 12px !important}
+html body.doki-material-page .preclinical-compact-title-copy {flex-basis:400px !important}
+html body.doki-material-page .preclinical-compact-title-row h1 {font-size:clamp(19px,2vw,23px) !important}
+html body.doki-material-page .preclinical-compact-subtitle {font-size:11px !important;margin-top:2px !important}
+html body.doki-material-page .preclinical-compact-start {min-height:30px !important;padding:6px 11px !important;font-size:10px !important}
+html body.doki-material-page .preclinical-compact-doki-strip {padding:6px 9px !important;border-radius:11px !important;gap:8px !important}
+html body.doki-material-page .preclinical-compact-avatar {width:32px !important;height:32px !important;min-width:32px !important;max-width:32px !important;min-height:32px !important;max-height:32px !important;flex-basis:32px !important}
+html body.doki-material-page .preclinical-compact-doki-strip p {font-size:10.5px !important;line-height:1.35 !important}
+html body.doki-material-page .preclinical-endocrine-layout {padding-top:7px !important}
+
+/* Inner-module hero compactness across the whole application. */
+body.reference-shell-enabled .reference-hero {
+  min-height:0 !important;
+  padding:18px 22px !important;
+  margin-bottom:14px !important;
+  border-radius:15px !important;
+}
+body.reference-shell-enabled .reference-hero h1 {font-size:clamp(1.4rem,2.5vw,1.85rem) !important;margin-bottom:5px !important}
+body.reference-shell-enabled .reference-greeting {font-size:.82rem !important;margin-bottom:8px !important}
+body.reference-shell-enabled .reference-hero-doki {width:128px !important;min-width:105px !important;height:118px !important}
+body.reference-shell-enabled .reference-hero .welcome-actions {margin-top:9px !important}
+body.reference-shell-enabled .drug-hero {padding:15px 19px !important;border-radius:17px !important;box-shadow:0 4px 15px rgba(36,88,75,.045) !important}
+body.reference-shell-enabled .drug-hero h1 {font-size:clamp(1.45rem,2.5vw,1.9rem) !important;margin:.2rem 0 .3rem !important}
+body.reference-shell-enabled .drug-hero p {font-size:.82rem !important;line-height:1.48 !important}
+body.reference-shell-enabled .drug-hero-meta {margin-top:9px !important;gap:6px !important}
+body.reference-shell-enabled .drug-hero-meta span {padding:4px 8px !important;font-size:.65rem !important}
+body.reference-shell-enabled .mm-hub-hero {padding:15px 19px !important;gap:14px !important;border-radius:17px !important}
+body.reference-shell-enabled .mm-hub-hero h1 {font-size:clamp(1.45rem,2.5vw,1.9rem) !important;margin:5px 0 !important}
+body.reference-shell-enabled .mm-hub-hero p {font-size:.76rem !important;line-height:1.45 !important}
+body.reference-shell-enabled .mm-hub-hero>img {max-height:84px !important;width:auto !important}
+body.reference-shell-enabled .mm-hub-back {margin-top:8px !important;padding:6px 9px !important}
+body.reference-shell-enabled .dm-map-hero {grid-template-columns:minmax(0,1fr) 112px !important;gap:13px !important;padding:15px 18px !important;border-radius:17px !important}
+body.reference-shell-enabled .dm-map-hero h1 {font-size:clamp(1.42rem,2.4vw,1.9rem) !important;margin:5px 0 6px !important}
+body.reference-shell-enabled .dm-map-hero p {font-size:.76rem !important;line-height:1.45 !important}
+body.reference-shell-enabled .dm-map-hero-actions {margin-top:9px !important;gap:6px !important}
+body.reference-shell-enabled .dm-map-hero-mascot img {height:82px !important}
+body.reference-shell-enabled .dm-map-doki-bubble {font-size:.61rem !important;padding:6px 8px !important}
+body.reference-shell-enabled .diabetes-map-main {padding-top:10px !important}
+body.reference-shell-enabled .dm-breadcrumb {margin:2px 0 8px !important;font-size:.68rem !important}
+body.reference-shell-enabled .vl-hero {grid-template-columns:minmax(0,1fr) 72px !important;gap:12px !important;padding:15px 18px !important;border-radius:16px !important;margin-bottom:13px !important}
+body.reference-shell-enabled .vl-hero h1 {font-size:clamp(1.4rem,2.5vw,1.85rem) !important;margin:4px 0 !important}
+body.reference-shell-enabled .vl-hero p {font-size:.77rem !important;line-height:1.45 !important}
+body.reference-shell-enabled .vl-hero img {width:68px !important;height:68px !important}
+body.reference-shell-enabled .vl-toolbar {margin:10px 0 14px !important}
+body.reference-shell-enabled .vl-section {margin:18px 0 !important}
+body.reference-shell-enabled .hero {padding:15px 0 10px !important}
+body.reference-shell-enabled .hero h1 {font-size:clamp(1.45rem,2.5vw,1.9rem) !important}
+body.reference-shell-enabled .hero p {font-size:.82rem !important}
+body.reference-shell-enabled .topbar,
+body.reference-shell-enabled .reference-topbar,
+body.reference-shell-enabled .ref-app-topbar {min-height:54px !important}
+body.reference-shell-enabled .ref-app-topbar {padding:7px 22px !important;gap:12px !important}
+body.reference-shell-enabled .ref-app-topbar .ref-search {height:36px !important}
+body.reference-shell-enabled .ref-app-topbar .ref-avatar {width:31px !important;height:31px !important}
+
+@media (max-width:760px) {
+  .doki-material-context,.doki-section-context {width:calc(100% - 24px);gap:6px;margin:8px auto 6px}
+  .doki-context-path {font-size:9px;gap:4px}
+  .doki-context-current {max-width:36%;font-size:9px;padding:4px 7px}
+  html body.doki-material-page .doki-container,
+  html body.doki-material-page main.wrap.doki-container {width:calc(100% - 22px) !important}
+  html body.doki-material-page .doki-hero-wrapper {padding:11px 12px 9px !important}
+  html body.doki-material-page .doki-insight-grid {grid-template-columns:minmax(0,1fr) !important;gap:5px !important}
+  html body.doki-material-page .doki-mascot-box,
+  html body.doki-material-page .doki-summary-box {padding:6px 8px !important}
+  html body.doki-material-page .doki-concept-banner {align-items:center !important}
+  html body.doki-material-page .doki-concept-banner__copy {display:block}
+  html body.doki-material-page .doki-concept-banner .doki-box-text {display:none !important}
+  html body.doki-material-page .doki-concept-banner .doki-btn {flex:0 0 auto;width:auto !important}
+  html body.doki-material-page .preclinical-compact-hero {width:calc(100% - 22px) !important;padding:10px 12px !important}
+  html body.doki-material-page .preclinical-compact-title-row {align-items:center !important}
+  html body.doki-material-page .preclinical-compact-title-copy {flex-basis:100% !important}
+  html body.doki-material-page .preclinical-compact-start {width:auto !important}
+  body.reference-shell-enabled .reference-hero {padding:14px 15px !important}
+  body.reference-shell-enabled .reference-hero-doki {width:88px !important;min-width:80px !important;height:86px !important}
+  body.reference-shell-enabled .dm-map-hero {grid-template-columns:minmax(0,1fr) 78px !important;padding:12px 14px !important}
+  body.reference-shell-enabled .dm-map-hero-mascot img {height:64px !important}
+  body.reference-shell-enabled .mm-hub-hero {grid-template-columns:minmax(0,1fr) 70px !important;padding:12px 14px !important}
+  body.reference-shell-enabled .mm-hub-hero>img {max-height:62px !important}
+  body.reference-shell-enabled .vl-hero {grid-template-columns:minmax(0,1fr) 58px !important;padding:12px 14px !important}
+  body.reference-shell-enabled .vl-hero img {width:54px !important;height:54px !important}
+  body.reference-shell-enabled .drug-hero {padding:12px 14px !important}
+  body.reference-shell-enabled .ref-app-topbar {padding:6px 11px !important;min-height:50px !important}
+}
+@media(max-width:420px) {
+  .doki-context-back {font-size:9px;padding:5px 7px}
+  .doki-context-current {max-width:32%;font-size:8px}
+  .doki-context-path {max-width:100%;white-space:normal;line-height:1.2}
+  html body.doki-material-page .doki-hero-title {font-size:1.25rem !important}
+  html body.doki-material-page .doki-btn-group {width:auto !important}
+  html body.doki-material-page .doki-btn-group .doki-btn {flex:0 1 auto !important}
+}
+@media(prefers-reduced-motion:reduce) {
+  .doki-context-back {transition:none !important}
+}

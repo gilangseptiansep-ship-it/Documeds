@@ -1,5 +1,14 @@
 # Changelog
 
+## v41 — Header minimalis dan indikator konteks lintas modul (8 Desember 2026)
+- Memadatkan hero seluruh materi Clinical: padding, judul, subtitle, badge, panel DOKI, tombol progres, dan shortcut Mind Map dibuat lebih ringkas agar area belajar langsung terlihat.
+- Menambahkan baris konteks di atas materi: tombol Kembali, breadcrumb lokasi, serta indikator tab aktif (Quick Learn/Deep Learn). Tombol Kembali memakai `data-smart-back` sehingga riwayat halaman sebelumnya tetap dipakai dengan fallback ke Library.
+- Menyamakan irama header Preclinical Endokrin dengan materi Clinical; indikator konteks memperlihatkan unit dan tab aktif (Materi, Quiz Arena, Recall Center, Medical Glossary, atau Visual Lab).
+- Merapikan header modul dalam aplikasi: Dashboard hero, Mind Map Library, Mind Map DM, Drug & Dose Lab, Visual Learning, dan Exam Center dipadatkan tanpa mengubah isi modul.
+- Menambahkan stylesheet berversi `doki-compact-system-v41.css?v=41` untuk mengurangi risiko browser/GitHub Pages memakai CSS lama; menambahkan helper `doki-compact-context-v41.js` untuk memperbarui label tab secara langsung.
+- Tidak mengubah materi, bank soal, data profil/progres, algoritma Mind Map, resep, maupun aset DOKI. Hash 42 berkas data dan aset DOKI sama dengan paket v40.
+- Validasi: 23 HTML, 25 JavaScript, 24 CSS, dan 26 JSON diperiksa; tidak ada error sintaks, duplikasi ID, atau referensi lokal hilang. Seluruh 23 halaman merespons HTTP 200 pada server lokal. Screenshot otomatis tidak berhasil dibuat karena proses Chromium hang pada lingkungan build; hasil visual akhir perlu diverifikasi setelah deployment.
+
 ## v38 — DOKI Hero Section
 - Integrated the supplied DOKI hero layout into active Clinical and Preclinical Endocrine material pages.
 - Added scoped responsive styles to avoid conflicts with the global application layout.

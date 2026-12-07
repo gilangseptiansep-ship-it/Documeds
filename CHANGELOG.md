@@ -395,3 +395,12 @@
 - Added the functional “Mulai Belajar” anchor to the live unit list and relabeled the unit selector as “Daftar Materi / Unit”.
 - Removed the additional concept banner from the landing area to keep the first-screen view compact; Mind Map navigation remains available in the application.
 - All styles are scoped to the Preclinical Endocrine page and do not reset global typography or modify Clinical hero styles.
+
+
+## v40 — Preclinical Endocrine visual polish and cache-safe CSS (8 Desember 2026)
+- Memperbaiki regresi visual compact header Preclinical Endokrin yang tampil seperti HTML tanpa styling pada deployment.
+- Memindahkan gaya khusus halaman ke stylesheet bernama unik `preclinical-study-flow-v40.css?v=40` agar browser/CDN tidak memakai stylesheet lama dari cache.
+- Membuat hero lebih menarik namun ringkas dengan gradient mint–sky–lavender, tombol emerald, dan strip DOKI dengan avatar kecil 42 px.
+- Memberi inline guard ukuran maskot sehingga gambar DOKI tidak membesar ke ukuran natural apabila CSS lama sempat digunakan.
+- Merapikan alignment hero dan area pembelajaran, daftar unit, tab, state aktif, kartu, serta breakpoint tablet/ponsel.
+- Seluruh fungsi unit, Quiz Arena, Recall Center, Glossary, Visual Lab, profil dan progress dipertahankan.

@@ -1,8 +1,8 @@
 # Documeds
-> Update v39: header Preclinical Endocrine diringkas mengikuti DOKI Study Flow; daftar unit lebih cepat terlihat dan tombol Mulai Belajar menuju navigasi unit aktif.
+> Update v40: perbaikan visual Preclinical Endokrin dengan stylesheet baru berversi untuk mencegah CSS compact header tertahan cache, hero gradient ringkas, maskot DOKI 42 px, dan layout unit/konten yang lebih rapi.
 
-## Pembaruan terbaru — v39 (8 Desember 2026)
-Halaman Preclinical Endocrine kini memakai compact hero: breadcrumb ringkas, tag DOKI Study Flow, judul dan deskripsi, tombol Mulai Belajar yang menuju daftar unit, serta satu strip pesan DOKI dengan aset maskot asli. Kartu insight ganda dan banner konsep terpisah di area pembuka dihilangkan agar daftar materi lebih cepat terlihat. CSS baru memakai selector khusus halaman Preclinical dan tidak mengubah header Clinical maupun gaya global.
+## Pembaruan terbaru — v40 (8 Desember 2026)
+Tampilan DOKI Study Flow pada Preclinical Endokrin diperbaiki setelah deployment menampilkan markup tanpa styling. Header kini memakai gradient mint–sky–lavender, breadcrumb dan tag ringkas, tombol emerald, serta strip pesan DOKI dengan maskot kecil. Stylesheet menggunakan nama file baru `preclinical-study-flow-v40.css?v=40` untuk menghindari cache lama. Navigasi unit, tab, dan konten disusun ulang secara responsif tanpa mengubah data maupun fungsi belajar.
 
 ## Pembaruan terbaru — v38 (8 Desember 2026)
 Hero materi kini menggunakan komponen DOKI yang seragam: breadcrumb, badge kategori, judul dan ringkasan, DOKI Says, Gampangnya Dulu, tombol tandai selesai/simpan materi yang terhubung ke penyimpanan lokal DocuMeds, status progres, serta pintasan Mind Map yang sesuai. CSS dibatasi pada halaman materi untuk menghindari konflik layout dengan dashboard, katalog, dan modul lain. Template materi juga diperbarui agar halaman baru mengikuti pola yang sama.

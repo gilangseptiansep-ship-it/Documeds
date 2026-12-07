@@ -1,22 +1,26 @@
-# Build Validation — DocuMeds v39
+# Build Validation — DocuMeds v40
 
 ## Scope
-- Compact DOKI Study Flow header applied to `materials/preclinical/endokrinologi.html`.
-- Existing topbar, unit navigation, profile/progress storage, learning data, quiz/recall modules, and Clinical hero pages retained.
-- Removed the separate concept banner from the Preclinical first-screen area; Mind Map remains accessible via the application's shared navigation.
+- Fix visual regression on `materials/preclinical/endokrinologi.html` where the v39 compact header was rendered as unstyled HTML and the DOKI mascot used its natural oversized image dimensions.
+- Replace dependency on the previously named compact-header stylesheet with a new cache-busted stylesheet: `assets/css/preclinical-study-flow-v40.css?v=40`.
+- Preserve Preclinical curriculum, user profile, progress, Quiz Arena, Recall Center, Glossary, Visual Lab, DOKI assets, and Clinical pages.
 
-## Changes verified
-- `Mulai Belajar` links to the real `#unitNav` element.
-- Unit navigation label is `Daftar Materi / Unit`.
-- DOKI strip uses the existing `assets/doki/doki-main.png` mascot with an existing `doki-happy.png` fallback.
-- Compact header styles are scoped to `body.doki-material-page .preclinical-compact-*`; no global reset or generic heading/body styles were added.
-- Clinical materials continue to use the existing DOKI Hero Section.
+## UX changes
+- Compact colorful gradient header with clear breadcrumb, DOKI Study Flow tag, readable title/subtitle, and emerald CTA.
+- Small real DOKI mascot in a single encouragement strip (42×42 px, guarded in both CSS and markup).
+- Matching width alignment between header and the unit/content grid.
+- Refined unit navigation, colorful selected state, compact tabs, and card surfaces.
+- Tablet/mobile breakpoints reorganize the unit list and tabs without changing their behavior.
 
-## Automated checks
-- JavaScript syntax: 24 files passed `node --check`.
-- JSON parse: 26 files passed.
-- CSS parse: 22 files passed `tinycss2` parsing.
-- HTML: 23 files parsed; no duplicate IDs found.
-- Static local resources: no missing references found.
-- Targeted acceptance checks passed for the compact header, real `#unitNav` CTA target, actual DOKI asset, and unit-list label.
-- Browser screenshot/visual regression: not completed in this environment; test directly after deployment at desktop and mobile widths.
+## Validation results
+- HTML files: 23 parsed; no duplicate IDs.
+- JavaScript files: 24 passed `node --check`.
+- JSON files: 26 parsed successfully.
+- CSS files: 23 parsed successfully with `tinycss2` (no top-level parse errors).
+- Local references on the modified Preclinical page: 0 missing.
+- New stylesheet: present and linked with a versioned URL.
+- HTTP smoke test: page and new stylesheet returned HTTP 200.
+- Browser screenshot regression: not completed; Chromium timed out in the build environment. Verify on GitHub Pages at normal browser zoom (100%) on desktop and mobile.
+
+## Not changed
+- No medical content, drug doses, clinical recommendations, quiz/recall bank, profile storage, learning progress, DOKI art assets, or Mind Map data were changed.

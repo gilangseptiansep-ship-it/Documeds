@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+/* DOCUMEDS — DOKI HERO SECTION
+   Scoped component styles. Intentionally avoids global reset/body/heading selectors. */
+body.doki-material-page {
+  --doki-bg-page: #F8FAFC;
+  --doki-bg-surface: #FFFFFF;
+  --doki-bg-hero: linear-gradient(135deg, #F0FDF4 0%, #F5F3FF 50%, #F8FAFC 100%);
+  --doki-primary: #10B981;
+  --doki-primary-hover: #059669;
+  --doki-primary-soft: #ECFDF5;
+  --doki-purple: #8B5CF6;
+  --doki-purple-soft: #F3E8FF;
+  --doki-amber: #F59E0B;
+  --doki-amber-soft: #FEF3C7;
+  --doki-text-main: #0F172A;
+  --doki-text-secondary: #475569;
+  --doki-text-muted: #64748B;
+  --doki-border: rgba(15, 23, 42, .08);
+  --doki-shadow-sm: 0 2px 8px -2px rgba(15, 23, 42, .045);
+  --doki-shadow-md: 0 12px 24px -6px rgba(15, 23, 42, .065), 0 4px 10px -3px rgba(16, 185, 129, .045);
+  --doki-radius-sm: 10px;
+  --doki-radius-md: 16px;
+  --doki-radius-lg: 24px;
+  color: var(--doki-text-main);
+  background: var(--doki-bg-page);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+body.doki-material-page .doki-container,
+body.doki-material-page main.wrap.doki-container {
+  width: min(1040px, calc(100% - 36px));
+  max-width: 1040px;
+  margin-inline: auto;
+  padding: clamp(18px, 2.4vw, 30px) 0 36px;
+  min-width: 0;
+}
+body.doki-material-page .doki-hero-wrapper {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(20px, 3vw, 34px);
+  margin: 0 0 18px;
+  border: 1px solid rgba(16, 185, 129, .12);
+  border-radius: var(--doki-radius-lg);
+  background: var(--doki-bg-hero);
+  box-shadow: var(--doki-shadow-md);
+}
+body.doki-material-page .doki-hero-wrapper::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 250px;
+  height: 250px;
+  right: -95px;
+  top: -130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(16,185,129,.10), rgba(139,92,246,.035) 60%, transparent 72%);
+  pointer-events: none;
+}
+body.doki-material-page .doki-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 18px;
+  color: var(--doki-text-muted);
+  font-size: .79rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+body.doki-material-page .doki-breadcrumb a { color: #0F8B69; text-decoration: none; }
+body.doki-material-page .doki-breadcrumb a:hover { text-decoration: underline; }
+body.doki-material-page .doki-breadcrumb .active { color: #087F62; font-weight: 750; }
+body.doki-material-page .doki-badge-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0 0 13px;
+}
+body.doki-material-page .doki-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  padding: 5px 11px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: .72rem;
+  font-weight: 750;
+  letter-spacing: .01em;
+  line-height: 1.35;
+}
+body.doki-material-page .doki-badge--mint { color: #047857; background: #ECFDF5; border-color: #D1FAE5; }
+body.doki-material-page .doki-badge--purple { color: #6D28D9; background: #F3E8FF; border-color: #E9D5FF; }
+body.doki-material-page .doki-badge--amber { color: #92400E; background: #FEF3C7; border-color: #FDE68A; }
+body.doki-material-page .doki-hero-title {
+  margin: 0 0 9px;
+  color: var(--doki-text-main);
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: clamp(1.8rem, 3.4vw, 2.55rem);
+  font-weight: 800;
+  letter-spacing: -.045em;
+  line-height: 1.16;
+  overflow-wrap: anywhere;
+}
+body.doki-material-page .doki-hero-subtitle {
+  max-width: 76ch;
+  margin: 0 0 21px;
+  color: var(--doki-text-secondary);
+  font-size: clamp(.94rem, 1.5vw, 1.04rem);
+  line-height: 1.65;
+}
+body.doki-material-page .doki-insight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  margin: 0 0 20px;
+  min-width: 0;
+}
+body.doki-material-page .doki-mascot-box,
+body.doki-material-page .doki-summary-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid rgba(16, 185, 129, .16);
+  border-radius: var(--doki-radius-md);
+  background: rgba(255,255,255,.84);
+  box-shadow: var(--doki-shadow-sm);
+}
+body.doki-material-page .doki-summary-box {
+  display: block;
+  background: linear-gradient(145deg, #ECFDF5 0%, #FFFFFF 100%);
+  border-color: rgba(16,185,129,.20);
+}
+body.doki-material-page .doki-avatar {
+  display: block;
+  flex: 0 0 58px;
+  width: 58px;
+  height: 58px;
+  padding: 4px;
+  border-radius: 14px;
+  object-fit: contain;
+  background: #ECFDF5;
+  box-shadow: 0 4px 10px rgba(16,185,129,.13);
+  transition: transform .25s ease;
+}
+body.doki-material-page .doki-mascot-box:hover .doki-avatar { transform: rotate(-4deg) scale(1.045); }
+body.doki-material-page .doki-insight-copy { flex: 1 1 auto; min-width: 0; }
+body.doki-material-page .doki-box-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 5px;
+  color: #0F513F;
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: .86rem;
+  font-weight: 800;
+}
+body.doki-material-page .doki-box-text {
+  margin: 0;
+  color: var(--doki-text-secondary);
+  font-size: .88rem;
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+body.doki-material-page .doki-action-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(15,23,42,.075);
+}
+body.doki-material-page .doki-btn-group { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; min-width: 0; }
+body.doki-material-page .doki-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 9px 15px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-size: .8rem;
+  font-weight: 800;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+body.doki-material-page .doki-btn:hover { transform: translateY(-1px); text-decoration: none; }
+body.doki-material-page .doki-btn:active { transform: scale(.98); }
+body.doki-material-page .doki-btn:focus-visible { outline: 3px solid rgba(16,185,129,.35); outline-offset: 2px; }
+body.doki-material-page .doki-btn--primary { color: #fff; background: var(--doki-primary); box-shadow: 0 7px 16px rgba(16,185,129,.18); }
+body.doki-material-page .doki-btn--primary:hover { background: var(--doki-primary-hover); }
+body.doki-material-page .doki-btn--secondary { color: #155E4B; background: #fff; border-color: #D8E8DF; box-shadow: var(--doki-shadow-sm); }
+body.doki-material-page .doki-btn--secondary:hover { background: #F7FCF9; border-color: #A8D6BF; }
+body.doki-material-page .doki-progress-note { flex: 1 1 220px; color: var(--doki-text-muted); font-size: .75rem; text-align: right; }
+body.doki-material-page .doki-concept-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 20px;
+  padding: 16px 19px;
+  border: 1px solid rgba(16,185,129,.2);
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: var(--doki-shadow-sm);
+}
+body.doki-material-page .doki-concept-banner__copy { min-width: 0; }
+body.doki-material-page .doki-concept-banner .doki-box-label { margin-bottom: 3px; }
+body.doki-material-page .doki-concept-banner .doki-box-text { max-width: 70ch; }
+body.doki-material-page .doki-hero-extra { margin: 0 0 16px; }
+body.doki-material-page .doki-hero-extra:empty { display: none; }
+body.doki-material-page .doki-hero-wrapper .doki-btn[aria-pressed="true"] { box-shadow: inset 0 0 0 2px rgba(255,255,255,.28), 0 6px 16px rgba(16,185,129,.18); }
+body.doki-material-page .doki-material-reading-progress { position: sticky; top: 64px; z-index: 15; }
+@media (max-width: 760px) {
+  body.doki-material-page .doki-container,
+  body.doki-material-page main.wrap.doki-container { width: min(100% - 22px, 1040px); padding-top: 16px; }
+  body.doki-material-page .doki-insight-grid { grid-template-columns: minmax(0,1fr); }
+  body.doki-material-page .doki-concept-banner { align-items: stretch; flex-direction: column; }
+  body.doki-material-page .doki-concept-banner .doki-btn { width: 100%; }
+  body.doki-material-page .doki-progress-note { flex-basis: 100%; text-align: left; }
+}
+@media (max-width: 440px) {
+  body.doki-material-page .doki-hero-wrapper { padding: 18px 15px; border-radius: 19px; }
+  body.doki-material-page .doki-mascot-box { padding: 13px; gap: 10px; }
+  body.doki-material-page .doki-avatar { flex-basis: 48px; width: 48px; height: 48px; }
+  body.doki-material-page .doki-btn-group { width: 100%; }
+  body.doki-material-page .doki-btn-group .doki-btn { flex: 1 1 140px; }
+  body.doki-material-page .doki-badge { font-size: .68rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.doki-material-page .doki-avatar,
+  body.doki-material-page .doki-btn { transition: none; }
+}
+
+/* Preclinical landing hero sits directly under body rather than inside main. */
+body.doki-material-page > .doki-hero-wrapper,
+body.doki-material-page > .doki-concept-banner {
+  width: min(1040px, calc(100% - 36px));
+  margin-left: auto;
+  margin-right: auto;
+}
+body.doki-material-page > .doki-hero-wrapper { margin-top: 22px; }
+body.doki-material-page > .doki-concept-banner { margin-bottom: 20px; }
+@media (max-width: 760px) {
+  body.doki-material-page > .doki-hero-wrapper,
+  body.doki-material-page > .doki-concept-banner { width: min(100% - 22px, 1040px); }
+}
+
+/* Keep the article reading width compact inside the shared app shell. */
+body.doki-material-page.reference-shell-enabled > main.doki-container {
+  width: min(1040px, calc(100% - 36px)) !important;
+  max-width: 1040px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}

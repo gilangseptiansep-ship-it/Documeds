@@ -1,3 +1,12 @@
+# Changelog
+
+## v38 — DOKI Hero Section
+- Integrated the supplied DOKI hero layout into active Clinical and Preclinical Endocrine material pages.
+- Added scoped responsive styles to avoid conflicts with the global application layout.
+- Connected completion, bookmark, and progress status controls to existing material persistence hooks.
+- Added contextual Mind Map links and updated the material template for future pages.
+- Validation: 23 HTML pages parsed with no duplicate IDs or missing local references; 22 JavaScript files pass syntax checks; 22 CSS files are present and the new stylesheet parses; Clinical progress/bookmark hooks and HTTP smoke checks pass.
+
 ## v37 — Popup istilah, profil bersama, dan Visual Learning (8 Desember 2026)
 - Menambahkan popup istilah medis langsung di halaman melalui `assets/js/inline-term-popups.js` dan `assets/css/inline-term-popups.css`. Istilah dapat diketuk untuk membuka definisi singkat dan versi bahasa sederhana tanpa berpindah ke halaman glosarium.
 - Menambahkan auto-link istilah dari kamus sesuai topik Clinical atau Preclinical; maksimal 30 istilah relevan pertama per kontainer agar penanda tetap membantu tanpa membuat halaman terlalu ramai. Elemen `data-term` yang sudah ada tetap dapat membuka popup dengan definisi kontekstual.
@@ -45,7 +54,7 @@
 - Memperjelas bahwa autoantibodi merupakan penanda autoimunitas; tidak tepat menyederhanakannya sebagai satu-satunya penyebab langsung destruksi sel beta.
 - Menandai bahwa angka kerusakan 80% bukan ambang universal dan honeymoon/remisi parsial terjadi setelah diagnosis/terapi, bukan fase sebelum gejala.
 - Tidak mengganti DOKI 6-Lapis, materi diagnosis, tatalaksana, dosis, clinical case, atau bank soal yang sudah ada.
-# Changelog
+
 
 ## v28 — Penerapan UI referensi ke seluruh DocuMeds (7 Desember 2026)
 

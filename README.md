@@ -1,4 +1,9 @@
 # Documeds
+> Update v38: integrasi Hero Section DOKI yang responsif untuk materi Clinical dan Preclinical.
+
+## Pembaruan terbaru — v38 (8 Desember 2026)
+Hero materi kini menggunakan komponen DOKI yang seragam: breadcrumb, badge kategori, judul dan ringkasan, DOKI Says, Gampangnya Dulu, tombol tandai selesai/simpan materi yang terhubung ke penyimpanan lokal DocuMeds, status progres, serta pintasan Mind Map yang sesuai. CSS dibatasi pada halaman materi untuk menghindari konflik layout dengan dashboard, katalog, dan modul lain. Template materi juga diperbarui agar halaman baru mengikuti pola yang sama.
+
 > Update v37: popup istilah inline, sinkronisasi profil terpusat, dan perapian Visual Learning.
 
 ## Pembaruan terbaru — v37 (8 Desember 2026)

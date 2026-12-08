@@ -1,3 +1,10 @@
+## v46 — Koreksi arah panah diagram SVG (9 Desember 2026)
+- Memperbaiki peta komplikasi kronis diabetes dengan membangun ulang konektor sebagai trunk dan cabang panah terpisah. Panah kini berakhir tepat di batas kartu Mikrovaskular/Makrovaskular dan tiap kartu organ; jalur neuropati dan PAD bertemu pada satu garis pengumpul lalu satu panah menuju risiko kaki diabetik.
+- Memperbaiki pola serupa pada peta sistem endokrin, sumbu HPT, dan diagram autoimunitas DM tipe 1. Setiap konektor yang membutuhkan kepala panah sekarang merupakan path mandiri; tidak ada lagi beberapa subpath yang berbagi satu `marker-end`.
+- Menambahkan nama aset berversi `*-v46.svg` dan memperbarui referensi materi agar cache browser/GitHub Pages tidak terus menampilkan diagram lama.
+- Konten medis, soal, profil, progres, dan aset DOKI tidak diubah.
+- Validasi: seluruh SVG diparse dan dirender; empat diagram yang diperbaiki ditinjau sebagai hasil render. JavaScript/JSON/CSS/HTML serta referensi lokal diperiksa ulang.
+
 # Changelog
 
 ## v44 — Compact Mind Map Header & Independent Expandable Cards

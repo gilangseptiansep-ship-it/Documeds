@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">Peta organ dengan fungsi endokrin</title>
+<desc id="d">Sistem endokrin mencakup kelompok organ di otak, leher, abdomen, gonad, serta organ lain yang juga mengirim sinyal hormonal.</desc>
+<defs><style>.h{font:800 28px Arial,sans-serif;fill:#28454a}.s{font:500 17px Arial,sans-serif;fill:#516b70}.b{font:800 21px Arial,sans-serif;fill:#28454a}.small{font:500 15px Arial,sans-serif;fill:#516b70}.box{stroke:#cbded4;stroke-width:2}.arr{stroke:#4c9b84;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.tag{font:700 13px Arial,sans-serif;fill:#6e8a7b;letter-spacing:1px}</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#4c9b84"/></marker></defs>
+<rect width="1200" height="560" rx="30" fill="#fbfdfb"/>
+<text x="48" y="52" class="h">Peta organ dengan fungsi endokrin</text><text x="48" y="80" class="s">Kelompok kelenjar utama dan organ lain yang juga mengirim sinyal hormonal.</text>
+<rect x="430" y="102" width="340" height="76" rx="20" fill="#e8f3ed" stroke="#cbded4" stroke-width="2"/>
+<text x="600" y="134" text-anchor="middle" class="b">Sistem endokrin</text><text x="600" y="158" text-anchor="middle" class="small">Koordinasi melalui hormon</text>
+<!-- Shared trunk with independent down arrows to all five cards -->
+<path d="M600 178 V215 H120 M600 215 H1080" class="arr"/><path d="M120 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M360 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M600 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M840 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M1080 215 V252" class="arr" marker-end="url(#arrow)"/>
+<g>
+<rect x="20" y="254" width="200" height="168" rx="20" class="box" fill="#e8edfa"/><text x="120" y="294" text-anchor="middle" class="b">Otak</text><text x="120" y="332" text-anchor="middle" class="s">Hipotalamus</text><text x="120" y="359" text-anchor="middle" class="s">Hipofisis · Pineal</text><text x="120" y="392" text-anchor="middle" class="small">Koordinasi sumbu</text>
+<rect x="260" y="254" width="200" height="168" rx="20" class="box" fill="#e5f3ea"/><text x="360" y="294" text-anchor="middle" class="b">Leher</text><text x="360" y="332" text-anchor="middle" class="s">Tiroid</text><text x="360" y="359" text-anchor="middle" class="s">Paratiroid</text><text x="360" y="392" text-anchor="middle" class="small">Metabolisme · kalsium</text>
+<rect x="500" y="254" width="200" height="168" rx="20" class="box" fill="#fff0da"/><text x="600" y="294" text-anchor="middle" class="b">Abdomen</text><text x="600" y="332" text-anchor="middle" class="s">Adrenal</text><text x="600" y="359" text-anchor="middle" class="s">Pankreas</text><text x="600" y="392" text-anchor="middle" class="small">Stres · energi · glukosa</text>
+<rect x="740" y="254" width="200" height="168" rx="20" class="box" fill="#f1eafa"/><text x="840" y="294" text-anchor="middle" class="b">Gonad</text><text x="840" y="332" text-anchor="middle" class="s">Ovarium</text><text x="840" y="359" text-anchor="middle" class="s">Testis</text><text x="840" y="392" text-anchor="middle" class="small">Reproduksi · hormon seks</text>
+<rect x="980" y="254" width="200" height="168" rx="20" class="box" fill="#fcebe4"/><text x="1080" y="294" text-anchor="middle" class="b">Organ lain</text><text x="1080" y="332" text-anchor="middle" class="s">Ginjal · Jantung · Usus</text><text x="1080" y="359" text-anchor="middle" class="s">Hati · Lemak · Tulang</text><text x="1080" y="392" text-anchor="middle" class="small">Sinyal hormonal tambahan</text>
+</g>
+<text x="48" y="506" class="tag">SKEMA KONSEP ORISINAL DOCUMEDS · BUKAN FOTO ANATOMI/HISTOLOGI</text>
+</svg>

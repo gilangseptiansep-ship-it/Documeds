@@ -1,4 +1,9 @@
-# Documeds
+# DocuMeds
+> Update v46: koreksi konektor panah SVG pada diagram komplikasi diabetes, peta endokrin, sumbu HPT, dan DM tipe 1. Konektor bercabang kini dibuat sebagai trunk dan cabang panah terpisah agar tiap ujung panah menempel tepat pada node tujuan.
+
+## Pembaruan terbaru — v46 (9 Desember 2026)
+Diagram komplikasi kronis diabetes dibangun ulang dengan percabangan independen dari DM → mikrovaskular/makrovaskular → organ, serta konvergensi neuropati dan PAD menuju risiko kaki diabetik. Diagram endokrin, sumbu HPT, dan DM tipe 1 juga diperiksa untuk mencegah marker panah hilang atau berakhir pada titik yang salah. File visual memakai nama berversi agar browser memuat revisi terbaru.
+
 > Update v45: audit seluruh diagram alur dan integrasi visual langsung pada subbab terkait. Tiga diagram dengan panah/percabangan yang tidak rapi dibangun ulang; gambar pada elemen figure kini dapat diperbesar melalui lightbox, dan istilah kunci pada diagram tertentu membuka popup penjelasan DOKI.
 
 ## Pembaruan terbaru — v45 (9 Desember 2026)

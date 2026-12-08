@@ -2,7 +2,7 @@
 <defs><marker id="hptArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#518d80"/></marker><marker id="hptFeedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#9a79ba"/></marker></defs>
 <rect x="8" y="8" width="1024" height="344" rx="24" fill="#fbfdfb" stroke="#e0ece6" stroke-width="2"/>
 <text x="520" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#29434a">Sumbu Hipotalamus–Hipofisis–Tiroid (HPT)</text>
-<path d="M270 155H385M650 155H765" stroke="#518d80" stroke-width="4" fill="none" marker-end="url(#hptArrow)"/>
+<path d="M270 155H385" stroke="#518d80" stroke-width="4" fill="none" marker-end="url(#hptArrow)"/><path d="M650 155H765" stroke="#518d80" stroke-width="4" fill="none" marker-end="url(#hptArrow)"/>
 <text x="327" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#42786d">TRH</text>
 <text x="706" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#42786d">TSH</text>
 <path d="M870 212V285H170V212" stroke="#9a79ba" stroke-width="3" fill="none" stroke-dasharray="8 7" marker-end="url(#hptFeedback)"/>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" role="img" aria-labelledby="title desc">
+<title id="title">Peta komplikasi kronis diabetes</title>
+<desc id="desc">Hiperglikemia kronis meningkatkan risiko komplikasi mikrovaskular pada mata, ginjal, dan saraf serta komplikasi makrovaskular pada jantung, otak, dan tungkai. Neuropati dan penyakit arteri perifer, bersama tekanan atau deformitas serta faktor lain, meningkatkan risiko kaki diabetik.</desc>
+<defs>
+  <style>
+    .h{font:700 25px Arial,sans-serif;fill:#193b35}
+    .p{font:700 19px Arial,sans-serif;fill:#31574e}
+    .s{font:500 16px Arial,sans-serif;fill:#46675f}
+    .k{font:700 22px Arial,sans-serif;fill:#7a4744}
+    .line{stroke:#78998e;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .soft{stroke:#a8bdb5;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .muted{font:500 14px Arial,sans-serif;fill:#708780}
+    .arrow{fill:#78998e}
+  </style>
+</defs>
+<rect width="1100" height="700" rx="28" fill="#fbfdfb"/>
+
+<!-- Root -->
+<rect x="350" y="24" width="400" height="82" rx="18" fill="#e8f3ed" stroke="#cfe2d8" stroke-width="2"/>
+<text x="550" y="59" text-anchor="middle" class="h">Diabetes melitus</text>
+<text x="550" y="86" text-anchor="middle" class="s">Hiperglikemia kronis + faktor risiko</text>
+
+<!-- Root connector: one trunk, two independent arrows landing on category cards -->
+<path d="M550 106 V138 H275 M550 138 H825" class="line"/>
+<path d="M275 138 V163" class="line"/><polygon points="266,162 284,162 275,180" class="arrow"/>
+<path d="M825 138 V163" class="line"/><polygon points="816,162 834,162 825,180" class="arrow"/>
+
+<!-- Category cards -->
+<rect x="45" y="182" width="460" height="68" rx="16" fill="#eaf3ff" stroke="#cedff4" stroke-width="2"/>
+<text x="275" y="225" text-anchor="middle" class="h">Mikrovaskular</text>
+<rect x="595" y="182" width="460" height="68" rx="16" fill="#fff3e5" stroke="#efd8bc" stroke-width="2"/>
+<text x="825" y="225" text-anchor="middle" class="h">Makrovaskular</text>
+
+<!-- Microvascular distribution: separate arrow per destination -->
+<path d="M275 250 V280 H125 M275 280 H425" class="soft"/>
+<path d="M125 280 V298" class="line"/><polygon points="116,297 134,297 125,313" class="arrow"/>
+<path d="M275 280 V298" class="line"/><polygon points="266,297 284,297 275,313" class="arrow"/>
+<path d="M425 280 V298" class="line"/><polygon points="416,297 434,297 425,313" class="arrow"/>
+
+<!-- Macrovascular distribution: separate arrow per destination -->
+<path d="M825 250 V280 H675 M825 280 H975" class="soft"/>
+<path d="M675 280 V298" class="line"/><polygon points="666,297 684,297 675,313" class="arrow"/>
+<path d="M825 280 V298" class="line"/><polygon points="816,297 834,297 825,313" class="arrow"/>
+<path d="M975 280 V298" class="line"/><polygon points="966,297 984,297 975,313" class="arrow"/>
+
+<!-- Outcome cards -->
+<g>
+  <rect x="55" y="315" width="140" height="108" rx="15" fill="#fff" stroke="#d7e7df" stroke-width="2"/>
+  <text x="125" y="355" text-anchor="middle" class="p">Mata</text><text x="125" y="387" text-anchor="middle" class="s">Retinopati</text>
+  <rect x="205" y="315" width="140" height="108" rx="15" fill="#fff" stroke="#d7e7df" stroke-width="2"/>
+  <text x="275" y="355" text-anchor="middle" class="p">Ginjal</text><text x="275" y="387" text-anchor="middle" class="s">CKD</text>
+  <rect x="355" y="315" width="140" height="108" rx="15" fill="#fff" stroke="#d7e7df" stroke-width="2"/>
+  <text x="425" y="355" text-anchor="middle" class="p">Saraf</text><text x="425" y="387" text-anchor="middle" class="s">Neuropati</text>
+  <rect x="605" y="315" width="140" height="108" rx="15" fill="#fff" stroke="#ead9c6" stroke-width="2"/>
+  <text x="675" y="355" text-anchor="middle" class="p">Jantung</text><text x="675" y="387" text-anchor="middle" class="s">Koroner</text>
+  <rect x="755" y="315" width="140" height="108" rx="15" fill="#fff" stroke="#ead9c6" stroke-width="2"/>
+  <text x="825" y="355" text-anchor="middle" class="p">Otak</text><text x="825" y="387" text-anchor="middle" class="s">Stroke</text>
+  <rect x="905" y="315" width="140" height="108" rx="15" fill="#fff" stroke="#ead9c6" stroke-width="2"/>
+  <text x="975" y="355" text-anchor="middle" class="p">Tungkai</text><text x="975" y="387" text-anchor="middle" class="s">PAD</text>
+</g>
+
+<!-- Neuropathy and PAD are contributing pathways. Both terminate on a shared bus; one output arrow enters the diabetic-foot card. -->
+<path d="M425 423 V466" class="line"/><polygon points="416,465 434,465 425,481" class="arrow"/>
+<path d="M975 423 V466" class="line"/><polygon points="966,465 984,465 975,481" class="arrow"/>
+<path d="M425 485 H975" class="line"/>
+<path d="M550 485 V510" class="line"/><polygon points="541,509 559,509 550,527" class="arrow"/>
+
+<!-- Foot-risk summary -->
+<rect x="245" y="532" width="610" height="116" rx="18" fill="#fceeed" stroke="#e9c8c2" stroke-width="2"/>
+<text x="550" y="565" text-anchor="middle" class="k">Risiko kaki diabetik</text>
+<text x="550" y="594" text-anchor="middle" class="p">Neuropati + PAD + tekanan / deformitas</text>
+<text x="550" y="622" text-anchor="middle" class="s">Dapat berlanjut menjadi ulkus · infeksi · gangren · amputasi</text>
+<text x="550" y="679" text-anchor="middle" class="muted">Peta konsep: komplikasi dapat terjadi bersamaan; kaki diabetik bersifat multifaktorial.</text>
+</svg>

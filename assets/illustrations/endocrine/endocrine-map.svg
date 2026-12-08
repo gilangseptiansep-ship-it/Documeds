@@ -7,7 +7,7 @@
 <rect x="430" y="102" width="340" height="76" rx="20" fill="#e8f3ed" stroke="#cbded4" stroke-width="2"/>
 <text x="600" y="134" text-anchor="middle" class="b">Sistem endokrin</text><text x="600" y="158" text-anchor="middle" class="small">Koordinasi melalui hormon</text>
 <!-- Shared trunk with independent down arrows to all five cards -->
-<path d="M600 178 V215 H120 M600 215 H1080" class="arr"/><path d="M120 215 V252 M360 215 V252 M600 215 V252 M840 215 V252 M1080 215 V252" class="arr" marker-end="url(#arrow)"/>
+<path d="M600 178 V215 H120 M600 215 H1080" class="arr"/><path d="M120 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M360 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M600 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M840 215 V252" class="arr" marker-end="url(#arrow)"/><path d="M1080 215 V252" class="arr" marker-end="url(#arrow)"/>
 <g>
 <rect x="20" y="254" width="200" height="168" rx="20" class="box" fill="#e8edfa"/><text x="120" y="294" text-anchor="middle" class="b">Otak</text><text x="120" y="332" text-anchor="middle" class="s">Hipotalamus</text><text x="120" y="359" text-anchor="middle" class="s">Hipofisis · Pineal</text><text x="120" y="392" text-anchor="middle" class="small">Koordinasi sumbu</text>
 <rect x="260" y="254" width="200" height="168" rx="20" class="box" fill="#e5f3ea"/><text x="360" y="294" text-anchor="middle" class="b">Leher</text><text x="360" y="332" text-anchor="middle" class="s">Tiroid</text><text x="360" y="359" text-anchor="middle" class="s">Paratiroid</text><text x="360" y="392" text-anchor="middle" class="small">Metabolisme · kalsium</text>

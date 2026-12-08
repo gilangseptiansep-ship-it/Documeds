@@ -22,7 +22,7 @@
 <path d="M592 205 C625 165 720 169 765 195 C800 216 776 255 720 263 C658 273 598 250 592 205Z" fill="#efb26f" stroke="#c88b52" stroke-width="3"/>
 <circle cx="665" cy="216" r="18" fill="#f3c1b8" stroke="#c96761" stroke-width="3"/><circle cx="719" cy="220" r="15" fill="#f3c1b8" stroke="#c96761" stroke-width="3"/>
 <circle cx="622" cy="158" r="16" fill="#dc7770"/><circle cx="700" cy="151" r="13" fill="#dc7770"/><circle cx="771" cy="163" r="15" fill="#dc7770"/>
-<path d="M622 174 L650 197 M700 165 L691 197 M771 178 L749 201" stroke="#c45d58" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M622 174 L650 197" stroke="#c45d58" stroke-width="4" fill="none" marker-end="url(#arrow)"/><path d="M700 165 L691 197" stroke="#c45d58" stroke-width="4" fill="none" marker-end="url(#arrow)"/><path d="M771 178 L749 201" stroke="#c45d58" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
 <text x="564" y="292" class="t">Sistem imun merusak sel beta</text>
 <text x="564" y="318" class="small">Insulin jadi sangat sedikit / tidak cukup.</text>
 <path d="M466 215 L520 215" class="arrow"/>

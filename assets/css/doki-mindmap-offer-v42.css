@@ -1,0 +1,76 @@
+/* Mind Map si DOKI — compact contextual offer (v42) */
+.doki-mindmap-offer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 18px 0 16px;
+  padding: 12px 14px;
+  border: 1px solid rgba(16, 185, 129, .18);
+  border-radius: 16px;
+  background: linear-gradient(110deg, #f0fdf4 0%, #f5f3ff 58%, #ffffff 100%);
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .035);
+}
+.doki-mindmap-offer__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .9);
+  font-size: 19px;
+}
+.doki-mindmap-offer__copy { flex: 1 1 auto; min-width: 0; }
+.doki-mindmap-offer__copy strong {
+  display: block;
+  color: #164e43;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.doki-mindmap-offer__copy p {
+  margin: 3px 0 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.doki-mindmap-offer__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border: 1px solid rgba(16, 185, 129, .2);
+  border-radius: 999px;
+  background: #fff;
+  color: #047857;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+}
+.doki-mindmap-offer__link:hover {
+  transform: translateY(-1px);
+  background: #ecfdf5;
+  box-shadow: 0 5px 14px rgba(16, 185, 129, .12);
+}
+.doki-mindmap-offer__link:focus-visible {
+  outline: 3px solid rgba(16, 185, 129, .35);
+  outline-offset: 2px;
+}
+@media (max-width: 640px) {
+  .doki-mindmap-offer { align-items: flex-start; gap: 9px; padding: 11px; }
+  .doki-mindmap-offer__icon { flex-basis: 34px; width: 34px; height: 34px; }
+  .doki-mindmap-offer__copy strong { font-size: 12px; }
+  .doki-mindmap-offer__copy p { font-size: 11px; }
+  .doki-mindmap-offer__link { align-self: center; white-space: nowrap; padding: 7px 9px; font-size: 10px; }
+}
+@media (max-width: 440px) {
+  .doki-mindmap-offer { flex-wrap: wrap; }
+  .doki-mindmap-offer__copy { flex-basis: calc(100% - 50px); }
+  .doki-mindmap-offer__link { margin-left: 43px; }
+}

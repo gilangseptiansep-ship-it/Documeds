@@ -459,7 +459,7 @@
       'preclinical-library': {href: '../index.html#page-library', label: '← Kembali ke Preclinical Library'},
       'mind-map-hub': {href: 'mind-map-library.html', label: '← Kembali ke Mind Map si DOKI'},
       'clinical-material': {href: 'mind-map-library.html', label: '← Kembali ke materi sebelumnya'},
-      'preclinical-material': {href: 'mind-map-library.html', label: '← Kembali ke materi sebelumnya'}
+      'preclinical-material': {href: '../materials/preclinical/endokrinologi.html?unit=u06&tab=library&layer=quick', label: '← Kembali ke Materi Unit 06'}
     };
     const returnTarget = returnTargets[from] || returnTargets['mind-map-hub'];
     document.querySelectorAll('[data-mm-return]').forEach(link => {

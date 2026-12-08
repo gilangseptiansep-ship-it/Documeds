@@ -264,3 +264,7 @@ Drug Lab disusun sebagai katalog sistem organ → penyakit → obat. Indeks nama
 ## v31 — Diabetes Mellitus Interactive Learning Map
 
 Buka **Peta Diabetes** dari sidebar / Clinical Library untuk menjelajahi tujuh cabang belajar (konsep dasar, diagnosis, tatalaksana, algoritma pengobatan, komplikasi, hipoglikemia, dan KAD/HHS) dengan 65 node interaktif. Setiap node menyediakan quick view dan tautan ke materi lengkap yang sudah ada. Progress disimpan dalam `documeds.v1.*`; konsep dapat ditambahkan ke Recall Cards dan My Notes. Lihat `docs/DIABETES-INTERACTIVE-LEARNING-MAP-v31.md` untuk struktur, sumber, dan batas penggunaan medis.
+
+
+### v42 — Mind Map placement
+Mind Map si DOKI remains accessible from its own navigation item. The duplicate shelf has been removed from the Library overview. Relevant learning pages now show a small contextual invitation at the bottom of their Materi content.

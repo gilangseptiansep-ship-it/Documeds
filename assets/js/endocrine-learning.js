@@ -216,7 +216,8 @@
       </section>
       <section class="layer" id="layer-visual" ${layer!=="visual"?"hidden":""}>
         <article class="panel"><h2>🖼️ Visual Learning untuk unit ini</h2><p>Visual utama sudah ditempatkan langsung setelah subbab yang menjelaskannya. Gunakan peta ini untuk melompat ke anatomi, histologi, diagram fisiologi, viewer preparat, atau video yang sesuai.</p><div id="unitVisualIndexLayer"></div><div class="callout info"><strong>Cara mengamati:</strong> mulai dari orientasi dan pembesaran rendah, kenali struktur besar, baru periksa detail. Baca caption dan “Yang perlu kamu lihat”. Label yang diterjemahkan ke Bahasa Indonesia adalah keterangan Documeds; label asli gambar tetap dihormati.</div></article>
-      </section>`;
+      </section>
+      ${unit.id === "u06" ? `<aside class="doki-mindmap-offer" aria-label="Pilihan belajar Mind Map regulasi glukosa"><span class="doki-mindmap-offer__icon" aria-hidden="true">🍬</span><div class="doki-mindmap-offer__copy"><strong>Ingin melihat regulasi glukosa dalam satu bagan?</strong><p>Hubungkan konsep pankreas endokrin, insulin, glukagon, dan homeostasis glukosa bersama DOKI.</p></div><a class="doki-mindmap-offer__link" href="../../pages/diabetes-learning-map.html?map=glucose-homeostasis&from=preclinical-material">Buka Mind Map Glukosa <span aria-hidden="true">→</span></a></aside>` : ""}`;
     renderVisualIndexes(unit);
     linkGlossaryTerms($("#unitContent"));
     if(window.DocumedsMedia) window.DocumedsMedia.init($("#unitContent"));

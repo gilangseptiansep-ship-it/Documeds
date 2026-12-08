@@ -413,3 +413,10 @@
 - Memberi inline guard ukuran maskot sehingga gambar DOKI tidak membesar ke ukuran natural apabila CSS lama sempat digunakan.
 - Merapikan alignment hero dan area pembelajaran, daftar unit, tab, state aktif, kartu, serta breakpoint tablet/ponsel.
 - Seluruh fungsi unit, Quiz Arena, Recall Center, Glossary, Visual Lab, profil dan progress dipertahankan.
+
+
+## v42 — Mind Map contextual offer
+- Removed the duplicate Interactive Concept Maps shelf from the main Clinical/Preclinical Library overview; the dedicated Mind Map si DOKI navigation remains available.
+- Added a compact Mind Map invitation at the bottom of the relevant Clinical diabetes learning content.
+- Added a Preclinical Mind Map invitation only at the bottom of the Materi tab for Unit 06 (Pankreas Endokrin & Homeostasis Glukosa). Other tabs and unrelated units remain free of the offer.
+- Updated the reusable material template so future pages place the offer after learning content, not above it.

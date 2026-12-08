@@ -189,10 +189,19 @@
     const unitDone=completed.includes(`endokrin-${unit.id}`);
     const topicDone=currentTopic && completed.includes(currentTopic);
     const sections=unit.sections.map((s,i)=>{
-      const img=s.diagram?`<figure class="figure endocrine-schematic"><img loading="lazy" src="../../assets/illustrations/endocrine/${escapeHTML(s.diagram)}" alt="Skema konsep: ${escapeHTML(s.title)}"><figcaption>Skema konsep orisinal Documeds — bukan foto anatomi atau preparat histologi asli.</figcaption></figure>`:"";
+      const diagramItems=[...(s.diagram?[{src:`../../assets/illustrations/endocrine/${s.diagram}`,title:s.title,alt:`Skema konsep: ${s.title}`,caption:"Skema konsep orisinal Documeds — bukan foto anatomi atau preparat histologi asli."}]:[]),...(Array.isArray(s.diagrams)?s.diagrams:[])];
+      const diagramMarkup=diagramItems.map((item,di)=>{
+        const src=escapeHTML(item.src||"");
+        const title=escapeHTML(item.title||s.title);
+        const alt=escapeHTML(item.alt||`Diagram ${s.title}`);
+        const caption=escapeHTML(item.caption||"Skema konsep pembelajaran DocuMeds.");
+        const terms=(item.terms||[]).map(term=>`<button type="button" data-term="${escapeHTML(term.term||"")}" data-desc="${escapeHTML(term.desc||"")}">${escapeHTML(term.label||term.term||"Istilah")}</button>`).join("");
+        const note=item.note?`<p class="doki-diagram-card__note">${escapeHTML(item.note)}</p>`:"";
+        return `<figure class="doki-diagram-card endocrine-schematic"><div class="doki-diagram-card__head"><div><strong>${title}</strong><p>Diagram pendamping subbab · klik untuk memperbesar.</p></div></div><div class="doki-diagram-stage"><button class="doki-diagram-zoom" type="button" data-dm-image-open data-full="${src}" data-title="${title}" aria-label="Perbesar ${title}"><img loading="lazy" decoding="async" src="${src}" alt="${alt}"><span class="doki-diagram-zoom__hint">Perbesar ↗</span></button></div><figcaption>${caption}</figcaption>${terms?`<div class="doki-diagram-concepts" aria-label="Istilah pada diagram">${terms}</div>`:""}${note}</figure>`;
+      }).join("");
       const inlineMedia=renderInlineMedia(unit.id,i);
       const takeaway=s.takeaway?`<div class="section-takeaway"><strong>💚 DOKI ringkas</strong><p>${escapeHTML(s.takeaway)}</p></div>`:"";
-      return `<article class="section-card" id="section-${unit.id}-${i}"><h3>${escapeHTML(s.title)}</h3>${takeaway}${s.html}${img}${inlineMedia}</article>`;
+      return `<article class="section-card" id="section-${unit.id}-${i}"><h3>${escapeHTML(s.title)}</h3>${takeaway}${s.html}${diagramMarkup}${inlineMedia}</article>`;
     }).join("");
     const objectives=unit.objectives.map(x=>`<li>${escapeHTML(x)}</li>`).join("");
     const quick=unit.quick_points.map(x=>`<div class="quick-point"><span>✓</span><div>${escapeHTML(x)}</div></div>`).join("");

@@ -438,3 +438,10 @@
 - Memberi aksen warna terkontrol pada Quick Learn, DOKI 6-Lapis, accordion, callout, visual cards, Katalog Obat, Quiz, Recall, dan kartu simulasi resep.
 - Tidak mengubah isi medis, dosis, sumber, struktur data, bank soal, profil, progress, localStorage, handler, maupun file aset DOKI.
 - Validasi statis: 23 HTML, 26 JSON, 25 JavaScript, 27 CSS; pemeriksaan ID, referensi lokal, dan smoke test HTTP dijalankan. Uji visual browser otomatis masih terhalang kebijakan lingkungan (`ERR_BLOCKED_BY_ADMINISTRATOR`).
+
+## v45 — Visual diagram & material integration
+- Merapikan tiga SVG dengan alur panah bertumpuk/ujung cabang yang kurang jelas.
+- Menyediakan kartu diagram responsif, lightbox, dan chip konsep yang membuka penjelasan DOKI.
+- Menampilkan infografis DMG serta MODY/LADA langsung di materi lengkap.
+- Menempatkan visual DM1-vs-DM2, alur DM2, kaki diabetik, glucometer, histologi/fungsi tiroid, regulasi glukosa normal, dan contoh resep pada subbab relevan.
+- Mempertahankan bank soal/ujian (13 file), 18 aset DOKI, serta 7 infografis pengguna tanpa perubahan; hanya kurikulum Preclinical yang ditambah metadata visual/istilah untuk penempatan diagram.

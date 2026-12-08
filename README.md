@@ -1,5 +1,8 @@
 # Documeds
-> Update v44: Mind Map memakai header minimalis dan kartu cabang yang membuka konten secara independen. Perbaikan isolasi grid/accordion dipasang sebagai stylesheet bersama di seluruh halaman aktif agar satu panel yang dibuka tidak membuat kartu lain ikut meregang.
+> Update v45: audit seluruh diagram alur dan integrasi visual langsung pada subbab terkait. Tiga diagram dengan panah/percabangan yang tidak rapi dibangun ulang; gambar pada elemen figure kini dapat diperbesar melalui lightbox, dan istilah kunci pada diagram tertentu membuka popup penjelasan DOKI.
+
+## Pembaruan terbaru — v45 (9 Desember 2026)
+Diagram komplikasi kronis diabetes, alur patofisiologi DM tipe 2, dan peta organ endokrin ditata ulang agar panah tidak bertumpuk serta label tidak keluar dari kotak. Visual DMG dan MODY/LADA kini tampil langsung pada materi lengkap (bukan tersembunyi di accordion); visual DM1-vs-DM2, alur DM2, kaki diabetik, glucometer lokal, histologi/fungsi tiroid, regulasi glukosa normal, dan contoh format resep juga ditempatkan pada subbab yang sesuai. Seluruh gambar pada elemen figure yang belum memiliki tautan/tombol sendiri kini dapat diperbesar melalui lightbox DocuMeds.
 
 ## Pembaruan terbaru — v44 (8 Desember 2026)
 Header Mind Map DM dipadatkan menjadi baris konteks, judul, DOKI mini, progres ringkas, dan pencarian. Penyebab kartu cabang lain ikut melebar adalah `align-items: stretch` pada grid v43; sekarang setiap cabang memakai content-sized row dan `align-self: start`. Lapisan CSS v44 juga dipasang pada seluruh halaman aktif untuk mengisolasi kartu/grid yang berisi detail atau accordion. Tidak ada materi klinis, bank soal, progress key, profil, atau aset DOKI yang diubah.

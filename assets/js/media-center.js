@@ -114,6 +114,34 @@
       if(nodes[0]) activate(nodes[0]);
     });
   }
+  function autoWrapFigureImages(root=document) {
+    const figures = root.querySelectorAll ? root.querySelectorAll("figure") : [];
+    figures.forEach(figure => {
+      figure.querySelectorAll("img:not([data-no-zoom])").forEach(img => {
+        if (img.closest("a,button,[data-no-zoom]")) return;
+        if (img.dataset.dmZoomWrapped === "1") return;
+        const source = img.getAttribute("src") || img.currentSrc || "";
+        if (!source) return;
+        const stage = document.createElement("div");
+        stage.className = "doki-diagram-stage";
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "doki-diagram-zoom";
+        button.dataset.dmImageOpen = "";
+        button.dataset.full = source;
+        button.dataset.title = img.alt || "Visual pembelajaran DocuMeds";
+        button.setAttribute("aria-label", `Perbesar ${img.alt || "visual pembelajaran"}`);
+        const hint = document.createElement("span");
+        hint.className = "doki-diagram-zoom__hint";
+        hint.textContent = "Perbesar ↗";
+        const parent = img.parentElement;
+        parent.insertBefore(stage, img);
+        stage.appendChild(button);
+        button.append(img, hint);
+        img.dataset.dmZoomWrapped = "1";
+      });
+    });
+  }
   function initImageButtons(root=document) {
     root.querySelectorAll("[data-dm-image-open]").forEach(button=>{
       if(button.dataset.dmReady==="1") return; button.dataset.dmReady="1";
@@ -141,6 +169,7 @@
     });
   }
   function initDocumedsMedia(root=document) {
+    autoWrapFigureImages(root);
     initImageButtons(root); initVideoContainers(root); initHotspots(root); initYoutubeDemo();
   }
   window.DocumedsMedia = { init:initDocumedsMedia, getYouTubeId };

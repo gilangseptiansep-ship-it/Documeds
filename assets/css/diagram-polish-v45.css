@@ -1,0 +1,31 @@
+/* DocuMeds v45 — aligned, readable diagrams and contextual visual cards */
+.doki-diagram-card{min-width:0;margin:16px 0 20px;padding:14px;border:1px solid #dcebe4;border-radius:18px;background:linear-gradient(145deg,#ffffff 0%,#f7fbf8 100%);box-shadow:0 8px 22px rgba(38,85,69,.055);overflow:hidden}
+.doki-diagram-card__head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.doki-diagram-card__head strong{display:block;color:#285f53;font:800 .92rem/1.35 'Plus Jakarta Sans',Inter,sans-serif}
+.doki-diagram-card__head p{margin:4px 0 0;color:#6d8280;font-size:.78rem;line-height:1.5}
+.doki-diagram-stage{position:relative;display:grid;place-items:center;min-width:0;width:100%;padding:8px;border:1px solid #e5eee8;border-radius:14px;background:linear-gradient(135deg,#f8fcf9,#f6f7fc);overflow:hidden}
+.doki-diagram-zoom{position:relative;display:grid;place-items:center;width:100%;min-width:0;padding:0;border:0;background:transparent;cursor:zoom-in}
+.doki-diagram-zoom img{display:block;width:100%;max-width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:8px}
+.doki-diagram-zoom:focus-visible{outline:3px solid #6ec5a3;outline-offset:3px;border-radius:10px}
+.doki-diagram-zoom__hint{position:absolute;right:9px;bottom:9px;padding:6px 10px;border-radius:999px;background:rgba(31,71,62,.86);color:#fff;font-size:.68rem;font-weight:800;opacity:.92}
+.doki-diagram-card figcaption{margin:9px 3px 0;color:#617875;font-size:.76rem;line-height:1.55}
+.doki-diagram-card__note{margin:10px 0 0;padding:10px 12px;border-left:4px solid #e8bf58;border-radius:0 10px 10px 0;background:#fff8e8;color:#705c31;font-size:.76rem;line-height:1.55}
+.doki-diagram-concepts{display:flex;flex-wrap:wrap;gap:7px;margin:11px 0 0;padding:0;list-style:none}
+.doki-diagram-concepts button{appearance:none;border:1px solid #d4e9df;border-radius:999px;padding:6px 10px;background:#eff9f3;color:#2d7564;font:750 .72rem/1.25 Inter,Arial,sans-serif;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.doki-diagram-concepts button:hover{background:#def3e6;border-color:#99d3b6;transform:translateY(-1px)}
+.doki-diagram-concepts button:focus-visible{outline:3px solid #75cda5;outline-offset:2px}
+.documeds-infographic-card .documeds-infographic__link{display:block;position:relative;cursor:zoom-in}
+.documeds-infographic-card .documeds-infographic__link img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.documeds-infographic-card .documeds-infographic{min-width:0;overflow:hidden}
+.documeds-infographic-card .documeds-infographic__open{display:inline-flex;margin-top:8px}
+.dm-added-infographic{display:none!important}
+.doki-visual-placement{margin:14px 0 18px;padding:14px;border:1px solid #dcebe4;border-radius:17px;background:linear-gradient(140deg,#f2faf5,#faf8ff)}
+.doki-visual-placement h3{margin:0 0 6px;color:#285f53;font:800 .95rem/1.3 'Plus Jakarta Sans',Inter,sans-serif}
+.doki-visual-placement p{margin:0;color:#607673;font-size:.8rem;line-height:1.55}
+.doki-visual-placement .doki-diagram-card{margin-bottom:0;background:#fff}
+.figure img,.documeds-infographic img{max-width:100%;height:auto}
+@media(max-width:760px){.doki-diagram-card{padding:10px;border-radius:15px}.doki-diagram-stage{padding:5px}.doki-diagram-zoom img{max-height:none}.doki-diagram-card__head{display:block}.doki-diagram-concepts{gap:6px}.doki-diagram-concepts button{font-size:.68rem;padding:6px 9px}}
+@media(prefers-reduced-motion:reduce){.doki-diagram-concepts button{transition:none}}
+button.documeds-infographic__link{appearance:none;width:100%;padding:0;border:0;background:#fff;text-align:inherit;cursor:zoom-in}
+button.documeds-infographic__link:focus-visible{outline:3px solid #75cda5;outline-offset:3px}
+button.documeds-infographic__link{appearance:none;width:100%;padding:0;border:0;background:#fff;text-align:left}

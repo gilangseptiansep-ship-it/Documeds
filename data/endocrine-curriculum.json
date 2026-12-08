@@ -219,7 +219,29 @@
           "diagram": "thyroid-follicle.svg",
           "takeaway": "Tiroid tersusun dari folikel seperti kantong-kantong kecil. Sel folikel membuat T3/T4, sedangkan sel C membuat kalsitonin.",
           "doki_level": "preclinical-medical-student",
-          "review_status": "educational-draft-needs-faculty-review"
+          "review_status": "educational-draft-needs-faculty-review",
+          "diagrams": [
+            {
+              "src": "../../assets/illustrations/thyroid-histology-local.svg",
+              "title": "Histologi folikel tiroid",
+              "alt": "Skema folikel tiroid dengan sel folikular dan koloid",
+              "caption": "Skema untuk mengenali hubungan sel folikular dan koloid. Bukan preparat histologi mikroskopis asli.",
+              "terms": [
+                {
+                  "term": "Folikel tiroid",
+                  "desc": "Unit struktural kelenjar tiroid: sel folikular mengelilingi lumen yang berisi koloid."
+                },
+                {
+                  "term": "Koloid",
+                  "desc": "Bahan di lumen folikel yang kaya tiroglobulin; menjadi tempat penyimpanan komponen hormon tiroid."
+                },
+                {
+                  "term": "Sel parafolikular",
+                  "desc": "Sel C yang menghasilkan kalsitonin."
+                }
+              ]
+            }
+          ]
         },
         {
           "title": "2. Sintesis hormon T3 dan T4",
@@ -235,7 +257,29 @@
           "diagram": null,
           "takeaway": "T4 lebih banyak beredar di darah dan dapat diubah menjadi T3. T3 bekerja lebih kuat pada banyak jaringan.",
           "doki_level": "preclinical-medical-student",
-          "review_status": "educational-draft-needs-faculty-review"
+          "review_status": "educational-draft-needs-faculty-review",
+          "diagrams": [
+            {
+              "src": "../../assets/illustrations/thyroid-function-local.svg",
+              "title": "Efek hormon tiroid pada tubuh",
+              "alt": "Skema efek hormon tiroid pada laju metabolisme dan fungsi organ",
+              "caption": "Peta ringkas efek sistemik T3/T4 pada metabolisme, jantung, suhu, dan sistem saraf.",
+              "terms": [
+                {
+                  "term": "T3",
+                  "desc": "Triiodotironin, hormon tiroid dengan aktivitas biologis lebih kuat pada reseptor dibanding T4."
+                },
+                {
+                  "term": "T4",
+                  "desc": "Tiroksin, bentuk utama hormon tiroid yang beredar dan dapat dikonversi menjadi T3 di jaringan."
+                },
+                {
+                  "term": "Deiodinase",
+                  "desc": "Enzim yang mengubah hormon tiroid, termasuk konversi T4 menjadi T3 atau bentuk inaktif."
+                }
+              ]
+            }
+          ]
         },
         {
           "title": "4. Regulasi sumbu HPT",
@@ -511,7 +555,30 @@
           "diagram": null,
           "takeaway": "Insulin membantu otot dan jaringan lemak mengambil glukosa. Di hati, insulin membantu menyimpan energi dan mengurangi produksi gula.",
           "doki_level": "preclinical-medical-student",
-          "review_status": "educational-draft-needs-faculty-review"
+          "review_status": "educational-draft-needs-faculty-review",
+          "diagrams": [
+            {
+              "src": "../../assets/images/infographics/normal-glucose-regulation-doki.webp",
+              "title": "Regulasi glukosa darah normal bersama DOKI",
+              "alt": "Infografis alur makanan menjadi glukosa, pelepasan insulin, reseptor, dan masuknya glukosa ke sel",
+              "caption": "Visual pengantar dari makanan → glukosa darah → insulin → respons jaringan. Tidak semua jaringan membutuhkan insulin untuk pengambilan glukosa dasar; penjelasan jaringan spesifik tetap mengikuti subbab.",
+              "note": "Rentang angka pada infografis merupakan ilustrasi belajar, bukan nilai rujukan universal atau target terapi untuk setiap orang.",
+              "terms": [
+                {
+                  "term": "Reseptor tirosin kinase",
+                  "desc": "Reseptor membran yang memiliki aktivitas enzim tirosin kinase; reseptor insulin mengaktifkan jalur fosforilasi setelah insulin berikatan."
+                },
+                {
+                  "term": "GLUT4",
+                  "desc": "Transporter glukosa yang berpindah ke membran sel otot dan adiposa sebagai respons terhadap insulin."
+                },
+                {
+                  "term": "PI3K–Akt",
+                  "desc": "Jalur pensinyalan intraseluler yang ikut mengatur translokasi GLUT4 dan efek metabolik insulin."
+                }
+              ]
+            }
+          ]
         },
         {
           "title": "4. Glukagon dan keadaan puasa",

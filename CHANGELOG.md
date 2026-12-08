@@ -420,3 +420,14 @@
 - Added a compact Mind Map invitation at the bottom of the relevant Clinical diabetes learning content.
 - Added a Preclinical Mind Map invitation only at the bottom of the Materi tab for Unit 06 (Pankreas Endokrin & Homeostasis Glukosa). Other tabs and unrelated units remain free of the offer.
 - Updated the reusable material template so future pages place the offer after learning content, not above it.
+
+
+## v43 — Colorful Learning UI & Mind Map polish (8 Desember 2026)
+- Menambahkan `assets/css/doki-colorful-learning-v43.css` sebagai lapisan presentasional bersama pada 19 halaman aktif (dashboard, halaman mandiri, Clinical, Preclinical, dan template materi).
+- Memperkuat identitas cabang Mind Map dengan tujuh warna pastel-saturated yang konsisten, border-top berwarna, icon/letter badge kontras, expanded state yang jelas, dan feedback hover/focus.
+- Menata grid Mind Map menjadi tiga kolom pada desktop; cabang ke-7 diposisikan di tengah agar baris terakhir tidak tampak menempel di kiri. Pada tablet cabang terakhir mengambil baris tengah yang lebih sempit, sedangkan mobile kembali satu kolom.
+- Menambahkan animasi ringan untuk kemunculan cabang, pembukaan node, connector flow, dan hover kartu; seluruh gerakan non-esensial dimatikan untuk `prefers-reduced-motion`.
+- Memperbarui tabel seluruh aplikasi dengan header gradient mint–sky–lavender, baris pastel bergantian, hover state, tipografi lebih jelas, dan kontainer horizontal-scroll yang tetap aman di layar kecil.
+- Memberi aksen warna terkontrol pada Quick Learn, DOKI 6-Lapis, accordion, callout, visual cards, Katalog Obat, Quiz, Recall, dan kartu simulasi resep.
+- Tidak mengubah isi medis, dosis, sumber, struktur data, bank soal, profil, progress, localStorage, handler, maupun file aset DOKI.
+- Validasi statis: 23 HTML, 26 JSON, 25 JavaScript, 27 CSS; pemeriksaan ID, referensi lokal, dan smoke test HTTP dijalankan. Uji visual browser otomatis masih terhalang kebijakan lingkungan (`ERR_BLOCKED_BY_ADMINISTRATOR`).

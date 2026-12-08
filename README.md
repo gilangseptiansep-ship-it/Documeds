@@ -1,5 +1,8 @@
 # Documeds
-> Update v41: header halaman dibuat minimalis dan konsisten. Materi Clinical/Preclinical kini memiliki tombol kembali, breadcrumb, dan indikator tab aktif; hero pada Mind Map, Katalog Obat, Visual Learning, Exam Center, dan dashboard ikut dipadatkan.
+> Update v43: penyegaran warna dan interaksi untuk membuat seluruh materi lebih hidup tanpa mengorbankan keterbacaan. Mind Map kini memiliki tujuh aksen warna yang jelas; tabel, kartu, accordion, Visual Learning, Katalog Obat, Quiz, dan Recall menggunakan warna pastel semantik serta animasi mikro yang ringan.
+
+## Pembaruan terbaru — v43 (8 Desember 2026)
+Mind Map DM dirapikan dengan grid tiga kolom seimbang (cabang terakhir berada di tengah), warna identitas berbeda per cabang, root node gradient, kartu mini-case dan referensi beraksen, serta animasi hover/kemunculan yang ringan. Di seluruh halaman aktif, tabel kini memiliki header mint–sky–lavender, baris selang-seling pastel, hover state, dan kontainer yang tetap bisa digulir di layar kecil. Kartu Quick Learn, DOKI 6-Lapis, accordion, Visual Learning, Katalog Obat, Quiz, dan Recall mendapatkan aksen warna semantik agar tidak monoton. Perubahan hanya presentasional; konten medis, bank soal, penyimpanan, progres, profil, dan aset DOKI tidak diubah.
 
 ## Pembaruan terbaru — v41 (8 Desember 2026)
 Header materi tidak lagi mengambil terlalu banyak tinggi layar. Baris konteks menampilkan tombol Kembali, lokasi Library/topik, serta tab yang sedang aktif. Panel DOKI dan ringkasan dipadatkan menjadi kartu kecil; shortcut Mind Map menjadi strip ringkas. Preclinical menampilkan unit dan tab aktif secara dinamis. Modul utama lain juga menggunakan ukuran hero yang lebih pendek dan seragam. Aset DOKI, bank soal, materi, data profil, dan progres tidak diubah.

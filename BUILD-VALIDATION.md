@@ -1,35 +1,41 @@
-# Build Validation — DocuMeds v42
+# BUILD VALIDATION — DocuMeds v43
 
-## Scope
-- Removed the duplicate `INTERACTIVE CONCEPT MAPS — Mind Map si DOKI · Clinical/Preclinical` shelf from the main Library overview (`index.html`).
-- Kept the dedicated **Mind Map si DOKI** navigation entry and the dedicated Mind Map catalogue/page.
-- Added a compact invitation at the bottom of the learning content on Clinical material pages. Diabetes-related pages open the Diabetes Mind Map directly; thyroid pages open the Mind Map catalogue.
-- Added a Preclinical invitation only in the **Materi** tab for Unit 06 — Pankreas Endokrin & Homeostasis Glukosa. It is not rendered in Quiz Arena, Recall Center, Glossary, Visual Lab, or unrelated units.
-- Moved the reusable material-template invitation to the end of the learning content rather than placing it above the lesson.
-- Updated the Preclinical return fallback from the glucose Mind Map to Unit 06 Materi.
+Tanggal build: 8 Desember 2026  
+Basis proyek: DocuMeds v42 — Mind Map Contextual Offer
 
-## User-facing behavior
-- The duplicate Mind Map card no longer appears above the Clinical Library topic browser.
-- Students discover Mind Map from its own sidebar/menu section, or from a small contextual offer after reading relevant material.
-- Diabetes articles link to `pages/diabetes-learning-map.html?from=clinical-material`.
-- Preclinical Unit 06 links to `pages/diabetes-learning-map.html?map=glucose-homeostasis&from=preclinical-material`.
-- Mind Map return fallback for `preclinical-material` returns to `materials/preclinical/endokrinologi.html?unit=u06&tab=library&layer=quick`.
+## Cakupan perubahan
+- Menambahkan `assets/css/doki-colorful-learning-v43.css` sebagai layer presentasional di 19 halaman aktif.
+- Menata Mind Map DM: grid 3 kolom desktop, cabang ketujuh di tengah, kartu cabang dengan aksen tujuh warna, expanded/hover/focus state, connector line animation, dan kartu mini-case/referensi lebih berwarna.
+- Menambahkan palet semantik untuk tabel di seluruh materi: header mint–sky–lavender, zebra rows pastel, hover state, dan horizontal overflow yang tetap berada di `.table-wrap`.
+- Memberi aksen visual terukur pada Quick Learn, DOKI 6-Lapis, accordion, callout, Visual Learning, Katalog Obat, Quiz, Recall, dan simulasi resep.
+- Animasi pendek hanya untuk affordance/kemunculan dan dihentikan saat `prefers-reduced-motion: reduce`.
 
-## Validation results
-- HTML documents parsed: 23; duplicate HTML IDs: 0.
-- JavaScript files: 23 passed `node --check`.
-- JSON files: 26 parsed successfully.
-- CSS files: 25 parsed successfully with `tinycss2`.
-- Clinical contextual Mind Map offers: 9 pages (7 diabetes-related, 2 thyroid pages).
-- Preclinical contextual offer: Unit 06 only, inside the rendered Materi content.
-- Duplicate Library shelf references: none in `index.html` or `assets/js/dashboard.js`.
-- Dedicated Mind Map navigation: retained.
-- Local HTTP smoke test: 8/8 representative page/asset routes returned HTTP 200.
-- ZIP integrity: checked after packaging.
+## Validasi statis
 
-## Not changed
-- No DOKI assets, user profile storage, learning progress data, question banks, recall banks, medical learning content, or drug data were changed.
-- No new dependencies were added.
+| Pemeriksaan | Hasil |
+|---|---:|
+| Halaman HTML aktif | 19 |
+| File JSON valid | 26 |
+| File JavaScript | 25 |
+| File CSS berhasil diparse | 26 |
+| ID HTML duplikat | 0 |
+| Referensi lokal hilang | 0 |
+| Halaman dengan stylesheet v43 | 19/19 |
 
-## Visual test note
-A full visual browser screenshot test was not completed in this environment. Please verify the offer placement and responsive layout on GitHub Pages after deployment, using a hard refresh if cached assets remain.
+Semua JavaScript lolos `node --check`. Semua 26 file JSON berhasil dibaca. Seluruh 26 stylesheet berhasil diparse tanpa token error CSS. Seluruh halaman aktif diperiksa untuk ID duplikat dan referensi `href`/`src` lokal.
+
+## HTTP smoke test
+Berikut halaman dan aset kunci yang merespons `HTTP 200` melalui server lokal:
+- `index.html`
+- `pages/diabetes-learning-map.html`
+- `pages/mind-map-library.html`
+- `pages/visual-learning.html`
+- `materials/clinical/diabetes-melitus-tipe-1.html`
+- `materials/preclinical/endokrinologi.html`
+- `assets/css/doki-colorful-learning-v43.css`
+
+## Batasan pengujian
+Percobaan screenshot browser otomatis tidak berhasil karena Chromium menolak navigasi lokal dengan `ERR_BLOCKED_BY_ADMINISTRATOR`. Oleh sebab itu, hasil render visual lintas viewport belum diverifikasi lewat screenshot otomatis dan perlu dicek setelah deployment di GitHub Pages.
+
+## Integritas proyek
+Perubahan kode selain penambahan stylesheet hanya menambahkan referensi stylesheet v43 pada halaman aktif serta memperbarui dokumentasi. Konten klinis, JSON, bank soal, JavaScript aplikasi, profil/progress, localStorage keys, dan aset DOKI tidak diubah.

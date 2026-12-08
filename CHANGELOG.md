@@ -1,5 +1,12 @@
 # Changelog
 
+## v44 — Compact Mind Map Header & Independent Expandable Cards
+- Reduced the Diabetes Mind Map header and progress area to a compact layout while retaining DOKI, breadcrumb, search, navigation, and learning progress.
+- Fixed the branch-card expansion issue caused by CSS Grid `align-items: stretch`; expanded branches now grow independently without stretching closed siblings.
+- Added a shared disclosure-grid isolation stylesheet to all active pages and materials.
+- No clinical content, learning storage keys, question banks, or DOKI assets changed.
+
+
 ## v41 — Header minimalis dan indikator konteks lintas modul (8 Desember 2026)
 - Memadatkan hero seluruh materi Clinical: padding, judul, subtitle, badge, panel DOKI, tombol progres, dan shortcut Mind Map dibuat lebih ringkas agar area belajar langsung terlihat.
 - Menambahkan baris konteks di atas materi: tombol Kembali, breadcrumb lokasi, serta indikator tab aktif (Quick Learn/Deep Learn). Tombol Kembali memakai `data-smart-back` sehingga riwayat halaman sebelumnya tetap dipakai dengan fallback ke Library.

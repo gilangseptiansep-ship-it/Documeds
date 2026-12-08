@@ -1,5 +1,8 @@
 # Documeds
-> Update v43: penyegaran warna dan interaksi untuk membuat seluruh materi lebih hidup tanpa mengorbankan keterbacaan. Mind Map kini memiliki tujuh aksen warna yang jelas; tabel, kartu, accordion, Visual Learning, Katalog Obat, Quiz, dan Recall menggunakan warna pastel semantik serta animasi mikro yang ringan.
+> Update v44: Mind Map memakai header minimalis dan kartu cabang yang membuka konten secara independen. Perbaikan isolasi grid/accordion dipasang sebagai stylesheet bersama di seluruh halaman aktif agar satu panel yang dibuka tidak membuat kartu lain ikut meregang.
+
+## Pembaruan terbaru — v44 (8 Desember 2026)
+Header Mind Map DM dipadatkan menjadi baris konteks, judul, DOKI mini, progres ringkas, dan pencarian. Penyebab kartu cabang lain ikut melebar adalah `align-items: stretch` pada grid v43; sekarang setiap cabang memakai content-sized row dan `align-self: start`. Lapisan CSS v44 juga dipasang pada seluruh halaman aktif untuk mengisolasi kartu/grid yang berisi detail atau accordion. Tidak ada materi klinis, bank soal, progress key, profil, atau aset DOKI yang diubah.
 
 ## Pembaruan terbaru — v43 (8 Desember 2026)
 Mind Map DM dirapikan dengan grid tiga kolom seimbang (cabang terakhir berada di tengah), warna identitas berbeda per cabang, root node gradient, kartu mini-case dan referensi beraksen, serta animasi hover/kemunculan yang ringan. Di seluruh halaman aktif, tabel kini memiliki header mint–sky–lavender, baris selang-seling pastel, hover state, dan kontainer yang tetap bisa digulir di layar kecil. Kartu Quick Learn, DOKI 6-Lapis, accordion, Visual Learning, Katalog Obat, Quiz, dan Recall mendapatkan aksen warna semantik agar tidak monoton. Perubahan hanya presentasional; konten medis, bank soal, penyimpanan, progres, profil, dan aset DOKI tidak diubah.
